@@ -1,0 +1,45 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-28T03:54:47.951Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fia-fta-core",
+  "base_sha": "5cac9f84b3a5e16aaaa32d6e023459ee2095cfef",
+  "head_sha": "0f0688b14f6fe2a296613a3f5eebe1c728d9ec5a",
+  "head_tree_sha256": "ff890c8b2f081a08f410cb6c96185f7448838109d135fa3dfbac0efda8c6a9a9",
+  "census_sha256": "39ccd90290b4453e39c5eaf94558be21a1613bea49f2a23e52d7d210f542fe3e",
+  "graphify_nodes": 130,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.1099,
+      "out_of_scope_core_edit": 0.1139,
+      "silently_weakened_guard_or_cap": 0.094
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 1.045,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.7431
+  },
+  "macro_verified_findings": [
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "MEDIUM",
+      "token": "ANTI_LOBOTOMY_LT_SPACED_NEG_FALLBACK_REGRESSION",
+      "location": "src/fia_fta_core/anti_lobotomy.py:27",
+      "summary": "New `_STRICT_LT_RE` excludes `<` when whitespace-preceded and followed by `- ` via `(?![<=>]|-\\s)`, and `_LT_CLAUSE_RE` (line 32) carries the same exclusion. In the AST path this is harmless because Python parses `x < -1`; but `_count_line_comparators` only reaches its regex fallback when `ast.parse` fails — i.e. non-Python diff lines (this repo ships TS/parity files such as `testing/pbt/fia_fta_core_invariants.pbt.ts`) or non-standalone Python continuation fragments. Baseline `_STRICT_CMP_RE` (`(?<![<])<(?![<=])`) counted `<` in `x < -1` as strict (next char is space), whereas the new regex yields 0 strict-`<` hits (both the `-\\s` exclusion and the `(?<![-=<>!\\s])` lookbehind fail on a space-preceded `<`). Result: for a non-Python line such as `if (x < -1) {` -> `if (x <= -1) {`, `removed_lt` stays empty, `total_removed_strict == 0`, and `_detect_assert_and_comparator_erosion` emits no `comparator_weakened` finding — a detection-coverage regression introduced by this diff.",
+      "probe_cmd": "grep -n \"_STRICT_LT_RE = re.compile\" src/fia_fta_core/anti_lobotomy.py",
+      "probe_stdout": "27:_STRICT_LT_RE = re.compile(r\"(?:(?<=\\s)<(?![<=>]|-\\s)|(?<![-=<>!\\s])<(?![<=>]))\")",
+      "verified": true
+    }
+  ],
+  "context_digest_sha256": "978381622c8aee823951d0a710b88d2b25643cfb5f5da71d4cf59cea52020fea",
+  "hmac_sig": "ar1:b7ecde31848d2aa0529b0aec340a1bcf6c4d3524180335ac76650ae42334f4db"
+}

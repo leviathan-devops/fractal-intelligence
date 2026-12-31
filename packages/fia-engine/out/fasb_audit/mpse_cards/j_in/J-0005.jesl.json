@@ -1,0 +1,15 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0005",
+  "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+  "targetFiles": [
+    "src/cli.ts"
+  ],
+  "claimText": "bin/fia-engine emits pure RFC 8259 JSON for seven verbs, exits 2 on schema, HARD_VETO, or parity failures, and runs live fia-fta-core parity below 1e-6.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1842
+}

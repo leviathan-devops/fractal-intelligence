@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0005",
+  "claimSource": "src/fta_fia_bridge.ts:2",
+  "targetFiles": [
+    "src/fta_fia_bridge.ts",
+    "src/substrate_health.ts"
+  ],
+  "claimText": "fta_fia_bridge.ts runs jesl-v3-kernel and fia-fta-core through runPipedCommand with stdout/stderr piped, timeout enforcement, and reapProcessGroup cleanup.",
+  "boundAxioms": [
+    "FAC-AX-02",
+    "FIC-AX-04"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1024
+}

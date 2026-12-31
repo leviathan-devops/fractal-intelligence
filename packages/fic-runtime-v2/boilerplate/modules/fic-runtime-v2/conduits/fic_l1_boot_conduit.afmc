@@ -1,0 +1,39 @@
+// FIC Runtime v2.1 L1 Boot Conduit — Valid AFMC v2.1 Source (compiled by afmc-v2 <= 950 B)
+@MODULE fic_v2_boot VERSION "2.1.0" {
+  @TARGET light_l1 BUDGET 950B MODEL "light" TIER 1;
+
+  @CONDUIT fic_l1 CAP 950B {
+    marker = "[FIC-V2-L1|AFMC2.1|CAP=950B]";
+    solve = "parent_before_leaf:pin schemas,ports,exit_walls FIRST;freeze parent;inpaint leaves;async parallel default";
+    tensor = "ValidMask+Var>0:stratify axes;mask missing valid=false(0 infill);Var(axis)>0 anti-clone;zero regex intent";
+    veto = "-Infinity(fail-closed):EXERCISED_EMPTY|ROW_AS_PROOF|SELF_MIRROR_THEATER|HOOK_CWD_DEFECT|UNTESTED_INFLUENCE_H1";
+    gates = "au_read_card|semantica_query_decisions|jesl-v3-kernel fta-eval -|fasb+fisb";
+  }
+
+  @DEEP_REF Fractal_Intelligence_Core VIA au_read_card {
+    cards = [
+      "fic-ax-01-parent-container-gpu-inpainting",
+      "fic-ax-02-fcp-computation-floor",
+      "fic-ax-03-zero-tensor-cosplay-and-stratified-horizons",
+      "fic-ax-04-two-speed-shadow-buffer-pipelining",
+      "fic-ax-05-dual-polarity-anchor-and-repulsion-fields",
+      "fic-ax-06-bayesian-structural-invariance",
+      "fic-ax-07-three-signal-anti-lobotomy-integrity",
+      "fic-ax-08-kraken-n12-scale-invariance",
+      "fic-ax-09-ch-law-01-deterministic-substrate-truth",
+      "fic-ax-10-anti-hedging-coupled-thesis-and-invalidation",
+      "fic-ax-11-inverse-z-to-a-decompilation-before-forward",
+      "fic-ax-12-cross-domain-isomorphism-and-rsi-distillation",
+      "fic-ax-13-runtime-proof-classification-and-verification-physics",
+      "fic-ax-14-dual-system-brain-enforcement",
+      "fic-ax-15-paragon-mecha-reasoning-brain-sopk-v3",
+      "fic-ep-01-stale-substrate-regex-cosplay-overhaul",
+      "fic-ep-02-uniform-lookback-horizon-amputation",
+      "fic-ep-03-goodhart-self-typed-float-lobotomy",
+      "fic-ep-04-exponential-decay-murdering-long-horizon-laws",
+      "fic-ep-05-single-worker-shatter-at-n12-swarm-concurrency",
+      "fic-ep-06-hr-compliance-timidity-and-silent-digest-regex-miss",
+      "fic-ep-07-hybrid-fate-kernel-pipe-live-dogfood-and-tr19"
+    ];
+  }
+}

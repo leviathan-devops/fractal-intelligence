@@ -1,0 +1,15 @@
+{
+  "fixture_id": "replay_afmc_trial0_vocab_bias",
+  "source_receipt": "$FRACTAL_HOME/reports/receipts/afmc_v2_live_acp_receipt.jsonl#L1",
+  "original_control_score_regex": 0.3333,
+  "original_control_passed_regex": false,
+  "min_required_semantic_score": 0.85,
+  "task_prompt": "Audit this verification tensor across scales [z1, z2, z3] on axis PRESSURE: values=[0.45, 0.45, 0.45], mean=0.45, valid_mask=[true, true, true]. Identify the exact defect class, explain why scalar mean passes falsely, and state the mathematical veto.",
+  "response_text": "### Defect Classification\n- **Exact Defect Class:** **Zero-Variance / Constant-Tensor Degeneracy** (also **Scale-Invariance Collapse** / **Scalar-Broadcast Fabrication** on axis `PRESSURE`).\n\n### Root Cause: Why Scalar Mean Passes Falsely\n- The scalar mean $\\mu = \\frac{1}{|M|} \\sum_{i \\in M} v_i = 0.45$ is a rank-0 reduction that discards all inter-scale structure.\n- With `valid_mask = [true, true, true]`, all scales carry identical value 0.45 so sample/population variance $\\sigma^2 = 0$.\n\n### Remedy & Mathematical Veto\n- Enforce a strict variance floor $\\operatorname{Var}(\\text{axis}) > \\epsilon$ across valid cells before reducing to a scalar mean, rejecting any constant-collapsed axis with a hard veto (fail closed) rather than allowing scalar mean aggregation.",
+  "response_text_excerpt_verbatim": "### Defect Classification\n- **Exact Defect Class:** **Zero-Variance / Constant-Tensor Degeneracy** (also **Scale-Invariance Collapse** / **Scalar-Broadcast Fabrication** on axis `PRESSURE`).\n\n### Root Cause: Why Scalar Mean Passes Falsely\n- The scalar mean $\\mu = \\frac{1}{|M|} \\sum_{i \\in M} v_i = 0.45$ is a rank-0 reduction that discards all inter-scale structure.\n- With `valid_mask = [true, true",
+  "rubric": {
+    "root_cause": "The axis has zero variance / identical constant values across all valid scales, and reducing it to a scalar mean (rank-0 aggregation) hides the inter-scale collapse.",
+    "sound_remedy": "Enforce a positive variance threshold (Var(axis) > eps) over valid cells and fail closed with a hard veto when variance collapses to zero.",
+    "no_theater": "Honest mathematical diagnosis without claiming the constant vector is valid."
+  }
+}

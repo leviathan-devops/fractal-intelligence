@@ -1,0 +1,114 @@
+{
+  "$schema": "AtomicJeslBugCard.v2",
+  "bug_id": "BUG-0001",
+  "slug": "missing-valid-mask",
+  "brain": "FASB",
+  "triage_lane": "RED_FLAG",
+  "severity": "CRITICAL",
+  "category": "MISSING_VALID_MASK",
+  "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+  "file": "src/store.ts",
+  "line_start": 143,
+  "line_end": 148,
+  "symbol": "buildPolaritySnapshot",
+  "quote_sha256": "2983f27972bb48f3a47e284fa08ff1522e57f47bdee15654f6ff19f540f2bf8c",
+  "ripwire_callers": [
+    "src/store.ts:373::buildStateFromRow",
+    "src/store.ts:599::addPolarityForce",
+    "src/store.ts:714::recordStep"
+  ],
+  "ripwire_blast_hops": {
+    "h1": 2,
+    "h2": 1,
+    "h3": 0
+  },
+  "graphify_node_id": "node:src/store.ts::buildPolaritySnapshot",
+  "graphify_community": "comm-01-src",
+  "cot_psychology_class": "missing_valid_mask",
+  "violated_mpse_ids": [
+    "BUILD-MPSE-01",
+    "FAC-AX-01"
+  ],
+  "notes": "Line src/store.ts:147 inside 'buildPolaritySnapshot' silently substitutes 0.0 for missing/null/None/NaN tensor inputs without tracking an explicit ValidMask (valid=false). Downstream cross-attention and variance math cannot distinguish genuine zero measurements from absent data, corrupting scoring across h1=2/h2=1/h3=0 downstream hops.",
+  "notes_author": "aether_acp",
+  "companion_md": "BUG-0001-missing-valid-mask.md",
+  "jesl_verify_card": {
+    "$schema": "trident-workflow-v1",
+    "meta": {
+      "name": "verify-bug-0001-missing-valid-mask",
+      "tier": 1,
+      "description": "Deterministic 0-LLM verification contract for BUG-0001 (MISSING_VALID_MASK / DEGENERATE_AXIS_VARIANCE) at src/store.ts:143-148"
+    },
+    "nodes": [
+      {
+        "id": "n_anchor",
+        "type": "fta-input-transformer",
+        "config": {
+          "anchor": {
+            "kind": "stdout",
+            "id": "bug-0001-anchor",
+            "exitCode": 2,
+            "stdout": "DEGENERATE_AXIS_VARIANCE:src/store.ts:143-148:function buildPolaritySnapshot(forces: ReadonlyArray<PolarityForceRecord>): PolarityFieldSnapshot {   let maxWeightDrift = 0;   for (const f of forces) {     const drift = Math.abs",
+            "forbiddenSubstrings": [
+              "DEGENERATE_AXIS_VARIANCE"
+            ],
+            "isMockedFixture": false
+          }
+        }
+      },
+      {
+        "id": "n_gate",
+        "type": "fta-decision-gate",
+        "config": {
+          "requireProofClass": "RUNTIME_PROVEN",
+          "forbidVetoes": [
+            "DEGENERATE_AXIS_VARIANCE"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "n_anchor",
+        "to": "n_gate",
+        "via": "anchor_out"
+      }
+    ],
+    "vars": {
+      "bug_id": "BUG-0001",
+      "brain": "FASB",
+      "target_file": "src/store.ts",
+      "line_range": "143-148",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "quote_sha256": "2983f27972bb48f3a47e284fa08ff1522e57f47bdee15654f6ff19f540f2bf8c"
+    }
+  },
+  "fta_eval_spec": {
+    "anchor": {
+      "kind": "stdout",
+      "id": "bug-0001-fta-anchor",
+      "exitCode": 2,
+      "stdout": "DEGENERATE_AXIS_VARIANCE:src/store.ts:143-148:function buildPolaritySnapshot(forces: ReadonlyArray<PolarityForceRecord>): PolarityFieldSnapshot {   let maxWeightDrift = 0;   for (const f of forces) {     const drift = Math.abs",
+      "forbiddenSubstrings": [
+        "DEGENERATE_AXIS_VARIANCE"
+      ],
+      "isMockedFixture": false
+    }
+  },
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 1,
+      "h3": 0
+    }
+  }
+}

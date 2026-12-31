@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "enabled": true,
+  "cov_files_read": 5,
+  "organic_cov_files": 5,
+  "v8_files_read": 0,
+  "bash_files_read": 0,
+  "min_coverage_pct": 50.0,
+  "modules": {
+    "boot_injector.py": {
+      "executable_lines": 170,
+      "hit_lines": 101,
+      "coverage_pct": 59.4,
+      "largest_missed_span": [
+        108,
+        116
+      ],
+      "zero_hit_functions": [],
+      "required_missing_functions": [],
+      "organic_hit_functions": [
+        "<genexpr>",
+        "_already_injected",
+        "_conv_id_from_payload",
+        "_is_valid_sha256_hex",
+        "_mark_injected",
+        "_read_stdin_payload",
+        "_state_dir",
+        "evaluate_hook",
+        "is_subagent_payload",
+        "load_verified_conduit",
+        "main"
+      ]
+    }
+  },
+  "missed": [],
+  "deficits": [],
+  "live_flush": {
+    "signaled_pids": [],
+    "skipped_no_sigcgt": []
+  }
+}

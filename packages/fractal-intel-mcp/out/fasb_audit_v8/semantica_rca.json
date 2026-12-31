@@ -1,0 +1,196 @@
+{
+  "schema": "SemanticaRca.v1",
+  "brain": "FASB",
+  "transcriptPresent": false,
+  "transcriptPath": null,
+  "transcriptTurnsAnalyzed": 0,
+  "cotSignals": [],
+  "cotSignalEvidence": [],
+  "validMaskCotPlane": false,
+  "defectCount": 4,
+  "nodes": [
+    {
+      "id": "cot:BUG-0001",
+      "kind": "cot_root",
+      "label": "Missing ValidMask silent zero-infill: null or non-finite cell is silently coerced to bare 0.0 instead of setting valid=false in ValidMask."
+    },
+    {
+      "id": "sub:BUG-0001",
+      "kind": "substitution",
+      "label": "MISSING_VALID_MASK (DEGENERATE_AXIS_VARIANCE)"
+    },
+    {
+      "id": "def:BUG-0001",
+      "kind": "defect",
+      "label": "src/runtime_layers.ts:70-71",
+      "file": "src/runtime_layers.ts",
+      "line": 70,
+      "notes": "Line src/runtime_layers.ts:70 inside 'packAuditPlanes' silently substitutes 0.0 for missing/null/None/NaN tensor inputs without tracking an explicit ValidMask (valid=false). Downstream cross-attention and variance math cannot distinguish genuine zero measurements from absent data, corrupting scoring across h1=1/h2=0/h3=0 downstream hops."
+    },
+    {
+      "id": "cot:BUG-0002",
+      "kind": "cot_root",
+      "label": "Assuming deviations measured against fac-ts bound the distance between fac-effect and fac-py is invalid; max pairwise drift can be twice the reported value."
+    },
+    {
+      "id": "sub:BUG-0002",
+      "kind": "substitution",
+      "label": "SEMANTIC_SPEC_BETRAYAL (SCHEMA_MISMATCH)"
+    },
+    {
+      "id": "def:BUG-0002",
+      "kind": "defect",
+      "label": "src/fac_sdk_bridge.ts:287-297",
+      "file": "src/fac_sdk_bridge.ts",
+      "line": 287,
+      "notes": "The golden-24 tri-parity gate compares each non-reference runtime only against fac-ts and never compares fac-effect with fac-py. With fac-ts=0, fac-effect=+0.8e-9, and fac-py=-0.8e-9, the code records parity_max_diff=0.8e-9 and ok=true even though fac-effect and fac-py differ by 1.6e-9; the same omission exists for score and probability comparisons. Callers of fi_fac_query(mode='parity') therefore receive a false tri-parity assurance and FI_MCP_FAC_PARITY_DRIFT is not raised when true pairwise drift exceeds the 1e-9 tolerance."
+    },
+    {
+      "id": "cot:BUG-0003",
+      "kind": "cot_root",
+      "label": "Trusting JSON.parse to safely handle raw rg stdout and deferring the NUL byte check until after decoding the line text."
+    },
+    {
+      "id": "sub:BUG-0003",
+      "kind": "substitution",
+      "label": "SEMANTIC_SPEC_BETRAYAL (SCHEMA_MISMATCH)"
+    },
+    {
+      "id": "def:BUG-0003",
+      "kind": "defect",
+      "label": "src/rg_ripwire_bridge.ts:92-94",
+      "file": "src/rg_ripwire_bridge.ts",
+      "line": 92,
+      "notes": "BUILD-MPSE-01 requires rg_ripwire_bridge.ts to filter raw NUL bytes (\\x00) before JSON parsing, but runRgSearch feeds every raw rg output line straight into JSON.parse at line 94 and only checks for NUL after decoding lineText at line 109. If rg stdout contains a raw NUL byte, JSON.parse throws an uncaught SyntaxError that propagates out of runRgSearch and surfaces as FI_MCP_INTERNAL_ERROR instead of recording the file in binary_files_skipped and continuing. Every fi_rg_search call over binary/NUL-containing output is impacted."
+    },
+    {
+      "id": "cot:BUG-0004",
+      "kind": "cot_root",
+      "label": "Using a loose 1e-6 floating-point epsilon instead of the canon-derived 1e-9 FAC_PARITY_TOLERANCE."
+    },
+    {
+      "id": "sub:BUG-0004",
+      "kind": "substitution",
+      "label": "SEMANTIC_SPEC_BETRAYAL (SCHEMA_MISMATCH)"
+    },
+    {
+      "id": "def:BUG-0004",
+      "kind": "defect",
+      "label": "src/substrate_health.ts:171-171",
+      "file": "src/substrate_health.ts",
+      "line": 171,
+      "notes": "BUILD-MPSE-01 and the spec's FAC_PARITY_TOLERANCE require parity drift <= 1e-9, but the fia_engine parity-check probe treats maxAbsDiff <= 1e-6 as healthy, loosening the bound by three orders of magnitude. A parity regression such as 5e-7 is 500x above the allowed tolerance yet fi_substrate_health reports the substrate healthy, producing a fail-open false green instead of FI_MCP_SUBSTRATE_DEGRADED. Callers relying on fi_substrate_health as the positive-control gate are impacted."
+    }
+  ],
+  "edges": [
+    {
+      "source": "cot:BUG-0001",
+      "target": "sub:BUG-0001",
+      "relation": "CAUSES"
+    },
+    {
+      "source": "sub:BUG-0001",
+      "target": "def:BUG-0001",
+      "relation": "MANIFESTS_AS"
+    },
+    {
+      "source": "cot:BUG-0002",
+      "target": "sub:BUG-0002",
+      "relation": "CAUSES"
+    },
+    {
+      "source": "sub:BUG-0002",
+      "target": "def:BUG-0002",
+      "relation": "MANIFESTS_AS"
+    },
+    {
+      "source": "cot:BUG-0003",
+      "target": "sub:BUG-0003",
+      "relation": "CAUSES"
+    },
+    {
+      "source": "sub:BUG-0003",
+      "target": "def:BUG-0003",
+      "relation": "MANIFESTS_AS"
+    },
+    {
+      "source": "cot:BUG-0004",
+      "target": "sub:BUG-0004",
+      "relation": "CAUSES"
+    },
+    {
+      "source": "sub:BUG-0004",
+      "target": "def:BUG-0004",
+      "relation": "MANIFESTS_AS"
+    }
+  ],
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrixScore": "-Infinity",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "hardVetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "bmtcaTopArchetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "bmtcaMaxRisk": 0.999999950839215,
+    "activePlanes": [
+      0,
+      1,
+      2
+    ],
+    "validMask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    },
+    "blastSummary": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0,
+      "totalImpacted": 11,
+      "orphanNodes": []
+    },
+    "escalatedCells": []
+  }
+}

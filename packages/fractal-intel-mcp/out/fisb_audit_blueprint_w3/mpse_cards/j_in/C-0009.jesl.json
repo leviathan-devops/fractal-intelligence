@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:257",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "Strict engine separation: fi_rg_search handles literal disk truth and quote_sha256 verification only; fi_ripwire_blast handles AST symbol resolution and multi-hop blast radius only, never regex-approximating callers; subprocesses use Bun.spawn argv arrays with shell: false.",
+  "boundAxioms": [
+    "FIC-AX-04"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0369,
+  "cardId": "C-0009"
+}

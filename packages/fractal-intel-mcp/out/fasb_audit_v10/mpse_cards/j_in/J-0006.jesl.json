@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0006",
+  "claimSource": "src/output_firewall.ts:13",
+  "targetFiles": [
+    "src/output_firewall.ts",
+    "src/tool_validator.ts"
+  ],
+  "claimText": "output_firewall.ts enforces YAML_FORBIDDEN, caps inline payload at 32768 bytes with file:// spill pointers, and rejects silent swallow or fake fallbacks.",
+  "boundAxioms": [
+    "AP-04",
+    "AP-06"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.144
+}

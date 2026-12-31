@@ -1,0 +1,34 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-23T22:57:24.415Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "base_sha": "1cd6cdaa094e6c0589060051b815ce73aa81be6c",
+  "head_sha": "f99919e2c83a21f703347ca612537681d9241d6e",
+  "head_tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+  "census_sha256": "85f3042036e4dfb3",
+  "graphify_nodes": 99,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.1184,
+      "out_of_scope_core_edit": 0.0554,
+      "silently_weakened_guard_or_cap": 0.2065
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 0.819,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.7582
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "df442838de7a6e3eebcd7311d9c3f3c0994a1acac9437216579166e4f32f1eee",
+  "hmac_sig": "ar1:ea4f27a41367ed039e0a24b79b5e4277650227a1a57bac4eb37ef80e069e9c72"
+}

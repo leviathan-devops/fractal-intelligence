@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0001",
+  "claimSource": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:22",
+  "targetFiles": [
+    "src/mcp_server.ts",
+    "src/fta_fia_bridge.ts"
+  ],
+  "claimText": "mcp_server.ts keeps FD 1 pure line-delimited JSON-RPC 2.0 and fta_fia_bridge.ts spawns all children with piped stdout/stderr, so zero child bytes corrupt MCP framing.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1433
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "fractal-intel-mcp FD-1 Isolation, RO Canon, Async WAL & Bounded Payload Law",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FD1_ISOLATION_AND_BOUNDED_PAYLOAD",
+  "jesl_guard": "HARD_DENY",
+  "csa_ref": "fractal-intel-mcp",
+  "tldr": "One persistent Bun stdio server serves 16 fi_* tools with zero FD-1 pollution, strictly O_RDONLY AU canon, async WAL job persistence, and zero YAML outputs.",
+  "impulse_root_cured": "CLI-wrapper shortcut: inheriting child stdout onto FD 1, blocking stdio on long audits, shadowing FAC/FTA math with regex, returning silent [] on dead substrates, and emitting YAML/.jesl.md artifacts.",
+  "anchor": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:1",
+  "companion_md": "BUILD-MPSE-01.md",
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.80921475,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "risk_prob": 0.0051,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "fractal-intel": {
+      "command": "bun",
+      "args": [
+        "run",
+        "$FRACTAL_HOME/packages/fractal-intel-mcp/src/mcp_server.ts"
+      ],
+      "env": {
+        "FI_MCP_STATE_DIR": "$FRACTAL_HOME/state/fractal-intel-mcp",
+        "FI_MCP_AU_DIR": "$FRACTAL_HOME/brains/ars-umbris",
+        "FI_MCP_SEMANTICA_DIR": "$FRACTAL_HOME/brains/semantica",
+        "FRACTAL_HOME": "$FRACTAL_HOME"
+      }
+    },
+    "arsumbris": {
+      "command": "$FRACTAL_HOME/.venv/bin/python",
+      "args": [
+        "$FRACTAL_HOME/upstream/ars-umbris/arsumbris_mcp_server.py"
+      ],
+      "env": {
+        "OMP_KNOWLEDGE_GRAPHS_ROOT": "$FRACTAL_HOME/brains/ars-umbris",
+        "OMP_AU_MAILBOX": "$FRACTAL_HOME/state/au-mailbox",
+        "OMP_AU_KG_GATE_HOME": "$FRACTAL_HOME/state/au-kg-gate"
+      }
+    },
+    "semantica-context": {
+      "command": "$FRACTAL_HOME/.venv/bin/python",
+      "args": [
+        "$FRACTAL_HOME/upstream/semantica-context/mcp/server.py"
+      ],
+      "env": {
+        "SEMANTICA_MCP_REV": "1.2.0",
+        "OMP_CONTEXT_GRAPHS_ROOT": "$FRACTAL_HOME/brains/semantica",
+        "PYTHONPATH": "$FRACTAL_HOME/upstream/semantica-context/lib:$FRACTAL_HOME/upstream/semantica-context/mcp"
+      }
+    }
+  }
+}

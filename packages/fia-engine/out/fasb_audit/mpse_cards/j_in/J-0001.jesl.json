@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0001",
+  "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+  "targetFiles": [
+    "src/planner.ts",
+    "src/types.ts"
+  ],
+  "claimText": "FiaSessionPlanner.step() rejects parentAnchors.length === 0 with FiaUnanchoredSessionError (HARD_VETO, score -Infinity) before any tensor, matrix, or solver call.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FAC-AX-01"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0797
+}

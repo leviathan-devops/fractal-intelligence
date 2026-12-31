@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-03",
+  "name": "Zero Tensor Cosplay & AST-Verified Rank Fidelity",
+  "weight_tier": "W5",
+  "importance_weight": "99",
+  "relevance_score": "0.99",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Claimed vs Runtime Tensor Rank & Axis Sensitivity",
+  "jesl_guard": "DEGENERATE_AXIS_VARIANCE",
+  "csa_ref": "fac_core.bmtca_matcher | fac_core.tensor",
+  "tldr": "A declared K-dimensional tensor MUST genuinely populate, stratify, and differentiate all K axes in AST and runtime execution; wrapping a 1D vector or flat dict loop in 3D/5D architectural labels is Tensor Cosplay and triggers an automatic hard block.",
+  "impulse_root_cured": "Shipping impressive 4D/5D tensor terminology in blueprints and docstrings while the actual implementation runs a 1D flat loop or dot-product that drops half the axes.",
+  "anchor": "FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §3, §14; SPRINT1_OVERHAUL_LTV_3D_TENSOR_FCP_CAD_BLUEPRINT_v1.md §0",
+  "companion_md": "FAC-AX-03-zero-tensor-cosplay-rank-fidelity.md"
+}

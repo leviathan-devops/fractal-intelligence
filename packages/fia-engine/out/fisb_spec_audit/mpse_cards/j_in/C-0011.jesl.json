@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:124",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "Layered verification: L0 bunx tsc --noEmit + zero YAML + zero shadow classes must exit 0; L1 planner tests cover happy path, FiaUnanchoredSessionError, FiaAnchorTamperError, -Infinity veto dominance, UnanchoredFactorGraphError, and SQLite restart |dw| === 0; L2 parity tests require live fia-fta-core subprocess parity < 1e-6 with any skipped subprocess or drift >= 1e-6 hard-blocking.",
+  "boundAxioms": [
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0815,
+  "cardId": "C-0011"
+}

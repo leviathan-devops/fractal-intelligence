@@ -1,0 +1,16 @@
+{
+  "project": "fia-engine",
+  "repo_root": "$FRACTAL_HOME/packages/fia-engine",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "4df4b120c37e6c107f9a6a9c70ace217d8c4c7794f661913099de162b3450960",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fia-engine/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fia-engine/fia-engine_crash_test_dossier.md",
+  "pb1_hmac": "pb1:454692075439b5a3657e9a4fa7eddbc5bd76ae2409ab274671ccdf155984f47a",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-29T18:40:44Z",
+  "hmac_sig": "cf2:86ef499ff20b7181cdccdea2a9c504fd40ea2388f37878886ffc86a84d4966e5",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fia-engine/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fia-engine/c2_receipt.json"
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "Stage0AcpProvenance.v1",
+  "sessionId": "ses_d5c3e557dffeLAw47lGtesEi3M",
+  "turnIndex": 1,
+  "durationMs": 76437,
+  "model": "opencode-go/deepseek-v4.1-flash#high",
+  "mpseLines": 91,
+  "acpDistilledCardsCount": 6,
+  "totalStage0CardsCount": 8,
+  "repairAttempted": false
+}

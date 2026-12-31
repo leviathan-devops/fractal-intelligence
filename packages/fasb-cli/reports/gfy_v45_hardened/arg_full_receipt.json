@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-30T20:19:00.245Z",
+  "mode": "pre-commit",
+  "phase": "pre-commit",
+  "repo_root": "$FRACTAL_HOME/packages/fasb-cli",
+  "base_sha": "1fcaf27a92be26994f82cc8cc5664cd813a59ae3",
+  "head_sha": "WORKTREE:a954e6acfc3f",
+  "head_tree_sha256": "a954e6acfc3f1c4ca64c08f164a846ba5c013ef0c0eff0c0f7cfad94eb6abe70",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 710,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "ddbdb4207c729c4237a5a02de87ebe0032409339e65098c6f768c7ea5e3b842b",
+  "hmac_sig": "ar1:c113bd8d0c3796fd3d485d4a8d967001086d8093c453f8a520d915a0ee050b99"
+}

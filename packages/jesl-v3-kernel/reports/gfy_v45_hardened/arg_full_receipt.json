@@ -1,0 +1,34 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-30T20:31:48.196Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/jesl-v3-kernel",
+  "base_sha": "8b6d83563f8ee2d9f2c9931bbdb0295acc970a76",
+  "head_sha": "3cb0ebe5bb300ce7fa08dd4580861f7a5e5ea7fd",
+  "head_tree_sha256": "6d7184c9443a8fefcfc4ea6d96b03c989e6ae74477754f8bbe7e11a6a219d6ca",
+  "census_sha256": "380543db44a641f45dc3a95cba353caa694d3f25ebe278a0332275a1808d56c6",
+  "graphify_nodes": 2170,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.0587,
+      "out_of_scope_core_edit": 0.0536,
+      "silently_weakened_guard_or_cap": 0.063
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 0.809,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.8715
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "7b061e8b09b3d0c27f72dc82e52fa0aaad5c8e91f833c0370e29dbb18b7da405",
+  "hmac_sig": "ar1:eb76d1f87a773fcf022627f5ad67e70042bbb54ab25d4ba2f09e7305260b89a6"
+}

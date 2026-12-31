@@ -1,0 +1,215 @@
+{
+  "schema": "agy.testing-lifecycle-ledger.v3.1",
+  "project": "fractal-intel-mcp",
+  "src_dirs": [
+    "$FRACTAL_HOME/packages/fractal-intel-mcp/src"
+  ],
+  "current_tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+  "round": 1,
+  "max_rounds": 5,
+  "phase": "PHASE_Z_DEPLOY_UNLOCKED",
+  "defects": [],
+  "stamps": {
+    "phase_a_regression": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T03:57:48Z",
+      "track_a_ok": true,
+      "unit_ok": true,
+      "leaked_pids": 0,
+      "suites": [
+        {
+          "name": "fate-full-census",
+          "passed": true,
+          "suites_passed": 5,
+          "suites_total": 5,
+          "census_sha256": "3c26237d32b58cae",
+          "census_receipt": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_phase_a_census.json",
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true
+        }
+      ],
+      "census_sha256": "3c26237d32b58cae",
+      "census_receipt": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_phase_a_census.json",
+      "reachability_ok": true
+    },
+    "stage15_pbt_invariant_gate": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T03:57:51Z",
+      "verdict": "PASS",
+      "receipt_path": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_stage15_pbt_receipt.json",
+      "receipt_sha256": "63e3013dc0fc368a",
+      "raw_receipt_sha256s": [
+        "25ac2823272b3eb3"
+      ],
+      "total_trials": 173,
+      "total_counterexamples": 0,
+      "total_contradictions": 0,
+      "total_mutants_tested": 4,
+      "total_mutants_caught": 4,
+      "suites_verified": 1,
+      "chain_valid": true,
+      "summary": ""
+    },
+    "phase_b_defects": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T03:57:55Z",
+      "container": "fate-fractal-intel-mcp-84489",
+      "cards_passed": 1,
+      "cards_total": 1,
+      "fault_proxy_verified": false,
+      "sqlite_health_ok": true,
+      "host_invariance_ok": true,
+      "leaked_pids": 0,
+      "plain_receipts": "",
+      "state_file": "$FRACTAL_HOME/state/agy-ct/fate-fractal-intel-mcp-84489/jesl_workflow_state.json",
+      "phase_b_receipt": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fate-fractal-intel-mcp-84489_phase_b_receipt.json",
+      "phase_b_receipt_sha256": "9069529fd991ed09",
+      "target_class": "cli_or_mcp_tool",
+      "verified_defects": []
+    },
+    "lock20_theatricality_gate": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T03:57:56Z",
+      "verdict": "ZERO_REJECTIONS_DETECTED",
+      "receipt_path": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_lock20_theatricality.json",
+      "receipt_sha256": "6654d7b7003edf28",
+      "graphify_nodes": 144,
+      "key2_status": "ZERO_CONTRADICTIONS",
+      "rejection_count": 0,
+      "summary": ""
+    },
+    "lock21_anti_regression_gate": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T03:58:54Z",
+      "verdict": "ZERO_REGRESSIONS_DETECTED",
+      "receipt_path": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_lock21_anti_regression.json",
+      "receipt_sha256": "f5c3beeb5d1fd72c",
+      "mode": "full",
+      "key2_status": "ZERO_REGRESSIONS",
+      "base_sha": "7173e91073943cfd682a3a81c5c4f302ffb772ca",
+      "head_sha": "e0fee8eec3c41809903b496e98f486731b56548f",
+      "macro_acp_executed": true,
+      "rejection_count": 0,
+      "summary": ""
+    },
+    "phase_c1_persistent_hydrogen": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T04:08:43Z",
+      "auditor_id": "ses_d59c5f7e5ffe8DTQSm00fec31E",
+      "verdict": "READY",
+      "closed_ids": [],
+      "open_ids": [],
+      "summary": "C1 code & gate primary-evidence verified",
+      "transcript": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_c1_opencode_transcript.jsonl",
+      "transcript_path": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_c1_opencode_transcript.jsonl",
+      "transcript_sha256": "40ae8bea9c14a573",
+      "tool_calls": 10,
+      "models": [
+        "opencode-go/auto-free"
+      ]
+    },
+    "phase_c2_fresh_hydrogen": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T04:08:44Z",
+      "auditor_id": "ses_d59c5f8c2ffeDwLu4ZumshPY94",
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "summary": "C2 runtime, DB & pixel primary-evidence verified",
+      "transcript": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_c2_opencode_transcript.jsonl",
+      "transcript_path": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_c2_opencode_transcript.jsonl",
+      "transcript_sha256": "6306fc9a9d524551",
+      "tool_calls": 15,
+      "models": [
+        "opencode-go/auto-free"
+      ]
+    },
+    "stage45_zero_trust_repro_gate": {
+      "tree_sha256": "0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884",
+      "at": "2026-12-24T04:08:46Z",
+      "verdict": "VERIFIED",
+      "receipt_path": "$FRACTAL_HOME/reports/fate_v313_fractal_intel_mcp/fractal-intel-mcp_stage45_zero_trust_receipt.json",
+      "receipt_sha256": "a3dc7fb30de47b98",
+      "claims_checked": 19,
+      "frauds_count": 0,
+      "summary": ""
+    }
+  },
+  "history": [
+    {
+      "event": "STAMP_PHASE_A",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "suites": 1,
+      "at": "2026-12-24T03:57:48Z",
+      "prev_hash": "GENESIS",
+      "event_hash": "17e7278d247e7317"
+    },
+    {
+      "event": "STAMP_STAGE15_PBT_INVARIANT_GATE",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "receipt_sha256": "63e3013dc0fc368a",
+      "total_trials": 173,
+      "mutants": "4/4",
+      "at": "2026-12-24T03:57:51Z",
+      "prev_hash": "17e7278d247e7317",
+      "event_hash": "d54d8cde45eecf41"
+    },
+    {
+      "event": "STAMP_PHASE_B",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "container": "fate-fractal-intel-mcp-84489",
+      "cards": "1/1",
+      "at": "2026-12-24T03:57:55Z",
+      "prev_hash": "d54d8cde45eecf41",
+      "event_hash": "4705e5abf03646e6"
+    },
+    {
+      "event": "STAMP_LOCK20_THEATRICALITY_GATE",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "receipt_sha256": "6654d7b7003edf28",
+      "graphify_nodes": 144,
+      "at": "2026-12-24T03:57:56Z",
+      "prev_hash": "4705e5abf03646e6",
+      "event_hash": "dc4f08d5263d16e4"
+    },
+    {
+      "event": "STAMP_LOCK21_ANTI_REGRESSION_GATE",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "receipt_sha256": "f5c3beeb5d1fd72c",
+      "mode": "full",
+      "at": "2026-12-24T03:58:54Z",
+      "prev_hash": "dc4f08d5263d16e4",
+      "event_hash": "72e8cbe0f15fa438"
+    },
+    {
+      "event": "STAMP_PHASE_C1_READY",
+      "auditor": "ses_d59c5f7e5ffe8DTQSm00fec31E",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "at": "2026-12-24T04:08:43Z",
+      "prev_hash": "72e8cbe0f15fa438",
+      "event_hash": "d5aef1718b7596f2"
+    },
+    {
+      "event": "STAMP_PHASE_C2_READY",
+      "auditor": "ses_d59c5f8c2ffeDwLu4ZumshPY94",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "at": "2026-12-24T04:08:44Z",
+      "prev_hash": "d5aef1718b7596f2",
+      "event_hash": "35294e3e3a2cf3c8"
+    },
+    {
+      "event": "STAMP_STAGE45_ZERO_TRUST_REPRO_GATE",
+      "tree_sha256": "0b600e7fd1a00b21",
+      "receipt_sha256": "a3dc7fb30de47b98",
+      "claims_checked": 19,
+      "at": "2026-12-24T04:08:46Z",
+      "prev_hash": "35294e3e3a2cf3c8",
+      "event_hash": "e0b7aaebe00060b0"
+    }
+  ],
+  "hmac_sig": "cf2:68346298cfc8e1008b9f3b8f772600a6a094182c3227430ab1b20f3fa412144b",
+  "require_pbt_invariant_gate": true,
+  "require_theatricality_gate": true,
+  "require_anti_regression_gate": true,
+  "require_zero_trust_gate": true
+}

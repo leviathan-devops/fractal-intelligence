@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0004",
+  "claimSource": "src/fac_sdk_bridge.ts:2",
+  "targetFiles": [
+    "src/fac_sdk_bridge.ts",
+    "src/runtime_layers.ts"
+  ],
+  "claimText": "fac_sdk_bridge.ts calls in-process @fac/core directly with zero shadow classes and keeps golden-24 parity drift <= 1e-9; excess drift raises FI_MCP_FAC_PARITY_DRIFT.",
+  "boundAxioms": [
+    "FAC-AX-09",
+    "FAC-AX-12"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1739
+}

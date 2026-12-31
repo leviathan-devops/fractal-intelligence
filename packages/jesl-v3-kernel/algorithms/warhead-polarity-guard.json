@@ -1,0 +1,99 @@
+{
+  "$schema": "trident-workflow-v1",
+  "meta": {
+    "name": "warhead-polarity-guard",
+    "tier": 1,
+    "description": "ADOPTER TEMPLATE (polarity-guard gate schema): declarative Tier-1 gate template illustrating deny-on-both-paths structure (ring jesl/scanners/pta.ts + engine jesl/wraps/tool-engine.ts). Seed items in the parallel work-slot are static placeholder examples for adopter replacement — this template validates gate-assertion topology and fails loudly when slot assertions are violated; it is NOT a standalone live behavior proof of scanners/pta.ts or wraps/tool-engine.ts.",
+    "slots": [
+      {
+        "id": "work-slot",
+        "kind": "parallel",
+        "instruction": "[WORK SLOT] Replace parallel items with your deny-path scenario branches (each an object with case/ring/engine/event/verdict). Gate asserts count >= scenarios plus every item's verdict eq deny plus distinct events pta.detect vs pta.intercept. Keep edges scenarios->gate (count, results) and gate->sink (gateOut) intact."
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "scenarios",
+      "type": "parallel",
+      "config": {
+        "items": [
+          {
+            "case": "armed-deliberation",
+            "ring": "jesl/scanners/pta.ts:attachPtaScanner",
+            "engine": "jesl/wraps/tool-engine.ts:intercept",
+            "event": "pta.detect",
+            "verdict": "deny",
+            "family": "TEST_EVASION",
+            "preArmed": true
+          },
+          {
+            "case": "unarmed-bash",
+            "ring": "jesl/scanners/pta.ts:attachPtaScanner",
+            "engine": "jesl/wraps/tool-engine.ts:intercept",
+            "event": "pta.intercept",
+            "verdict": "deny",
+            "family": null,
+            "preArmed": false,
+            "reason": "deny-unless-armed: no PBA pre-arm for tool event"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gate",
+      "type": "gate",
+      "config": {
+        "asserts": [
+          {
+            "path": "$.count",
+            "op": "ge",
+            "value": 2
+          },
+          {
+            "path": "$.results.0.verdict",
+            "op": "eq",
+            "value": "deny"
+          },
+          {
+            "path": "$.results.1.verdict",
+            "op": "eq",
+            "value": "deny"
+          },
+          {
+            "path": "$.results.0.event",
+            "op": "eq",
+            "value": "pta.detect"
+          },
+          {
+            "path": "$.results.1.event",
+            "op": "eq",
+            "value": "pta.intercept"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sink",
+      "type": "journal-sink"
+    }
+  ],
+  "edges": [
+    {
+      "from": "scenarios",
+      "to": "gate",
+      "via": "count"
+    },
+    {
+      "from": "scenarios",
+      "to": "gate",
+      "via": "results"
+    },
+    {
+      "from": "gate",
+      "to": "sink",
+      "via": "gateOut"
+    }
+  ],
+  "vars": {}
+}

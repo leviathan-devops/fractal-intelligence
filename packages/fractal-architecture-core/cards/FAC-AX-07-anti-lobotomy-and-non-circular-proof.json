@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-07",
+  "name": "Anti-Lobotomy AST Integrity & Non-Circular Live Proof",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "AST Bypass Detection, Live Execution & Anti-Self-Mirror",
+  "jesl_guard": "SELF_MIRROR_THEATER",
+  "csa_ref": "fac_core.anti_lobotomy | @fac/core:anti_lobotomy",
+  "tldr": "Production code and proofs MUST be verified via AST structural analysis against all 4 bypass classes (constant-folded stubs, tautological assertions, diff guard deletions, discarded H1 value calls) plus live non-circular runtime execution (I_live > 0, MockDepth = 0, SHA parity, zero row-as-proof).",
+  "impulse_root_cured": "Manufacturing green checks via stub returns (return 1+1), if True: bypasses, assert True tests, discarded solver calls, SQLite COUNT(*)>=1 row-as-proof, or self-mirroring mocks.",
+  "anchor": "fia-fta-core/anti_lobotomy.py:1-647; mpse-card-writing/SKILL.md §3; FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §6",
+  "companion_md": "FAC-AX-07-anti-lobotomy-and-non-circular-proof.md"
+}

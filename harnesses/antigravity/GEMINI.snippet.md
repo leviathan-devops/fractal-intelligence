@@ -1,0 +1,1 @@
+- **Testing & Fractal MCP (PBT + Dogfood Only):** `fractal-intel` MCP (`16 fi_*` tools: FASB/FISB v2.4, FAC, FIC, FTA/FIA, `fia-engine`, `afmc-v2`; AU `Fractal_Architecture_Stack`), `mpse-pbt-kernel`, `e2e-dogfood-crash-test`, `runtime-testing`.

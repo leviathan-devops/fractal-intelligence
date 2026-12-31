@@ -1,0 +1,26 @@
+{
+  "name": "@antigravity/mpse-pbt-kernel",
+  "version": "1.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "pbt": "./src/cli.ts"
+  },
+  "description": "MPSE + JESL (Effect-TS 3.22) + FTA (@fac/core) Property-Based Testing Kernel \u2014 sibling runtime testing engine to FATE.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "meta-test": "vite-node scenarios/meta-self-test.ts",
+    "scenario1": "vite-node scenarios/scenario1-fac-polyglot.ts",
+    "scenario2": "vite-node scenarios/scenario2-jesl-and-orderbook.ts",
+    "pbt": "vite-node src/cli.ts"
+  },
+  "dependencies": {
+    "@fac/core": "link:../../packages/fractal-architecture-core/fac-ts",
+    "@jesl/kernel": "link:../../packages/jesl-v3-kernel",
+    "effect": "^3.22.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

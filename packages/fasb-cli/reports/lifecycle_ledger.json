@@ -1,0 +1,16 @@
+{
+  "project": "fasb-cli",
+  "repo_root": "$FRACTAL_HOME/packages/fasb-cli",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "96a62874e26cf3e92393125af393cb43a69a52c4054aefb38bebf7d7bfbf928f",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/fasb-cli_crash_test_dossier.md",
+  "pb1_hmac": "pb1:57229dc1838d52dc1408757b4d9930f11f3c22fbef85f9ceb9cb19fe215df34b",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-28T21:37:38Z",
+  "hmac_sig": "cf2:f690338b223c2ce39faa3abd7b50b863c238b7da10532d0be88c16681c460660",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/c2_receipt.json"
+}

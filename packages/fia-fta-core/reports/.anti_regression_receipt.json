@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:08:56.845Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fia-fta-core",
+  "base_sha": "402b5a78f265e1159e26d4bdf17f6e91f4de4e66",
+  "head_sha": "402b5a78f265e1159e26d4bdf17f6e91f4de4e66",
+  "head_tree_sha256": "76f4c2da8c1836b50725a3c6ef7976e236c29e5718fba511ae4612d217a39f4b",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "db595d6c5d7ff0f3f630bab5b4a1148e1cb91d0fca6cd9da7ff90587cfcc9231",
+  "hmac_sig": "ar1:40892daf705c58f219ccda72743ca7112c89569c215880b2b041eea427f47195"
+}

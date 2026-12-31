@@ -1,0 +1,70 @@
+{
+  "schema": "agy.hotseat-manifest.v1",
+  "project": "fisb-cli",
+  "kind": "app",
+  "require_dual_actor": true,
+  "src_dirs": [
+    "src",
+    "bin"
+  ],
+  "deployed_pairs": [
+    {
+      "src": "skill",
+      "dst": "$HOME/.gemini/config/skills/fisb"
+    }
+  ],
+  "daemons": [],
+  "error_logs_zero_delta": [],
+  "probes": [
+    {
+      "id": "sopk-8090-health",
+      "type": "http",
+      "url": "http://127.0.0.1:8090/health",
+      "expect_status": 200
+    },
+    {
+      "id": "sopk-8090-model-check",
+      "type": "cmd",
+      "cmd": "curl -fsS http://127.0.0.1:8090/health",
+      "cwd": "/tmp",
+      "expect_exit": 0,
+      "expect_stdout_contains": ["gemini-decision-2", "\"ok\": true"]
+    },
+    {
+      "id": "fisb-neg-missing-candidate",
+      "type": "cmd",
+      "cmd": "$HOME/.local/bin/fisb seal-check --project fractal-intelligence-core --candidate /tmp/fisb_nonexistent_w4.json",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["FISB_CANDIDATE_FILE_NOT_FOUND"]
+    },
+    {
+      "id": "fisb-neg-empty-array",
+      "type": "cmd",
+      "cmd": "printf '[]' > /tmp/fisb_empty_arr_w4.json && $HOME/.local/bin/fisb seal-check --project fractal-intelligence-core --candidate /tmp/fisb_empty_arr_w4.json",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["FISB_SLOP_SEAL_BLOCKED"]
+    },
+    {
+      "id": "fisb-neg-bogus-flag",
+      "type": "cmd",
+      "cmd": "$HOME/.local/bin/fisb seal-check --bogus-flag --json",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["FISB_INVALID_ARGS"]
+    },
+    {
+      "id": "fisb-neg-fakehash-seal",
+      "type": "cmd",
+      "cmd": "printf '{\"decision_id\":\"w4-fake\",\"invariant_expr\":\"rank == 4 && mask == true\",\"reasoning\":\"test fake hash rejection\",\"outcome\":\"blocked\",\"scenario\":\"RB-07 live check\",\"bound_symbols\":[\"validateSealCandidate\"],\"evidence_refs\":[\"fakehash:deadbeef\"]}' > /tmp/fisb_fakehash_w4.json && $HOME/.local/bin/fisb seal-check --project fractal-intelligence-core --candidate /tmp/fisb_fakehash_w4.json",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["fakehash:deadbeef"]
+    }
+  ],
+  "visual_artifacts_fresh": [],
+  "git_repos": [
+    "$FRACTAL_HOME/packages/fisb-cli"
+  ]
+}

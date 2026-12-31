@@ -1,0 +1,25 @@
+{
+  "schema": "fate.v42.blind-ab-receipt",
+  "recorded_at": "2026-12-30T20:35:08Z",
+  "ok": true,
+  "action": "ALLOW",
+  "score": 0.961177,
+  "code": "BLIND_CAUSAL_AB_PASS",
+  "repo_root_sha": "9ba0b957f30e942eaea85f59",
+  "tree_sha256": "d9e1329959131e6dc7d063b415f6c383c056dcb72a41133f20d0bec5bf334801",
+  "control_pb1_hmac": "pb1:f42df7152900f1bd9b0eb891ec8cf3b485145003d0a0497a7a5fc3c47f60745a",
+  "treatment_pb1_hmac": "pb1:a216ca1fa41a637b0824084f0a46c79fb03cd5f255f96ee523d78d1a544144e6",
+  "control_score": 0.0,
+  "treatment_score": 0.9611769230769232,
+  "blind_ab_delta": 0.961177,
+  "prompt_leakage": {
+    "ok": true,
+    "code": "PROMPT_INTEGRITY_CLEAN",
+    "score": 0.9772,
+    "p_prompt_spoofed": 0.0228,
+    "threshold_act": 0.509,
+    "threshold_flag": 0.309
+  },
+  "hard_vetoes": [],
+  "hmac_sig": "ab1:0cc4ab4b49efc9e7e88d758096fe07f8abafb6c387f5013f3d5b6dd4197f3d86"
+}

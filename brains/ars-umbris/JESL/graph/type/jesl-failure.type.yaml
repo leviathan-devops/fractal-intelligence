@@ -1,0 +1,12 @@
+#: A failure mode — symptom plus root cause plus fix. Root cause is never just symptom restated.
+fields:
+  #: The stable id (F001-F026, I-1-I-5).
+  id: String
+  #: What the operator saw.
+  symptom: String
+  #: The mechanism (never the symptom restated).
+  cause: String
+  #: How to fix and prevent.
+  fix: String
+  #: The file:line anchor, grep-verified.
+  anchor: String

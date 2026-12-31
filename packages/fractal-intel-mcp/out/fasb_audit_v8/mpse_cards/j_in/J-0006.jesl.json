@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0006",
+  "claimSource": "src/rg_ripwire_bridge.ts:1",
+  "targetFiles": [
+    "src/rg_ripwire_bridge.ts",
+    "src/contracts.ts"
+  ],
+  "claimText": "rg_ripwire_bridge.ts filters NUL bytes, computes quote_sha256 over exact disk slices, and feeds ripwire AST edges into FcpDag for H1/H2/H3 blast.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.3035
+}

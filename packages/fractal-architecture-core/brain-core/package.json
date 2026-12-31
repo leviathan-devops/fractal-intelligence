@@ -1,0 +1,34 @@
+{
+  "name": "@fac/brain-core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shared event-driven runtime substrate, NDJSON stream protocol, idle watchdog, async SQLite WAL lock, ACP harness, 3-chokepoint JESL firewall, and AST+:8090 semantic architecture integrity gate",
+  "main": "./src/index.ts",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "arch-gate": "bun run src/semantic_arch_gate.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./contracts": "./src/contracts.ts",
+    "./stream_protocol": "./src/stream_protocol.ts",
+    "./idle_watchdog": "./src/idle_watchdog.ts",
+    "./async_sqlite_lock": "./src/async_sqlite_lock.ts",
+    "./aether_acp_harness": "./src/aether_acp_harness.ts",
+    "./jesl_output_gate": "./src/jesl_output_gate.ts",
+    "./scope_memory": "./src/scope_memory.ts",
+    "./stage1_sopk_filter": "./src/stage1_sopk_filter.ts",
+    "./ast_arch_extractor": "./src/ast_arch_extractor.ts",
+    "./semantic_arch_gate": "./src/semantic_arch_gate.ts",
+    "./src/*": "./src/*",
+    "./cards/*": "./cards/*"
+  },
+  "dependencies": {
+    "@fac/core": "link:../fac-ts",
+    "effect": "3.22.1",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0"
+  }
+}

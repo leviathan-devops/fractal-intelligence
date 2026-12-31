@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "FIA Engine Anchored Fractal Planner Invariants",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FCP-3_STATEFUL_REMEDIATION_PLANNING",
+  "jesl_guard": "UNANCHORED_FACTOR_GRAPH",
+  "csa_ref": "fia-engine",
+  "tldr": "Steps fail closed without frozen parent anchors; vetoes dominate, polarity weights decay by exactly zero, WAL hashes detect tamper, and Py-TS parity stays below 1e-6.",
+  "impulse_root_cured": "Stateless-calculator shortcut: skipping anchor freeze, swallowing WAL commit failures via catchAll, approximating reload equality, and tanh-flattening non-finite wire scores.",
+  "anchor": "FIA_ENGINE_SPEC.md:1",
+  "companion_md": "BUILD-MPSE-01.md",
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9376784166666667,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "risk_prob": 0.0061,
+    "blast_hops": {
+      "h1": 5,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

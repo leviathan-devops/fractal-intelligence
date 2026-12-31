@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Stage0InputCard.v1",
+  "title": "Stage-0 Input JESL Card (FASB / FISB — Reconciled Post-SOPK)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "cardId",
+    "claimSource",
+    "targetFiles",
+    "claimText",
+    "boundAxioms",
+    "triageLane",
+    "sopkProbViolation"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "enum": [
+        "FasbInputJeslCard.v1",
+        "FisbInputClaimCard.v1",
+        "FisbDriftDecisionCard.v1",
+        "FisbSealCandidateCard.v1"
+      ]
+    },
+    "cardId": {
+      "type": "string",
+      "pattern": "^[JCDS]-[0-9]{4,}$"
+    },
+    "claimSource": {
+      "type": "string",
+      "minLength": 1
+    },
+    "targetFiles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "claimText": {
+      "type": "string",
+      "minLength": 1
+    },
+    "boundAxioms": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "triageLane": {
+      "type": "string",
+      "enum": ["CLEAN", "WARNING", "RED_FLAG", "UNTRIAGED"]
+    },
+    "sopkProbViolation": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

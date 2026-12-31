@@ -1,0 +1,137 @@
+{
+  "schema": "GraphifyBugs.v1",
+  "targetDir": "$FRACTAL_HOME/packages/fia-engine",
+  "filesScanned": 7,
+  "nodes": [
+    "src/cli.ts",
+    "src/connectors/plutus.ts",
+    "src/connectors/swe.ts",
+    "src/index.ts",
+    "src/planner.ts",
+    "src/store.ts",
+    "src/types.ts"
+  ],
+  "edges": [
+    {
+      "source": "src/connectors/plutus.ts",
+      "target": "src/types.ts",
+      "line": 17,
+      "importSpec": "../types",
+      "kind": "imports"
+    },
+    {
+      "source": "src/connectors/swe.ts",
+      "target": "src/types.ts",
+      "line": 13,
+      "importSpec": "../types",
+      "kind": "imports"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/types.ts",
+      "line": 5,
+      "importSpec": "./types",
+      "kind": "imports"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/store.ts",
+      "line": 6,
+      "importSpec": "./store",
+      "kind": "imports"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/planner.ts",
+      "line": 7,
+      "importSpec": "./planner",
+      "kind": "imports"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/connectors/swe.ts",
+      "line": 8,
+      "importSpec": "./connectors/swe",
+      "kind": "imports"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/connectors/plutus.ts",
+      "line": 9,
+      "importSpec": "./connectors/plutus",
+      "kind": "imports"
+    },
+    {
+      "source": "src/planner.ts",
+      "target": "src/store.ts",
+      "line": 24,
+      "importSpec": "./store",
+      "kind": "imports"
+    },
+    {
+      "source": "src/planner.ts",
+      "target": "src/types.ts",
+      "line": 25,
+      "importSpec": "./types",
+      "kind": "imports"
+    },
+    {
+      "source": "src/store.ts",
+      "target": "src/types.ts",
+      "line": 16,
+      "importSpec": "./types",
+      "kind": "imports"
+    }
+  ],
+  "entrypoints": [
+    "src/cli.ts",
+    "src/index.ts"
+  ],
+  "cycleDetected": false,
+  "cycleNodes": [],
+  "cycleEdges": [],
+  "communities": {
+    "comm-01-src": [
+      "src/cli.ts"
+    ],
+    "comm-02-src_connectors": [
+      "src/connectors/plutus.ts",
+      "src/connectors/swe.ts",
+      "src/index.ts",
+      "src/planner.ts",
+      "src/store.ts",
+      "src/types.ts"
+    ]
+  },
+  "orphanNodes": [],
+  "blastSummary": {
+    "h1": 5,
+    "h2": 0,
+    "h3": 0,
+    "totalImpacted": 5
+  },
+  "bugAnnotations": [],
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9376784166666667,
+    "matrixScore": 0.9376784166666667,
+    "hard_vetoes": [],
+    "hardVetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "bmtcaTopArchetype": "FAC-AX-09",
+    "risk_prob": 0.0061,
+    "bmtcaMaxRisk": 0.00610252237651461,
+    "blast_hops": {
+      "h1": 5,
+      "h2": 0,
+      "h3": 0
+    },
+    "blastSummary": {
+      "h1": 5,
+      "h2": 0,
+      "h3": 0,
+      "totalImpacted": 5,
+      "orphanNodes": []
+    }
+  }
+}

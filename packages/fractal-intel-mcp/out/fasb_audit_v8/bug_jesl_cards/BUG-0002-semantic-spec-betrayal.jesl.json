@@ -1,0 +1,114 @@
+{
+  "$schema": "AtomicJeslBugCard.v2",
+  "bug_id": "BUG-0002",
+  "slug": "semantic-spec-betrayal",
+  "brain": "FASB",
+  "triage_lane": "RED_FLAG",
+  "severity": "HIGH",
+  "category": "SEMANTIC_SPEC_BETRAYAL",
+  "hard_veto_code": "SCHEMA_MISMATCH",
+  "file": "src/fac_sdk_bridge.ts",
+  "line_start": 287,
+  "line_end": 297,
+  "symbol": "runFacGolden24Parity",
+  "quote_sha256": "7ef8b024e484854e9c6c49c650f689a39938d2ec308305004111d73396fee70d",
+  "ripwire_callers": [
+    "src/fac_sdk_bridge.ts:324::runFacQuery",
+    "src/substrate_health.ts:63::check"
+  ],
+  "ripwire_blast_hops": {
+    "h1": 2,
+    "h2": 1,
+    "h3": 0
+  },
+  "graphify_node_id": "node:src/fac_sdk_bridge.ts::runFacGolden24Parity",
+  "graphify_community": "comm-01-src",
+  "cot_psychology_class": "semantic_spec_betrayal",
+  "violated_mpse_ids": [
+    "BUILD-MPSE-01",
+    "FAC-AX-11",
+    "FAC-AX-01"
+  ],
+  "notes": "The golden-24 tri-parity gate compares each non-reference runtime only against fac-ts and never compares fac-effect with fac-py. With fac-ts=0, fac-effect=+0.8e-9, and fac-py=-0.8e-9, the code records parity_max_diff=0.8e-9 and ok=true even though fac-effect and fac-py differ by 1.6e-9; the same omission exists for score and probability comparisons. Callers of fi_fac_query(mode='parity') therefore receive a false tri-parity assurance and FI_MCP_FAC_PARITY_DRIFT is not raised when true pairwise drift exceeds the 1e-9 tolerance.",
+  "notes_author": "aether_acp",
+  "companion_md": "BUG-0002-semantic-spec-betrayal.md",
+  "jesl_verify_card": {
+    "$schema": "trident-workflow-v1",
+    "meta": {
+      "name": "verify-bug-0002-semantic-spec-betrayal",
+      "tier": 1,
+      "description": "Deterministic 0-LLM verification contract for BUG-0002 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/fac_sdk_bridge.ts:287-297"
+    },
+    "nodes": [
+      {
+        "id": "n_anchor",
+        "type": "fta-input-transformer",
+        "config": {
+          "anchor": {
+            "kind": "stdout",
+            "id": "bug-0002-anchor",
+            "exitCode": 2,
+            "stdout": "SCHEMA_MISMATCH:src/fac_sdk_bridge.ts:287-297:cmpScore(dCore.score, dEff.score);       cmpScore(dCore.score, py.score);        for (const archId of Object.keys(mCore.probabilities)) {         const pCore = mCore.probabilities[",
+            "forbiddenSubstrings": [
+              "SCHEMA_MISMATCH"
+            ],
+            "isMockedFixture": false
+          }
+        }
+      },
+      {
+        "id": "n_gate",
+        "type": "fta-decision-gate",
+        "config": {
+          "requireProofClass": "RUNTIME_PROVEN",
+          "forbidVetoes": [
+            "SCHEMA_MISMATCH"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "n_anchor",
+        "to": "n_gate",
+        "via": "anchor_out"
+      }
+    ],
+    "vars": {
+      "bug_id": "BUG-0002",
+      "brain": "FASB",
+      "target_file": "src/fac_sdk_bridge.ts",
+      "line_range": "287-297",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "quote_sha256": "7ef8b024e484854e9c6c49c650f689a39938d2ec308305004111d73396fee70d"
+    }
+  },
+  "fta_eval_spec": {
+    "anchor": {
+      "kind": "stdout",
+      "id": "bug-0002-fta-anchor",
+      "exitCode": 2,
+      "stdout": "SCHEMA_MISMATCH:src/fac_sdk_bridge.ts:287-297:cmpScore(dCore.score, dEff.score);       cmpScore(dCore.score, py.score);        for (const archId of Object.keys(mCore.probabilities)) {         const pCore = mCore.probabilities[",
+      "forbiddenSubstrings": [
+        "SCHEMA_MISMATCH"
+      ],
+      "isMockedFixture": false
+    }
+  },
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 1,
+      "h3": 0
+    }
+  }
+}

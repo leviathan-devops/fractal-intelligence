@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0006",
+  "claimSource": "src/substrate_health.ts:1",
+  "targetFiles": [
+    "src/substrate_health.ts",
+    "src/output_firewall.ts"
+  ],
+  "claimText": "substrate_health.ts requires >0 positive controls across sopk, acp, fac, fic, fasb, fisb, fta, fia, rg, and ripwire; any miss emits typed FI_MCP_*_UNAVAILABLE.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-11"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1751
+}

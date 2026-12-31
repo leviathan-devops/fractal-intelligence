@@ -1,0 +1,68 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T03:58:31Z",
+  "repo_root_sha": "c1b32b1e84833767f9b187d4",
+  "tree_sha256": "ff890c8b2f081a08f410cb6c96185f7448838109d135fa3dfbac0efda8c6a9a9",
+  "pb1_hmac": "pb1:5cd491e45ae7b8640e92a04d8adc392d5b3b4ba6b9372d48d02c620bc96b19f9",
+  "evidence_manifest": {
+    "total_files": 15,
+    "inlined_files": 15,
+    "un_inlined_files": 0
+  },
+  "role": "C1",
+  "session_id": "ses_d45363779ffeCDzDo1VWWPzoRx",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 49,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 195.07,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "LOW",
+        "id": "C1-RESIDUAL-01",
+        "location": "repos/fia-fta-core/src/fia_fta_core/anti_lobotomy.py:27, :32 (regex fallback consumed at :36-72)",
+        "title": "Non-Python diff fallback misses strict '<' in the `x <- 1` shape",
+        "evidence": "`_STRICT_LT_RE = r\"(?:(?<=\\s)<(?![<=>]|-\\s)|(?<![-=<>!\\s])<(?![<=>]))\"` (line 27). On a non-Python diff line where ast.parse fails in `_count_line_comparators` (lines 36-72), a space-preceded `<` immediately followed by `-`+whitespace fails branch 1 via `-\\s`, and fails branch 2 via the `(?<!...\\s)` lookbehind: e.g. `- if (x <- 1) {` -> `+ if (x <= -1) {` yields 0 removed strict-< hits and no `comparator_weakened` finding. Python lines are unaffected because `if x <- 1:` parses as `x < -1` and uses the AST path. The build's own ARG receipt already logs this class as `ANTI_LOBOTOMY_LT_SPACED_NEG_FALLBACK_REGRESSION` (MEDIUM, verified=true), though its quoted `x < -1` example actually matches the regex \u2014 the real miss is `x <- 1`.",
+        "impact": "Narrow detection gap limited to AST-unparseable (non-Python) diff fragments with that exact spacing; the spec-named Python diff paths (assert_guard deletion, tautology replacement, comparator weakening) are closed. Non-blocking."
+      },
+      {
+        "severity": "LOW",
+        "id": "C1-RESIDUAL-02",
+        "location": "repos/fia-fta-core/docs/git_worktree_graph.json (headSha/headSha7) + CHECKPOINT_MANIFEST.md vs .git/refs/heads/master",
+        "title": "Checkpoint manifest / worktree graph stale relative to actual HEAD",
+        "evidence": ".git/HEAD -> refs/heads/master = 0f0688b14f6fe2a296613a3f5eebe1c728d9ec5a (arg_full_receipt.json:9 head_sha confirms), while docs/git_worktree_graph.json pins headSha `3bc328fdf805...` and CHECKPOINT_MANIFEST.md says `16/16 pytest`; tests/ now contains 18 test functions (tests/test_cross_language_parity.py:63,100,144,217 + tests/test_fta_core.py:41..776 incl. `test_c1_fail_closed_cli_unknown_spread_axis_and_interval_query` and `test_c1_r2_tautology_assert_masked_comparator_and_oob_cauchy_cli`).",
+        "impact": "Documentation drift only; no source/spec contract impact."
+      },
+      {
+        "severity": "LOW",
+        "id": "C1-RESIDUAL-03",
+        "location": "SPEC \u00a712 Acceptance Criteria (`fisb audit` EXIT=0 FIC_ALIGNED) vs reports/gfy_fractal_stack_v44_r4/fia-fta-core/",
+        "title": "No FISB FIC_ALIGNED receipt artifact present in the project's authoritative report bundle",
+        "evidence": "Full glob of reports/gfy_fractal_stack_v44_r4/fia-fta-core/ shows exported_artifacts/input_real_fasb_receipt.json:3 `\"status\": \"FRACTAL_VERIFIED\"` (FASB proven) but grep across the whole report tree found no `FIC_ALIGNED`/`fisb` receipt for this project; CHECKPOINT_MANIFEST.md asserts `FISB (0.9109) EXIT=0` without a matching artifact.",
+        "impact": "Evidence gap for one acceptance-criterion receipt, not a source-code defect; the spec's FISB requirement cannot be independently confirmed from the bundle."
+      }
+    ],
+    "summary": "Primary-evidence audit completed on disk (native read/grep/glob): pyproject.toml:15 pins `[project.scripts] fia-fta-core = \"fia_fta_core.cli:main\"`; all 8 src/fia_fta_core modules, both tests, both PBT files, all 4 standalone boilerplate templates + bringup.py + checks/BRINGUP_RESULTS.json (14/14 pass), and both skills exist. Core composition is real, not shadowed: decision_matrix.py and solvers.py re-export `DecisionMatrix`/`CauchyFactorGraph` directly from fac_core (grep confirms no local class definitions); tensor.py:33,89 subclasses fac_core StratifiedTensor/IntervalTree, and `assert_axis_variance` (tensor.py:49-87) closes fac_core's single-valid-cell hole (fac_core/tensor.py:237 only checks variance when valid_count>=2). Spec \u00a77 constants all match exactly (1e-6, 0.75, 0.35, 1.0, 20.0). cli.py:219-283 wires all 6 subcommands with JSON receipts and fail-closed exit 2; jesl_bridge.py fail-closes on missing CLI/bun, timeout, rc not in (0,1), bad JSON, missing keys. anti_lobotomy.py closes all 4 bypass classes plus assert_guard/comparator_weakened, and I re-traced the three previously logged C1 findings (addb5c1 tree): `_classify_added_assert_line` now calls fac_core `detect_tautological_assertions` (line 270) so `assert len([1,2])==2` replacement is caught; `_line_has_assert_guard` (line 110) parses statements so compound-line assert deletion is caught; tokenizer errors fail closed (lines 94, 179-184) \u2014 all fixed. Proof is NOT unit-test substitution: pbt_receipt.json shows 4 properties / 162 trials / 0 counterexamples / 4-of-4 mutants caught with live Python oracle, phase_b_receipt.json shows a real bwrap+seccomp isolated container running `python3 -m fia_fta_core` on all 6 verbs with real FASB-derived inputs and exit-2 fault probes (8/8 src files self-clean), tree_sha256 ff890c8b... matches manifest, and theatricality/anti-regression receipts are zero-rejection at head 0f0688b. No stubs, silent swallows, skipped tests, or mocks found in src/testing (only legitimate env fault-injection monkeypatch). Three LOW non-blocking residuals noted above; no critical/high spec violations, so PASS."
+  },
+  "raw_tail": "timeout, rc not in (0,1), bad JSON, missing keys. anti_lobotomy.py closes all 4 bypass classes plus assert_guard/comparator_weakened, and I re-traced the three previously logged C1 findings (addb5c1 tree): `_classify_added_assert_line` now calls fac_core `detect_tautological_assertions` (line 270) so `assert len([1,2])==2` replacement is caught; `_line_has_assert_guard` (line 110) parses statements so compound-line assert deletion is caught; tokenizer errors fail closed (lines 94, 179-184) \u2014 all fixed. Proof is NOT unit-test substitution: pbt_receipt.json shows 4 properties / 162 trials / 0 counterexamples / 4-of-4 mutants caught with live Python oracle, phase_b_receipt.json shows a real bwrap+seccomp isolated container running `python3 -m fia_fta_core` on all 6 verbs with real FASB-derived inputs and exit-2 fault probes (8/8 src files self-clean), tree_sha256 ff890c8b... matches manifest, and theatricality/anti-regression receipts are zero-rejection at head 0f0688b. No stubs, silent swallows, skipped tests, or mocks found in src/testing (only legitimate env fault-injection monkeypatch). Three LOW non-blocking residuals noted above; no critical/high spec violations, so PASS.\"\n}\n```",
+  "hmac_sig": "c1:c4e677b41e30b49fa0ca3dda3423dec4a112f590f3900f660e9e18c819fd8dc5"
+}

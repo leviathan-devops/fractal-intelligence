@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:136",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "The output firewall scans response bytes for YAML_FORBIDDEN and raw stdout corruption, truncates oversized fields (>32 KB) to a disk bundle pointer, then serializes pure RFC 8259 JSON-RPC 2.0.",
+  "boundAxioms": [
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0581,
+  "cardId": "C-0006"
+}

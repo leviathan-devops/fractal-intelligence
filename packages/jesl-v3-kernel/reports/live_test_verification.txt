@@ -1,0 +1,123 @@
+=== tsc --noEmit (npm run check) [EXIT=0] ===
+> @jesl/kernel@1.0.0 check
+> tsc --noEmit
+
+=== vitest 51-file suite (npm test) [EXIT=0] ===
+> @jesl/kernel@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 $FRACTAL_HOME/packages/jesl-v3-kernel
+
+ ✓ tests/lsp-gate.test.ts (10 tests) 15873ms
+   ✓ lsp-gate S8L > real LspCap on CLEAN .ts -> 0 error diagnostics + journal row via scanner  1569ms
+   ✓ lsp-gate S8L > real LspCap on VIOLATING .ts (floating Effect) -> error diagnostics + journal token  3633ms
+   ✓ lsp-gate S8L > EFFECT_ARTIFACT_GATE: violating write -> pta.intercept deny + EFFECT_ARTIFACT_GATE reason  1396ms
+   ✓ lsp-gate S8L > EFFECT_ARTIFACT_GATE: clean write -> allow + diagnostics recorded  1255ms
+   ✓ lsp-gate S8L > gate emits through W3 payload shape family EFFECT_ARTIFACT_GATE  1310ms
+   ✓ lsp-gate S8L > W3 lsp scanner fires with REAL cap (no scanner change proof)  2626ms
+   ✓ lsp-gate S8L > attachArtifactGate subscribes to write events and gate fires via bus  2502ms
+   ✓ lsp-gate S8L > diagnose filters to error severity only  1310ms
+ ✓ tests/warhead-registry-card.test.ts (8 tests) 728ms
+ ✓ tests/warhead-bracket-card.test.ts (8 tests) 808ms
+ ✓ tests/warhead-polarity-card.test.ts (7 tests) 596ms
+ ✓ tests/fta-quarantine-falsification.test.ts (6 tests) 432ms
+   ✓ JESL v3 FIA/FTA Kernel — Core Tensor Physics & Negative-Control Quarantine Falsification > POS-1 (REAL LIVE COMPOSITE + LIVE :8090): patched fastpath from /tmp + passing Mode B report + MPSE invariant + live :8090 -> RUNTIME_PROVEN PASS  310ms
+ ✓ tests/execution.test.ts (13 tests) 343ms
+ ✓ tests/scanners-pba-pta.test.ts (13 tests) 212ms
+ ✓ tests/slice-c-hardening.test.ts (12 tests) 144ms
+ ✓ tests/bus.test.ts (9 tests) 228ms
+ ✓ tests/infra-nodes.test.ts (17 tests) 135ms
+ ✓ tests/pattern-nodes.test.ts (21 tests) 131ms
+ ✓ tests/boilerplate.test.ts (6 tests) 123ms
+ ✓ tests/scanners-lsp-audit.test.ts (10 tests) 88ms
+ ✓ tests/executor.test.ts (8 tests) 167ms
+ ✓ tests/battery.test.ts (8 tests) 151ms
+ ✓ tests/evidence.test.ts (18 tests) 114ms
+ ✓ tests/packager.test.ts (19 tests) 120ms
+ ✓ tests/oracle-gate.test.ts (18 tests) 101ms
+ ✓ tests/nodes.test.ts (16 tests) 101ms
+ ✓ tests/cli.test.ts (14 tests) 107ms
+ ✓ tests/evidence-nodes.test.ts (19 tests) 100ms
+ ✓ tests/driver.test.ts (12 tests) 104ms
+ ✓ tests/workflow.test.ts (10 tests) 87ms
+ ✓ tests/wraps.test.ts (12 tests) 105ms
+ ✓ tests/bindings.test.ts (7 tests) 75ms
+ ✓ tests/mpse-oracle.test.ts (14 tests) 82ms
+ ✓ tests/schema.test.ts (11 tests) 84ms
+ ✓ tests/mpse-demo.test.ts (10 tests) 75ms
+ ✓ tests/spec-to-kernels.test.ts (8 tests) 150ms
+ ✓ tests/idea-to-bible.test.ts (7 tests) 89ms
+ ✓ tests/paragon-nodes.test.ts (14 tests) 91ms
+ ✓ testing/est.test.ts (14 tests) 85ms
+ ✓ tests/prompt.test.ts (10 tests) 83ms
+ ✓ tests/errors.test.ts (11 tests) 73ms
+ ✓ tests/mpse-ir-ext.test.ts (12 tests) 83ms
+ ✓ tests/registry.test.ts (6 tests) 61ms
+ ✓ tests/caps.test.ts (8 tests) 69ms
+ ✓ tests/verify-kernel.test.ts (6 tests) 65ms
+ ✓ tests/kernels-to-code.test.ts (8 tests) 74ms
+ ✓ tests/bible-to-spec.test.ts (7 tests) 64ms
+ ✓ tests/ship.test.ts (8 tests) 70ms
+ ✓ tests/channels.test.ts (7 tests) 65ms
+ ✓ tests/graph.test.ts (7 tests) 60ms
+ ✓ tests/journal.test.ts (5 tests) 65ms
+stdout | tests/run-isolation.test.ts > run isolation — runId-keyed stores (F-0 ruling 4) > audit-registry: run B sees zero run-A rows
+ISOLATED:4/4
+
+ ✓ tests/run-isolation.test.ts (6 tests) 56ms
+ ✓ tests/polarity-agreement.test.ts (5 tests) 57ms
+ ✓ tests/profiles.test.ts (9 tests) 49ms
+ ✓ tests/autoresearch-driver.test.ts (1 test) 21ms
+ ✓ tests/mpse-parser.test.ts (18 tests) 11ms
+ ✓ tests/sdk.test.ts (6 tests) 10ms
+ ✓ tests/math-eval-canonical-eq.test.ts (2 tests) 5ms
+
+ Test Files  51 passed (51)
+      Tests  521 passed (521)
+   Start at  09:53:26
+   Duration  42.85s (transform 1.03s, setup 0ms, collect 14.05s, tests 22.87s, environment 6ms, prepare 2.23s)
+
+
+stderr | tests/scanners-pba-pta.test.ts > scanners-pba-pta > scanner handler throw isolates — other scanner still fires
+[jesl/bus] subscriber 'sub-58-deliberation.*' failed on 'deliberation.isolate': Error: boom
+    at Object.handler ($FRACTAL_HOME/packages/jesl-v3-kernel/tests/scanners-pba-pta.test.ts:118:63)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/core/bus.ts:98:56)
+
+[hook-bridge] ToolEngine.intercept failed: Error: engine exploded
+    at Object.intercept ($FRACTAL_HOME/packages/jesl-v3-kernel/tests/slice-c-hardening.test.ts:51:38)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/drivers/hook-bridge.ts:62:51)
+stderr | tests/slice-c-hardening.test.ts > slice-c hardening — fail-closed & single-source-of-truth contracts > 9. wraps/behavior-engine poisons state loudly when pbaHandler fails
+[jesl/bus] subscriber 'sub-3-pba.family.hit' failed on 'pba.family.hit': Error: computeDeadline: escalationCount must be >=0
+    at computeDeadline ($FRACTAL_HOME/packages/jesl-v3-kernel/wraps/behavior-engine.ts:39:34)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/wraps/behavior-engine.ts:110:22)
+
+stderr | tests/bus.test.ts > bus > handler failure does not break sibling handlers NOR fail the emit
+[jesl/bus] subscriber 'sub-1-probe.*' failed on 'probe.a': Error: boom
+    at Object.handler ($FRACTAL_HOME/packages/jesl-v3-kernel/tests/bus.test.ts:28:56)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/core/bus.ts:98:56)
+
+stderr | tests/scanners-lsp-audit.test.ts > scanners lsp audit trace F15b > scanner crash is bus-isolated
+[jesl/bus] subscriber 'sub-39-fs.write' failed on 'fs.write': Error: boom
+    at Object.handler ($FRACTAL_HOME/packages/jesl-v3-kernel/tests/scanners-lsp-audit.test.ts:190:60)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/core/bus.ts:98:56)
+
+stderr | tests/driver.test.ts > driver > bridge isolation: scanner-subscriber crash never breaks hook allow path
+[jesl/bus] subscriber 'sub-6-tool.execute.before' failed on 'tool.execute.before': Error: scanner boom
+    at Object.handler ($FRACTAL_HOME/packages/jesl-v3-kernel/tests/driver.test.ts:138:68)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/core/bus.ts:98:56)
+
+stderr | tests/wraps.test.ts > wraps-behavior-tool-engine > 9 crash in engine -> bus isolates (observer law)
+[jesl/bus] subscriber 'sub-35-pba.family.hit' failed on 'pba.family.hit': Error: engine boom
+    at Object.handler ($FRACTAL_HOME/packages/jesl-v3-kernel/tests/wraps.test.ts:192:63)
+    at next ($FRACTAL_HOME/packages/jesl-v3-kernel/core/bus.ts:98:56)
+
+=== jesl CLI help ($HOME/.local/bin/jesl help) [EXIT=0] ===
+jesl — JSON Effect Scripting Language (v3 FIA/FTA Kernel)
+Usage:
+  jesl run <doc.json> [--in vars.json] [--driver cli|test]
+  jesl fta-eval <anchor-or-card.json>
+  jesl validate <doc.json>
+  jesl diagnose <doc.json>
+  jesl replay <journal-file>
+  jesl --help

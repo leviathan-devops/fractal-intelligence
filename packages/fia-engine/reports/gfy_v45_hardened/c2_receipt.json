@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-29T18:40:37Z",
+  "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+  "tree_sha256": "4df4b120c37e6c107f9a6a9c70ace217d8c4c7794f661913099de162b3450960",
+  "pb1_hmac": "pb1:454692075439b5a3657e9a4fa7eddbc5bd76ae2409ab274671ccdf155984f47a",
+  "evidence_manifest": {
+    "total_files": 59,
+    "inlined_files": 32,
+    "un_inlined_files": 27
+  },
+  "role": "C2",
+  "session_id": "ses_d3ce6cf84ffeoxyeD84Dlh02lx",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 17,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 100.2,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Primary evidence read directly (phase_b_receipt.json, exported state proofs, testing/pbt/fia_engine_invariants.pbt.ts, src/cli.ts, crash dossier). Verified live CLI dogfooding over real data: swe-plan processed all 10 BUG-*.jesl.json cards with FcpDag ordering, veto propagation, and repulsion wall blocking BUG-0002 from FIX_FIRST; plutus-eval read real FX_EURUSD 2026-10 bars across 1D/4H/1H/30m (42/131/177/54) yielding 4 finite factors with before/after hashes unchanged; parity-check computed maxAbsDiff=0 via live Bun.spawnSync calls to fia-fta-core; live ripwire caller lookup returned count=2/0 and fail-closed RIPWIRE_JSON_UNAVAILABLE; cold-process SQLite-WAL reload preserved stateSha256 and zero polarity weight drift; adversarial probes (bad card, /etc traversal, all--Infinity, single-valid axis, malformed JSON) all failed closed with exit 2. SQLite audit found 31 rows across sessions/parent_anchors/polarity_forces/decision_history with quick_check=ok and no host leak; organic AST coverage hit 7/7 files with missed=0. PBT used real production modules (8 properties, 226 trials, 8/8 mutants caught, no mocks), Phase-B unit_wire.detected=false, and exec audit contains live bun run CLI/Python probes rather than bun test. Phase-B hmac_sig pb1 matches the lifecycle ledger; no self-minted receipt or host telemetry leak detected."
+  },
+  "raw_tail": "fied live CLI dogfooding over real data: swe-plan processed all 10 BUG-*.jesl.json cards with FcpDag ordering, veto propagation, and repulsion wall blocking BUG-0002 from FIX_FIRST; plutus-eval read real FX_EURUSD 2026-10 bars across 1D/4H/1H/30m (42/131/177/54) yielding 4 finite factors with before/after hashes unchanged; parity-check computed maxAbsDiff=0 via live Bun.spawnSync calls to fia-fta-core; live ripwire caller lookup returned count=2/0 and fail-closed RIPWIRE_JSON_UNAVAILABLE; cold-process SQLite-WAL reload preserved stateSha256 and zero polarity weight drift; adversarial probes (bad card, /etc traversal, all--Infinity, single-valid axis, malformed JSON) all failed closed with exit 2. SQLite audit found 31 rows across sessions/parent_anchors/polarity_forces/decision_history with quick_check=ok and no host leak; organic AST coverage hit 7/7 files with missed=0. PBT used real production modules (8 properties, 226 trials, 8/8 mutants caught, no mocks), Phase-B unit_wire.detected=false, and exec audit contains live bun run CLI/Python probes rather than bun test. Phase-B hmac_sig pb1 matches the lifecycle ledger; no self-minted receipt or host telemetry leak detected.\"\n}\n```",
+  "hmac_sig": "c2:e77f673bd49db1bdce655b9acc91e6df9aa597e38490ff2a321b9cf624812609"
+}

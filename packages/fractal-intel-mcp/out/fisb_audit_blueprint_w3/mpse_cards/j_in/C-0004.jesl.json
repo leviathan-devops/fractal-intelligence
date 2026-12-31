@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:109",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "Zero business-logic duplication: fractal-intel-mcp delegates auditing to sealed fasb/fisb, math to @fac/core, jesl-v3-kernel and fia-fta-core, and graph queries to ripwire/rg without shadow engines.",
+  "boundAxioms": [
+    "FIC-AX-02",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0465,
+  "cardId": "C-0004"
+}

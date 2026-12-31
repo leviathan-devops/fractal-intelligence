@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0005",
+  "claimSource": "src/fta_fia_bridge.ts:1",
+  "targetFiles": [
+    "src/fta_fia_bridge.ts",
+    "src/contracts.ts"
+  ],
+  "claimText": "fta_fia_bridge.ts runs sealed jesl-v3-kernel and python3 fia-fta-core children with piped FD-1 isolation; C1 fi_fta_eval returns HARD_DENY with -Infinity.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.2183
+}

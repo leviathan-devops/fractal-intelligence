@@ -1,0 +1,18 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-28T10:51:33Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/fia-engine/testing/pbt/fia_engine_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 7,
+  "journal_entries": 10,
+  "receipt_sha256": "9bc787e6517403e10cf8646c1c620008f1f6a533a34560dfef52560f82959709",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798455092409-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 63.19767441860465,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 213,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"7/7\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"9bc787e6517403e10cf8646c1c620008f1f6a533a34560dfef52560f82959709\"\n}\n",
+  "stderr_tail": "",
+  "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+  "tree_sha256": "e13c89b3d5d8e967c0b6b9372987acabc3586f371ab2436cab265379a4102ba3",
+  "hmac_sig": "pbt1:19488ee11ded0ee7b61f0a9788c1b2f90e05bf65f7301aef01cbb72d36d15bd0"
+}

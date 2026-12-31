@@ -1,0 +1,1521 @@
+{
+  "graph_id": "47643da9-f728-4d1d-8777-b78de7ede986",
+  "nodes": [
+    {
+      "id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "type": "decision",
+      "properties": {
+        "category": "system-brain-core-architecture",
+        "outcome": "Both FASB v2.0.3 (b9f31c2, 47/47 unfiltered tests) and FISB v2.0.3 (266f463, 47/47 unfiltered tests) bind directly to frozen fractal-architecture-core (1bd98cd) with 272-param 3D BM-TCA, masked 4x6 FacPlaneTensor4x6, Kahn FcpDag, -Infinity DecisionMatrix, persistent opencode acp workers (<=4, deepseek-v4.1-flash#high), live :8090 SOPK triage, and Two-Pass 5-artifact in-place enrichment.",
+        "confidence": 0.99,
+        "timestamp": 1797892235.981182,
+        "scenario": "Dual System-Brain architecture (FASB v2.0.3 + FISB v2.0.3) bound to frozen FAC v1.0 SDK",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Separating proactive spec/CoT cognitive auditing (FISB) from reactive polyglot codebase auditing (FASB) atop one frozen shared FAC v1.0 SDK eliminates self-audit theater, prevents 1D vector cosplay, and ensures mechanical non-circular enforcement across all future builds.\n[INVARIANT] imports(@fac/core, @fac/effect) AND bmtca_params==272 AND max_acp_pool<=4 AND headless_print_spawns==0 AND pass2_artifacts_annotated==5 AND fac_core_head=='1bd98cd'\n[REJECTED_ALTERNATIVES] Single merged monolith mixing cognitive spec auditing with codebase AST auditing; Local shadow reimplementations of DecisionMatrix or BmtcaMatcher inside CLI repos; Ephemeral one-shot opencode run or --print scripts instead of persistent opencode acp sessions\n[EVIDENCE] $FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts, $FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts, $FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/bmtca.ts, $FRACTAL_HOME/docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md, $FRACTAL_HOME/docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md",
+        "recorded_at": "2026-12-21T22:30:36.024231",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+          "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+          "fractal-architecture-core/fac-ts/src/bmtca.ts:BmtcaMatcher",
+          "fractal-architecture-core/fac-ts/src/matrix.ts:DecisionMatrix"
+        ],
+        "invariant_expr": "imports(@fac/core, @fac/effect) AND bmtca_params==272 AND max_acp_pool<=4 AND headless_print_spawns==0 AND pass2_artifacts_annotated==5 AND fac_core_head=='1bd98cd'",
+        "rejected_alternatives": [
+          "Single merged monolith mixing cognitive spec auditing with codebase AST auditing",
+          "Local shadow reimplementations of DecisionMatrix or BmtcaMatcher inside CLI repos",
+          "Ephemeral one-shot opencode run or --print scripts instead of persistent opencode acp sessions"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts",
+          "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/bmtca.ts",
+          "$FRACTAL_HOME/docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md",
+          "$FRACTAL_HOME/docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md"
+        ],
+        "source_layer": "build-session",
+        "content": "Dual System-Brain architecture (FASB v2.0.3 + FISB v2.0.3) bound to frozen FAC v1.0 SDK"
+      }
+    },
+    {
+      "id": "fasb-cli",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli",
+        "content": "fasb-cli"
+      }
+    },
+    {
+      "id": "fisb-cli",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli",
+        "content": "fisb-cli"
+      }
+    },
+    {
+      "id": "fractal-architecture-core",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core",
+        "content": "fractal-architecture-core"
+      }
+    },
+    {
+      "id": "opencode-acp",
+      "type": "entity",
+      "properties": {
+        "name": "opencode-acp",
+        "content": "opencode-acp"
+      }
+    },
+    {
+      "id": "system-one-8090",
+      "type": "entity",
+      "properties": {
+        "name": "system-one-8090",
+        "content": "system-one-8090"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "content": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+        "content": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-ts/src/bmtca.ts:BmtcaMatcher",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-ts/src/bmtca.ts:BmtcaMatcher",
+        "content": "fractal-architecture-core/fac-ts/src/bmtca.ts:BmtcaMatcher"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-ts/src/matrix.ts:DecisionMatrix",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-ts/src/matrix.ts:DecisionMatrix",
+        "content": "fractal-architecture-core/fac-ts/src/matrix.ts:DecisionMatrix"
+      }
+    },
+    {
+      "id": "category_system-brain-core-architecture",
+      "type": "category",
+      "properties": {
+        "name": "system-brain-core-architecture",
+        "content": "category_system-brain-core-architecture"
+      }
+    },
+    {
+      "id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "decision_maker",
+      "properties": {
+        "name": "f602c583-b090-4af4-826b-89b229f83d83",
+        "content": "maker_f602c583-b090-4af4-826b-89b229f83d83"
+      }
+    },
+    {
+      "id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "type": "decision",
+      "properties": {
+        "category": "stage1-sopk-resilience",
+        "outcome": "Eliminated 83s :8090 timeout aborts and 4-way 503 burst crashes on the 244-file / 6.7MB polyglot repo (21/21 :8090 batches succeeded with 0 errors, 10/10 planted recall) while preserving single-card 4500ms invariant (w3_convergence_invariants.test.ts:93).",
+        "confidence": 0.99,
+        "timestamp": 1797892237.91831,
+        "scenario": "H1 Stage-1 :8090 SOPK dense-batch timeout, Retry-After backoff, and adaptive half-batch split",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Measured live 12-question 7KB-state :8090 gemini-decision-2 batches take ~9.7s, causing 100% aborts under the old 4.5s timeout on >=12-card repos. Keeping single-card timeout at 4.5s while raising batch timeout to 20s, capping concurrency at 2, adding 5-attempt Retry-After jittered backoff, and adding sequential half-batch splitting handles full operator scale fail-closed.\n[INVARIANT] SOPK_TIMEOUT_MS==4500 AND SOPK_BATCH_TIMEOUT_MS==20000 AND STAGE1_BATCH_CONCURRENCY==2 AND retry_attempts==5 AND adaptive_half_batch_split==TRUE\n[REJECTED_ALTERNATIVES] Lowering single-card SOPK_TIMEOUT_MS or silently swallowing :8090 errors into CLEAN lane; Unbounded parallel :8090 batch bursts triggering HTTP 503 storms\n[EVIDENCE] $FRACTAL_HOME/packages/fasb-cli/src/stage1_sopk_filter.ts, $FRACTAL_HOME/packages/fisb-cli/src/stage1_sopk_filter.ts, $FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts, $FRACTAL_HOME/packages/fisb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+        "recorded_at": "2026-12-21T22:30:37.918326",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+          "fasb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+          "fisb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+          "fisb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch"
+        ],
+        "invariant_expr": "SOPK_TIMEOUT_MS==4500 AND SOPK_BATCH_TIMEOUT_MS==20000 AND STAGE1_BATCH_CONCURRENCY==2 AND retry_attempts==5 AND adaptive_half_batch_split==TRUE",
+        "rejected_alternatives": [
+          "Lowering single-card SOPK_TIMEOUT_MS or silently swallowing :8090 errors into CLEAN lane",
+          "Unbounded parallel :8090 batch bursts triggering HTTP 503 storms"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage1_sopk_filter.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/src/stage1_sopk_filter.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/tests/w6_leviathan_scale_hardening.test.ts"
+        ],
+        "source_layer": "build-session",
+        "content": "H1 Stage-1 :8090 SOPK dense-batch timeout, Retry-After backoff, and adaptive half-batch split"
+      }
+    },
+    {
+      "id": "stage1_sopk_filter",
+      "type": "entity",
+      "properties": {
+        "name": "stage1_sopk_filter",
+        "content": "stage1_sopk_filter"
+      }
+    },
+    {
+      "id": "gemini-decision-2",
+      "type": "entity",
+      "properties": {
+        "name": "gemini-decision-2",
+        "content": "gemini-decision-2"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+        "content": "fasb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+        "content": "fasb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+        "content": "fisb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+        "content": "fisb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch"
+      }
+    },
+    {
+      "id": "category_stage1-sopk-resilience",
+      "type": "category",
+      "properties": {
+        "name": "stage1-sopk-resilience",
+        "content": "category_stage1-sopk-resilience"
+      }
+    },
+    {
+      "id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "type": "decision",
+      "properties": {
+        "category": "sqlite-wal-swarm-concurrency",
+        "outcome": "Reduced concurrent SQLite WAL crash rate from 67% (4/6) to 0% (0/10 WAL hammer with 50/50 rows + 6/6 live simultaneous 3-fasb+3-fisb --db swarm in 80s, 0 stderr, PRAGMA quick_check=ok).",
+        "confidence": 0.99,
+        "timestamp": 1797892239.293972,
+        "scenario": "H2 SQLite WAL concurrency pragma ordering, shared --db swarm ledger, and atomic Pass-2 writes",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Running PRAGMA journal_mode=WAL or PRAGMA quick_check before PRAGMA busy_timeout causes instant 0ms SQLITE_BUSY crashes misreported as SCOPE_CORRUPT under parallel Kraken workers, while sharing --out caused non-atomic Pass-2 clobbers. Setting busy_timeout=15000 first + conditional WAL + 8x jittered retry + writeTx.immediate() + --db <sqlite> + atomic temp-file renameSync guarantees zero corruption under concurrency.\n[INVARIANT] busy_timeout_first==15000 AND conditional_wal_pragma==TRUE AND busy_retry_attempts==8 AND write_tx_immediate==TRUE AND atomic_pass2_rename==TRUE AND cli_supports_db_flag==TRUE\n[REJECTED_ALTERNATIVES] Catching SQLITE_BUSY and dropping audit telemetry rows silently; Forcing Kraken swarm workers to share a single --out directory instead of separating --db from --out\n[EVIDENCE] $FRACTAL_HOME/packages/fasb-cli/src/scope_memory.ts, $FRACTAL_HOME/packages/fisb-cli/src/scope_memory.ts, $FRACTAL_HOME/packages/fasb-cli/src/stage0_distiller.ts, $FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+        "recorded_at": "2026-12-21T22:30:39.293984",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/scope_memory.ts:openWalDatabase",
+          "fasb-cli/src/scope_memory.ts:recordAetherRun",
+          "fisb-cli/src/scope_memory.ts:openWalDatabase",
+          "fasb-cli/src/stage0_distiller.ts:enrichMpseCardsPass2"
+        ],
+        "invariant_expr": "busy_timeout_first==15000 AND conditional_wal_pragma==TRUE AND busy_retry_attempts==8 AND write_tx_immediate==TRUE AND atomic_pass2_rename==TRUE AND cli_supports_db_flag==TRUE",
+        "rejected_alternatives": [
+          "Catching SQLITE_BUSY and dropping audit telemetry rows silently",
+          "Forcing Kraken swarm workers to share a single --out directory instead of separating --db from --out"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fasb-cli/src/scope_memory.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/src/scope_memory.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage0_distiller.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts"
+        ],
+        "source_layer": "build-session",
+        "content": "H2 SQLite WAL concurrency pragma ordering, shared --db swarm ledger, and atomic Pass-2 writes"
+      }
+    },
+    {
+      "id": "scope_memory",
+      "type": "entity",
+      "properties": {
+        "name": "scope_memory",
+        "content": "scope_memory"
+      }
+    },
+    {
+      "id": "sqlite-wal",
+      "type": "entity",
+      "properties": {
+        "name": "sqlite-wal",
+        "content": "sqlite-wal"
+      }
+    },
+    {
+      "id": "kraken-swarm",
+      "type": "entity",
+      "properties": {
+        "name": "kraken-swarm",
+        "content": "kraken-swarm"
+      }
+    },
+    {
+      "id": "fasb-cli/src/scope_memory.ts:openWalDatabase",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/scope_memory.ts:openWalDatabase",
+        "content": "fasb-cli/src/scope_memory.ts:openWalDatabase"
+      }
+    },
+    {
+      "id": "fasb-cli/src/scope_memory.ts:recordAetherRun",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/scope_memory.ts:recordAetherRun",
+        "content": "fasb-cli/src/scope_memory.ts:recordAetherRun"
+      }
+    },
+    {
+      "id": "fisb-cli/src/scope_memory.ts:openWalDatabase",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/scope_memory.ts:openWalDatabase",
+        "content": "fisb-cli/src/scope_memory.ts:openWalDatabase"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage0_distiller.ts:enrichMpseCardsPass2",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage0_distiller.ts:enrichMpseCardsPass2",
+        "content": "fasb-cli/src/stage0_distiller.ts:enrichMpseCardsPass2"
+      }
+    },
+    {
+      "id": "category_sqlite-wal-swarm-concurrency",
+      "type": "category",
+      "properties": {
+        "name": "sqlite-wal-swarm-concurrency",
+        "content": "category_sqlite-wal-swarm-concurrency"
+      }
+    },
+    {
+      "id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "type": "decision",
+      "properties": {
+        "category": "polyglot-scale-and-fp-calibration",
+        "outcome": "Unlocked Plutus Vision (103 .pine + Python) and EpochSeal (scripts/) visibility with live 4-hop TS & Python blast (h1/h2/h3), 1.5MB real transcript auditing (21/21 cards citing L1155), zero duplicate same-line ACP cards, consistent Pass-2 blast summaries, and 94/94 unfiltered zero-skip tests passing (closing stochastic src/acp_ok.ts FP).",
+        "confidence": 0.99,
+        "timestamp": 1797892240.639855,
+        "scenario": "H3-H7 & P1-P3 polyglot Plutus/EpochSeal support, virtual transcript slicing, dedup enrichment, and implicit-spec FP guard",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Real operator workloads combine TypeScript, Python, Pine Script, scripts/ hooks, >1MB session transcripts, and no---spec quick audits. Virtual #lines=start-end slicing preserves exact line numbers without loosening direct FISB_SHARD_OVERFLOW, first-class .pine + scripts/ closes Plutus/EpochSeal blind spots, mergeOrEnrichRawBug + resolveEffectiveBlastSummary clean Wave S2 consumer friction, and scoping implicit-spec prompts strictly to FAC laws eliminates wish-list false positives without weakening explicit --spec enforcement.\n[INVARIANT] pine_and_scripts_scanned==TRUE AND virtual_slice_threshold_bytes==800000 AND same_line_acp_enriches_in_place==TRUE AND pass2_blast_falls_back_to_bug_seeds==TRUE AND no_spec_forbids_wishlist_betrayal==TRUE\n[REJECTED_ALTERNATIVES] Truncating >1MB transcripts to first 800KB (destroys tail CoT derailment coverage); Keeping scripts/ in SKIP_DIRS or ignoring .pine indicators; Silently dropping overlapping Stage-2 ACP findings instead of enriching deterministic aetherNotes in place\n[EVIDENCE] $FRACTAL_HOME/packages/fisb-cli/src/stage2_thanatos_kernel.ts, $FRACTAL_HOME/packages/fasb-cli/src/adapters/graphify.ts, $FRACTAL_HOME/packages/fasb-cli/src/stage2_thanatos_kernel.ts, $FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts, $FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts",
+        "recorded_at": "2026-12-21T22:30:40.639867",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fisb-cli/src/stage2_thanatos_kernel.ts:sliceLargeFileIntoShardInputs",
+          "fasb-cli/src/adapters/graphify.ts:runGraphifyAnalysis",
+          "fasb-cli/src/stage2_thanatos_kernel.ts:mergeOrEnrichRawBug",
+          "fasb-cli/src/stage3_fcp_engine.ts:resolveEffectiveBlastSummary",
+          "fasb-cli/src/stage0_distiller.ts:buildStage0Prompt"
+        ],
+        "invariant_expr": "pine_and_scripts_scanned==TRUE AND virtual_slice_threshold_bytes==800000 AND same_line_acp_enriches_in_place==TRUE AND pass2_blast_falls_back_to_bug_seeds==TRUE AND no_spec_forbids_wishlist_betrayal==TRUE",
+        "rejected_alternatives": [
+          "Truncating >1MB transcripts to first 800KB (destroys tail CoT derailment coverage)",
+          "Keeping scripts/ in SKIP_DIRS or ignoring .pine indicators",
+          "Silently dropping overlapping Stage-2 ACP findings instead of enriching deterministic aetherNotes in place"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fisb-cli/src/stage2_thanatos_kernel.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/adapters/graphify.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage2_thanatos_kernel.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts"
+        ],
+        "source_layer": "build-session",
+        "content": "H3-H7 & P1-P3 polyglot Plutus/EpochSeal support, virtual transcript slicing, dedup enrichment, and implicit-spec FP guard"
+      }
+    },
+    {
+      "id": "graphify-polyglot",
+      "type": "entity",
+      "properties": {
+        "name": "graphify-polyglot",
+        "content": "graphify-polyglot"
+      }
+    },
+    {
+      "id": "pine-script",
+      "type": "entity",
+      "properties": {
+        "name": "pine-script",
+        "content": "pine-script"
+      }
+    },
+    {
+      "id": "transcript-slicing",
+      "type": "entity",
+      "properties": {
+        "name": "transcript-slicing",
+        "content": "transcript-slicing"
+      }
+    },
+    {
+      "id": "stage2-dedup",
+      "type": "entity",
+      "properties": {
+        "name": "stage2-dedup",
+        "content": "stage2-dedup"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage2_thanatos_kernel.ts:sliceLargeFileIntoShardInputs",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage2_thanatos_kernel.ts:sliceLargeFileIntoShardInputs",
+        "content": "fisb-cli/src/stage2_thanatos_kernel.ts:sliceLargeFileIntoShardInputs"
+      }
+    },
+    {
+      "id": "fasb-cli/src/adapters/graphify.ts:runGraphifyAnalysis",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/adapters/graphify.ts:runGraphifyAnalysis",
+        "content": "fasb-cli/src/adapters/graphify.ts:runGraphifyAnalysis"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage2_thanatos_kernel.ts:mergeOrEnrichRawBug",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage2_thanatos_kernel.ts:mergeOrEnrichRawBug",
+        "content": "fasb-cli/src/stage2_thanatos_kernel.ts:mergeOrEnrichRawBug"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage3_fcp_engine.ts:resolveEffectiveBlastSummary",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage3_fcp_engine.ts:resolveEffectiveBlastSummary",
+        "content": "fasb-cli/src/stage3_fcp_engine.ts:resolveEffectiveBlastSummary"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage0_distiller.ts:buildStage0Prompt",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage0_distiller.ts:buildStage0Prompt",
+        "content": "fasb-cli/src/stage0_distiller.ts:buildStage0Prompt"
+      }
+    },
+    {
+      "id": "category_polyglot-scale-and-fp-calibration",
+      "type": "category",
+      "properties": {
+        "name": "polyglot-scale-and-fp-calibration",
+        "content": "category_polyglot-scale-and-fp-calibration"
+      }
+    },
+    {
+      "id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "type": "decision",
+      "properties": {
+        "category": "architecture",
+        "outcome": "Sealed Track 1 (FAC v1.0.2 ce58ebf, FASB v2.0.4 526c8a4, FISB v2.0.4 cea3fc5; 122/122 unfiltered tests + 6/6 canary) and Track 2 (FASB v2.1.0 8902228, FISB v2.1.0 ac7fc87; live jesl-v3-kernel 83 defects caught + historical Blueprint v2 YAML shortcut caught + META_AUDIT ok=True cells=4/4 defects=0 fac_sdk_repos=2/2).",
+        "confidence": 0.98,
+        "timestamp": 1797950098.162831,
+        "scenario": "Two-track upgrade of FAC, FASB, and FISB to pure-JSON JESL + YAML_FORBIDDEN + additive JESL/MPSE/FIC self-containment with 4-way zero-defect self/cross convergence",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Replaced YAML/.jesl.md hybrids with strict 1:1 lean pure RFC 8259 .jesl.json (24..1600-char plain-English notes + zero-LLM tier-1 jesl_verify_card validated directly by jesl-v3-kernel) + dense Aether .md with line-anchored bounded Pass-2 footers gated by a 3-chokepoint JeslOutputGateFirewall; added strictly additive JESL/MPSE/YAML/NUL codebase detectors to FASB v2.1.0 and 3-graph FIC+JESL+MPSE multi-canon + 4 proactive spec/CoT detectors to FISB v2.1.0, fixing 14 real self/cross-audit bugs over 5 convergence rounds to reach 4/4 zero-defect sign-off.\n[INVARIANT] YAML_FORBIDDEN && Pair(BUG.jesl.json, BUG.md) && Tier1ZeroLlm(jesl_verify_card) && MultiCanon(FIC,JESL,MPSE) > 0 && MetaAudit4Way(defects) == 0\n[REJECTED_ALTERNATIVES] Keeping .jesl.md YAML-frontmatter hybrids and Pass-2 string .replace() splicing; Stuffing the entire dense Markdown bug report inside JSON notes instead of lean JSON + dense MD split; Bundling Track 2 additive detectors into Track 1 hotfix before sealing a verified baseline\n[EVIDENCE] $FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/mpse_validator.ts, $FRACTAL_HOME/packages/fasb-cli/src/jesl_output_gate.ts, $FRACTAL_HOME/packages/fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts, $FRACTAL_HOME/packages/fisb-cli/src/adapters/arsumbris.ts, $FRACTAL_HOME/packages/fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts, git:fractal-architecture-core@ce58ebf, git:fasb-cli@8902228, git:fisb-cli@ac7fc87",
+        "recorded_at": "2026-12-22T14:34:58.166912",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/jesl_output_gate.ts::verifyOutputBundleBeforeExit",
+          "fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts::scanRepoForJeslMpseFoundationBugs",
+          "fisb-cli/src/adapters/arsumbris.ts::loadMultiCanonSubstrate",
+          "fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts::classifyJeslMpseSpecFindings",
+          "fractal-architecture-core/fac-ts/src/mpse_validator.ts::validateMpseCardPair"
+        ],
+        "invariant_expr": "YAML_FORBIDDEN && Pair(BUG.jesl.json, BUG.md) && Tier1ZeroLlm(jesl_verify_card) && MultiCanon(FIC,JESL,MPSE) > 0 && MetaAudit4Way(defects) == 0",
+        "rejected_alternatives": [
+          "Keeping .jesl.md YAML-frontmatter hybrids and Pass-2 string .replace() splicing",
+          "Stuffing the entire dense Markdown bug report inside JSON notes instead of lean JSON + dense MD split",
+          "Bundling Track 2 additive detectors into Track 1 hotfix before sealing a verified baseline"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/mpse_validator.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/jesl_output_gate.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/src/adapters/arsumbris.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts",
+          "git:fractal-architecture-core@ce58ebf",
+          "git:fasb-cli@8902228",
+          "git:fisb-cli@ac7fc87"
+        ],
+        "source_layer": "build-session",
+        "content": "Two-track upgrade of FAC, FASB, and FISB to pure-JSON JESL + YAML_FORBIDDEN + additive JESL/MPSE/FIC self-containment with 4-way zero-defect self/cross convergence"
+      }
+    },
+    {
+      "id": "FAC_v1_0_2",
+      "type": "entity",
+      "properties": {
+        "name": "FAC_v1_0_2",
+        "content": "FAC_v1_0_2"
+      }
+    },
+    {
+      "id": "FASB_v2_1_0",
+      "type": "entity",
+      "properties": {
+        "name": "FASB_v2_1_0",
+        "content": "FASB_v2_1_0"
+      }
+    },
+    {
+      "id": "FISB_v2_1_0",
+      "type": "entity",
+      "properties": {
+        "name": "FISB_v2_1_0",
+        "content": "FISB_v2_1_0"
+      }
+    },
+    {
+      "id": "JeslOutputGateFirewall",
+      "type": "entity",
+      "properties": {
+        "name": "JeslOutputGateFirewall",
+        "content": "JeslOutputGateFirewall"
+      }
+    },
+    {
+      "id": "YAML_FORBIDDEN",
+      "type": "entity",
+      "properties": {
+        "name": "YAML_FORBIDDEN",
+        "content": "YAML_FORBIDDEN"
+      }
+    },
+    {
+      "id": "fasb-cli/src/jesl_output_gate.ts::verifyOutputBundleBeforeExit",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/jesl_output_gate.ts::verifyOutputBundleBeforeExit",
+        "content": "fasb-cli/src/jesl_output_gate.ts::verifyOutputBundleBeforeExit"
+      }
+    },
+    {
+      "id": "fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts::scanRepoForJeslMpseFoundationBugs",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts::scanRepoForJeslMpseFoundationBugs",
+        "content": "fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts::scanRepoForJeslMpseFoundationBugs"
+      }
+    },
+    {
+      "id": "fisb-cli/src/adapters/arsumbris.ts::loadMultiCanonSubstrate",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/adapters/arsumbris.ts::loadMultiCanonSubstrate",
+        "content": "fisb-cli/src/adapters/arsumbris.ts::loadMultiCanonSubstrate"
+      }
+    },
+    {
+      "id": "fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts::classifyJeslMpseSpecFindings",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts::classifyJeslMpseSpecFindings",
+        "content": "fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts::classifyJeslMpseSpecFindings"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-ts/src/mpse_validator.ts::validateMpseCardPair",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-ts/src/mpse_validator.ts::validateMpseCardPair",
+        "content": "fractal-architecture-core/fac-ts/src/mpse_validator.ts::validateMpseCardPair"
+      }
+    },
+    {
+      "id": "category_architecture",
+      "type": "category",
+      "properties": {
+        "name": "architecture",
+        "content": "category_architecture"
+      }
+    },
+    {
+      "id": "7fae2cb0-1cb8-40e2-92db-281103b5fd64",
+      "type": "decision",
+      "properties": {
+        "category": "reliability-invariant",
+        "outcome": "HARDENED 4-KEY LABELED GO POOL (Coder 1, Coder 2, Coder 3, Coder X): Transient HTTP 429 server_error/overloaded responses never dead-mark healthy keys; empty/broken pool fails closed with HTTP 503 go_pool_unavailable and named GO_KEY_POOL_* errors across :4097 proxy, OMP resolvers, all 5 compiled jarvis-manager*.js bundles, and active workspace copies.",
+        "confidence": 0.99,
+        "timestamp": 1798118326.386763,
+        "scenario": "4-key OpenCode Go cycler propagation, transient HTTP 429 overload immunity, and zero-silent-fail enforcement",
+        "decision_maker": "local-session",
+        "reasoning": "During live FATE auditor runs, OpenCode returned HTTP 429 {\"type\":\"server_error\",\"message\":\"The inference service is overloaded\"} which matched broad \\b429\\b regex and falsely dead-marked 0%-used Coder 2 & Coder 3 for 1 hour, while go-key.sh silently swallowed errors via 2>/dev/null || true.\n[INVARIANT] classifyGoError(http429_server_overloaded) == 'other' AND empty_or_broken_pool_http_status == 503 AND go_key_sh_missing_file_rc != 0\n[REJECTED_ALTERNATIVES] Broad 429 regex dead-marking healthy keys on upstream server_error overload spikes; Silent 2>/dev/null || true fallback in go-key.sh\n[EVIDENCE] $FRACTAL_HOME/MIMOCODE/tools/go-lane/keys/go-key-pool.ts, $FRACTAL_HOME/MIMOCODE/tools/go-lane/keys/go-key-pool.test.ts, $HOME/.omp/agent/bin/go-key.sh",
+        "recorded_at": "2026-12-24T13:18:46.386775",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W3",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "tools/go-lane/keys/go-key-pool.ts:classifyGoError",
+          "tools/go-lane/go-session-proxy.mjs:handleRequest",
+          "~/.omp/agent/bin/go-key.sh"
+        ],
+        "invariant_expr": "classifyGoError(http429_server_overloaded) == 'other' AND empty_or_broken_pool_http_status == 503 AND go_key_sh_missing_file_rc != 0",
+        "rejected_alternatives": [
+          "Broad 429 regex dead-marking healthy keys on upstream server_error overload spikes",
+          "Silent 2>/dev/null || true fallback in go-key.sh"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/MIMOCODE/tools/go-lane/keys/go-key-pool.ts",
+          "$FRACTAL_HOME/MIMOCODE/tools/go-lane/keys/go-key-pool.test.ts",
+          "$HOME/.omp/agent/bin/go-key.sh"
+        ],
+        "source_layer": "build-session",
+        "content": "4-key OpenCode Go cycler propagation, transient HTTP 429 overload immunity, and zero-silent-fail enforcement"
+      }
+    },
+    {
+      "id": "tools/go-lane/keys/go-key-pool.ts:classifyGoError",
+      "type": "entity",
+      "properties": {
+        "name": "tools/go-lane/keys/go-key-pool.ts:classifyGoError",
+        "content": "tools/go-lane/keys/go-key-pool.ts:classifyGoError"
+      }
+    },
+    {
+      "id": "tools/go-lane/go-session-proxy.mjs:handleRequest",
+      "type": "entity",
+      "properties": {
+        "name": "tools/go-lane/go-session-proxy.mjs:handleRequest",
+        "content": "tools/go-lane/go-session-proxy.mjs:handleRequest"
+      }
+    },
+    {
+      "id": "~/.omp/agent/bin/go-key.sh",
+      "type": "entity",
+      "properties": {
+        "name": "~/.omp/agent/bin/go-key.sh",
+        "content": "~/.omp/agent/bin/go-key.sh"
+      }
+    },
+    {
+      "id": "category_reliability-invariant",
+      "type": "category",
+      "properties": {
+        "name": "reliability-invariant",
+        "content": "category_reliability-invariant"
+      }
+    },
+    {
+      "id": "maker_local-session",
+      "type": "decision_maker",
+      "properties": {
+        "name": "local-session",
+        "content": "maker_local-session"
+      }
+    },
+    {
+      "id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "type": "decision",
+      "properties": {
+        "category": "release_hardening",
+        "outcome": "Seal FASB v2.2.0 (unlocked d1e35bf -> tagged 856eb7b) and FISB v2.2.0 (unlocked 1ca0583 -> tagged ce178d2) at FractalStack-v2.3.0-GFY-FullReleaseUnlock with zero ARG/TG rejections, honest Axis-5/Plane-2 ValidMask enforcement, stage-2/3 EXIT 2 gate parity, 0 YAML artifacts, and independently audited SPG v4 ship packages.",
+        "confidence": 0.98,
+        "timestamp": 1798562986.958207,
+        "scenario": "GFY v4.4 Full Release Unlock and SPG v4 Ship Sealing for FASB v2.2.0 and FISB v2.2.0 System Brains",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Closing C1-F1 (wiring --dogfood-proof-score <0..1> and masking Axis 5 null/ValidMask=false when omitted instead of duplicating Axis 1), C1-F2 (setting hasTranscript only when transcriptTurnsParsed > 0 so empty/corrupt transcripts mask CoT Plane 2 OFF), C1-F3 (mapping MpseBugAppendationError and FISB_PASS1/PASS2/SCOPE/THANATOS errors to EXIT 2), ACP-cleared RED_FLAG WARNING-0.50 positive-risk corroboration, zero-sieve :8090 adjudication, and clean .git/info/exclude tree-SHA hygiene unlocked both fasb-cli and fisb-cli across full FATE Phase B + PBT + TG + ARG + disjoint C1/C2 + independent 6db850af zero-trust reproduction.\n[INVARIANT] fasb_unlocked == True && fisb_unlocked == True && axis5_masked_when_omitted == True && empty_transcript_masks_plane2 == True && stage23_gate_errors_exit_2 == True && fisb_templates_immutable == True\n[REJECTED_ALTERNATIVES] Duplicating Axis 1 claim-violation ratio onto Axis 5 when --dogfood-proof-score is omitted (rejected: violates honest 6-axis zero-infill law FIC-AX-02/03); Leaving shadow verifyFatePb1Hmac parser inside fisb-cli (rejected: violates separation of planes; deleted cleanly in 86a8dc8); Setting hasTranscript=true purely on file existence (rejected: leaks orphanRatio into Plane 2 on empty/malformed JSONL transcripts)\n[EVIDENCE] $FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/phase_b_receipt.json, $FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/arg_full_receipt.json, $FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fisb-cli/phase_b_receipt.json, $FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fisb-cli/arg_full_receipt.json, $FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/checkpoints_seal_9of9.json, $FRACTAL_HOME/packages/fasb-cli/PACKAGE_AUDIT.md, $FRACTAL_HOME/packages/fisb-cli/PACKAGE_AUDIT.md",
+        "recorded_at": "2026-12-29T16:49:46.961362",
+        "project": "fasb-fisb-system-brains",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "buildCognitiveTensorAndMask",
+          "parseCognitiveInputs",
+          "buildAndWriteRcaAndClaimGraph",
+          "validateSealCandidate",
+          "MpseBugAppendationError",
+          "evaluateDogfoodProofPlane",
+          "selectQueuedFilesFromStage1"
+        ],
+        "invariant_expr": "fasb_unlocked == True && fisb_unlocked == True && axis5_masked_when_omitted == True && empty_transcript_masks_plane2 == True && stage23_gate_errors_exit_2 == True && fisb_templates_immutable == True",
+        "rejected_alternatives": [
+          "Duplicating Axis 1 claim-violation ratio onto Axis 5 when --dogfood-proof-score is omitted (rejected: violates honest 6-axis zero-infill law FIC-AX-02/03)",
+          "Leaving shadow verifyFatePb1Hmac parser inside fisb-cli (rejected: violates separation of planes; deleted cleanly in 86a8dc8)",
+          "Setting hasTranscript=true purely on file existence (rejected: leaks orphanRatio into Plane 2 on empty/malformed JSONL transcripts)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/phase_b_receipt.json",
+          "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fasb-cli/arg_full_receipt.json",
+          "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fisb-cli/phase_b_receipt.json",
+          "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fisb-cli/arg_full_receipt.json",
+          "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/checkpoints_seal_9of9.json",
+          "$FRACTAL_HOME/packages/fasb-cli/PACKAGE_AUDIT.md",
+          "$FRACTAL_HOME/packages/fisb-cli/PACKAGE_AUDIT.md"
+        ],
+        "source_layer": "build-session",
+        "content": "GFY v4.4 Full Release Unlock and SPG v4 Ship Sealing for FASB v2.2.0 and FISB v2.2.0 System Brains"
+      }
+    },
+    {
+      "id": "@fac/brain-core",
+      "type": "entity",
+      "properties": {
+        "name": "@fac/brain-core",
+        "content": "@fac/brain-core"
+      }
+    },
+    {
+      "id": "FATE v4.4",
+      "type": "entity",
+      "properties": {
+        "name": "FATE v4.4",
+        "content": "FATE v4.4"
+      }
+    },
+    {
+      "id": "buildCognitiveTensorAndMask",
+      "type": "entity",
+      "properties": {
+        "name": "buildCognitiveTensorAndMask",
+        "content": "buildCognitiveTensorAndMask"
+      }
+    },
+    {
+      "id": "parseCognitiveInputs",
+      "type": "entity",
+      "properties": {
+        "name": "parseCognitiveInputs",
+        "content": "parseCognitiveInputs"
+      }
+    },
+    {
+      "id": "buildAndWriteRcaAndClaimGraph",
+      "type": "entity",
+      "properties": {
+        "name": "buildAndWriteRcaAndClaimGraph",
+        "content": "buildAndWriteRcaAndClaimGraph"
+      }
+    },
+    {
+      "id": "validateSealCandidate",
+      "type": "entity",
+      "properties": {
+        "name": "validateSealCandidate",
+        "content": "validateSealCandidate"
+      }
+    },
+    {
+      "id": "MpseBugAppendationError",
+      "type": "entity",
+      "properties": {
+        "name": "MpseBugAppendationError",
+        "content": "MpseBugAppendationError"
+      }
+    },
+    {
+      "id": "evaluateDogfoodProofPlane",
+      "type": "entity",
+      "properties": {
+        "name": "evaluateDogfoodProofPlane",
+        "content": "evaluateDogfoodProofPlane"
+      }
+    },
+    {
+      "id": "selectQueuedFilesFromStage1",
+      "type": "entity",
+      "properties": {
+        "name": "selectQueuedFilesFromStage1",
+        "content": "selectQueuedFilesFromStage1"
+      }
+    },
+    {
+      "id": "category_release_hardening",
+      "type": "category",
+      "properties": {
+        "name": "release_hardening",
+        "content": "category_release_hardening"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "7167fbf1-828d-5cbc-93e6-20948a029c61",
+      "familyId": "7167fbf1-828d-5cbc-93e6-20948a029c61",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fasb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "40b9a291-3b5b-5738-be42-0fde8cf33e6c",
+      "familyId": "40b9a291-3b5b-5738-be42-0fde8cf33e6c",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fisb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "a9490790-42b3-5b96-b8e8-e5cd56815b15",
+      "familyId": "a9490790-42b3-5b96-b8e8-e5cd56815b15",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fractal-architecture-core",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "98bacd21-6ccb-5463-8fb2-6d3af481cc5a",
+      "familyId": "98bacd21-6ccb-5463-8fb2-6d3af481cc5a",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "opencode-acp",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "06abb1f8-c37d-5f9a-8550-486341a4846d",
+      "familyId": "06abb1f8-c37d-5f9a-8550-486341a4846d",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "system-one-8090",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "960e9a07-9622-509c-8abb-84c5b0b0afd6",
+      "familyId": "960e9a07-9622-509c-8abb-84c5b0b0afd6",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "4807be94-0d18-5229-86af-573cd800e188",
+      "familyId": "4807be94-0d18-5229-86af-573cd800e188",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "30771759-9ce9-51bf-aeb5-40ba0f52b8bb",
+      "familyId": "30771759-9ce9-51bf-aeb5-40ba0f52b8bb",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fractal-architecture-core/fac-ts/src/bmtca.ts:BmtcaMatcher",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b4dfec0e-81dc-55fe-b388-57f6ec9dcfce",
+      "familyId": "b4dfec0e-81dc-55fe-b388-57f6ec9dcfce",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "fractal-architecture-core/fac-ts/src/matrix.ts:DecisionMatrix",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "89fc17f1-1c42-5644-aa0e-1a95bd86fb40",
+      "familyId": "89fc17f1-1c42-5644-aa0e-1a95bd86fb40",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "category_system-brain-core-architecture",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "b523a45c-b515-5457-bd7c-35f21396d40c",
+      "familyId": "b523a45c-b515-5457-bd7c-35f21396d40c",
+      "source_id": "744962b8-3c26-42aa-b36f-22aa6258a789",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "935181b4-8cf5-5758-adb6-85b9ceacf3ba",
+      "familyId": "935181b4-8cf5-5758-adb6-85b9ceacf3ba",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "stage1_sopk_filter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "cccba497-75ad-578f-a484-82d6f0188970",
+      "familyId": "cccba497-75ad-578f-a484-82d6f0188970",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "system-one-8090",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "aa2df269-e6f3-5630-a918-533054c20669",
+      "familyId": "aa2df269-e6f3-5630-a918-533054c20669",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "gemini-decision-2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "26d5bb10-b2a3-5a05-99d6-da30fe951ac5",
+      "familyId": "26d5bb10-b2a3-5a05-99d6-da30fe951ac5",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "fasb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "8749274e-dc4f-5384-ab8e-8d5371a43986",
+      "familyId": "8749274e-dc4f-5384-ab8e-8d5371a43986",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "fasb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "7d2ef3d5-875d-51ea-ac49-be5a3e20366c",
+      "familyId": "7d2ef3d5-875d-51ea-ac49-be5a3e20366c",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "fisb-cli/src/stage1_sopk_filter.ts:SOPK_BATCH_TIMEOUT_MS",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d05baa1e-ba6a-5589-80ba-8f0bce4e801f",
+      "familyId": "d05baa1e-ba6a-5589-80ba-8f0bce4e801f",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "fisb-cli/src/stage1_sopk_filter.ts:postSystemOneBatch",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "0b45938d-a35e-5c7f-8924-d0adde5a77bf",
+      "familyId": "0b45938d-a35e-5c7f-8924-d0adde5a77bf",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "category_stage1-sopk-resilience",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "700bcdd6-530a-5946-a40f-4a82ec3eb163",
+      "familyId": "700bcdd6-530a-5946-a40f-4a82ec3eb163",
+      "source_id": "02ac5345-2ded-44e5-bbcc-de370f032acc",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "1189d50e-31b8-531f-9f1a-ed5acaec8991",
+      "familyId": "1189d50e-31b8-531f-9f1a-ed5acaec8991",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "scope_memory",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d75c3960-4c4d-5c0f-a27f-59b1fe43c2f2",
+      "familyId": "d75c3960-4c4d-5c0f-a27f-59b1fe43c2f2",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "sqlite-wal",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9015b219-4c70-5c37-a12f-cf46882a70d7",
+      "familyId": "9015b219-4c70-5c37-a12f-cf46882a70d7",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "kraken-swarm",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c788ad0f-dd00-5328-90c7-f09b0131a3f5",
+      "familyId": "c788ad0f-dd00-5328-90c7-f09b0131a3f5",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "fasb-cli/src/scope_memory.ts:openWalDatabase",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "db79427f-8c49-55a4-92b8-daee3e70f480",
+      "familyId": "db79427f-8c49-55a4-92b8-daee3e70f480",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "fasb-cli/src/scope_memory.ts:recordAetherRun",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "15bf9ef5-8eaa-5cea-bb5c-aeceaaa3bbf1",
+      "familyId": "15bf9ef5-8eaa-5cea-bb5c-aeceaaa3bbf1",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "fisb-cli/src/scope_memory.ts:openWalDatabase",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "83c58d9a-61ec-57c2-a58b-27fe69338cc5",
+      "familyId": "83c58d9a-61ec-57c2-a58b-27fe69338cc5",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "fasb-cli/src/stage0_distiller.ts:enrichMpseCardsPass2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c6464050-e963-57f6-bb7b-5bd49be0acb4",
+      "familyId": "c6464050-e963-57f6-bb7b-5bd49be0acb4",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "category_sqlite-wal-swarm-concurrency",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "9293a16a-7bcd-5104-9ef1-129770bf36dd",
+      "familyId": "9293a16a-7bcd-5104-9ef1-129770bf36dd",
+      "source_id": "4f37d8a5-6c85-4520-a9e1-7bcc2106ba8e",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "935672b4-97bb-5194-acdc-d7cf9d59d417",
+      "familyId": "935672b4-97bb-5194-acdc-d7cf9d59d417",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "graphify-polyglot",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "f70298a0-fd0a-5297-bb35-4a223ac35c77",
+      "familyId": "f70298a0-fd0a-5297-bb35-4a223ac35c77",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "pine-script",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "77a2037a-8c94-58cc-a906-4b55d72a4854",
+      "familyId": "77a2037a-8c94-58cc-a906-4b55d72a4854",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "transcript-slicing",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "545ea19c-4a10-52d3-a4bc-bd12c176ad1a",
+      "familyId": "545ea19c-4a10-52d3-a4bc-bd12c176ad1a",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "stage2-dedup",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "21b1f729-fb23-514a-b462-18a794a370bd",
+      "familyId": "21b1f729-fb23-514a-b462-18a794a370bd",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "fisb-cli/src/stage2_thanatos_kernel.ts:sliceLargeFileIntoShardInputs",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "954a5e64-8468-50fe-a7f1-7f79e9dc4c87",
+      "familyId": "954a5e64-8468-50fe-a7f1-7f79e9dc4c87",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "fasb-cli/src/adapters/graphify.ts:runGraphifyAnalysis",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "1e0a73af-71c2-5921-99fc-e8c3a94a60ed",
+      "familyId": "1e0a73af-71c2-5921-99fc-e8c3a94a60ed",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "fasb-cli/src/stage2_thanatos_kernel.ts:mergeOrEnrichRawBug",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "ac8f1084-d650-50a0-a824-39830550a6b6",
+      "familyId": "ac8f1084-d650-50a0-a824-39830550a6b6",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "fasb-cli/src/stage3_fcp_engine.ts:resolveEffectiveBlastSummary",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9b23c5f5-2069-5aa0-941a-8e31f48ddc41",
+      "familyId": "9b23c5f5-2069-5aa0-941a-8e31f48ddc41",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "fasb-cli/src/stage0_distiller.ts:buildStage0Prompt",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e9db1a3b-5f4e-5f5c-aaa9-70b6f34a4a8e",
+      "familyId": "e9db1a3b-5f4e-5f5c-aaa9-70b6f34a4a8e",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "category_polyglot-scale-and-fp-calibration",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "6d610568-576a-5aac-8a5e-96140a5bb443",
+      "familyId": "6d610568-576a-5aac-8a5e-96140a5bb443",
+      "source_id": "7a2424b5-1da7-465a-a840-dae7bc864aca",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "30411e98-7c2f-5ae9-89aa-d740e80468fc",
+      "familyId": "30411e98-7c2f-5ae9-89aa-d740e80468fc",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "FAC_v1_0_2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "98188d3d-903f-5ea4-b70c-a3de42809ff7",
+      "familyId": "98188d3d-903f-5ea4-b70c-a3de42809ff7",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "FASB_v2_1_0",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "0d35454f-92aa-53ae-abe6-5bc8d64bb5e4",
+      "familyId": "0d35454f-92aa-53ae-abe6-5bc8d64bb5e4",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "FISB_v2_1_0",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "faabea6f-0aee-52af-8343-b99d88dfd7f7",
+      "familyId": "faabea6f-0aee-52af-8343-b99d88dfd7f7",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "JeslOutputGateFirewall",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "ca8da989-438a-5da3-b55b-8d3356f980bb",
+      "familyId": "ca8da989-438a-5da3-b55b-8d3356f980bb",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "YAML_FORBIDDEN",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "098af9fd-bc0e-53d0-9807-3a0cbd009e2b",
+      "familyId": "098af9fd-bc0e-53d0-9807-3a0cbd009e2b",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "fasb-cli/src/jesl_output_gate.ts::verifyOutputBundleBeforeExit",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "e4dc0eaa-a572-53fd-9f8c-257bb572b9c5",
+      "familyId": "e4dc0eaa-a572-53fd-9f8c-257bb572b9c5",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "fasb-cli/src/detectors/jesl_mpse_foundation_detectors.ts::scanRepoForJeslMpseFoundationBugs",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "04ca353c-210f-5bed-b6e9-172e2f44db67",
+      "familyId": "04ca353c-210f-5bed-b6e9-172e2f44db67",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "fisb-cli/src/adapters/arsumbris.ts::loadMultiCanonSubstrate",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "794e3754-8c1c-5457-884b-ede4c44191a0",
+      "familyId": "794e3754-8c1c-5457-884b-ede4c44191a0",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "fisb-cli/src/detectors/jesl_mpse_spec_detectors.ts::classifyJeslMpseSpecFindings",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "bd9ab142-d2c6-5d7f-9fee-76224875e2f5",
+      "familyId": "bd9ab142-d2c6-5d7f-9fee-76224875e2f5",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "fractal-architecture-core/fac-ts/src/mpse_validator.ts::validateMpseCardPair",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "8291e7c4-532d-52cb-aa1d-706477f34b45",
+      "familyId": "8291e7c4-532d-52cb-aa1d-706477f34b45",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "category_architecture",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "53e7a8d7-74bf-5c4b-9a04-6c1aeb1b07de",
+      "familyId": "53e7a8d7-74bf-5c4b-9a04-6c1aeb1b07de",
+      "source_id": "99e8f4e2-6c08-4798-b177-a539d40d5d0a",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "9f55b1c7-9327-5a88-915c-4e70e1aab371",
+      "familyId": "9f55b1c7-9327-5a88-915c-4e70e1aab371",
+      "source_id": "7fae2cb0-1cb8-40e2-92db-281103b5fd64",
+      "target_id": "tools/go-lane/keys/go-key-pool.ts:classifyGoError",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b8baa10c-40ab-50d5-90e0-cffe9bfdc3fe",
+      "familyId": "b8baa10c-40ab-50d5-90e0-cffe9bfdc3fe",
+      "source_id": "7fae2cb0-1cb8-40e2-92db-281103b5fd64",
+      "target_id": "tools/go-lane/go-session-proxy.mjs:handleRequest",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "04d6401a-1c20-5670-87b6-6372995c2a1a",
+      "familyId": "04d6401a-1c20-5670-87b6-6372995c2a1a",
+      "source_id": "7fae2cb0-1cb8-40e2-92db-281103b5fd64",
+      "target_id": "~/.omp/agent/bin/go-key.sh",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "a0c04872-9414-592e-8ad3-cefd8b663dd7",
+      "familyId": "a0c04872-9414-592e-8ad3-cefd8b663dd7",
+      "source_id": "7fae2cb0-1cb8-40e2-92db-281103b5fd64",
+      "target_id": "category_reliability-invariant",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "bc9627ee-8327-5659-9247-04d2401d9715",
+      "familyId": "bc9627ee-8327-5659-9247-04d2401d9715",
+      "source_id": "7fae2cb0-1cb8-40e2-92db-281103b5fd64",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "f41b68a2-e6b4-5f7c-a6ab-15e44704d961",
+      "familyId": "f41b68a2-e6b4-5f7c-a6ab-15e44704d961",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "fasb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "2ccaed36-2a23-5bc9-938b-cd601f540bb4",
+      "familyId": "2ccaed36-2a23-5bc9-938b-cd601f540bb4",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "fisb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "eafb3bcd-a352-5f42-bc24-72eb47476dfa",
+      "familyId": "eafb3bcd-a352-5f42-bc24-72eb47476dfa",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "@fac/brain-core",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "aa8a401a-159f-560d-9f78-b1da5510eb57",
+      "familyId": "aa8a401a-159f-560d-9f78-b1da5510eb57",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "FATE v4.4",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "4f356e6b-1916-5f27-8d07-be88f0c8ed02",
+      "familyId": "4f356e6b-1916-5f27-8d07-be88f0c8ed02",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "buildCognitiveTensorAndMask",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "ccfae7ce-c3d5-5c9b-b198-31cf828c1c38",
+      "familyId": "ccfae7ce-c3d5-5c9b-b198-31cf828c1c38",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "parseCognitiveInputs",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "0b601c70-526d-52db-b28a-865a782b4bfb",
+      "familyId": "0b601c70-526d-52db-b28a-865a782b4bfb",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "buildAndWriteRcaAndClaimGraph",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "81952e09-2b20-5b77-aaf3-c2e89e4ac94b",
+      "familyId": "81952e09-2b20-5b77-aaf3-c2e89e4ac94b",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "validateSealCandidate",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "2f5c87f7-2b58-503a-8230-33b5fcb13e6c",
+      "familyId": "2f5c87f7-2b58-503a-8230-33b5fcb13e6c",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "MpseBugAppendationError",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "28f67206-31c2-5a94-a268-0666b9581da4",
+      "familyId": "28f67206-31c2-5a94-a268-0666b9581da4",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "evaluateDogfoodProofPlane",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "9a741950-2f4c-5420-8dea-d1b692fd56e0",
+      "familyId": "9a741950-2f4c-5420-8dea-d1b692fd56e0",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "selectQueuedFilesFromStage1",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "87fe02b7-ba5a-5eeb-b5e0-57dbab87aabd",
+      "familyId": "87fe02b7-ba5a-5eeb-b5e0-57dbab87aabd",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "category_release_hardening",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "bf207679-655c-5b05-9a0d-8d258a1c56db",
+      "familyId": "bf207679-655c-5b05-9a0d-8d258a1c56db",
+      "source_id": "bc6fb297-7d0c-41ac-8da5-d6f84bd75f5d",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    }
+  ],
+  "links": []
+}

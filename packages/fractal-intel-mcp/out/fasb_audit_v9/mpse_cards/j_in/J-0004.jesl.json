@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0004",
+  "claimSource": "src/fta_fia_bridge.ts:2",
+  "targetFiles": [
+    "src/fta_fia_bridge.ts",
+    "src/rg_ripwire_bridge.ts"
+  ],
+  "claimText": "fta_fia_bridge.ts runs jesl-v3-kernel and fia-fta-core with piped stdio for HARD_DENY/-Infinity; rg_ripwire_bridge.ts returns NUL-safe SHA-256 matches and ripwire H1/H2/H3 blast.",
+  "boundAxioms": [
+    "FAC-AX-04",
+    "FAC-AX-11"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1574
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "jesl-netlist-v1",
+  "name": "scope-check",
+  "kind": "tier1-machine",
+  "tier": 1,
+  "rails": [
+    "Shell",
+    "Fs"
+  ],
+  "ground": "journal:genesis",
+  "driver": "cli",
+  "components": [
+    {
+      "id": "seed",
+      "kind": "gate",
+      "family": "deterministic",
+      "footprint": "GATE-SOT23",
+      "pins": [
+        "out:seed"
+      ]
+    },
+    {
+      "id": "scope",
+      "kind": "math-eval",
+      "family": "decision",
+      "footprint": "ALU-DIP",
+      "pins": [
+        "in:seed",
+        "out:result"
+      ]
+    },
+    {
+      "id": "assert-scope",
+      "kind": "gate",
+      "family": "deterministic",
+      "footprint": "GATE-SOT23",
+      "pins": [
+        "in:result",
+        "out:gate"
+      ]
+    },
+    {
+      "id": "receipt",
+      "kind": "triplet-writer",
+      "family": "deterministic",
+      "footprint": "TP-PROBE",
+      "pins": [
+        "in:gate",
+        "out:data"
+      ]
+    },
+    {
+      "id": "sink",
+      "kind": "journal-sink",
+      "family": "deterministic",
+      "footprint": "PAD-GND",
+      "pins": [
+        "in:data"
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "name": "seed",
+      "from": "seed",
+      "to": "scope"
+    },
+    {
+      "name": "result",
+      "from": "scope",
+      "to": "assert-scope"
+    },
+    {
+      "name": "gate",
+      "from": "assert-scope",
+      "to": "receipt"
+    },
+    {
+      "name": "data",
+      "from": "receipt",
+      "to": "sink"
+    }
+  ],
+  "erc": {
+    "openPins": [],
+    "cycles": [],
+    "unpowered": []
+  }
+}

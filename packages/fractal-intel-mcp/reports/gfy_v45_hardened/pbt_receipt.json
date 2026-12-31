@@ -1,0 +1,21 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-30T01:54:54Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/fractal-intel-mcp/testing/pbt/fractal_intel_mcp_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 5,
+  "total_trials": 206,
+  "mutants_tested": 5,
+  "mutants_caught": 5,
+  "journal_entries": 8,
+  "receipt_sha256": "02d746449a19f08bf22775f3bd2f837d9fdb8a857a59d2885988f0af82cb9afb",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798595693977-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 1922.0339805825242,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 206,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"5/5\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"02d746449a19f08bf22775f3bd2f837d9fdb8a857a59d2885988f0af82cb9afb\"\n}\n",
+  "stderr_tail": "base); canonical fractal_jobs.sqlite booted cleanly (quarantined=/tmp/fimcp-pbt-mig-0myooR/runs.sqlite.corrupt.1798595694197)\n[fractal-intel-mcp] FI_MCP_LEGACY_MIGRATION_QUARANTINED: skipped corrupt legacy runs.sqlite (file is not a database); canonical fractal_jobs.sqlite booted cleanly (quarantined=/tmp/fimcp-pbt-mig-Z7RCsu/runs.sqlite.corrupt.1798595694212)\n[fractal-intel-mcp] FI_MCP_LEGACY_MIGRATION_QUARANTINED: skipped corrupt legacy runs.sqlite (file is not a database); canonical fractal_jobs.sqlite booted cleanly (quarantined=/tmp/fimcp-pbt-mig-n1T9sX/runs.sqlite.corrupt.1798595694215)\n",
+  "repo_root_sha": "1cf40dc7377392591dbef9d4",
+  "tree_sha256": "7bb1d8b49e99576f5cb7e5e4c57fcff4993b2094ce578f925fd9eba2e588a59b",
+  "hmac_sig": "pbt1:3c91fa9dcdf3d405da60c75c4a166f2bf7c92e8e07ff252cf0ffd740a8ecbaa0"
+}

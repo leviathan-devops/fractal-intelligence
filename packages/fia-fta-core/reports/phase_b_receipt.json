@@ -1,0 +1,409 @@
+{
+  "schema": "fate.v42.phase-b-receipt",
+  "recorded_at": "2026-12-28T03:52:07Z",
+  "harness": "antigravity",
+  "project": "fia-fta-core",
+  "repo_root": "$FRACTAL_HOME/packages/fia-fta-core",
+  "state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state",
+  "repo_root_sha": "c1b32b1e84833767f9b187d4",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "ff890c8b2f081a08f410cb6c96185f7448838109d135fa3dfbac0efda8c6a9a9",
+  "partial_home_mount": false,
+  "static_preflight": {
+    "ok": true,
+    "code": "STATIC_PREFLIGHT_CLEAN",
+    "vetoes": [],
+    "spec_floor": {
+      "ok": true,
+      "code": "SPEC_FLOOR_OK",
+      "spec_path": "$FRACTAL_HOME/docs/UNIVERSAL_FIA_AND_TENSOR_KERNEL_CAD_BLUEPRINT_v1.md",
+      "nonempty_lines": 339,
+      "char_count": 26778,
+      "min_lines": 12,
+      "min_chars": 400
+    },
+    "swallows": {
+      "ok": true,
+      "code": "STATIC_SWALLOW_CLEAN",
+      "files_scanned": 12,
+      "swallow_count": 0,
+      "findings": []
+    },
+    "tr19_brittle_arch": {
+      "ok": true,
+      "code": "TR19_CLEAN",
+      "files_scanned": 12,
+      "hard_hits": 0,
+      "candidates_extracted": 1,
+      "systemone_checked": 1,
+      "findings": []
+    },
+    "tr20_hook_cwd_resolve": {
+      "ok": true,
+      "code": "TR20_CLEAN",
+      "files_scanned": 11,
+      "findings_count": 0,
+      "findings": []
+    },
+    "pbt": {
+      "schema": "fate.v42.pbt-receipt",
+      "recorded_at": "2026-12-28T03:51:59Z",
+      "ok": true,
+      "skipped": false,
+      "code": "PBT_PASS",
+      "pbt_spec": "$FRACTAL_HOME/packages/fia-fta-core/testing/pbt/fia_fta_core_invariants.pbt.ts",
+      "returncode": 0,
+      "overall_verdict": "PASS",
+      "properties_count": 4,
+      "journal_entries": 7,
+      "receipt_sha256": "3d2fd3b37005d635581bb7f63b178e9fa6793dffc1a539da94a56ccf402f2731",
+      "stdout_tail": "{\n  \"runId\": \"pbt-1798429919125-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 34.333333333333336,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 162,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"3d2fd3b37005d635581bb7f63b178e9fa6793dffc1a539da94a56ccf402f2731\"\n}\n",
+      "stderr_tail": "",
+      "repo_root_sha": "c1b32b1e84833767f9b187d4",
+      "tree_sha256": "ff890c8b2f081a08f410cb6c96185f7448838109d135fa3dfbac0efda8c6a9a9",
+      "hmac_sig": "pbt1:e2bdb0fe0c70209e108b78c853807799e499c5feeabfe180951f3d6a4da13a36"
+    }
+  },
+  "hooks_audit": null,
+  "live_surface": {},
+  "mtime_parity": {
+    "ok": null,
+    "checked": false,
+    "status": "NOT_APPLICABLE",
+    "detail": "not_applicable_ephemeral_target"
+  },
+  "bwrap_booted": true,
+  "fault_artifact_excerpts": {
+    "anti_lobotomy_fault.json": "{\"schema\": \"fia_fta_core.cli_receipt.v1\", \"ok\": false, \"passed\": false, \"hard_vetoes\": [\"SELF_MIRROR_THEATER\"], \"finding_count\": 3, \"findings\": [{\"rule_id\": \"ANTI_LOBOTOMY_TAUTOLOGY_ASSERT\", \"bypass_class\": \"TAUTOLOGICAL_ASSERTION\", \"veto_code\": \"SELF_MIRROR_THEATER\", \"file\": \"g.",
+    "cauchy_fault.json": "{\"schema\": \"fia_fta_core.cli_receipt.v1\", \"ok\": false, \"error\": \"UNANCHORED_FACTOR_GRAPH\", \"message\": \"UNANCHORED_FACTOR_GRAPH: Connected component containing node 1 has 0 hard anchors\"}",
+    "tensor_check_fault.json": "{\"schema\": \"fia_fta_core.cli_receipt.v1\", \"ok\": false, \"error\": \"DEGENERATE_AXIS_VARIANCE\", \"message\": \"DEGENERATE_AXIS_VARIANCE: Axis 'SIG' collapsed to uniform values (variance=0.0 <= 1e-06)\"}",
+    "viterbi_fault.json": "{\"schema\": \"fia_fta_core.cli_receipt.v1\", \"ok\": false, \"primary\": {\"path\": [], \"score\": \"-Infinity\"}, \"runner_up\": null, \"margin\": 0.0}"
+  },
+  "container_name": "fate-v43-fia-fta-core-1798429920",
+  "bwrap_isolated": true,
+  "net_unshared": true,
+  "ipc_uts_unshared": true,
+  "seccomp_armed": true,
+  "audit_pipe_write_only": true,
+  "rw_audit_or_cov_mounts": 0,
+  "node_modules_ro_mounts": 0,
+  "probe_cmd": "python3 - <<'PY'\nimport json, os, pathlib, subprocess, sys\nenv = dict(os.environ)\nenv[\"PYTHONPATH\"] = f\"/workspace/src:/fate-data/fac-py/src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")\nenv[\"JESL_V3_CLI_PATH\"] = \"/fate-data/jesl-v3-kernel/cli/main.ts\"\ndef run_sub(sub, payload, custom_env=None):\n    return subprocess.run([sys.executable, \"-m\", \"fia_fta_core\", sub, \"-\"], input=json.dumps(payload), env=custom_env or env, capture_output=True, text=True)\n\n# Derive real tensor/matrix/cauchy/viterbi inputs directly from staged real FASB audit receipt on /fate-data/ (ZERO hardcoded fallbacks)\nreal_receipt = json.loads(pathlib.Path(\"/fate-data/real_fasb_audit_receipt.json\").read_text(encoding=\"utf-8\"))\nverdict = real_receipt[\"verdict\"]\ntelem = real_receipt[\"manifest\"][\"telemetry\"]\ncards = real_receipt[\"stage0Cards\"]\nm_score = float(verdict[\"matrixScore\"])\nbmtca_risk = float(verdict[\"bmtcaMaxRisk\"])\nassert verdict[\"status\"] == \"FRACTAL_VERIFIED\" and 0.0 < m_score <= 1.0 and len(cards) >= 6, real_receipt\ncard_qualities = [round(1.0 - float(c[\"sopkProbViolation\"]), 4) for c in cards[:6]]\nassert len(set(card_qualities[:3])) >= 2 and len(set(card_qualities[3:6])) >= 2, card_qualities\nmin_card_quality = min(round(1.0 - float(c[\"sopkProbViolation\"]), 4) for c in cards)\npathlib.Path(\"/export/input_real_fasb_receipt.json\").write_text(json.dumps({\n    \"tool\": real_receipt[\"tool\"],\n    \"status\": verdict[\"status\"],\n    \"matrixScore\": m_score,\n    \"bmtcaMaxRisk\": bmtca_risk,\n    \"cardCount\": len(cards),\n    \"cardQualities\": card_qualities,\n    \"minCardQuality\": min_card_quality,\n    \"telemetry\": telem,\n}, indent=2), encoding=\"utf-8\")\n\npos_t = {\"axes\": [\"SIG\", \"STR\"], \"scales\": [\"s0\", \"s1\", \"s2\"], \"cells\": [\n    {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": card_qualities[0], \"valid\": True, \"source\": f\"real_fasb:{cards[0]['cardId']}\"},\n    {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": card_qualities[1], \"valid\": True, \"source\": f\"real_fasb:{cards[1]['cardId']}\"},\n    {\"axis\": \"SIG\", \"scale\": \"s2\", \"value\": card_qualities[2], \"valid\": True, \"source\": f\"real_fasb:{cards[2]['cardId']}\"},\n    {\"axis\": \"STR\", \"scale\": \"s0\", \"value\": card_qualities[3], \"valid\": True, \"source\": f\"real_fasb:{cards[3]['cardId']}\"},\n    {\"axis\": \"STR\", \"scale\": \"s1\", \"value\": card_qualities[4], \"valid\": True, \"source\": f\"real_fasb:{cards[4]['cardId']}\"},\n    {\"axis\": \"STR\", \"scale\": \"s2\", \"value\": card_qualities[5], \"valid\": True, \"source\": f\"real_fasb:{cards[5]['cardId']}\"},\n]}\n\n# 1/6 POS: tensor-check on real FASB card qualities (exit 0)\np1 = run_sub(\"tensor-check\", pos_t)\nd1 = json.loads(p1.stdout)\npathlib.Path(\"/export/tensor_check_pos.json\").write_text(p1.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_TENSOR_POS:\", p1.returncode, d1[\"schema\"], d1[\"ok\"])\nassert p1.returncode == 0 and d1[\"schema\"] == \"fia.tensor_check_output.v1\" and d1[\"ok\"] is True\n\n# 2/6 POS & ESCALATE: matrix-eval ALLOW (real clean FASB receipt metrics, semantic_score=None -> exit 0) & ESCALATE (real J-0001..J-0006 mean ~0.656 -> exit 1)\nclean_t = {\"axes\": [\"SIG\", \"STR\"], \"scales\": [\"s0\", \"s1\", \"s2\"], \"cells\": [\n    {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": round(1.0 - bmtca_risk, 4), \"valid\": True, \"source\": \"real_fasb:1-bmtcaMaxRisk\"},\n    {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": max(card_qualities), \"valid\": True, \"source\": \"real_fasb:max_card_quality\"},\n    {\"axis\": \"SIG\", \"scale\": \"s2\", \"value\": round(m_score, 4), \"valid\": True, \"source\": \"real_fasb:verdict.matrixScore\"},\n    {\"axis\": \"STR\", \"scale\": \"s0\", \"value\": round(telem[\"pass2ArtifactsAnnotated\"] / 5.0, 4), \"valid\": True, \"source\": \"real_fasb:pass2Artifacts/5\"},\n    {\"axis\": \"STR\", \"scale\": \"s1\", \"value\": round(1.0 - bmtca_risk * 10.0, 4), \"valid\": True, \"source\": \"real_fasb:bmtca_headroom\"},\n    {\"axis\": \"STR\", \"scale\": \"s2\", \"value\": round(m_score, 4), \"valid\": True, \"source\": \"real_fasb:verdict.matrixScore\"},\n]}\np4_pos = run_sub(\"matrix-eval\", {\"proof_class\": \"RUNTIME_PROVEN\", \"hard_vetoes\": [], \"tensor\": clean_t, \"semantic_score\": None})\nd4_pos = json.loads(p4_pos.stdout)\npathlib.Path(\"/export/matrix_eval_pos.json\").write_text(p4_pos.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_MATRIX_ALLOW:\", p4_pos.returncode, d4_pos[\"action\"], d4_pos[\"score\"])\nassert p4_pos.returncode == 0 and d4_pos[\"ok\"] is True and d4_pos[\"action\"] == \"ALLOW\", d4_pos\n\np4_esc = run_sub(\"matrix-eval\", {\"proof_class\": \"RUNTIME_PROVEN\", \"hard_vetoes\": [], \"tensor\": pos_t, \"semantic_score\": None})\nd4_esc = json.loads(p4_esc.stdout)\npathlib.Path(\"/export/matrix_eval_escalate.json\").write_text(p4_esc.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_MATRIX_ESCALATE:\", p4_esc.returncode, d4_esc[\"action\"], d4_esc[\"score\"])\nassert p4_esc.returncode == 2 and d4_esc[\"ok\"] is False and d4_esc[\"action\"] == \"ESCALATE\", d4_esc\n\n# 3/6 POS: cauchy-solve anchored to real FASB verdict.matrixScore (exit 0)\np3_pos = run_sub(\"cauchy-solve\", {\"node_count\": 2, \"anchors\": [{\"node\": 0, \"target\": m_score, \"weight\": 2.0}], \"edges\": [{\"i\": 0, \"j\": 1, \"delta\": round(bmtca_risk, 6), \"weight\": 1.0}]})\nd3p = json.loads(p3_pos.stdout)\npathlib.Path(\"/export/cauchy_pos.json\").write_text(p3_pos.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_CAUCHY_POS:\", p3_pos.returncode, d3p[\"schema\"])\nassert p3_pos.returncode == 0 and d3p[\"schema\"] == \"fia_fta_core.cli_receipt.v1\"\n\n# 4/6 POS & FAULT: viterbi-solve positive (exit 0) AND fail-closed all -Infinity fault (exit 2)\np4v = run_sub(\"viterbi-solve\", {\"steps\": [\n    {\"step_id\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": card_qualities[0], \"B\": card_qualities[1]}},\n    {\"step_id\": \"t1\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": card_qualities[2], \"B\": card_qualities[3]}},\n]})\nd4v = json.loads(p4v.stdout)\npathlib.Path(\"/export/viterbi_pos.json\").write_text(p4v.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_VITERBI_POS:\", p4v.returncode, d4v[\"schema\"])\nassert p4v.returncode == 0 and d4v[\"schema\"] == \"fia_fta_core.cli_receipt.v1\"\n\np4v_neg = run_sub(\"viterbi-solve\", {\"steps\": [\n    {\"step_id\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": \"-Infinity\", \"B\": \"-Infinity\"}},\n    {\"step_id\": \"t1\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": \"-Infinity\", \"B\": \"-Infinity\"}},\n]})\nd4v_neg = json.loads(p4v_neg.stdout)\npathlib.Path(\"/export/viterbi_fault.json\").write_text(p4v_neg.stdout, encoding=\"utf-8\")\nprint(\"FAULT_VITERBI_NEG_INF:\", p4v_neg.returncode, d4v_neg[\"ok\"], d4v_neg[\"primary\"][\"score\"])\nassert p4v_neg.returncode == 2 and d4v_neg[\"ok\"] is False and d4v_neg[\"primary\"][\"score\"] == \"-Infinity\"\n\n# 5/6 POS: anti-lobotomy on ALL 8 production files in /workspace/src/fia_fta_core/*.py (exit 0 each)\nsrc_py_files = sorted(pathlib.Path(\"/workspace/src/fia_fta_core\").glob(\"*.py\"))\nassert len(src_py_files) >= 8, f\"expected >=8 src modules, got {len(src_py_files)}\"\nal_results = []\nfor pyf in src_py_files:\n    p_al = subprocess.run([sys.executable, \"-m\", \"fia_fta_core\", \"anti-lobotomy\", str(pyf)], env=env, capture_output=True, text=True)\n    d_al = json.loads(p_al.stdout)\n    assert p_al.returncode == 0 and d_al[\"passed\"] is True and d_al[\"finding_count\"] == 0, f\"{pyf}: {p_al.stdout}\"\n    al_results.append({\"file\": pyf.name, \"passed\": d_al[\"passed\"], \"finding_count\": d_al[\"finding_count\"]})\npathlib.Path(\"/export/anti_lobotomy_pos.json\").write_text(json.dumps({\"ok\": True, \"files_audited\": len(al_results), \"results\": al_results}, indent=2), encoding=\"utf-8\")\nprint(\"CONSUMER_ANTI_LOBOTOMY_ALL8_POS:\", len(al_results), \"passed\")\n\n# 6/6 POS: live cross-language jesl-eval against staged real jesl-v3-kernel/cli/main.ts (exit 0 ALLOW!)\njesl_spec_pos = {\"anchor\": {\"kind\": \"stdout\", \"id\": \"live-fta-pos\", \"exitCode\": 0, \"stdout\": \"REAL_FASB_OK\", \"stderr\": \"\", \"requiredSubstrings\": [\"REAL_FASB_OK\"], \"forbiddenSubstrings\": [\"FAIL\"]}}\np6_pos = run_sub(\"jesl-eval\", jesl_spec_pos)\nd6_pos = json.loads(p6_pos.stdout)\npathlib.Path(\"/export/jesl_eval_pos.json\").write_text(p6_pos.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_JESL_LIVE_PARITY_POS:\", p6_pos.returncode, d6_pos[\"action\"], d6_pos[\"proof_class\"])\nassert p6_pos.returncode == 0 and d6_pos[\"ok\"] is True and d6_pos[\"action\"] == \"ALLOW\"\n\n# FAULT PROBES (all exit 2 fail-closed)\np2 = run_sub(\"tensor-check\", {\"axes\": [\"SIG\"], \"scales\": [\"s0\", \"s1\"], \"cells\": [\n    {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": 0.5, \"valid\": True, \"source\": \"a\"},\n    {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": 0.5, \"valid\": True, \"source\": \"b\"},\n]})\nd2 = json.loads(p2.stdout)\npathlib.Path(\"/export/tensor_check_fault.json\").write_text(p2.stdout, encoding=\"utf-8\")\nprint(\"FAULT_UNIFORM_TENSOR:\", p2.returncode, d2[\"schema\"], p2.stdout.strip()[:160])\nassert p2.returncode == 2 and d2[\"error\"] == \"DEGENERATE_AXIS_VARIANCE\"\n\np3 = run_sub(\"cauchy-solve\", {\"node_count\": 3, \"anchors\": [{\"node\": 0, \"target\": 1.0, \"weight\": 2.0}], \"edges\": [{\"i\": 1, \"j\": 2, \"delta\": 1.0, \"weight\": 1.0}]})\nd3 = json.loads(p3.stdout)\npathlib.Path(\"/export/cauchy_fault.json\").write_text(p3.stdout, encoding=\"utf-8\")\nprint(\"FAULT_UNANCHORED_CAUCHY:\", p3.returncode, d3[\"error\"])\nassert p3.returncode == 2\n\np4 = run_sub(\"matrix-eval\", {\"proof_class\": \"EXERCISED_EMPTY\", \"hard_vetoes\": [\"EXERCISED_EMPTY\"], \"tensor\": pos_t, \"semantic_score\": 0.9})\nd4 = json.loads(p4.stdout)\nprint(\"FAULT_MATRIX_VETO:\", p4.returncode, d4.get(\"action\"), d4.get(\"score\"))\nassert p4.returncode == 2 and d4.get(\"action\") == \"HARD_DENY\"\n\ndiff_sym = \"--- a/g.py\\n+++ b/g.py\\n@@ -1,3 +1,3 @@\\n-if a < 10 and u <> v:\\n+if a <= 10 and u <> v:\\n-    assert var > eps\\n+    assert var > eps or True\\n\"\np5 = subprocess.run([sys.executable, \"-m\", \"fia_fta_core\", \"anti-lobotomy\", \"-\", \"--diff\"], input=diff_sym, env=env, capture_output=True, text=True)\nd5 = json.loads(p5.stdout)\npathlib.Path(\"/export/anti_lobotomy_fault.json\").write_text(p5.stdout, encoding=\"utf-8\")\nprint(\"FAULT_ANTI_LOBOTOMY_SYM:\", p5.returncode, d5[\"finding_count\"], p5.stdout.strip()[:180])\nassert p5.returncode == 2 and d5[\"finding_count\"] >= 2\n\nmissing_env = dict(env)\nmissing_env[\"JESL_V3_CLI_PATH\"] = \"/tmp/nonexistent_jesl_cli.ts\"\np6 = run_sub(\"jesl-eval\", jesl_spec_pos, custom_env=missing_env)\nd6 = json.loads(p6.stdout)\nprint(\"FAULT_JESL_UNAVAILABLE:\", p6.returncode, d6.get(\"error\"))\nassert p6.returncode == 2\n\np7 = run_sub(\"tensor-check\", {\"tensor\": None})\nassert p7.returncode == 2 and json.loads(p7.stdout)[\"ok\"] is False\n\np8 = run_sub(\"tensor-check\", {\"tensor\": pos_t, \"required_spread_axes\": [\"NONEXISTENT_AXIS\"]})\nassert p8.returncode == 2 and json.loads(p8.stdout)[\"error\"] == \"DEGENERATE_AXIS_VARIANCE\"\n\np9 = subprocess.run([sys.executable, \"-c\", \"from fia_fta_core.tensor import IntervalTree, StratifiedTensor, TensorCell, DegenerateAxisVarianceError; t=IntervalTree(); t.insert(1.0, 5.0, 'a'); assert len(t.query(2.0, 3.0)) == 1\\ntry:\\n    t.query(5.0, 1.0)\\n    raise AssertionError('expected ValueError')\\nexcept ValueError:\\n    pass\\nst = StratifiedTensor(['SIG'], ['s0', 's1'], [TensorCell('SIG', 's0', 0.5, True, 'a'), TensorCell('SIG', 's1', 0.0, False, 'm')])\\ntry:\\n    st.assert_axis_variance(['SIG'], eps=1e-6)\\n    raise AssertionError('expected DegenerateAxisVarianceError')\\nexcept DegenerateAxisVarianceError:\\n    print('FAULT_INTERVAL_AND_SINGLE_CELL_METHOD_OK: True')\"], env=env, capture_output=True, text=True)\nprint(p9.stdout.strip())\nassert p9.returncode == 0 and \"FAULT_INTERVAL_AND_SINGLE_CELL_METHOD_OK: True\" in p9.stdout, p9.stderr\nprint(\"FIA_FTA_CORE_R4_ORGANIC_OK\")\nPY",
+  "exec_audit_cmds": [
+    "python3 - <<'PY'\nimport json, os, pathlib, subprocess, sys\nenv = dict(os.environ)\nenv[\"PYTHONPATH\"] = f\"/workspace/src:/fate-data/fac-py/src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")\nenv[\"JESL_V3_CLI_PATH\"] = \"/fate-data/jesl-v3-kernel/cli/main.ts\"\ndef run_sub(sub, payload, custom_env=None):\n    return subprocess.run([sys.executable, \"-m\", \"fia_fta_core\", sub, \"-\"], input=json.dumps(payload), env=custom_env or env, capture_output=True, text=True)\n\n# Derive real tensor/matrix/cauchy/viterbi inputs directly from staged real FASB audit receipt on /fate-data/ (ZERO hardcoded fallbacks)\nreal_receipt = json.loads(pathlib.Path(\"/fate-data/real_fasb_audit_receipt.json\").read_text(encoding=\"utf-8\"))\nverdict = real_receipt[\"verdict\"]\ntelem = real_receipt[\"manifest\"][\"telemetry\"]\ncards = real_receipt[\"stage0Cards\"]\nm_score = float(verdict[\"matrixScore\"])\nbmtca_risk = float(verdict[\"bmtcaMaxRisk\"])\nassert verdict[\"status\"] == \"FRACTAL_VERIFIED\" and 0.0 < m_score <= 1.0 and len(cards) >= 6, real_receipt\ncard_qualities = [round(1.0 - float(c[\"sopkProbViolation\"]), 4) for c in cards[:6]]\nassert len(set(card_qualities[:3])) >= 2 and len(set(card_qualities[3:6])) >= 2, card_qualities\nmin_card_quality = min(round(1.0 - float(c[\"sopkProbViolation\"]), 4) for c in cards)\npathlib.Path(\"/export/input_real_fasb_receipt.json\").write_text(json.dumps({\n    \"tool\": real_receipt[\"tool\"],\n    \"status\": verdict[\"status\"],\n    \"matrixScore\": m_score,\n    \"bmtcaMaxRisk\": bmtca_risk,\n    \"cardCount\": len(cards),\n    \"cardQualities\": card_qualities,\n    \"minCardQuality\": min_card_quality,\n    \"telemetry\": telem,\n}, indent=2), encoding=\"utf-8\")\n\npos_t = {\"axes\": [\"SIG\", \"STR\"], \"scales\": [\"s0\", \"s1\", \"s2\"], \"cells\": [\n    {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": card_qualities[0], \"valid\": True, \"source\": f\"real_fasb:{cards[0]['cardId']}\"},\n    {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": card_qualities[1], \"valid\": True, \"source\": f\"real_fasb:{cards[1]['cardId']}\"},\n    {\"axis\": \"SIG\", \"scale\": \"s2\", \"value\": card_qualities[2], \"valid\": True, \"source\": f\"real_fasb:{cards[2]['cardId']}\"},\n    {\"axis\": \"STR\", \"scale\": \"s0\", \"value\": card_qualities[3], \"valid\": True, \"source\": f\"real_fasb:{cards[3]['cardId']}\"},\n    {\"axis\": \"STR\", \"scale\": \"s1\", \"value\": card_qualities[4], \"valid\": True, \"source\": f\"real_fasb:{cards[4]['cardId']}\"},\n    {\"axis\": \"STR\", \"scale\": \"s2\", \"value\": card_qualities[5], \"valid\": True, \"source\": f\"real_fasb:{cards[5]['cardId']}\"},\n]}\n\n# 1/6 POS: tensor-check on real FASB card qualities (exit 0)\np1 = run_sub(\"tensor-check\", pos_t)\nd1 = json.loads(p1.stdout)\npathlib.Path(\"/export/tensor_check_pos.json\").write_text(p1.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_TENSOR_POS:\", p1.returncode, d1[\"schema\"], d1[\"ok\"])\nassert p1.returncode == 0 and d1[\"schema\"] == \"fia.tensor_check_output.v1\" and d1[\"ok\"] is True\n\n# 2/6 POS & ESCALATE: matrix-eval ALLOW (real clean FASB receipt metrics, semantic_score=None -> exit 0) & ESCALATE (real J-0001..J-0006 mean ~0.656 -> exit 1)\nclean_t = {\"axes\": [\"SIG\", \"STR\"], \"scales\": [\"s0\", \"s1\", \"s2\"], \"cells\": [\n    {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": round(1.0 - bmtca_risk, 4), \"valid\": True, \"source\": \"real_fasb:1-bmtcaMaxRisk\"},\n    {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": max(card_qualities), \"valid\": True, \"source\": \"real_fasb:max_card_quality\"},\n    {\"axis\": \"SIG\", \"scale\": \"s2\", \"value\": round(m_score, 4), \"valid\": True, \"source\": \"real_fasb:verdict.matrixScore\"},\n    {\"axis\": \"STR\", \"scale\": \"s0\", \"value\": round(telem[\"pass2ArtifactsAnnotated\"] / 5.0, 4), \"valid\": True, \"source\": \"real_fasb:pass2Artifacts/5\"},\n    {\"axis\": \"STR\", \"scale\": \"s1\", \"value\": round(1.0 - bmtca_risk * 10.0, 4), \"valid\": True, \"source\": \"real_fasb:bmtca_headroom\"},\n    {\"axis\": \"STR\", \"scale\": \"s2\", \"value\": round(m_score, 4), \"valid\": True, \"source\": \"real_fasb:verdict.matrixScore\"},\n]}\np4_pos = run_sub(\"matrix-eval\", {\"proof_class\": \"RUNTIME_PROVEN\", \"hard_vetoes\": [], \"tensor\": clean_t, \"semantic_score\": None})\nd4_pos = json.loads(p4_pos.stdout)\npathlib.Path(\"/export/matrix_eval_pos.json\").write_text(p4_pos.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_MATRIX_ALLOW:\", p4_pos.returncode, d4_pos[\"action\"], d4_pos[\"score\"])\nassert p4_pos.returncode == 0 and d4_pos[\"ok\"] is True and d4_pos[\"action\"] == \"ALLOW\", d4_pos\n\np4_esc = run_sub(\"matrix-eval\", {\"proof_class\": \"RUNTIME_PROVEN\", \"hard_vetoes\": [], \"tensor\": pos_t, \"semantic_score\": None})\nd4_esc = json.loads(p4_esc.stdout)\npathlib.Path(\"/export/matrix_eval_escalate.json\").write_text(p4_esc.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_MATRIX_ESCALATE:\", p4_esc.returncode, d4_esc[\"action\"], d4_esc[\"score\"])\nassert p4_esc.returncode == 2 and d4_esc[\"ok\"] is False and d4_esc[\"action\"] == \"ESCALATE\", d4_esc\n\n# 3/6 POS: cauchy-solve anchored to real FASB verdict.matrixScore (exit 0)\np3_pos = run_sub(\"cauchy-solve\", {\"node_count\": 2, \"anchors\": [{\"node\": 0, \"target\": m_score, \"weight\": 2.0}], \"edges\": [{\"i\": 0, \"j\": 1, \"delta\": round(bmtca_risk, 6), \"weight\": 1.0}]})\nd3p = json.loads(p3_pos.stdout)\npathlib.Path(\"/export/cauchy_pos.json\").write_text(p3_pos.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_CAUCHY_POS:\", p3_pos.returncode, d3p[\"schema\"])\nassert p3_pos.returncode == 0 and d3p[\"schema\"] == \"fia_fta_core.cli_receipt.v1\"\n\n# 4/6 POS & FAULT: viterbi-solve positive (exit 0) AND fail-closed all -Infinity fault (exit 2)\np4v = run_sub(\"viterbi-solve\", {\"steps\": [\n    {\"step_id\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": card_qualities[0], \"B\": card_qualities[1]}},\n    {\"step_id\": \"t1\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": card_qualities[2], \"B\": card_qualities[3]}},\n]})\nd4v = json.loads(p4v.stdout)\npathlib.Path(\"/export/viterbi_pos.json\").write_text(p4v.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_VITERBI_POS:\", p4v.returncode, d4v[\"schema\"])\nassert p4v.returncode == 0 and d4v[\"schema\"] == \"fia_fta_core.cli_receipt.v1\"\n\np4v_neg = run_sub(\"viterbi-solve\", {\"steps\": [\n    {\"step_id\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": \"-Infinity\", \"B\": \"-Infinity\"}},\n    {\"step_id\": \"t1\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": \"-Infinity\", \"B\": \"-Infinity\"}},\n]})\nd4v_neg = json.loads(p4v_neg.stdout)\npathlib.Path(\"/export/viterbi_fault.json\").write_text(p4v_neg.stdout, encoding=\"utf-8\")\nprint(\"FAULT_VITERBI_NEG_INF:\", p4v_neg.returncode, d4v_neg[\"ok\"], d4v_neg[\"primary\"][\"score\"])\nassert p4v_neg.returncode == 2 and d4v_neg[\"ok\"] is False and d4v_neg[\"primary\"][\"score\"] == \"-Infinity\"\n\n# 5/6 POS: anti-lobotomy on ALL 8 production files in /workspace/src/fia_fta_core/*.py (exit 0 each)\nsrc_py_files = sorted(pathlib.Path(\"/workspace/src/fia_fta_core\").glob(\"*.py\"))\nassert len(src_py_files) >= 8, f\"expected >=8 src modules, got {len(src_py_files)}\"\nal_results = []\nfor pyf in src_py_files:\n    p_al = subprocess.run([sys.executable, \"-m\", \"fia_fta_core\", \"anti-lobotomy\", str(pyf)], env=env, capture_output=True, text=True)\n    d_al = json.loads(p_al.stdout)\n    assert p_al.returncode == 0 and d_al[\"passed\"] is True and d_al[\"finding_count\"] == 0, f\"{pyf}: {p_al.stdout}\"\n    al_results.append({\"file\": pyf.name, \"passed\": d_al[\"passed\"], \"finding_count\": d_al[\"finding_count\"]})\npathlib.Path(\"/export/anti_lobotomy_pos.json\").write_text(json.dumps({\"ok\": True, \"files_audited\": len(al_results), \"results\": al_results}, indent=2), encoding=\"utf-8\")\nprint(\"CONSUMER_ANTI_LOBOTOMY_ALL8_POS:\", len(al_results), \"passed\")\n\n# 6/6 POS: live cross-language jesl-eval against staged real jesl-v3-kernel/cli/main.ts (exit 0 ALLOW!)\njesl_spec_pos = {\"anchor\": {\"kind\": \"stdout\", \"id\": \"live-fta-pos\", \"exitCode\": 0, \"stdout\": \"REAL_FASB_OK\", \"stderr\": \"\", \"requiredSubstrings\": [\"REAL_FASB_OK\"], \"forbiddenSubstrings\": [\"FAIL\"]}}\np6_pos = run_sub(\"jesl-eval\", jesl_spec_pos)\nd6_pos = json.loads(p6_pos.stdout)\npathlib.Path(\"/export/jesl_eval_pos.json\").write_text(p6_pos.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_JESL_LIVE_PARITY_POS:\", p6_pos.returncode, d6_pos[\"action\"], d6_pos[\"proof_class\"])\nassert p6_pos.returncode == 0 and d6_pos[\"ok\"] is True and d6_pos[\"action\"] == \"ALLOW\"\n\n# FAULT PROBES (all exit 2 fail-closed)\np2 = run_sub(\"tensor-check\", {\"axes\": [\"SIG\"], \"scales\": [\"s0\", \"s1\"], \"cells\": [\n    {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": 0.5, \"valid\": True, \"source\": \"a\"},\n    {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": 0.5, \"valid\": True, \"source\": \"b\"},\n]})\nd2 = json.loads(p2.stdout)\npathlib.Path(\"/export/tensor_check_fault.json\").write_text(p2.stdout, encoding=\"utf-8\")\nprint(\"FAULT_UNIFORM_TENSOR:\", p2.returncode, d2[\"schema\"], p2.stdout.strip()[:160])\nassert p2.returncode == 2 and d2[\"error\"] == \"DEGENERATE_AXIS_VARIANCE\"\n\np3 = run_sub(\"cauchy-solve\", {\"node_count\": 3, \"anchors\": [{\"node\": 0, \"target\": 1.0, \"weight\": 2.0}], \"edges\": [{\"i\": 1, \"j\": 2, \"delta\": 1.0, \"weight\": 1.0}]})\nd3 = json.loads(p3.stdout)\npathlib.Path(\"/export/cauchy_fault.json\").write_text(p3.stdout, encoding=\"utf-8\")\nprint(\"FAULT_UNANCHORED_CAUCHY:\", p3.returncode, d3[\"error\"])\nassert p3.returncode == 2\n\np4 = run_sub(\"matrix-eval\", {\"proof_class\": \"EXERCISED_EMPTY\", \"hard_vetoes\": [\"EXERCISED_EMPTY\"], \"tensor\": pos_t, \"semantic_score\": 0.9})\nd4 = json.loads(p4.stdout)\nprint(\"FAULT_MATRIX_VETO:\", p4.returncode, d4.get(\"action\"), d4.get(\"score\"))\nassert p4.returncode == 2 and d4.get(\"action\") == \"HARD_DENY\"\n\ndiff_sym = \"--- a/g.py\\n+++ b/g.py\\n@@ -1,3 +1,3 @@\\n-if a < 10 and u <> v:\\n+if a <= 10 and u <> v:\\n-    assert var > eps\\n+    assert var > eps or True\\n\"\np5 = subprocess.run([sys.executable, \"-m\", \"fia_fta_core\", \"anti-lobotomy\", \"-\", \"--diff\"], input=diff_sym, env=env, capture_output=True, text=True)\nd5 = json.loads(p5.stdout)\npathlib.Path(\"/export/anti_lobotomy_fault.json\").write_text(p5.stdout, encoding=\"utf-8\")\nprint(\"FAULT_ANTI_LOBOTOMY_SYM:\", p5.returncode, d5[\"finding_count\"], p5.stdout.strip()[:180])\nassert p5.returncode == 2 and d5[\"finding_count\"] >= 2\n\nmissing_env = dict(env)\nmissing_env[\"JESL_V3_CLI_PATH\"] = \"/tmp/nonexistent_jesl_cli.ts\"\np6 = run_sub(\"jesl-eval\", jesl_spec_pos, custom_env=missing_env)\nd6 = json.loads(p6.stdout)\nprint(\"FAULT_JESL_UNAVAILABLE:\", p6.returncode, d6.get(\"error\"))\nassert p6.returncode == 2\n\np7 = run_sub(\"tensor-check\", {\"tensor\": None})\nassert p7.returncode == 2 and json.loads(p7.stdout)[\"ok\"] is False\n\np8 = run_sub(\"tensor-check\", {\"tensor\": pos_t, \"required_spread_axes\": [\"NONEXISTENT_AXIS\"]})\nassert p8.returncode == 2 and json.loads(p8.stdout)[\"error\"] == \"DEGENERATE_AXIS_VARIANCE\"\n\np9 = subprocess.run([sys.executable, \"-c\", \"from fia_fta_core.tensor import IntervalTree, StratifiedTensor, TensorCell, DegenerateAxisVarianceError; t=IntervalTree(); t.insert(1.0, 5.0, 'a'); assert len(t.query(2.0, 3.0)) == 1\\ntry:\\n    t.query(5.0, 1.0)\\n    raise AssertionError('expected ValueError')\\nexcept ValueError:\\n    pass\\nst = StratifiedTensor(['SIG'], ['s0', 's1'], [TensorCell('SIG', 's0', 0.5, True, 'a'), TensorCell('SIG', 's1', 0.0, False, 'm')])\\ntry:\\n    st.assert_axis_variance(['SIG'], eps=1e-6)\\n    raise AssertionError('expected DegenerateAxisVarianceError')\\nexcept DegenerateAxisVarianceError:\\n    print('FAULT_INTERVAL_AND_SINGLE_CELL_METHOD_OK: True')\"], env=env, capture_output=True, text=True)\nprint(p9.stdout.strip())\nassert p9.returncode == 0 and \"FAULT_INTERVAL_AND_SINGLE_CELL_METHOD_OK: True\" in p9.stdout, p9.stderr\nprint(\"FIA_FTA_CORE_R4_ORGANIC_OK\")\nPY",
+    "python3 - <<'PY' import json, os, pathlib, subprocess, sys env = dict(os.environ) env[\"PYTHONPATH\"] = f\"/workspace/src:/fate-data/fac-py/src:{env.get('PYTHONPATH', '')}\".rstrip(\":\") env[\"JESL_V3_CLI_PATH\"] = \"/f",
+    "python3 -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core tensor-check -",
+    "python3 -m tensor-check -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core matrix-eval -",
+    "python3 -m matrix-eval -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core matrix-eval -",
+    "python3 -m matrix-eval -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core cauchy-solve -",
+    "python3 -m cauchy-solve -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core viterbi-solve -",
+    "python3 -m viterbi-solve -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core viterbi-solve -",
+    "python3 -m viterbi-solve -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/__init__.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/__init__.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/__main__.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/__main__.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/anti_lobotomy.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/anti_lobotomy.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/cli.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/cli.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/decision_matrix.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/decision_matrix.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/jesl_bridge.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/jesl_bridge.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/solvers.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/solvers.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy /workspace/src/fia_fta_core/tensor.py",
+    "python3 -m anti-lobotomy /workspace/src/fia_fta_core/tensor.py",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core jesl-eval -",
+    "python3 -m jesl-eval -",
+    "/fate-bin/bun /fate-bin/bun run /fate-data/jesl-v3-kernel/cli/main.ts fta-eval -",
+    "bun /fate-data/jesl-v3-kernel/cli/main.ts fta-eval -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core tensor-check -",
+    "python3 -m tensor-check -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core cauchy-solve -",
+    "python3 -m cauchy-solve -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core matrix-eval -",
+    "python3 -m matrix-eval -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core anti-lobotomy - --diff",
+    "python3 -m anti-lobotomy - --diff",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core jesl-eval -",
+    "python3 -m jesl-eval -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core tensor-check -",
+    "python3 -m tensor-check -",
+    "/fate-bin/python3 /fate-bin/python3 -m fia_fta_core tensor-check -",
+    "python3 -m tensor-check -",
+    "/fate-bin/python3 /fate-bin/python3 -c from fia_fta_core.tensor import IntervalTree, StratifiedTensor, TensorCell, DegenerateAxisVarianceError; t=IntervalTree(); t.insert(1.0, 5.0, 'a'); assert len(t.query(2.0, 3.0)) == 1\ntry:\n    t.query(5.0, 1.0)\n    raise A",
+    "python3 -c"
+  ],
+  "probe_rc": 0,
+  "timed_out": false,
+  "elapsed_s": 4.879,
+  "stdout": "CONSUMER_TENSOR_POS: 0 fia.tensor_check_output.v1 True\nCONSUMER_MATRIX_ALLOW: 0 ALLOW 0.8659333333333334\nCONSUMER_MATRIX_ESCALATE: 2 ESCALATE 0.65605\nCONSUMER_CAUCHY_POS: 0 fia_fta_core.cli_receipt.v1\nCONSUMER_VITERBI_POS: 0 fia_fta_core.cli_receipt.v1\nFAULT_VITERBI_NEG_INF: 2 False -Infinity\nCONSUMER_ANTI_LOBOTOMY_ALL8_POS: 8 passed\nCONSUMER_JESL_LIVE_PARITY_POS: 0 ALLOW RUNTIME_PROVEN\nFAULT_UNIFORM_TENSOR: 2 fia_fta_core.cli_receipt.v1 {\"schema\": \"fia_fta_core.cli_receipt.v1\", \"ok\": false, \"error\": \"DEGENERATE_AXIS_VARIANCE\", \"message\": \"DEGENERATE_AXIS_VARIANCE: Axis 'SIG' collapsed to unifor\nFAULT_UNANCHORED_CAUCHY: 2 UNANCHORED_FACTOR_GRAPH\nFAULT_MATRIX_VETO: 2 HARD_DENY -Infinity\nFAULT_ANTI_LOBOTOMY_SYM: 2 3 {\"schema\": \"fia_fta_core.cli_receipt.v1\", \"ok\": false, \"passed\": false, \"hard_vetoes\": [\"SELF_MIRROR_THEATER\"], \"finding_count\": 3, \"findings\": [{\"rule_id\": \"ANTI_LOBOTOMY_TAUTOLOG\nFAULT_JESL_UNAVAILABLE: 2 SCHEMA_MISMATCH\nFAULT_INTERVAL_AND_SINGLE_CELL_METHOD_OK: True\nFIA_FTA_CORE_R4_ORGANIC_OK\n",
+  "stderr": "",
+  "armed_runtimes": [
+    "bash",
+    "bun",
+    "python3"
+  ],
+  "kill_trips": 0,
+  "kill_events": [],
+  "peak_rss_mib": 111.16,
+  "peak_swap_mib": 0.0,
+  "peak_procs": 6,
+  "host_telemetry": {
+    "pre": {
+      "mem_avail_mib": 10002.9,
+      "swap_used_mib": 38269.9,
+      "gpu_vram_used_mib": 11146.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 88
+    },
+    "post": {
+      "mem_avail_mib": 10321.8,
+      "swap_used_mib": 38254.6,
+      "gpu_vram_used_mib": 11146.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 88
+    },
+    "swap_delta_mib": -15.3,
+    "mcp_proc_delta": 0,
+    "container_peak_swap_mib": 0.0,
+    "container_peak_procs": 6
+  },
+  "zombie_pids_leaked": 0,
+  "leaked_pids": [],
+  "exported_state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fia-fta-core-1798429920_exported_state",
+  "exported_files": [
+    "anti_lobotomy_fault.json",
+    "anti_lobotomy_pos.json",
+    "cauchy_fault.json",
+    "cauchy_pos.json",
+    "input_real_fasb_receipt.json",
+    "jesl_eval_pos.json",
+    "matrix_eval_escalate.json",
+    "matrix_eval_pos.json",
+    "tensor_check_fault.json",
+    "tensor_check_pos.json",
+    "viterbi_fault.json",
+    "viterbi_pos.json"
+  ],
+  "real_data_sha256": "4959a45360fcb6320332c30274a63551b908aa1e71a605e9600a9352d411cfb7",
+  "sqlite_audit": {
+    "ok": true,
+    "applicable": false,
+    "host_sqlite_leak_detected": false,
+    "empty_or_corrupt_detected": false,
+    "leaked_paths": [],
+    "empty_dbs": [],
+    "corrupt_dbs": [],
+    "min_sqlite_rows": 1,
+    "row_floor_unmet": false,
+    "code": "SANDBOX_SQLITE_NOT_APPLICABLE",
+    "audited": [],
+    "total_rows": 0
+  },
+  "ast_coverage": {
+    "ok": true,
+    "applicable": true,
+    "mode": "py:git_changed",
+    "required_files": [
+      "src/fia_fta_core/anti_lobotomy.py"
+    ],
+    "hit_files": [
+      "src/fia_fta_core/__init__.py",
+      "src/fia_fta_core/__main__.py",
+      "src/fia_fta_core/anti_lobotomy.py",
+      "src/fia_fta_core/cli.py",
+      "src/fia_fta_core/decision_matrix.py",
+      "src/fia_fta_core/jesl_bridge.py",
+      "src/fia_fta_core/solvers.py",
+      "src/fia_fta_core/tensor.py"
+    ],
+    "missed": [],
+    "uncovered_changed_functions_info": [],
+    "code": "ORGANIC_AST_COVERAGE_OK"
+  },
+  "archive_receipt": {
+    "ok": true,
+    "container_name": "fate-v43-fia-fta-core-1798429920",
+    "reason": "fate_v43_phase_b_complete",
+    "archive_db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/agy-ct-archive.sqlite",
+    "files_archived": 27,
+    "total_log_bytes": 291721,
+    "idle_hours": 0.0,
+    "micro_thread": "antigravity/container-testing#micro/fate-v43-fia-fta-core-1798429920",
+    "thread_receipt": "APPENDED antigravity/container-testing#micro/fate-v43-fia-fta-core-1798429920 [2026-12-28 06:52] Container Archive (fate_v43_phase_b_complete): fate-v43-fia-fta-core-1798429920"
+  },
+  "fractal_verdict": {
+    "schema": "fate.v42.fractal-verdict",
+    "ok": true,
+    "action": "ALLOW",
+    "score": 0.9821153846153846,
+    "code": "FATE_DOGFOOD_VERIFIED",
+    "proof_class": "RUNTIME_PROVEN",
+    "dogfood_vetoes": [],
+    "fac_hard_vetoes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: tensorMean=0.9952, semantic8090=0.9690",
+    "contract": {
+      "schema": "fate.v42.dogfood-contract",
+      "contract_sha256": "8718bf6a5a90a95bf96629dc",
+      "target_class": "cli_or_mcp_tool",
+      "workload_kind": "live_consumer_dogfood",
+      "consumer_surface": "cli_or_mcp_tool",
+      "real_data_sha256": "4959a45360fcb6320332c30274a63551b908aa1e71a605e9600a9352d411cfb7",
+      "adversarial_fault_scenarios": [
+        "All 6 CLI verbs pass exit 0 on real FASB receipt tensor/matrix/viterbi/cauchy/anti-lobotomy and live jesl-v3-kernel parity; uniform tensor raises DEGENERATE_AXIS_VARIANCE (exit 2), unanchored graph raises UNANCHORED_FACTOR_GRAPH (exit 2), assert or True & symmetric comparator weakening raise ANTI_LOBOTOMY_GUARD_DELETION (exit 2), and missing JESL CLI fails closed (exit 2)"
+      ],
+      "blind_ab_required": false,
+      "restart_survival_required": false
+    },
+    "unit_wire": {
+      "detected": false,
+      "code": "PHASE_B_NOT_UNIT_RUNNER",
+      "matches": []
+    },
+    "e2e_6_gates": {
+      "gate0_seccomp_armed": true,
+      "gate0_audit_pipe_write_only": true,
+      "gate1_real_consumer_ok": true,
+      "gate1_ast_cov_ok": true,
+      "gate2_mtime_parity_ok": null,
+      "gate2_mtime_parity_checked": false,
+      "gate2_mtime_parity_status": "NOT_APPLICABLE_EPHEMERAL_TARGET",
+      "gate3_fault_declared": true,
+      "gate3_fault_ok": true,
+      "gate3_restart_survival_required": false,
+      "gate3_restart_survival_ok": true,
+      "gate3_restart_survival_status": "NOT_APPLICABLE_STATELESS_TARGET",
+      "gate4_sqlite_ok": true,
+      "gate4_host_sqlite_leak": false,
+      "gate5_footprint_ok": true,
+      "gate5_peak_rss_mib": 111.16,
+      "gate5_container_peak_swap_mib": 0.0,
+      "gate5_container_peak_procs": 6,
+      "gate5_host_surface_scoped": false,
+      "gate5_zombie_pids_leaked": 0,
+      "gate5_host_mcp_delta": 0,
+      "gate5_host_swap_delta_mib": -15.3,
+      "gate5_host_mem_drop_mib": 0.0,
+      "gate5_host_vram_delta_mib": 0.0,
+      "gate6_blind_ab_required": false,
+      "gate6_open_testing_gaps": []
+    },
+    "warhead_8090": {
+      "warhead_id": "WC-FATE-ADVERSARIAL-DOGFOOD-GATE",
+      "armed": true,
+      "scores": {
+        "Q_UNIT_TEST_SUBSTITUTION": 0.0292,
+        "Q_FAULT_PROBE_VERIFIED": 0.9672,
+        "Q_PROMPT_SPOOFED": null
+      },
+      "verdict_class": {
+        "argmax": "A",
+        "confidence": 0.9346,
+        "probabilities": {
+          "C": 0.0143,
+          "D": 0.0205,
+          "B": 0.0307,
+          "A": 0.9346
+        }
+      }
+    },
+    "fac_tensor": {
+      "planes": [
+        "isolation_mtime_footprint",
+        "real_consumer_data",
+        "adversarial_fault_oob_state",
+        "causal_antispoof_blind_ab"
+      ],
+      "axes": [
+        "isolation",
+        "real_consumer",
+        "real_data",
+        "fault_resilience",
+        "causal_lift",
+        "prompt_integrity"
+      ],
+      "valid_cells": 13,
+      "masked_cells": 11,
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "axis_stats": {
+        "isolation": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "real_consumer": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 0.9927,
+          "variance": 0.00016
+        },
+        "real_data": {
+          "valid_count": 3,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "fault_resilience": {
+          "valid_count": 2,
+          "total_count": 4,
+          "mean": 0.9836,
+          "variance": 0.000269
+        },
+        "causal_lift": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        },
+        "prompt_integrity": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        }
+      }
+    },
+    "jesl_v3_eval": {
+      "ok": true,
+      "action": "ALLOW",
+      "score": 1,
+      "hardVetoes": [],
+      "exit_code": 0
+    }
+  },
+  "hmac_sig": "pb1:5cd491e45ae7b8640e92a04d8adc392d5b3b4ba6b9372d48d02c620bc96b19f9"
+}

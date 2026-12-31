@@ -1,0 +1,17 @@
+{
+  "project": "fisb-cli",
+  "repo_root": "$FRACTAL_HOME/packages/fisb-cli",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "c0d4c8cbcd4d64c629d5d3910444f46f71c56bd889bf4fe802e5b3da75030f73",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fisb-cli/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fisb-cli/fisb-cli_crash_test_dossier.md",
+  "pb1_hmac": "pb1:f314b1cc6c3d981cce733e17eb6aebe83564515bbbcd53b0f54a2936d259e8f9",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-29T20:38:23Z",
+  "hmac_sig": "cf2:f10fa2808df2c4c93d3ca39ec340d8bd8d39cfafb91fb4b2899f8df5c9bbca26",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fisb-cli/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fisb-cli/c2_receipt.json",
+  "primary_session_id": "f602c583-b090-4af4-826b-89b229f83d83"
+}

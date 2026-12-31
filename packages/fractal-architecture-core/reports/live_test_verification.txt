@@ -1,0 +1,50 @@
+=== fac-ts bun test (bun test) [EXIT=0] ===
+bun test v1.4.5 (a7733435c)
+
+
+tests/fac_ts.test.ts:
+(pass) fac-ts @fac/core suite > StratifiedTensor ValidMask & variance > 1e-6 [0.97ms]
+(pass) fac-ts @fac/core suite > CauchyFactorGraph IRLS & unanchored guard & IntervalTree [0.96ms]
+(pass) fac-ts @fac/core suite > DecisionMatrix -Infinity dominance, DualPolarityField, Viterbi2Best [0.63ms]
+(pass) fac-ts @fac/core suite > FcpDag Kahn sort, cycle refusal, and 3-hop blast [0.69ms]
+(pass) fac-ts @fac/core suite > BmtcaMatcher 272-param calibration, missing Plane 3, and fault guards [4.39ms]
+(pass) fac-ts @fac/core suite > MPSE validator G1..G5, YAML_FORBIDDEN ban, and canonicalJson parity [1.03ms]
+(pass) fac-ts @fac/core suite > RB-01..RB-04 hardening: NaN bounds, Cauchy non-finite inputs, plane count, empty axes [0.28ms]
+
+ 7 pass
+ 0 fail
+ 44 expect() calls
+Ran 7 tests across 1 file. [23.00ms]
+
+=== fac-effect bun test (bun test) [EXIT=0] ===
+bun test v1.4.5 (a7733435c)
+
+
+tests/fac_effect.test.ts:
+(pass) fac-effect @fac/effect Effect-TS runtime suite > FacCoreLayerLive runs clean audit pipeline -> ALLOW [12.36ms]
+(pass) fac-effect @fac/effect Effect-TS runtime suite > Cosplay repo with missing Plane 3 escalates to HARD_DENY (-Infinity) [2.53ms]
+(pass) fac-effect @fac/effect Effect-TS runtime suite > Typed Schema.TaggedError failures: FacHardVetoError, FacDagCycleError, FacDatasetShaMismatch, FacWeightsCorrupt [6.71ms]
+(pass) fac-effect @fac/effect Effect-TS runtime suite > FacTensorService solveCauchy & assertVariance parity [1.86ms]
+(pass) fac-effect @fac/effect Effect-TS runtime suite > RB-05: FacDecisionServiceLive preserves SEMANTIC_8090_DENY code (not SCHEMA_MISMATCH) [1.65ms]
+
+ 5 pass
+ 0 fail
+ 21 expect() calls
+Ran 5 tests across 1 file. [170.00ms]
+
+=== fac-py pytest (pytest -q) [EXIT=0] ===
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0
+rootdir: $FRACTAL_HOME/packages/fractal-architecture-core/fac-py
+configfile: pyproject.toml
+testpaths: tests
+plugins: langsmith-0.7.25, asyncio-1.3.0, hydra-core-1.3.2, anyio-4.12.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 11 items
+
+tests/test_fac_py.py ...........                                         [100%]
+
+============================== 11 passed in 0.03s ==============================
+
+=== fac-core CLI health (bash -lc PYTHONPATH=fac-py/src python3 -m fac_core health) [EXIT=0] ===
+{"ok": true, "archetypes_path": "$FRACTAL_HOME/packages/fractal-architecture-core/dataset/fac_archetypes.json", "weights_path": "$FRACTAL_HOME/packages/fractal-architecture-core/dataset/fac_matcher_bmtca.json", "archetype_count": 16, "total_params": 272, "dataset_sha256": "2f1b99f92ba2acdb", "tensor_shape": [4, 6], "max_risk": 0.466174}

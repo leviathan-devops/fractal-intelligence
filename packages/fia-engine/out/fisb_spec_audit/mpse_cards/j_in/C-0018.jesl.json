@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:73 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "1. **Parent-Before-Leaf (`FIC-AX-01`):** `step()` checks `parentAnchors.length > 0` before touching tensors or solvers. Zero anchors raises `FiaUnanchoredSessionError` (`HARD_VETO`, `score = -Infinity`).",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0545,
+  "cardId": "C-0018"
+}

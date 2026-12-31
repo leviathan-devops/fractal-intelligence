@@ -1,0 +1,7 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ANTI_REGRESSION_GATE_UNAVAILABLE",
+  "code": "ARG_MACRO_AUDITOR_UNAVAILABLE",
+  "detail": "{\"auditor\":\"arg-macro-boundary\",\"detail\":\"Error: OPENCODE_GO_POOL_EXHAUSTED: --strict-go-pin requires pinned opencode-go/deepseek-*-flash (got 'opencode/deepseek-v4.1-flash-free'; zero -free/auto-free fallback)\",\"_tag\":\"ARG_MACRO_AUDITOR_UNAVAILABLE\"}",
+  "at": "2026-12-30T20:34:40.197Z"
+}

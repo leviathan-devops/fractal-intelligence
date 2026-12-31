@@ -1,0 +1,465 @@
+{
+  "schema": "FisbClaimGraph.v1",
+  "nodes": [
+    {
+      "id": "canon:FIC-AX-01",
+      "kind": "ars_umbris_axiom",
+      "label": "Parent-Container Law & Asynchronous GPU Anchor-First Solving"
+    },
+    {
+      "id": "canon:FIC-AX-02",
+      "kind": "ars_umbris_axiom",
+      "label": "The Fractal Computation Pipeline (FCP) — Mandatory AGI Computation Floor"
+    },
+    {
+      "id": "canon:FIC-AX-03",
+      "kind": "ars_umbris_axiom",
+      "label": "Zero Tensor Cosplay, Scale-Stratified Horizons & Derived Coordinate Alignment"
+    },
+    {
+      "id": "canon:FIC-AX-04",
+      "kind": "ars_umbris_axiom",
+      "label": "Two-Speed Async Shadow-Buffer Pipelining — Killing Semantic Regex Forever"
+    },
+    {
+      "id": "canon:FIC-AX-05",
+      "kind": "ars_umbris_axiom",
+      "label": "Dual-Polarity Coupled Fields — Proactive +1 Anchors & -1 Repulsion Walls"
+    },
+    {
+      "id": "canon:FIC-AX-06",
+      "kind": "ars_umbris_axiom",
+      "label": "Bayesian Structural Invariance — Laws Never Rot on a Wall Clock"
+    },
+    {
+      "id": "canon:FIC-AX-07",
+      "kind": "ars_umbris_axiom",
+      "label": "Three-Signal Anti-Lobotomy Integrity & Unforgeable Score Producers"
+    },
+    {
+      "id": "canon:FIC-AX-08",
+      "kind": "ars_umbris_axiom",
+      "label": "Kraken N=8..12 Multi-Worker Scale-Invariance & Native Session-Fork Consciousness Cloning"
+    },
+    {
+      "id": "canon:FIC-AX-09",
+      "kind": "ars_umbris_axiom",
+      "label": "CH-LAW-01 — Deterministic Substrate Compilation Over LLM-Prose & Mock Theater"
+    },
+    {
+      "id": "canon:FIC-AX-10",
+      "kind": "ars_umbris_axiom",
+      "label": "Anti-Hedging Structural Commitment & Explicit Parent-Scale Invalidation"
+    },
+    {
+      "id": "canon:FIC-AX-11",
+      "kind": "ars_umbris_axiom",
+      "label": "Inverse Z->A Decompilation Before Forward Synthesis"
+    },
+    {
+      "id": "canon:FIC-AX-12",
+      "kind": "ars_umbris_axiom",
+      "label": "Cross-Domain Structural Isomorphism & 5-Plane Non-Cloning RSI Distillation"
+    },
+    {
+      "id": "claim:C-0001",
+      "kind": "stage0_claim",
+      "label": "Parent-Before-Leaf (FIC-AX-01): step() checks parentAnchors.length > 0 before touching tensors or solvers, and zero anchors raises FiaUnanch"
+    },
+    {
+      "id": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "disk_target",
+      "label": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    },
+    {
+      "id": "claim:C-0002",
+      "kind": "stage0_claim",
+      "label": "DecisionMatrix runs on the normalized StratifiedTensor before variance scoring and Cauchy solving; any hard veto, non-RUNTIME_PROVEN proof c"
+    },
+    {
+      "id": "claim:C-0003",
+      "kind": "stage0_claim",
+      "label": "After the hard-veto check, assertAxisVariance(tensor, requiredSpreadAxes, varianceEps) rejects zero-valid axes and degenerate spread axes (v"
+    },
+    {
+      "id": "claim:C-0004",
+      "kind": "stage0_claim",
+      "label": "CauchyFactorGraph.solve runs with scaleC = 1.0, maxIter = 80, tol = 1e-7, and any disconnected unanchored component preserves and fails with"
+    },
+    {
+      "id": "claim:C-0005",
+      "kind": "stage0_claim",
+      "label": "solveViterbi2Best computes primary path, runner-up path, and margin while preserving -Infinity barriers; DualPolarityField.score evaluates p"
+    },
+    {
+      "id": "claim:C-0006",
+      "kind": "stage0_claim",
+      "label": "Every freezeAnchor, addRepulsionWall, and step executes in a SQLite transaction with PRAGMA journal_mode=WAL, busy_timeout=15000, and foreig"
+    },
+    {
+      "id": "claim:C-0007",
+      "kind": "stage0_claim",
+      "label": "SweFiaConnector propagates pass2_fcp_enrichment.hard_vetoes and non-finite -Infinity scores into DecisionMatrix hard vetoes while keeping no"
+    },
+    {
+      "id": "claim:C-0008",
+      "kind": "stage0_claim",
+      "label": "PlutusFiaConnector is strictly read-only over data/tv-bars-evolved/ (D, 240, 60, 30), enforces wire-format allowlists on pair, month, pairPr"
+    },
+    {
+      "id": "claim:C-0009",
+      "kind": "stage0_claim",
+      "label": "Zero shadow math classes and zero YAML files are permitted; all mathematical primitives are imported strictly from frozen @fac/core and @fac"
+    },
+    {
+      "id": "claim:C-0010",
+      "kind": "stage0_claim",
+      "label": "FiaParityError (code SCHEMA_MISMATCH, metric, delta) triggers when |weight - original_weight| !== 0 or when Python-to-TypeScript drift is >="
+    },
+    {
+      "id": "claim:C-0011",
+      "kind": "stage0_claim",
+      "label": "Layered verification: L0 bunx tsc --noEmit + zero YAML + zero shadow classes must exit 0; L1 planner tests cover happy path, FiaUnanchoredSe"
+    },
+    {
+      "id": "claim:C-0012",
+      "kind": "stage0_claim",
+      "label": "Acceptance requires bun test to exit 0 with 0 failures, 0 skips, and live cross-language parity max_abs_diff < 1e-6; fasb audit and fisb aud"
+    },
+    {
+      "id": "claim:C-0013",
+      "kind": "stage0_claim",
+      "label": "In-scope deliverables: stateful multi-turn `FiaSessionPlanner` (`Effect.Service` / `Layer`) backed by SQLite-WAL (`fia_state.sqlite`, `PRAGM"
+    },
+    {
+      "id": "claim:C-0014",
+      "kind": "stage0_claim",
+      "label": "│       swe-plan, plutus-eval, parity-check (exit 0 or 2 fail-closed)    │"
+    },
+    {
+      "id": "claim:C-0015",
+      "kind": "stage0_claim",
+      "label": "│     • PlutusFiaConnector: read-only 4-TF [1D,4H,1H,30m] bar adapter    │"
+    },
+    {
+      "id": "claim:C-0016",
+      "kind": "stage0_claim",
+      "label": "│     • freezeAnchor() -> FIC-AX-01 tamper guard (overrideReceiptSha)    │"
+    },
+    {
+      "id": "claim:C-0017",
+      "kind": "stage0_claim",
+      "label": "│     • addRepulsionWall() -> FIC-AX-05 persistent -1 wall               │"
+    },
+    {
+      "id": "claim:C-0018",
+      "kind": "stage0_claim",
+      "label": "1. **Parent-Before-Leaf (`FIC-AX-01`):** `step()` checks `parentAnchors.length > 0` before touching tensors or solvers. Zero anchors raises "
+    },
+    {
+      "id": "claim:C-0019",
+      "kind": "stage0_claim",
+      "label": "5. **Exact 2-Best Viterbi & Dual-Polarity Field:** `solveViterbi2Best` computes primary path, runner-up path, and margin while preserving `-"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claim:C-0001",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0001",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0001",
+      "target": "canon:FIC-AX-10",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "canon:FIC-AX-10",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0003",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0003",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0004",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0004",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0004",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0005",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0005",
+      "target": "canon:FIC-AX-05",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0005",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "canon:FIC-AX-05",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "canon:FIC-AX-05",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "canon:FIC-AX-10",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0008",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0008",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0008",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0009",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0009",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0010",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0010",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0011",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0011",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0012",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0012",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0012",
+      "target": "canon:FIC-AX-10",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0013",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0013",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0013",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0014",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0014",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0014",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0015",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0015",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0015",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0016",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0016",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0016",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0017",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0017",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0017",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0018",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0018",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0018",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0019",
+      "target": "disk:$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0019",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0019",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    }
+  ],
+  "verifiedClaims": 3,
+  "violatedClaims": 0,
+  "pass2Annotated": true,
+  "pass2BlastSummary": {
+    "h1": 0,
+    "h2": 0,
+    "h3": 0,
+    "totalImpacted": 0,
+    "orphanNodes": []
+  },
+  "pass2_fcp_enrichment": {
+    "status": "FIC_ALIGNED",
+    "matrix_score": 0.9367405882352942,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "risk_prob": 0.0012,
+    "blast_hops": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

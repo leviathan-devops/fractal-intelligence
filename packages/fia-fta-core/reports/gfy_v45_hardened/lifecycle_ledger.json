@@ -1,0 +1,14 @@
+{
+  "project": "fia-fta-core",
+  "repo_root": "$FRACTAL_HOME/packages/fia-fta-core",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "dd0b904410c0a097ec19757323389b502daa3b2b05a3d9c1677a84fe6ed02095",
+  "phase": "PHASE_B_VERIFIED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fia-fta-core/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fia-fta-core/fia-fta-core_crash_test_dossier.md",
+  "pb1_hmac": "pb1:e3f1b0b1ee1b5352ffd50e38f174d41b371ee1d8985f997709211373223d9fc6",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-30T20:39:04Z",
+  "hmac_sig": "cf2:9b4315a7b7d95c67eda6d596b6fc0a735a15564a05cf3be5885fdb7a52e45d5c"
+}

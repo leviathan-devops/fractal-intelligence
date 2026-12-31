@@ -1,0 +1,28 @@
+{
+  "name": "fisb-cli",
+  "version": "2.2.0",
+  "type": "module",
+  "private": true,
+  "main": "./src/cli.ts",
+  "description": "FISB v2.2 \u2014 Event-Driven Ripgrep-Shaped Fractal Intelligence System Brain CLI atop @fac/brain-core",
+  "bin": {
+    "fisb": "./bin/fisb"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@fac/brain-core": "link:../fractal-architecture-core/brain-core",
+    "@fac/core": "link:../fractal-architecture-core/fac-ts",
+    "@fac/effect": "link:../fractal-architecture-core/fac-effect",
+    "effect": "3.22.1",
+    "effect-v4": "link:../../upstream/psychoscript-runtime/node_modules/effect",
+    "psychoscript": "link:../../upstream/psychoscript-runtime/node_modules/psychoscript",
+    "psychoscript-runtime": "link:../../upstream/psychoscript-runtime"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.9.3"
+  }
+}

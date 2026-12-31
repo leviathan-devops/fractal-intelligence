@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:299",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "fi_fac_query emits pure JSON+MD only and raises FI_MCP_FAC_PARITY_DRIFT when parity_max_diff exceeds 1e-9; fi_fac_eval executes @fac/core in-process and rejects cycles or invalid ranks with FAC_DAG_CYCLE or FI_MCP_TENSOR_INVALID.",
+  "boundAxioms": [
+    "FIC-AX-03",
+    "FIC-AX-07"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.056,
+  "cardId": "C-0010"
+}

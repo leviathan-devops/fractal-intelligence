@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:8 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "In-scope deliverables: stateful multi-turn `FiaSessionPlanner` (`Effect.Service` / `Layer`) backed by SQLite-WAL (`fia_state.sqlite`, `PRAGMA journal_mode=WAL`, `PRAGMA busy_timeout=15000`), immutable parent-container anchor freeze (`FIC-AX-01`), zero-epoch-decay `DualPolarityField` persistence (`FIC-AX-05`, `Math.abs(reloaded - original) === 0`), `-Infinity` hard-veto `DecisionMatrix` dominance b",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.061,
+  "cardId": "C-0013"
+}

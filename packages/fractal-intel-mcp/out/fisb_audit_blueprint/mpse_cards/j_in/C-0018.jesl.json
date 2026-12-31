@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:560 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "| `AC-4` | **Async WAL & Zero-Slop Gate:** `fi_fasb_audit` and `fi_fisb_audit` persist live `fi_jobs` rows in `runs.sqlite` without blocking concurrent `fi_substrate_health` (`< 500ms`), emit pure RFC 8259 `.jesl.json` + `.md` artifacts (`0` YAML), and pass `theatricality-gate --strict-swallows --state-dir` (`ZERO_REJECTIONS_DETECTED`), `fasb audit` (`0` bugs), and `fisb audit` (`0` violations). |",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1595,
+  "cardId": "C-0018"
+}

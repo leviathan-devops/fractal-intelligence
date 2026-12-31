@@ -1,0 +1,110 @@
+{
+  "schema": "agy.forward_iteration_contract.v1",
+  "project": "jesl-v3-kernel",
+  "iteration_mode": "FORWARD_ITERATION",
+  "baseline_ref": "902fabe",
+  "governing_blueprint": "$FRACTAL_HOME/packages/jesl-v3-kernel/JESL_AUTHORITATIVE_RUNTIME_BIBLE.md",
+  "immutable_zones": [],
+  "allowed_edit_zones": [
+    {
+      "path": "cli/",
+      "reason": "CLI argument parsing, fail-closed handlers, and organic SQLite WAL run ledger persistence (--db)"
+    },
+    {
+      "path": "core/",
+      "reason": "Capability hardening (realHttpService timeout/redirect/auth stripping), frozen HostTransformIo, and fail-closed evidence/journal gates"
+    },
+    {
+      "path": "drivers/",
+      "reason": "Live opencode acp Tier-2 Llm driver (makeLiveAcpLlmLayer) routed through realHttpService with activity-reset idle watchdog and clean PGID reap"
+    },
+    {
+      "path": "kernels/kernel-builder/",
+      "reason": "Master Kernel emitter portability (fs.readFileSync workflow.json), real netlist/schema/driver/effect-program/aether-machine pinout verification, and prove-plant.ts"
+    },
+    {
+      "path": "kernels/autoresearch/",
+      "reason": "Born Tier-2 autoresearch kernel live opencode acp + :8090 proof, real netlist pinout checks, and fs.readFileSync workflow loader"
+    },
+    {
+      "path": "kernels/scope-check/",
+      "reason": "Born Tier-1 scope-check kernel inputVars allowlist enforcement, creep fixture, netlist circuit.json, and fs.readFileSync effect-program.ts"
+    },
+    {
+      "path": "kernels/event-bus/",
+      "reason": "Born Tier-1 event-bus kernel netlist circuit.json, aether-machine.ts, fs.readFileSync effect-program.ts, and live proof"
+    },
+    {
+      "path": "mpse/",
+      "reason": "Finite deterministic MPSE expression evaluator (div/mod zero guard, non-finite guard, own-property var lookup, no host function invocation)"
+    },
+    {
+      "path": "nodes/",
+      "reason": "Node layer purity (zero process global in nodes/prompt.ts), math-eval inputVars allowlist, pure-Effect :8090 callSystemOne8090, and outputs.default channel parity"
+    },
+    {
+      "path": "algorithms/",
+      "reason": "Warhead registry guard workflow card updates aligned with hardened v3.1 runtime"
+    },
+    {
+      "path": "index.ts",
+      "reason": "Export born kernel effect-program and aether-machine modules in public TypeScript barrel"
+    },
+    {
+      "path": "tests/",
+      "reason": "Vitest runtime suites (521/521) covering FTA quarantine falsification, journal chain integrity, warhead registry cards, and autoresearch fixtures"
+    },
+    {
+      "path": "testing/",
+      "reason": "Stage 1.5 FATE PBT invariants (jesl_v3_invariants.pbt.ts) and v2.2 forward-iteration contract"
+    },
+    {
+      "path": "JESL_AUTHORITATIVE_RUNTIME_BIBLE.md",
+      "reason": "Authoritative runtime bible synchronized with hardened v3.1 runtime contracts"
+    },
+    {
+      "path": "CHECKPOINT_MANIFEST.md",
+      "reason": "Git-native checkpoint manifest ledger entries"
+    },
+    {
+      "path": "VISUAL_CHECKPOINTS_LOG.md",
+      "reason": "Visual checkpoint log entries"
+    },
+    {
+      "path": ".gitignore",
+      "reason": "Ignore ephemeral local graphify-out and temporary runtime scratch files"
+    }
+  ],
+  "authorized_edge_replacements": [
+    {
+      "file": "index.ts",
+      "removed_edge": "graphify:imports_from:index.ts->effect-program.ts",
+      "replaced_by": "autoresearchProgram",
+      "reason": "Graphify disambiguated effect-program.ts to autoresearch/effect-program.ts after adding scope-check and event-bus effect-program.ts modules; index.ts still exports autoresearchProgram"
+    },
+    {
+      "file": "index.ts",
+      "removed_edge": "graphify:re_exports:index.ts->effect-program.ts",
+      "replaced_by": "autoresearchProgram",
+      "reason": "Graphify disambiguated effect-program.ts to autoresearch/effect-program.ts after adding scope-check and event-bus effect-program.ts modules; index.ts still re-exports autoresearchProgram"
+    },
+    {
+      "file": "kernels/autoresearch/effect-program.ts",
+      "removed_edge": "graphify:imports_from:effect-program.ts->executor.ts",
+      "replaced_by": "program",
+      "reason": "Graphify disambiguated effect-program.ts basename to autoresearch/effect-program.ts; exported program() still invokes runProgram from ../../core/executor"
+    },
+    {
+      "file": "kernels/autoresearch/effect-program.ts",
+      "removed_edge": "graphify:imports:effect-program.ts->runProgram()",
+      "replaced_by": "program",
+      "reason": "Graphify disambiguated effect-program.ts basename to autoresearch/effect-program.ts; exported program() still invokes runProgram(compiled.doc, ctx)"
+    },
+    {
+      "file": "kernels/autoresearch/effect-program.ts",
+      "removed_edge": "graphify:imports_from:effect-program.ts->nodes/index.ts",
+      "replaced_by": "program",
+      "reason": "Graphify disambiguated effect-program.ts basename to autoresearch/effect-program.ts; exported program() still imports ../../nodes/index and compileCard"
+    }
+  ]
+}

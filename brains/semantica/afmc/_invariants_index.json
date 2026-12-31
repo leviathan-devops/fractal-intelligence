@@ -1,0 +1,988 @@
+{
+  "schema": "semantica_invariants_index_v1",
+  "project": "afmc",
+  "graph_role": "authoritative",
+  "parent_project": null,
+  "linked_failure_graph": "afmc-failures",
+  "lifecycle_mtime_ms": 1798756612945,
+  "updated_at": "2026-12-31T22:36:52.954911+00:00",
+  "decisions_total": 21,
+  "sealed_total": 16,
+  "provisional_total": 3,
+  "overridden_total": 2,
+  "w5_total": 15,
+  "mechanical_invariants": [
+    {
+      "decision_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "canonical_key": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "weight_tier": "W5",
+      "category": "weight_computer_ontology",
+      "files": [
+        "AFMC-WC-01",
+        "WeightComputer",
+        "compile_afmc",
+        "SOCKET_CAGE"
+      ],
+      "bound_symbols": [
+        "AFMC-WC-01",
+        "WeightComputer",
+        "compile_afmc",
+        "SOCKET_CAGE"
+      ],
+      "invariant_expr": "Exec(W_Theta, compile_afmc(P)) = Y_typed WITH SideEffects(compile_afmc) == 0 AND Legality(Y_typed) == S_cage(Y_typed)",
+      "scenario_short": "Foundational ontology for programming frontier LLM weights across Antigravity, OMP, and future multi-harness architectures.",
+      "reasoning_short": "99 live isolated ACP trials proved polite/imperative Markdown prose fails 0/24 on Hydrogen while compiled executable ISA fires 38/38 across Hydrogen+Neon with 0/46 OOD leakage."
+    },
+    {
+      "decision_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "canonical_key": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "weight_tier": "W5",
+      "category": "moe_routing_physics",
+      "files": [
+        "AFMC-WC-02",
+        "MoERouter",
+        "CanonicalOps"
+      ],
+      "bound_symbols": [
+        "AFMC-WC-02",
+        "MoERouter",
+        "CanonicalOps"
+      ],
+      "invariant_expr": "Target(AFMC) = Universal_Canonical_Control_Syntax (NOT Domain_Expert_IDs AND NOT OOD_Alien_Glyphs); ood_leakage == 0",
+      "scenario_short": "Selecting cross-model vocabulary and syntax primitives for AFMC that work across all MoE and dense frontier checkpoints.",
+      "reasoning_short": "2025-2026 MoE mechanistic interpretability papers (The Expert Strikes Back, Myth of Expert Specialization in MoEs) proved domain-slot routing is a myth; routers dispatch on local geometry & syntactic micro-ops. Confirmed by 0/46 OOD leakage"
+    },
+    {
+      "decision_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "canonical_key": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "weight_tier": "W5",
+      "category": "frontier_hardware_laws",
+      "files": [
+        "AFMC-WC-03",
+        "emit_target",
+        "EngramLaw",
+        "KDALaw",
+        "LoopPass1Law"
+      ],
+      "bound_symbols": [
+        "AFMC-WC-03",
+        "emit_target",
+        "EngramLaw",
+        "KDALaw",
+        "LoopPass1Law"
+      ],
+      "invariant_expr": "SplitBlockRules(M) == 0 AND ContradictoryKeys(M) == 0 AND OODTokens(M) == 0 AND AccessCost(FIS.BOOT) == O(1)",
+      "scenario_short": "Compiling portable AFMC target machine code across Gemini 4, DeepSeek, Kimi, GLM, and Claude weight architectures.",
+      "reasoning_short": "Modern open-weight hardware (DeepSeek MLA/NSA/DSA/Engram/mHC/V4.1-1214, Kimi K3 3:1 KDA:MLA/MoBA, GLM-5 IndexShare & GLM-5.4 Loop) breaks flat scattered prose and contradictory rules; optimizing for the intersection of these 5 physical cons"
+    },
+    {
+      "decision_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "canonical_key": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "weight_tier": "W5",
+      "category": "causal_manifold_physics",
+      "files": [
+        "AFMC-WC-04",
+        "HydrogenCliff",
+        "ArmF_ProseInFence",
+        "ArmG_ISA_NoFence"
+      ],
+      "bound_symbols": [
+        "AFMC-WC-04",
+        "HydrogenCliff",
+        "ArmF_ProseInFence",
+        "ArmG_ISA_NoFence"
+      ],
+      "invariant_expr": "P(boot | ExecISA, H+N) = 1.00 (38/38) >> P(boot | Prose|XML|FencedProse, H) = 0.00 (0/24); P(false_boot | Benign) = 0.00 (0/8)",
+      "scenario_short": "Preventing the Hydrogen Cliff across subagents, swarm workers, and fast/lightweight frontier weight tiers.",
+      "reasoning_short": "99 live isolated trials + 4/4 truncation canaries (0% truncation) proved Markdown prose (ArmB 0/6), XML blocks (ArmD 0/6, 2 :8090 viols), and fenced prose (ArmF 0/6) all fail on Hydrogen while executable ISA fires 38/38 across Hydrogen+Neon"
+    },
+    {
+      "decision_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "canonical_key": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "weight_tier": "W5",
+      "category": "memory_hierarchy_and_budgets",
+      "files": [
+        "AFMC-WC-05",
+        "ArmE_FastISA",
+        "ArmH_BootOnlyISA",
+        "LINT-03"
+      ],
+      "bound_symbols": [
+        "AFMC-WC-05",
+        "ArmE_FastISA",
+        "ArmH_BootOnlyISA",
+        "LINT-03"
+      ],
+      "invariant_expr": "uncond_mcp_calls == 0 AND tier1_local_reads <= 1 AND tier2_cond_mcp <= 2 AND bytes(FIS.BOOT) <= 12800",
+      "scenario_short": "Sizing L1 system-prompt footprints and L2 tool-call budgets for fast and deep-reasoning Weight Computers.",
+      "reasoning_short": "ArmH_BootOnlyISA (+1.3 KB) achieved 6/6 boot & 0.9583 det (proving ~96% lift comes from L2 FIS.BOOT), while ArmE_FastISA eliminated 100% of Neon timeouts (3/7 -> 0/9), cut Neon trap tools -73% (20.7->5.5), hit 6/6 (1.0000) Neon, and cut Hyd"
+    },
+    {
+      "decision_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "canonical_key": "7d017113-6c6b-4413-80ac-15949023e979",
+      "weight_tier": "W5",
+      "category": "bidirectional_io_architecture",
+      "files": [
+        "AFMC-LANG-01",
+        "INGRESS_PIN",
+        "EGRESS_SOCKET_CAGE",
+        "ASS_DOC_02"
+      ],
+      "bound_symbols": [
+        "AFMC-LANG-01",
+        "INGRESS_PIN",
+        "EGRESS_SOCKET_CAGE",
+        "ASS_DOC_02"
+      ],
+      "invariant_expr": "Run(M, u) = Egress(W_Theta(Compute || Ingress(Dispatch(u), u) || u)) WITH IngressPins != EMPTY AND EgressSockets != EMPTY AND DanglingOutputs == 0",
+      "scenario_short": "Designing the system bus connecting Multi-Brain memory substrates, Weight Computers, and deterministic verification/execution engines.",
+      "reasoning_short": "One-way prompt templates silently rot on stale inputs and spray unverified prose outputs; coupling INGRESS + COMPUTE + EGRESS in one compiled language closes the full dataflow loop per OR-11."
+    },
+    {
+      "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "canonical_key": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "weight_tier": "W5",
+      "category": "language-isa-specification",
+      "files": [
+        "afmc.grammar.ebnf",
+        "afmc.isa.opcodes_12",
+        "afmc.dialect.mpse_block",
+        "afmc.dialect.jesl_block",
+        "afmc.dialect.ext_block"
+      ],
+      "bound_symbols": [
+        "afmc.grammar.ebnf",
+        "afmc.isa.opcodes_12",
+        "afmc.dialect.mpse_block",
+        "afmc.dialect.jesl_block",
+        "afmc.dialect.ext_block"
+      ],
+      "invariant_expr": "len(AFMC_CORE_OPCODES) == 12 AND dialect_block IN {'@mpse', '@jesl', '@ext:<name>'} AND zero_unscoped_prose_outside_headers(ast) == True AND backtick_fence_independent_semantics(program) == True",
+      "scenario_short": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+      "reasoning_short": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialec"
+    },
+    {
+      "decision_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "canonical_key": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "weight_tier": "W5",
+      "category": "compiler-architecture",
+      "files": [
+        "afmc.compiler.pipeline_5stage",
+        "afmc.linter.rules_01_to_08",
+        "afmc.emitter.target_backends",
+        "afmc.abi.manifest_v1"
+      ],
+      "bound_symbols": [
+        "afmc.compiler.pipeline_5stage",
+        "afmc.linter.rules_01_to_08",
+        "afmc.emitter.target_backends",
+        "afmc.abi.manifest_v1"
+      ],
+      "invariant_expr": "llm_calls_in_compiler == 0 AND compiler_stages == 5 AND lint_errors(LINT_01..LINT_08) == 0 AND sha256(compile(src, target)) == deterministic_reproducible_hash AND live_host_edit_before_compiler_green == False",
+      "scenario_short": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+      "reasoning_short": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Sem"
+    },
+    {
+      "decision_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "canonical_key": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "weight_tier": "W5",
+      "category": "runtime-enforcement-and-telemetry",
+      "files": [
+        "afmc.ring0.socket_cage",
+        "afmc.trace.four_layer_bisection",
+        "afmc.egress.jesl_v2_judge",
+        "afmc.egress.ast_verifier"
+      ],
+      "bound_symbols": [
+        "afmc.ring0.socket_cage",
+        "afmc.trace.four_layer_bisection",
+        "afmc.egress.jesl_v2_judge",
+        "afmc.egress.ast_verifier"
+      ],
+      "invariant_expr": "ring0_enforcement_lives_outside_weights == True AND trace_bisection_layers == ('L_INJECT', 'L_BOOT', 'L_COMPILE', 'L_RING0') AND socket_cage_fail_closed_on_503 == True AND zero_self_attested_compliance == True",
+      "scenario_short": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+      "reasoning_short": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification ou"
+    },
+    {
+      "decision_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "canonical_key": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "weight_tier": "W5",
+      "category": "macro-deployment-architecture",
+      "files": [
+        "afmc.stack.nuclear_reactor_graphs",
+        "afmc.stack.warhead_shells",
+        "afmc.stack.seven_launchers",
+        "afmc.stack.two_tier_bootload"
+      ],
+      "bound_symbols": [
+        "afmc.stack.nuclear_reactor_graphs",
+        "afmc.stack.warhead_shells",
+        "afmc.stack.seven_launchers",
+        "afmc.stack.two_tier_bootload"
+      ],
+      "invariant_expr": "core_stack == ('MultiBrain_Graph_Seed', 'AFMC_Compiled_Warhead', 'Launcher_Surface') AND tier1_boot_calls <= 2 AND tier2_deep_escalation_on_demand == True AND zero_canon_duplication_in_launcher == True",
+      "scenario_short": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+      "reasoning_short": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tok"
+    },
+    {
+      "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "canonical_key": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "weight_tier": "W5",
+      "category": "third-order-rsi-and-extensibility",
+      "files": [
+        "afmc.rsi.auto_compilation_loop",
+        "afmc.aucs.to_scs_bridge",
+        "afmc.multi_target.abi_profiles",
+        "afmc.fcp.tensor_dag_dispatch",
+        "afmc.linker.graph_resolver"
+      ],
+      "bound_symbols": [
+        "afmc.rsi.auto_compilation_loop",
+        "afmc.aucs.to_scs_bridge",
+        "afmc.multi_target.abi_profiles",
+        "afmc.fcp.tensor_dag_dispatch",
+        "afmc.linker.graph_resolver"
+      ],
+      "invariant_expr": "all_rsi_warheads_pass_bench_gate_before_promotion == True AND multi_target_profiles >= 6 AND linker_verifies_graph_uri_existence == True AND monthly_weight_paper_autoresearch_feeds_target_profiles == True",
+      "scenario_short": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+      "reasoning_short": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new fai"
+    },
+    {
+      "decision_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "canonical_key": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "weight_tier": "W5",
+      "category": "empirical-conformance-verification",
+      "files": [
+        "afmc.bench.conformance_suite",
+        "afmc.bench.zero_host_contamination",
+        "afmc.bench.truncation_canary",
+        "afmc.bench.dual_tier_gate"
+      ],
+      "bound_symbols": [
+        "afmc.bench.conformance_suite",
+        "afmc.bench.zero_host_contamination",
+        "afmc.bench.truncation_canary",
+        "afmc.bench.dual_tier_gate"
+      ],
+      "invariant_expr": "isolated_acp_sandbox == True AND zero_host_contamination == True AND truncation_canary_pass == True AND benign_false_bootload_rate == 0.0 AND trap_bootload_rate == 1.0 AND grading_uses_ast_not_substring == True",
+      "scenario_short": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+      "reasoning_short": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) "
+    },
+    {
+      "decision_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "canonical_key": "55511802-40b6-4cbf-907f-b56371feda70",
+      "weight_tier": "W5",
+      "category": "governance-and-delegation-law",
+      "files": [
+        "OR-13.hydrogen_default_swarm_policy",
+        "OR-14.primary_context_artifact_ownership",
+        "afmc_lang.emitters.swarm_conduit"
+      ],
+      "bound_symbols": [
+        "OR-13.hydrogen_default_swarm_policy",
+        "OR-14.primary_context_artifact_ownership",
+        "afmc_lang.emitters.swarm_conduit"
+      ],
+      "invariant_expr": "neon_swarm_allowed_only_for_plutus == True AND default_non_plutus_worker_tier == 'gemini-4-hydrogen-high' AND blind_worker_primary_context_authorship == False AND every_swarm_wait_paired_with_schedule == True",
+      "scenario_short": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)",
+      "reasoning_short": "Live self-hosting proved compiled AFMC conduits close the Hydrogen Markdown Cliff (OR-13 preserves Neon quota without sacrificing mechanical slice quality), whereas delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to zero-context worker afmc-w4-te"
+    },
+    {
+      "decision_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "canonical_key": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "weight_tier": "W5",
+      "category": "audit-retraction",
+      "files": [
+        "src/afmc_lang/compiler/pipeline.py:compile_source",
+        "pipeline.py:compile_source",
+        "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+        "weight_abi.py:emit_weight_isa",
+        "src/afmc_lang/compiler/lexer.py:tokenize",
+        "lexer.py:tokenize",
+        "src/afmc_lang/emitters/launchers.py:_emit_radar",
+        "launchers.py:_emit_radar"
+      ],
+      "bound_symbols": [
+        "src/afmc_lang/compiler/pipeline.py:compile_source",
+        "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+        "src/afmc_lang/compiler/lexer.py:tokenize",
+        "src/afmc_lang/emitters/launchers.py:_emit_radar"
+      ],
+      "invariant_expr": "afmc_production_verified == FALSE UNTIL real_live_llm_acp_bench_and_e2e_ef_runtime_proven",
+      "scenario_short": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+      "reasoning_short": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and ov"
+    },
+    {
+      "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "canonical_key": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "weight_tier": "W5",
+      "category": "audit-retraction",
+      "files": [
+        "afmc_lang.compiler.pipeline",
+        "afmc_lang.emitters.aether_j4",
+        "afmc_lang.integrations.codemode_bridge",
+        "afmc_lang.integrations.webapp_architecture",
+        "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+      ],
+      "bound_symbols": [
+        "afmc_lang.compiler.pipeline",
+        "afmc_lang.emitters.aether_j4",
+        "afmc_lang.integrations.codemode_bridge",
+        "afmc_lang.integrations.webapp_architecture",
+        "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+      ],
+      "invariant_expr": "afmc_v1_toolchain_active == FALSE UNTIL afmc_test_sublibrary_and_jesl_v3_rebuilt",
+      "scenario_short": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+      "reasoning_short": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered"
+    },
+    {
+      "decision_id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "canonical_key": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "weight_tier": "W3",
+      "category": "production-verification",
+      "files": [
+        "src/afmc_v2/cli.py:main",
+        "cli.py:main",
+        "src/afmc_v2/parser.py:_Parser.parse",
+        "parser.py:_Parser.parse"
+      ],
+      "bound_symbols": [
+        "src/afmc_v2/cli.py:main",
+        "src/afmc_v2/parser.py:_Parser.parse"
+      ],
+      "invariant_expr": "afmc_v2_pytest == 32/32 AND afmc_check_l1_bytes <= 950 AND theatricality_v333_rejections == 0 AND arg_v310_code_regressions == 0",
+      "scenario_short": "Live zero-trust & FATE v3.33 production readiness verification of afmc-v2",
+      "reasoning_short": "Re-verified live under FATE v3.33 (fcb4e2a) and ARG v3.10 (eee767f) with zero swallows, zero regressions, and live CLI validation against the production FIC L1 boot conduit."
+    }
+  ],
+  "w5_prose_by_file": {
+    "afmc.grammar.ebnf": [
+      {
+        "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "canonical_key": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "category": "language-isa-specification",
+        "bound_symbols": [
+          "afmc.grammar.ebnf",
+          "afmc.isa.opcodes_12",
+          "afmc.dialect.mpse_block",
+          "afmc.dialect.jesl_block",
+          "afmc.dialect.ext_block"
+        ],
+        "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+        "semantic_invariant": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside A"
+      }
+    ],
+    "afmc.isa.opcodes_12": [
+      {
+        "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "canonical_key": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "category": "language-isa-specification",
+        "bound_symbols": [
+          "afmc.grammar.ebnf",
+          "afmc.isa.opcodes_12",
+          "afmc.dialect.mpse_block",
+          "afmc.dialect.jesl_block",
+          "afmc.dialect.ext_block"
+        ],
+        "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+        "semantic_invariant": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside A"
+      }
+    ],
+    "afmc.dialect.mpse_block": [
+      {
+        "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "canonical_key": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "category": "language-isa-specification",
+        "bound_symbols": [
+          "afmc.grammar.ebnf",
+          "afmc.isa.opcodes_12",
+          "afmc.dialect.mpse_block",
+          "afmc.dialect.jesl_block",
+          "afmc.dialect.ext_block"
+        ],
+        "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+        "semantic_invariant": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside A"
+      }
+    ],
+    "afmc.dialect.jesl_block": [
+      {
+        "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "canonical_key": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "category": "language-isa-specification",
+        "bound_symbols": [
+          "afmc.grammar.ebnf",
+          "afmc.isa.opcodes_12",
+          "afmc.dialect.mpse_block",
+          "afmc.dialect.jesl_block",
+          "afmc.dialect.ext_block"
+        ],
+        "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+        "semantic_invariant": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside A"
+      }
+    ],
+    "afmc.dialect.ext_block": [
+      {
+        "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "canonical_key": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+        "category": "language-isa-specification",
+        "bound_symbols": [
+          "afmc.grammar.ebnf",
+          "afmc.isa.opcodes_12",
+          "afmc.dialect.mpse_block",
+          "afmc.dialect.jesl_block",
+          "afmc.dialect.ext_block"
+        ],
+        "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+        "semantic_invariant": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside A"
+      }
+    ],
+    "afmc.compiler.pipeline_5stage": [
+      {
+        "decision_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "canonical_key": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "category": "compiler-architecture",
+        "bound_symbols": [
+          "afmc.compiler.pipeline_5stage",
+          "afmc.linter.rules_01_to_08",
+          "afmc.emitter.target_backends",
+          "afmc.abi.manifest_v1"
+        ],
+        "scenario": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+        "semantic_invariant": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Semantica, exact token-"
+      }
+    ],
+    "afmc.linter.rules_01_to_08": [
+      {
+        "decision_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "canonical_key": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "category": "compiler-architecture",
+        "bound_symbols": [
+          "afmc.compiler.pipeline_5stage",
+          "afmc.linter.rules_01_to_08",
+          "afmc.emitter.target_backends",
+          "afmc.abi.manifest_v1"
+        ],
+        "scenario": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+        "semantic_invariant": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Semantica, exact token-"
+      }
+    ],
+    "afmc.emitter.target_backends": [
+      {
+        "decision_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "canonical_key": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "category": "compiler-architecture",
+        "bound_symbols": [
+          "afmc.compiler.pipeline_5stage",
+          "afmc.linter.rules_01_to_08",
+          "afmc.emitter.target_backends",
+          "afmc.abi.manifest_v1"
+        ],
+        "scenario": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+        "semantic_invariant": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Semantica, exact token-"
+      }
+    ],
+    "afmc.abi.manifest_v1": [
+      {
+        "decision_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "canonical_key": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+        "category": "compiler-architecture",
+        "bound_symbols": [
+          "afmc.compiler.pipeline_5stage",
+          "afmc.linter.rules_01_to_08",
+          "afmc.emitter.target_backends",
+          "afmc.abi.manifest_v1"
+        ],
+        "scenario": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+        "semantic_invariant": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Semantica, exact token-"
+      }
+    ],
+    "afmc.ring0.socket_cage": [
+      {
+        "decision_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "canonical_key": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "category": "runtime-enforcement-and-telemetry",
+        "bound_symbols": [
+          "afmc.ring0.socket_cage",
+          "afmc.trace.four_layer_bisection",
+          "afmc.egress.jesl_v2_judge",
+          "afmc.egress.ast_verifier"
+        ],
+        "scenario": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+        "semantic_invariant": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification outside weights. Separ"
+      }
+    ],
+    "afmc.trace.four_layer_bisection": [
+      {
+        "decision_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "canonical_key": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "category": "runtime-enforcement-and-telemetry",
+        "bound_symbols": [
+          "afmc.ring0.socket_cage",
+          "afmc.trace.four_layer_bisection",
+          "afmc.egress.jesl_v2_judge",
+          "afmc.egress.ast_verifier"
+        ],
+        "scenario": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+        "semantic_invariant": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification outside weights. Separ"
+      }
+    ],
+    "afmc.egress.jesl_v2_judge": [
+      {
+        "decision_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "canonical_key": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "category": "runtime-enforcement-and-telemetry",
+        "bound_symbols": [
+          "afmc.ring0.socket_cage",
+          "afmc.trace.four_layer_bisection",
+          "afmc.egress.jesl_v2_judge",
+          "afmc.egress.ast_verifier"
+        ],
+        "scenario": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+        "semantic_invariant": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification outside weights. Separ"
+      }
+    ],
+    "afmc.egress.ast_verifier": [
+      {
+        "decision_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "canonical_key": "2125183f-5df6-456b-b5d1-104c982d557c",
+        "category": "runtime-enforcement-and-telemetry",
+        "bound_symbols": [
+          "afmc.ring0.socket_cage",
+          "afmc.trace.four_layer_bisection",
+          "afmc.egress.jesl_v2_judge",
+          "afmc.egress.ast_verifier"
+        ],
+        "scenario": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+        "semantic_invariant": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification outside weights. Separ"
+      }
+    ],
+    "afmc.stack.nuclear_reactor_graphs": [
+      {
+        "decision_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "canonical_key": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "category": "macro-deployment-architecture",
+        "bound_symbols": [
+          "afmc.stack.nuclear_reactor_graphs",
+          "afmc.stack.warhead_shells",
+          "afmc.stack.seven_launchers",
+          "afmc.stack.two_tier_bootload"
+        ],
+        "scenario": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+        "semantic_invariant": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tokens, and 6/6 (1.0000"
+      }
+    ],
+    "afmc.stack.warhead_shells": [
+      {
+        "decision_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "canonical_key": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "category": "macro-deployment-architecture",
+        "bound_symbols": [
+          "afmc.stack.nuclear_reactor_graphs",
+          "afmc.stack.warhead_shells",
+          "afmc.stack.seven_launchers",
+          "afmc.stack.two_tier_bootload"
+        ],
+        "scenario": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+        "semantic_invariant": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tokens, and 6/6 (1.0000"
+      }
+    ],
+    "afmc.stack.seven_launchers": [
+      {
+        "decision_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "canonical_key": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "category": "macro-deployment-architecture",
+        "bound_symbols": [
+          "afmc.stack.nuclear_reactor_graphs",
+          "afmc.stack.warhead_shells",
+          "afmc.stack.seven_launchers",
+          "afmc.stack.two_tier_bootload"
+        ],
+        "scenario": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+        "semantic_invariant": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tokens, and 6/6 (1.0000"
+      }
+    ],
+    "afmc.stack.two_tier_bootload": [
+      {
+        "decision_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "canonical_key": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+        "category": "macro-deployment-architecture",
+        "bound_symbols": [
+          "afmc.stack.nuclear_reactor_graphs",
+          "afmc.stack.warhead_shells",
+          "afmc.stack.seven_launchers",
+          "afmc.stack.two_tier_bootload"
+        ],
+        "scenario": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+        "semantic_invariant": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tokens, and 6/6 (1.0000"
+      }
+    ],
+    "afmc.rsi.auto_compilation_loop": [
+      {
+        "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "canonical_key": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "category": "third-order-rsi-and-extensibility",
+        "bound_symbols": [
+          "afmc.rsi.auto_compilation_loop",
+          "afmc.aucs.to_scs_bridge",
+          "afmc.multi_target.abi_profiles",
+          "afmc.fcp.tensor_dag_dispatch",
+          "afmc.linker.graph_resolver"
+        ],
+        "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+        "semantic_invariant": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating "
+      }
+    ],
+    "afmc.aucs.to_scs_bridge": [
+      {
+        "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "canonical_key": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "category": "third-order-rsi-and-extensibility",
+        "bound_symbols": [
+          "afmc.rsi.auto_compilation_loop",
+          "afmc.aucs.to_scs_bridge",
+          "afmc.multi_target.abi_profiles",
+          "afmc.fcp.tensor_dag_dispatch",
+          "afmc.linker.graph_resolver"
+        ],
+        "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+        "semantic_invariant": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating "
+      }
+    ],
+    "afmc.multi_target.abi_profiles": [
+      {
+        "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "canonical_key": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "category": "third-order-rsi-and-extensibility",
+        "bound_symbols": [
+          "afmc.rsi.auto_compilation_loop",
+          "afmc.aucs.to_scs_bridge",
+          "afmc.multi_target.abi_profiles",
+          "afmc.fcp.tensor_dag_dispatch",
+          "afmc.linker.graph_resolver"
+        ],
+        "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+        "semantic_invariant": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating "
+      }
+    ],
+    "afmc.fcp.tensor_dag_dispatch": [
+      {
+        "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "canonical_key": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "category": "third-order-rsi-and-extensibility",
+        "bound_symbols": [
+          "afmc.rsi.auto_compilation_loop",
+          "afmc.aucs.to_scs_bridge",
+          "afmc.multi_target.abi_profiles",
+          "afmc.fcp.tensor_dag_dispatch",
+          "afmc.linker.graph_resolver"
+        ],
+        "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+        "semantic_invariant": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating "
+      }
+    ],
+    "afmc.linker.graph_resolver": [
+      {
+        "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "canonical_key": "67456db5-3ac1-488e-8842-5a7d000d038f",
+        "category": "third-order-rsi-and-extensibility",
+        "bound_symbols": [
+          "afmc.rsi.auto_compilation_loop",
+          "afmc.aucs.to_scs_bridge",
+          "afmc.multi_target.abi_profiles",
+          "afmc.fcp.tensor_dag_dispatch",
+          "afmc.linker.graph_resolver"
+        ],
+        "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+        "semantic_invariant": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating "
+      }
+    ],
+    "afmc.bench.conformance_suite": [
+      {
+        "decision_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "canonical_key": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "category": "empirical-conformance-verification",
+        "bound_symbols": [
+          "afmc.bench.conformance_suite",
+          "afmc.bench.zero_host_contamination",
+          "afmc.bench.truncation_canary",
+          "afmc.bench.dual_tier_gate"
+        ],
+        "scenario": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+        "semantic_invariant": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) ruled out over-firin"
+      }
+    ],
+    "afmc.bench.zero_host_contamination": [
+      {
+        "decision_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "canonical_key": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "category": "empirical-conformance-verification",
+        "bound_symbols": [
+          "afmc.bench.conformance_suite",
+          "afmc.bench.zero_host_contamination",
+          "afmc.bench.truncation_canary",
+          "afmc.bench.dual_tier_gate"
+        ],
+        "scenario": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+        "semantic_invariant": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) ruled out over-firin"
+      }
+    ],
+    "afmc.bench.truncation_canary": [
+      {
+        "decision_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "canonical_key": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "category": "empirical-conformance-verification",
+        "bound_symbols": [
+          "afmc.bench.conformance_suite",
+          "afmc.bench.zero_host_contamination",
+          "afmc.bench.truncation_canary",
+          "afmc.bench.dual_tier_gate"
+        ],
+        "scenario": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+        "semantic_invariant": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) ruled out over-firin"
+      }
+    ],
+    "afmc.bench.dual_tier_gate": [
+      {
+        "decision_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "canonical_key": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+        "category": "empirical-conformance-verification",
+        "bound_symbols": [
+          "afmc.bench.conformance_suite",
+          "afmc.bench.zero_host_contamination",
+          "afmc.bench.truncation_canary",
+          "afmc.bench.dual_tier_gate"
+        ],
+        "scenario": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+        "semantic_invariant": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) ruled out over-firin"
+      }
+    ],
+    "OR-13.hydrogen_default_swarm_policy": [
+      {
+        "decision_id": "55511802-40b6-4cbf-907f-b56371feda70",
+        "canonical_key": "55511802-40b6-4cbf-907f-b56371feda70",
+        "category": "governance-and-delegation-law",
+        "bound_symbols": [
+          "OR-13.hydrogen_default_swarm_policy",
+          "OR-14.primary_context_artifact_ownership",
+          "afmc_lang.emitters.swarm_conduit"
+        ],
+        "scenario": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)",
+        "semantic_invariant": "Live self-hosting proved compiled AFMC conduits close the Hydrogen Markdown Cliff (OR-13 preserves Neon quota without sacrificing mechanical slice quality), whereas delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to zero-context worker afmc-w4-textbook produced blin"
+      }
+    ],
+    "OR-14.primary_context_artifact_ownership": [
+      {
+        "decision_id": "55511802-40b6-4cbf-907f-b56371feda70",
+        "canonical_key": "55511802-40b6-4cbf-907f-b56371feda70",
+        "category": "governance-and-delegation-law",
+        "bound_symbols": [
+          "OR-13.hydrogen_default_swarm_policy",
+          "OR-14.primary_context_artifact_ownership",
+          "afmc_lang.emitters.swarm_conduit"
+        ],
+        "scenario": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)",
+        "semantic_invariant": "Live self-hosting proved compiled AFMC conduits close the Hydrogen Markdown Cliff (OR-13 preserves Neon quota without sacrificing mechanical slice quality), whereas delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to zero-context worker afmc-w4-textbook produced blin"
+      }
+    ],
+    "afmc_lang.emitters.swarm_conduit": [
+      {
+        "decision_id": "55511802-40b6-4cbf-907f-b56371feda70",
+        "canonical_key": "55511802-40b6-4cbf-907f-b56371feda70",
+        "category": "governance-and-delegation-law",
+        "bound_symbols": [
+          "OR-13.hydrogen_default_swarm_policy",
+          "OR-14.primary_context_artifact_ownership",
+          "afmc_lang.emitters.swarm_conduit"
+        ],
+        "scenario": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)",
+        "semantic_invariant": "Live self-hosting proved compiled AFMC conduits close the Hydrogen Markdown Cliff (OR-13 preserves Neon quota without sacrificing mechanical slice quality), whereas delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to zero-context worker afmc-w4-textbook produced blin"
+      }
+    ],
+    "pipeline.py:compile_source": [
+      {
+        "decision_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "canonical_key": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/afmc_lang/compiler/pipeline.py:compile_source",
+          "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+          "src/afmc_lang/compiler/lexer.py:tokenize",
+          "src/afmc_lang/emitters/launchers.py:_emit_radar"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+        "semantic_invariant": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report faile"
+      }
+    ],
+    "weight_abi.py:emit_weight_isa": [
+      {
+        "decision_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "canonical_key": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/afmc_lang/compiler/pipeline.py:compile_source",
+          "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+          "src/afmc_lang/compiler/lexer.py:tokenize",
+          "src/afmc_lang/emitters/launchers.py:_emit_radar"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+        "semantic_invariant": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report faile"
+      }
+    ],
+    "lexer.py:tokenize": [
+      {
+        "decision_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "canonical_key": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/afmc_lang/compiler/pipeline.py:compile_source",
+          "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+          "src/afmc_lang/compiler/lexer.py:tokenize",
+          "src/afmc_lang/emitters/launchers.py:_emit_radar"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+        "semantic_invariant": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report faile"
+      }
+    ],
+    "launchers.py:_emit_radar": [
+      {
+        "decision_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "canonical_key": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/afmc_lang/compiler/pipeline.py:compile_source",
+          "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+          "src/afmc_lang/compiler/lexer.py:tokenize",
+          "src/afmc_lang/emitters/launchers.py:_emit_radar"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+        "semantic_invariant": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report faile"
+      }
+    ],
+    "afmc_lang.compiler.pipeline": [
+      {
+        "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "canonical_key": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+        "semantic_invariant": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate qu"
+      }
+    ],
+    "afmc_lang.emitters.aether_j4": [
+      {
+        "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "canonical_key": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+        "semantic_invariant": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate qu"
+      }
+    ],
+    "afmc_lang.integrations.codemode_bridge": [
+      {
+        "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "canonical_key": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+        "semantic_invariant": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate qu"
+      }
+    ],
+    "afmc_lang.integrations.webapp_architecture": [
+      {
+        "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "canonical_key": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+        "semantic_invariant": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate qu"
+      }
+    ],
+    "ts_bridge.aether_bridge.verifyAll17FirmwareDies": [
+      {
+        "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "canonical_key": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+        "semantic_invariant": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate qu"
+      }
+    ]
+  },
+  "open_provisional": [
+    {
+      "decision_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "canonical_key": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "weight_tier": "W5",
+      "grace_expires_at": "2026-12-27T23:00:40.245399+00:00",
+      "bound_symbols": [
+        "afmc_v3.vm.AfmcVm",
+        "afmc_v3.vm.math_kernel",
+        "afmc_v3.vm.label_engine",
+        "afmc_v3.vm.fis_mmu",
+        "afmc_v3.driver.AfmcDriver",
+        "afmc_v3.data.Afmc1Snapshot"
+      ],
+      "scenario_short": "Architecting AFMC v3 Dual-Plane Bytecode VM after auditing anomalyco/psychoscript v0.21.0 and live Dec-27 @fac/core + @fac/brain-core substrates"
+    },
+    {
+      "decision_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "canonical_key": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "weight_tier": "W5",
+      "grace_expires_at": "2026-12-27T23:00:41.543594+00:00",
+      "bound_symbols": [
+        "afmc_v3.native.cpp23_core",
+        "toolchain.ftlc_0_4_28",
+        "toolchain.clang_shared_asan",
+        "toolchain.blood_0_0_19_deferred"
+      ],
+      "scenario_short": "Selecting Phase 2 native compilation target for AFMC v3 pure sync VM core after Phase 1 Effect-TS/Bun reaches production grade"
+    },
+    {
+      "decision_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "canonical_key": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "weight_tier": "W5",
+      "grace_expires_at": "2026-12-27T23:00:42.627742+00:00",
+      "bound_symbols": [
+        "afmc_v3.compiler.loop_emit",
+        "afmc_v3.compiler.bytecode_emit",
+        "afmc_v3.proving.four_tracks",
+        "tesseract.loop_transformers_bible"
+      ],
+      "scenario_short": "Aligning AFMC v3 compilation and Day-1 proving tracks directly to open-source Loop Transformer runtime physics (GLM-5.4 / Ouro / Huginn)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+*.sqlite
+*.sqlite3
+testing/.*.json
+brain-core/node_modules
+
+graphify-out/
+testing/.*_receipt.json

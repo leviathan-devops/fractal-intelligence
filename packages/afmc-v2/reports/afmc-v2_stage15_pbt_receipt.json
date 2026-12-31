@@ -1,0 +1,34 @@
+{
+  "schema": "fate.mpse-pbt-receipt.v1",
+  "at": "2026-12-24T01:30:33Z",
+  "project": "afmc-v2",
+  "repo": "$FRACTAL_HOME/packages/afmc-v2",
+  "spec_path": "$FRACTAL_HOME/docs/EPOCHSEAL_V72_CHAPPIE_FIC_AND_SESSION_FORK_ENHANCEMENT_v1.md",
+  "tree_sha256": "13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8",
+  "seed": 20261223,
+  "regression_dir": "$FRACTAL_HOME/reports/fate_v32_afmc_v2/afmc-v2_pbt_regressions",
+  "overall_verdict": "PASS",
+  "chain_valid": true,
+  "hard_vetoes": [],
+  "total_trials": 132,
+  "total_counterexamples": 0,
+  "total_contradictions": 0,
+  "total_mutants_tested": 3,
+  "total_mutants_caught": 3,
+  "raw_receipts": [
+    {
+      "target": "$FRACTAL_HOME/packages/afmc-v2/testing/pbt/afmc_v2_invariants.pbt.ts",
+      "path": "$FRACTAL_HOME/reports/fate_v32_afmc_v2/afmc-v2_stage15_pbt_raw_afmc_v2_invariants.pbt.json",
+      "sha256": "71c9f3f678034510764e97b27f1f28ccd1ab533a33ee7660818c4e0ef45350b2",
+      "run_id": "pbt-1798075832738-20261223",
+      "overall_verdict": "PASS",
+      "proof_class": "RUNTIME_PROVEN",
+      "trials": 132,
+      "mutants_caught": 3,
+      "mutants_tested": 3,
+      "chain_valid": true
+    }
+  ],
+  "failed_runs": [],
+  "hmac_sig": "pbt1:88d8e330cf85da2edb564e91cb40e0020ea71be0c194ee0ec75dd297791cb5c4"
+}

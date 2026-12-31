@@ -1,0 +1,558 @@
+#!/usr/bin/env python3
+"""fac-ctl — Fractal Architecture Core (FAC v1.0) Tri-Parity & Audit CLI."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from typing import Any
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+FAC_PY_SRC = REPO_ROOT / "fac-py" / "src"
+if str(FAC_PY_SRC) not in sys.path:
+    sys.path.insert(0, str(FAC_PY_SRC))
+
+from fac_core import (  # noqa: E402
+    DEFAULT_ARCHETYPES_PATH,
+    DEFAULT_WEIGHTS_PATH,
+    AnchorFactor,
+    BmtcaMatcher,
+    CauchyFactorGraph,
+    DagEdge,
+    DecisionMatrixInput,
+    FacDatasetShaMismatchError,
+    FacPlaneTensor4x6,
+    FacWeightsCorruptError,
+    FcpDag,
+    FcpDagCycleError,
+    FtaKernelError,
+    PairwiseFactor,
+    PolarityForce,
+    StratifiedTensor,
+    TensorCell,
+    audit_directory,
+    encode_wire_score,
+    evaluate_decision_matrix,
+    evaluate_dual_polarity_field,
+    validate_mpse_dir,
+)
+
+
+def _resolve_input_path(raw: str) -> Path:
+    p = Path(raw)
+    if p.is_absolute() or p.exists():
+        return p.resolve()
+    repo_rel = REPO_ROOT / raw
+    if repo_rel.exists():
+        return repo_rel.resolve()
+    return p
+
+
+def _find_bun() -> str:
+    found = shutil.which("bun")
+    if found:
+        return found
+    home_bun = Path.home() / ".bun" / "bin" / "bun"
+    if home_bun.is_file() and os.access(home_bun, os.X_OK):
+        return str(home_bun)
+    raise RuntimeError("BUN_UNAVAILABLE: bun executable not found in PATH or ~/.bun/bin/bun")
+
+
+def _run_py_fixture(fx: dict[str, Any], matcher: BmtcaMatcher) -> dict[str, Any]:
+    pt = fx["plane_tensor"]
+    m_res = matcher.match(pt["values"], pt.get("valid_mask"))
+
+    cauchy_cfg = fx["cauchy"]
+    anchors = [AnchorFactor(a["node"], a["target"], a["weight"]) for a in cauchy_cfg["anchors"]]
+    edges = [PairwiseFactor(e["i"], e["j"], e["delta"], e["weight"]) for e in cauchy_cfg["edges"]]
+    cauchy_sol = CauchyFactorGraph.solve(
+        cauchy_cfg["node_count"],
+        anchors,
+        edges,
+        scale_c=cauchy_cfg.get("scale_c", 1.0),
+        max_iter=cauchy_cfg.get("max_iter", 80),
+        tol=cauchy_cfg.get("tol", 1e-7),
+    )
+
+    pol_forces = [
+        PolarityForce(f["id"], f["polarity"], f["weight"], f["activation"])
+        for f in fx["polarity"]
+    ]
+    pol_res = evaluate_dual_polarity_field(pol_forces)
+
+    st_raw = fx["stratified_tensor"]
+    st = StratifiedTensor(
+        st_raw["axes"],
+        st_raw["scales"],
+        [TensorCell(c["axis"], c["scale"], 0.0 if c["value"] is None else c["value"], c["valid"], c.get("source", "")) for c in st_raw["cells"]],
+    )
+    vetoes = list(fx.get("hard_vetoes", []))
+    if m_res.max_risk >= fx.get("risk_threshold", 0.5):
+        top_v = m_res.top_archetype.hard_veto_code
+        if top_v not in vetoes:
+            vetoes.append(top_v)
+
+    dm_res = evaluate_decision_matrix(
+        DecisionMatrixInput(
+            proof_class=fx["proof_class"],
+            hard_vetoes=vetoes,
+            tensor=st,
+            semantic_score=fx.get("semantic_score"),
+        )
+    )
+
+    dag_cfg = fx["dag"]
+    dag = FcpDag(
+        dag_cfg["nodes"],
+        [DagEdge(e["source"], e["target"]) for e in dag_cfg["edges"]],
+        entrypoints=dag_cfg.get("entrypoints", []),
+    )
+    blast = dag.propagate_blast(dag_cfg["seeds"], max_hops=3)
+
+    return {
+        "id": fx["id"],
+        "probabilities": m_res.probabilities,
+        "logits": m_res.logits,
+        "top_archetype": m_res.top_archetype.id,
+        "max_risk": m_res.max_risk,
+        "cauchy": cauchy_sol,
+        "polarity": {
+            "anchorEnergy": pol_res.anchor_energy,
+            "repulsionEnergy": pol_res.repulsion_energy,
+            "netField": pol_res.net_field,
+            "dominantPolarity": pol_res.dominant_polarity,
+        },
+        "decision": {
+            "action": dm_res.action,
+            "score": encode_wire_score(dm_res.score),
+            "codes": list(dm_res.codes),
+        },
+        "dag": {
+            "topologicalOrder": list(blast.topological_order),
+            "h1": list(blast.h1),
+            "h2": list(blast.h2),
+            "h3": list(blast.h3),
+            "orphanNodes": list(blast.orphan_nodes),
+        },
+    }
+
+
+def _run_bun_parity_runner(
+    runtime: str,
+    fixtures: list[dict[str, Any]],
+    archetypes_path: Path,
+    weights_path: Path,
+) -> list[dict[str, Any]]:
+    bun = _find_bun()
+    fac_ts_entry = (REPO_ROOT / "fac-ts" / "src" / "index.ts").as_posix()
+    fac_effect_entry = (REPO_ROOT / "fac-effect" / "src" / "index.ts").as_posix()
+
+    if runtime == "fac-ts":
+        script = f"""
+import * as Fs from "node:fs";
+import {{
+  BmtcaMatcher,
+  CauchyFactorGraph,
+  DualPolarityField,
+  FcpDag,
+  encodeWireScore,
+  evaluateDecisionMatrix,
+  makeStratifiedTensor,
+}} from {json.dumps(fac_ts_entry)};
+
+const inp = JSON.parse(Fs.readFileSync(0, "utf-8"));
+const matcher = BmtcaMatcher.fromFiles(inp.archetypesPath, inp.weightsPath);
+const out = inp.fixtures.map((fx: any) => {{
+  const mRes = matcher.match(fx.plane_tensor.values, fx.plane_tensor.valid_mask);
+  const cCfg = fx.cauchy;
+  const cauchy = CauchyFactorGraph.solve(cCfg.node_count, cCfg.anchors, cCfg.edges, cCfg.scale_c ?? 1.0, cCfg.max_iter ?? 80, cCfg.tol ?? 1e-7);
+  const polarity = DualPolarityField.score(fx.polarity);
+  const st = makeStratifiedTensor(fx.stratified_tensor.axes, fx.stratified_tensor.scales, fx.stratified_tensor.cells);
+  const vetoes = [...(fx.hard_vetoes ?? [])];
+  if (mRes.maxRisk >= (fx.risk_threshold ?? 0.5)) {{
+    if (!vetoes.includes(mRes.topArchetype.hardVetoCode)) vetoes.push(mRes.topArchetype.hardVetoCode);
+  }}
+  const dm = evaluateDecisionMatrix({{
+    proofClass: fx.proof_class,
+    hardVetoes: vetoes,
+    tensor: st,
+    semanticScore: fx.semantic_score === null ? undefined : fx.semantic_score,
+  }});
+  const dag = new FcpDag(fx.dag.nodes, fx.dag.edges, fx.dag.entrypoints ?? []).propagateBlast(fx.dag.seeds, 3);
+  return {{
+    id: fx.id,
+    probabilities: mRes.probabilities,
+    logits: mRes.logits,
+    top_archetype: mRes.topArchetype.id,
+    max_risk: mRes.maxRisk,
+    cauchy,
+    polarity,
+    decision: {{
+      action: dm.action,
+      score: encodeWireScore(dm.score),
+      codes: [...dm.codes],
+    }},
+    dag: {{
+      topologicalOrder: [...dag.topologicalOrder],
+      h1: [...dag.h1],
+      h2: [...dag.h2],
+      h3: [...dag.h3],
+      orphanNodes: [...dag.orphanNodes],
+    }},
+  }};
+}});
+console.log(JSON.stringify({{ results: out }}));
+"""
+    else:
+        effect_pkg_entry = str((REPO_ROOT / "fac-effect" / "node_modules" / "effect").resolve())
+        script = f"""
+import * as Fs from "node:fs";
+import {{ Effect, Layer }} from {json.dumps(effect_pkg_entry)};
+import {{ encodeWireScore, makeStratifiedTensor }} from {json.dumps(fac_ts_entry)};
+import {{
+  FacDagService,
+  FacDagServiceLive,
+  FacDecisionService,
+  FacDecisionServiceLive,
+  FacMatcherService,
+  FacTensorService,
+  FacTensorServiceLive,
+  makeFacMatcherLayer,
+}} from {json.dumps(fac_effect_entry)};
+
+const inp = JSON.parse(Fs.readFileSync(0, "utf-8"));
+const layer = Layer.mergeAll(
+  FacTensorServiceLive,
+  makeFacMatcherLayer(inp.archetypesPath, inp.weightsPath),
+  FacDagServiceLive,
+  FacDecisionServiceLive
+);
+
+const program = Effect.gen(function* () {{
+  const ts = yield* FacTensorService;
+  const matcher = yield* FacMatcherService;
+  const dagSvc = yield* FacDagService;
+  const decSvc = yield* FacDecisionService;
+
+  const out: any[] = [];
+  for (const fx of inp.fixtures) {{
+    const mRes = yield* matcher.match(fx.plane_tensor.values, fx.plane_tensor.valid_mask);
+    const cCfg = fx.cauchy;
+    const cauchy = yield* ts.solveCauchy(cCfg.node_count, cCfg.anchors, cCfg.edges, cCfg.scale_c ?? 1.0, cCfg.max_iter ?? 80, cCfg.tol ?? 1e-7);
+    const polarity = yield* decSvc.evaluatePolarity(fx.polarity);
+    const st = yield* ts.makeStratified(fx.stratified_tensor.axes, fx.stratified_tensor.scales, fx.stratified_tensor.cells);
+    const vetoes = [...(fx.hard_vetoes ?? [])];
+    if (mRes.maxRisk >= (fx.risk_threshold ?? 0.5)) {{
+      if (!vetoes.includes(mRes.topArchetype.hardVetoCode)) vetoes.push(mRes.topArchetype.hardVetoCode);
+    }}
+    const dm = yield* decSvc.evaluate({{
+      proofClass: fx.proof_class,
+      hardVetoes: vetoes,
+      tensor: st,
+      semanticScore: fx.semantic_score === null ? undefined : fx.semantic_score,
+    }});
+    const dag = yield* dagSvc.propagateBlast(fx.dag.nodes, fx.dag.edges, fx.dag.seeds, fx.dag.entrypoints ?? [], 3);
+    out.push({{
+      id: fx.id,
+      probabilities: mRes.probabilities,
+      logits: mRes.logits,
+      top_archetype: mRes.topArchetype.id,
+      max_risk: mRes.maxRisk,
+      cauchy: [...cauchy],
+      polarity,
+      decision: {{
+        action: dm.action,
+        score: encodeWireScore(dm.score),
+        codes: [...dm.codes],
+      }},
+      dag: {{
+        topologicalOrder: [...dag.topologicalOrder],
+        h1: [...dag.h1],
+        h2: [...dag.h2],
+        h3: [...dag.h3],
+        orphanNodes: [...dag.orphanNodes],
+      }},
+    }});
+  }}
+  return out;
+}});
+
+const results = await Effect.runPromise(program.pipe(Effect.provide(layer)));
+console.log(JSON.stringify({{ results }}));
+"""
+
+    cwd_dir = REPO_ROOT / ("fac-effect" if runtime == "fac-effect" else "fac-ts")
+    with tempfile.TemporaryDirectory(prefix="fac_parity_") as tmp_dir:
+        runner_path = Path(tmp_dir) / f"parity_{runtime.replace('-', '_')}.ts"
+        runner_path.write_text(script, encoding="utf-8")
+        proc = subprocess.run(
+            [bun, "run", str(runner_path)],
+            input=json.dumps(
+                {
+                    "fixtures": fixtures,
+                    "archetypesPath": str(archetypes_path),
+                    "weightsPath": str(weights_path),
+                }
+            ),
+            cwd=str(cwd_dir),
+            text=True,
+            capture_output=True,
+            timeout=30.0,
+            check=False,
+        )
+    if proc.returncode != 0:
+        raise RuntimeError(f"{runtime} parity runner failed rc={proc.returncode}: {proc.stderr.strip()}")
+    return json.loads(proc.stdout)["results"]
+
+
+def _pair_delta(a: dict[str, Any], b: dict[str, Any]) -> tuple[float, list[str]]:
+    max_d = 0.0
+    mismatches: list[str] = []
+
+    for aid, va in a["probabilities"].items():
+        vb = b["probabilities"][aid]
+        d = abs(float(va) - float(vb))
+        if d > max_d:
+            max_d = d
+    for aid, va in a["logits"].items():
+        vb = b["logits"][aid]
+        d = abs(float(va) - float(vb))
+        if d > max_d:
+            max_d = d
+
+    if a["top_archetype"] != b["top_archetype"]:
+        mismatches.append(f"top_archetype {a['top_archetype']} != {b['top_archetype']}")
+
+    for x, y in zip(a["cauchy"], b["cauchy"], strict=True):
+        d = abs(float(x) - float(y))
+        if d > max_d:
+            max_d = d
+
+    for k in ("anchorEnergy", "repulsionEnergy", "netField"):
+        d = abs(float(a["polarity"][k]) - float(b["polarity"][k]))
+        if d > max_d:
+            max_d = d
+    if a["polarity"]["dominantPolarity"] != b["polarity"]["dominantPolarity"]:
+        mismatches.append("dominantPolarity mismatch")
+
+    da, db = a["decision"], b["decision"]
+    if da["action"] != db["action"]:
+        mismatches.append(f"action {da['action']} != {db['action']}")
+    if sorted(da["codes"]) != sorted(db["codes"]):
+        mismatches.append(f"codes {da['codes']} != {db['codes']}")
+    if da["score"] == "-Infinity" or db["score"] == "-Infinity":
+        if da["score"] != db["score"]:
+            mismatches.append(f"score {da['score']} != {db['score']}")
+    else:
+        d = abs(float(da["score"]) - float(db["score"]))
+        if d > max_d:
+            max_d = d
+
+    if a["dag"] != b["dag"]:
+        mismatches.append("dag parity mismatch")
+
+    return max_d, mismatches
+
+
+def cmd_parity(args: argparse.Namespace) -> int:
+    fx_path = _resolve_input_path(args.fixtures)
+    arch_path = _resolve_input_path(args.archetypes) if args.archetypes else DEFAULT_ARCHETYPES_PATH
+    wt_path = _resolve_input_path(args.weights) if args.weights else DEFAULT_WEIGHTS_PATH
+
+    try:
+        matcher = BmtcaMatcher.from_files(arch_path, wt_path)
+    except (FacDatasetShaMismatchError, FacWeightsCorruptError, FtaKernelError) as exc:
+        print(json.dumps({"ok": False, "error": exc.code, "message": str(exc)}, indent=2))
+        return 2
+
+    raw_fx = json.loads(fx_path.read_text(encoding="utf-8"))
+    fixtures: list[dict[str, Any]] = raw_fx["fixtures"] if isinstance(raw_fx, dict) else raw_fx
+
+    py_res = [_run_py_fixture(fx, matcher) for fx in fixtures]
+    try:
+        ts_res = _run_bun_parity_runner("fac-ts", fixtures, arch_path, wt_path)
+        ef_res = _run_bun_parity_runner("fac-effect", fixtures, arch_path, wt_path)
+    except Exception as exc:
+        print(json.dumps({"ok": False, "error": "PARITY_RUNTIME_ERROR", "message": str(exc)}, indent=2))
+        return 2
+
+    max_py_ts = 0.0
+    max_py_ef = 0.0
+    max_ts_ef = 0.0
+    failures: list[dict[str, Any]] = []
+    per_fixture: list[dict[str, Any]] = []
+
+    for p, t, e in zip(py_res, ts_res, ef_res, strict=True):
+        d_pt, m_pt = _pair_delta(p, t)
+        d_pe, m_pe = _pair_delta(p, e)
+        d_te, m_te = _pair_delta(t, e)
+        max_py_ts = max(max_py_ts, d_pt)
+        max_py_ef = max(max_py_ef, d_pe)
+        max_ts_ef = max(max_ts_ef, d_te)
+        all_m = m_pt + m_pe + m_te
+        fx_max = max(d_pt, d_pe, d_te)
+        row = {
+            "id": p["id"],
+            "action": p["decision"]["action"],
+            "score": p["decision"]["score"],
+            "top_archetype": p["top_archetype"],
+            "max_risk": round(p["max_risk"], 6),
+            "max_delta": fx_max,
+            "mismatches": all_m,
+        }
+        per_fixture.append(row)
+        if all_m or fx_max >= args.eps:
+            failures.append(row)
+
+    max_overall = max(max_py_ts, max_py_ef, max_ts_ef)
+    passed = len(failures) == 0 and max_overall < args.eps
+    report = {
+        "ok": passed,
+        "command": "parity",
+        "dataset_sha256": matcher.dataset_sha256,
+        "fixture_count": len(fixtures),
+        "eps": args.eps,
+        "max_py_ts_delta": max_py_ts,
+        "max_py_effect_delta": max_py_ef,
+        "max_ts_effect_delta": max_ts_ef,
+        "max_overall_delta": max_overall,
+        "failures": failures,
+        "fixtures": per_fixture,
+    }
+    print(json.dumps(report, indent=2))
+    return 0 if passed else 1
+
+
+def cmd_match(args: argparse.Namespace) -> int:
+    in_path = _resolve_input_path(args.input_json)
+    arch_path = _resolve_input_path(args.archetypes) if args.archetypes else DEFAULT_ARCHETYPES_PATH
+    wt_path = _resolve_input_path(args.weights) if args.weights else DEFAULT_WEIGHTS_PATH
+
+    try:
+        matcher = BmtcaMatcher.from_files(arch_path, wt_path)
+        payload = json.loads(in_path.read_text(encoding="utf-8"))
+        values = payload["values"] if "values" in payload else payload["plane_tensor"]["values"]
+        mask = payload.get("valid_mask", payload.get("plane_tensor", {}).get("valid_mask"))
+        plane_tensor = FacPlaneTensor4x6.from_raw(values, mask)
+        m_res = matcher.match(values, mask)
+
+        risk_threshold = float(payload.get("risk_threshold", 0.5))
+        vetoes = list(payload.get("hard_vetoes", []))
+        if m_res.max_risk >= risk_threshold:
+            top_v = m_res.top_archetype.hard_veto_code
+            if top_v not in vetoes:
+                vetoes.append(top_v)
+
+        # Convert defect risk to positive integrity energy
+        integrity_cells = [
+            TensorCell(
+                axis=c.axis,
+                scale=c.scale,
+                value=max(0.0, min(1.0, 1.0 - c.value)) if c.is_valid else 0.0,
+                valid=c.is_valid,
+                source=c.source,
+            )
+            for c in plane_tensor.to_stratified_tensor("fac_ctl_match").cells
+        ]
+        st = StratifiedTensor(plane_tensor.planes, [f"f{d}" for d in range(6)], integrity_cells)
+        dm = evaluate_decision_matrix(
+            DecisionMatrixInput(
+                proof_class=payload.get("proof_class", "RUNTIME_PROVEN"),
+                hard_vetoes=vetoes,
+                tensor=st,
+                semantic_score=payload.get("semantic_score"),
+            )
+        )
+        out = {
+            "ok": dm.action == "ALLOW",
+            "command": "match",
+            "decision": dm.to_wire_dict(),
+            "match": m_res.to_dict(),
+        }
+        print(json.dumps(out, indent=2))
+        if dm.action == "ALLOW":
+            return 0
+        if dm.action == "HARD_DENY":
+            return 2
+        return 1
+    except (FacDatasetShaMismatchError, FacWeightsCorruptError, FtaKernelError) as exc:
+        print(json.dumps({"ok": False, "command": "match", "error": exc.code, "message": str(exc)}, indent=2))
+        return 2
+
+
+def cmd_validate_mpse(args: argparse.Namespace) -> int:
+    target = _resolve_input_path(args.dir_path)
+    report = validate_mpse_dir(target)
+    out = {"ok": report.passed, "command": "validate-mpse", **report.to_dict()}
+    print(json.dumps(out, indent=2))
+    return 0 if report.passed else 2
+
+
+def cmd_audit_ast(args: argparse.Namespace) -> int:
+    target = _resolve_input_path(args.target_path)
+    report = audit_directory(target)
+    out = {"ok": report.passed, "command": "audit-ast", "target": str(target), **report.to_dict()}
+    print(json.dumps(out, indent=2))
+    return 0 if report.passed else 2
+
+
+def cmd_blast(args: argparse.Namespace) -> int:
+    in_path = _resolve_input_path(args.dag_json)
+    try:
+        payload = json.loads(in_path.read_text(encoding="utf-8"))
+        edges = [
+            DagEdge(e["source"], e["target"]) if isinstance(e, dict) else DagEdge(e[0], e[1])
+            for e in payload["edges"]
+        ]
+        dag = FcpDag(payload["nodes"], edges, entrypoints=payload.get("entrypoints", []))
+        res = dag.propagate_blast(payload["seeds"], max_hops=int(payload.get("max_hops", 3)))
+        out = {"ok": True, "command": "blast", **res.to_dict()}
+        print(json.dumps(out, indent=2))
+        return 0
+    except (FcpDagCycleError, FtaKernelError) as exc:
+        print(json.dumps({"ok": False, "command": "blast", "error": exc.code, "message": str(exc), "detail": exc.detail}, indent=2))
+        return 2
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(prog="fac-ctl", description="Fractal Architecture Core (FAC v1.0) CLI")
+    sub = parser.add_subparsers(dest="subcommand", required=True)
+
+    p_par = sub.add_parser("parity", help="Run cross-runtime tri-parity across fac-py, fac-ts, and fac-effect")
+    p_par.add_argument("--fixtures", required=True, help="Path to golden_24.json fixtures")
+    p_par.add_argument("--archetypes", default=None, help="Optional override path to fac_archetypes.json")
+    p_par.add_argument("--weights", default=None, help="Optional override path to fac_matcher_bmtca.json")
+    p_par.add_argument("--eps", type=float, default=1e-6, help="Max allowed cross-runtime numeric drift")
+    p_par.set_defaults(func=cmd_parity)
+
+    p_match = sub.add_parser("match", help="Run 272-param BM-TCA + DecisionMatrix gate on a JSON feature bundle")
+    p_match.add_argument("input_json", help="Path to input JSON")
+    p_match.add_argument("--archetypes", default=None, help="Optional override path to fac_archetypes.json")
+    p_match.add_argument("--weights", default=None, help="Optional override path to fac_matcher_bmtca.json")
+    p_match.set_defaults(func=cmd_match)
+
+    p_mpse = sub.add_parser("validate-mpse", help="Validate MPSE .md cards against G1..G5")
+    p_mpse.add_argument("dir_path", help="Directory of MPSE .md cards")
+    p_mpse.set_defaults(func=cmd_validate_mpse)
+
+    p_ast = sub.add_parser("audit-ast", help="Run anti-lobotomy AST audit on Python/TS files")
+    p_ast.add_argument("target_path", help="File or directory to audit")
+    p_ast.set_defaults(func=cmd_audit_ast)
+
+    p_blast = sub.add_parser("blast", help="Run Kahn DAG sort + 1/2/3-hop blast propagation")
+    p_blast.add_argument("dag_json", help="Path to DAG JSON")
+    p_blast.set_defaults(func=cmd_blast)
+
+    args = parser.parse_args()
+    return int(args.func(args))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

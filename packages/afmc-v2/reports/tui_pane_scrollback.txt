@@ -1,0 +1,21 @@
+[FATE-v2.2 DOMAIN BWRAP SANDBOX | class=cli_or_mcp_tool | rc=0 | elapsed=0.45s]
+(pass) AFMC bwrap probe: PEP 562 __getattr__ rejects unknown attribute with AttributeError
+(pass) AFMC bwrap probe: compiler rejects dangling @REF with AfmcBrokenRefError
+(pass) AFMC bwrap probe: compiler rejects >budget conduit with AfmcL1BudgetExceededError
+(pass) AFMC bwrap probe: parser rejects malformed source with AfmcSyntaxError
+(pass) AFMC bwrap probe: evaluate_ab_regression_gate rejects negative delta (-0.0326) FATE_NEG_CONTROL_PASS
+7 passed, 0 failed
+{
+  "ok": true,
+  "l1_bytes": 495,
+  "controls_verified": [
+    "pep562_unknown_attr_rejected",
+    "runtime_proof_gate_compiled",
+    "valid_ref_verified",
+    "broken_ref_rejected",
+    "l1_budget_overflow_rejected",
+    "syntax_error_rejected",
+    "ab_regression_gate_positive_and_negative"
+  ]
+}
+

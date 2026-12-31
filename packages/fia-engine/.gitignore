@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.codegraph/
+.fia-state/
+
+graphify-out/
+testing/.*_receipt.json

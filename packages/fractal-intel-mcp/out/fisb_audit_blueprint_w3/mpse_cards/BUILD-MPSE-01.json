@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "companion_md": "BUILD-MPSE-01.md",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "Fractal Intelligence Unified MCP Cognitive Containment",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FCP-AXIS-3 deterministic substrate routing and fail-closed tool firewall",
+  "jesl_guard": "YAML_FORBIDDEN + JESL D-10/D-11/F023: pure JSON+MD cards, zero LLM nodes inside deterministic kernels, zero silent channel swallows",
+  "csa_ref": "MCP-MPSE-CSA-01 · Fractal Intelligence Unified MCP CAD Blueprint v1.0",
+  "tldr": "One Bun stdio JSON-RPC 2.0 MCP server coordinates sealed FASB/FISB binaries, in-process FAC math, read-only AU canon, deterministic FTA/FIA solvers, rg and ripwire under strict FD-1 isolation, WAL job persistence, positive-control preflight and a fail-closed output firewall.",
+  "impulse_root_cured": "Cross-repository tool drift and silent substrate degradation caused by ad-hoc CLI calls, raw stdout corruption, shadow math engines and unverified fallback paths.",
+  "anchor": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:18-306",
+  "pass2_fcp_enrichment": {
+    "status": "FIC_ALIGNED",
+    "matrix_score": 0.9115251470588235,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "risk_prob": 0.0014,
+    "blast_hops": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

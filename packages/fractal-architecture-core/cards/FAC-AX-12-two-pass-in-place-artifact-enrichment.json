@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-12",
+  "name": "Two-Pass In-Place Artifact Enrichment & 5-Artifact Conservation",
+  "weight_tier": "W5",
+  "importance_weight": "99",
+  "relevance_score": "0.99",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Pass-1 Emission → Pass-2 Macro FCP In-Place Annotation",
+  "jesl_guard": "REPORT_GATE_FAIL",
+  "csa_ref": "fasb-cli:stage2_thanatos_kernel -> stage3_fcp_engine",
+  "tldr": "Two-stage audit pipelines MUST obey strict 5-artifact conservation: Pass 1 (Project-Spec Thanatos) emits the exact 5 canonical artifacts (M_spec, B_atomic, thanatos_report.md, semantica_rca.json, graphify_bugs.json); Pass 2 (Macro FAC FCP) enriches and annotates those exact 5 artifacts in place with 272w scores, 1..3-hop blast radii, causal roots, and -Infinity verdicts — zero detached duplicate reports.",
+  "impulse_root_cured": "Having Stage-3 macro scoring emit a separate disconnected summary file while leaving Stage-2 atomic bug cards, RCA graphs, and Graphify maps unannotated and divergent.",
+  "anchor": "FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md §3, §6, §7; FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md §3",
+  "companion_md": "FAC-AX-12-two-pass-in-place-artifact-enrichment.md"
+}

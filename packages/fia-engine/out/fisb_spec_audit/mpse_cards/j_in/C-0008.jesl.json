@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:95",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "PlutusFiaConnector is strictly read-only over data/tv-bars-evolved/ (D, 240, 60, 30), enforces wire-format allowlists on pair, month, pairPrefix, and monday plus confined Path.resolve() containment checks against directory traversal, builds a 4-timeframe StratifiedTensor, freezes HTF catalyst anchor hashes, solves anchored Cauchy coupling, and never writes to plutus-vision-evolved/.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0939,
+  "cardId": "C-0008"
+}

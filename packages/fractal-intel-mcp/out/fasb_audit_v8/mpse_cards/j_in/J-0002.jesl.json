@@ -1,0 +1,17 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0002",
+  "claimSource": "src/brain_job_supervisor.ts:1",
+  "targetFiles": [
+    "src/brain_job_supervisor.ts",
+    "src/job_store.ts",
+    "src/substrate_health.ts"
+  ],
+  "claimText": "brain_job_supervisor.ts runs detached WAL jobs while substrate_health.ts keeps fi_substrate_health under 500ms; job_store.ts applies busy_timeout=15000 before WAL.",
+  "boundAxioms": [
+    "FAC-AX-11",
+    "FAC-AX-01"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.2399
+}

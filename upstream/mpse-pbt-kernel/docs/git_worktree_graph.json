@@ -1,0 +1,93 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-23T19:19:17Z",
+  "project": "mpse-pbt-kernel",
+  "repoPath": "$FRACTAL_HOME/packages/mpse-pbt-kernel",
+  "activeBranch": "main",
+  "headSha": "13f09ee8aeac51d1a92d9bee0284ca4e007f469b",
+  "headSha7": "13f09ee",
+  "clean": false,
+  "dirtyCount": 1,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/mpse-pbt-kernel",
+      "head": "13f09ee8aeac",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "13f09ee8aeac",
+      "updatedAt": "2026-12-23T22:19:17+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "MpsePbtKernel-v1.0-JarvisBaseline-PreFateV22",
+      "commitSha12": "13f09ee8aeac",
+      "tagObjSha12": "127655b06514",
+      "subject": "Baseline snapshot of Jarvis MPSE/JESL/FTA PBT kernel prior to FATE v2.2 hardening"
+    }
+  ],
+  "commitCount": 1,
+  "commits": [
+    {
+      "sha": "13f09ee8aeac51d1a92d9bee0284ca4e007f469b",
+      "sha7": "13f09ee",
+      "parents": [],
+      "date": "2026-12-23T22:19:17+03:00",
+      "token": "MpsePbtKernel-v1.0-JarvisBaseline-PreFateV22",
+      "tags": [
+        "MpsePbtKernel-v1.0-JarvisBaseline-PreFateV22"
+      ],
+      "subject": "checkpoint(MpsePbtKernel-v1.0-JarvisBaseline-PreFateV22): Baseline snapshot of Jarvis MPSE/JESL/FTA PBT kernel (8 src/*.ts, 4 gauntlet scenarios, 1759 trials) prior to FATE v2.2 hardening"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/MpsePbtKernel-v1.0-JarvisBaseline-PreFateV22.png",
+      "sha16": "8d28c0089b430610",
+      "bytes": "221380"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "8d28c0089b430610",
+      "bytes": "221380"
+    }
+  ],
+  "codegraphStats": {
+    "nodeCount": 304,
+    "edgeCount": 775,
+    "fileCount": 12,
+    "nodesByKind": {
+      "class": 3,
+      "constant": 8,
+      "file": 12,
+      "function": 47,
+      "import": 62,
+      "interface": 17,
+      "method": 15,
+      "property": 135,
+      "type_alias": 4,
+      "variable": 1
+    },
+    "edgesByKind": {
+      "calls": 294,
+      "contains": 292,
+      "imports": 83,
+      "instantiates": 7,
+      "references": 99
+    },
+    "filesByLanguage": {
+      "python": 1,
+      "typescript": 11
+    },
+    "dbSizeBytes": 1122304,
+    "walSizeBytes": 82432,
+    "lastUpdated": 1798053558854
+  },
+  "mermaidDag": "flowchart TD\n  c_13f09ee[\"13f09ee \u00b7 MpsePbtKernel-v1.0-JarvisBaseline-PreFateV22\"]\n  br_main([\"branch: main\"]) -.-> c_13f09ee"
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fic-runtime-v2"
+version = "2.1.0"
+description = "FIC v2.1 (Fractal Intelligence Core v2.1) runtime compiled by AFMC v2.1 with <=950B L1 boot conduit, staged Lock-1 plugin, and zero-regex :8090 coding A/B harness."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+fic-v2 = "fic_v2.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = [
+    "src",
+    "../afmc-v2/src",
+    "../fractal-architecture-core/fac-py/src",
+]
+testpaths = ["tests"]
+addopts = "-v"

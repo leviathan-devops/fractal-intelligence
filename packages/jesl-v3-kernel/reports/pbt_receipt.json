@@ -1,0 +1,18 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-28T07:45:30Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/jesl-v3-kernel/testing/pbt/jesl_v3_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 3,
+  "journal_entries": 6,
+  "receipt_sha256": "709d6165eb21e4f9f912ea51e8bad39d17be00cd1d53e89488c1e418d1869c90",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798443929893-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 36.87984496124031,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 129,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"709d6165eb21e4f9f912ea51e8bad39d17be00cd1d53e89488c1e418d1869c90\"\n}\n",
+  "stderr_tail": "",
+  "repo_root_sha": "74db1f8f975c0ef9ea656188",
+  "tree_sha256": "476632814d10e37a072f3bab2059d41ef2645e35082b1a537f5ef62228e116ef",
+  "hmac_sig": "pbt1:17a359e8107f52b674cede00192724b05316284ca27a418461456c850a6aff31"
+}

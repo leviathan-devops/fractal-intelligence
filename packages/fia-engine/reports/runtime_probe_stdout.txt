@@ -1,0 +1,12 @@
+bun test v1.4.5 (a7733435c)
+
+--- STDERR ---
+
+tests/bwrap_connectors.test.ts:
+(pass) Bwrap-safe Connectors (unfiltered) > SweFiaConnector validates AtomicJeslBugCard.v2, rejects unknown hard_vetoes & cyclic DAG [18.65ms]
+(pass) Bwrap-safe Connectors (unfiltered) > PlutusFiaConnector confines dataRoot against allowed roots and rejects null/string/bool OHLCV [0.49ms]
+
+ 2 pass
+ 0 fail
+ 10 expect() calls
+Ran 2 tests across 1 file. [119.00ms]

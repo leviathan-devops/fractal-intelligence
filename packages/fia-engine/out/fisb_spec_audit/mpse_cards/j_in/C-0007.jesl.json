@@ -1,0 +1,16 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:94",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "SweFiaConnector propagates pass2_fcp_enrichment.hard_vetoes and non-finite -Infinity scores into DecisionMatrix hard vetoes while keeping non-finite wire scores masked valid:false (never flattened via Math.tanh), matches -1 repulsion walls by exact bugId token boundaries (never substring .includes()), orders findings via FcpDag, and builds a 3-axis tensor plus optional 4th triage_confidence axis with zero synthetic infill.",
+  "boundAxioms": [
+    "FIC-AX-05",
+    "FIC-AX-09",
+    "FIC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0587,
+  "cardId": "C-0007"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-29T18:40:37Z",
+  "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+  "tree_sha256": "4df4b120c37e6c107f9a6a9c70ace217d8c4c7794f661913099de162b3450960",
+  "pb1_hmac": "pb1:454692075439b5a3657e9a4fa7eddbc5bd76ae2409ab274671ccdf155984f47a",
+  "evidence_manifest": {
+    "total_files": 59,
+    "inlined_files": 32,
+    "un_inlined_files": 27
+  },
+  "role": "C1",
+  "session_id": "ses_d3ce6cf3cffe8iPWE9H2fEcOQ1",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 20,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 67.11,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Independent primary-source inspection completed (read of src/types.ts, src/planner.ts, src/store.ts, src/cli.ts, src/connectors/swe.ts, src/connectors/plutus.ts, src/index.ts, bin/fia-engine, package.json, tests/planner.test.ts, tests/parity.test.ts, tests/connectors.test.ts, tests/bwrap_connectors.test.ts, testing/pbt/fia_engine_invariants.pbt.ts; glob of tests/** and YAML; grep for mocks/skips/stubs/shadow math classes/tanh/.includes). Spec compliance verified: (1) FIC-AX-01 parent-before-leaf gate in planner.ts:147-158 fails closed with FiaUnanchoredSessionError on zero parentAnchors; (2) DecisionMatrix hard-veto dominance before variance and Cauchy in planner.ts:182-235 (persisted HARD_VETO, -Infinity, null factorSolution/trajectory); (3) axis variance gate with validCount<2 / variance<=eps routed via DEGENERATE_AXIS_VARIANCE in planner.ts:237-293; (4) Cauchy IRLS defaults 1.0/80/1e-7 and preserved UnanchoredFactorGraphError in planner.ts:295-321 and types.ts:74-80; (5) 2-best Viterbi and DualPolarityField with exact |w-w_orig|===0 in store.ts:143-174 and planner.ts:323-342; (6) SQLite-WAL order busy_timeout before journal_mode=WAL, foreign_keys=ON, quick_check, atomic transactions and SHA-256 recomputation throwing FiaParityError on parent_anchors/polarity_forces/state tamper in store.ts:218-303, 325-466, 485-887; (7) SweFiaConnector validates AtomicJeslBugCard.v2, propagates wire -Infinity and hard_vetoes, masks non-finite cells (Math.tanh only on finite decodedScore at swe.ts:654-657), token-boundary wall matching swe.ts:83-89, FcpDag ordering swe.ts:568-578, async Bun.spawn ripwire guarded by IdleHeartbeatWatchdog swe.ts:374-429; (8) PlutusFiaConnector strictly read-only (openSync 'r'/readFileSync, no writes), allowlisted pair/month/pairPrefix/monday + resolveConfinedPath/isInside + realpath confinement, masked unavailable feeds valid:false, 4-TF Cauchy anchored at 1D and 2-best Viterbi in plutus.ts; (9) CLI exposes all 7 verbs with RFC 8259 JSON and exit 0/2 fail-closed, live fia-fta-core parity via subprocess in cli.ts. Zero YAML files, zero shadow math classes (all math re-exported from @fac/core and @fac/effect), zero mocks/skips/empty catch swallows detected. The bun:test suites are live integration/dogfooding (real subprocesses, real SQLite-WAL, real Plutus FX_EURUSD files, real CLI binary, real ripwire) and a dedicated PBT suite with mutation probes exists at testing/pbt/fia_engine_invariants.pbt.ts, so there is no unit-test-substitution or mock-theater bypass."
+  },
+  "raw_tail": "466, 485-887; (7) SweFiaConnector validates AtomicJeslBugCard.v2, propagates wire -Infinity and hard_vetoes, masks non-finite cells (Math.tanh only on finite decodedScore at swe.ts:654-657), token-boundary wall matching swe.ts:83-89, FcpDag ordering swe.ts:568-578, async Bun.spawn ripwire guarded by IdleHeartbeatWatchdog swe.ts:374-429; (8) PlutusFiaConnector strictly read-only (openSync 'r'/readFileSync, no writes), allowlisted pair/month/pairPrefix/monday + resolveConfinedPath/isInside + realpath confinement, masked unavailable feeds valid:false, 4-TF Cauchy anchored at 1D and 2-best Viterbi in plutus.ts; (9) CLI exposes all 7 verbs with RFC 8259 JSON and exit 0/2 fail-closed, live fia-fta-core parity via subprocess in cli.ts. Zero YAML files, zero shadow math classes (all math re-exported from @fac/core and @fac/effect), zero mocks/skips/empty catch swallows detected. The bun:test suites are live integration/dogfooding (real subprocesses, real SQLite-WAL, real Plutus FX_EURUSD files, real CLI binary, real ripwire) and a dedicated PBT suite with mutation probes exists at testing/pbt/fia_engine_invariants.pbt.ts, so there is no unit-test-substitution or mock-theater bypass.\"\n}\n```",
+  "hmac_sig": "c1:f6dfe3a3ee2778a8a2e316d68948ca88f0e42222d3b6d5723808bd332ef1ce09"
+}

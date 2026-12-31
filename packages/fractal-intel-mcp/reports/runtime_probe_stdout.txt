@@ -1,0 +1,12 @@
+bun test v1.4.5 (a7733435c)
+
+--- STDERR ---
+
+tests/l1_sandbox_runtime.test.ts:
+(pass) L1 Sandbox Runtime (bwrap-safe, unfiltered, all 12 src modules) > FAC eval/query, OutputFirewall YAML + 32KB spill, ToolValidator, CanonReader, and JobStore [18.07ms]
+(pass) L1 Sandbox Runtime (bwrap-safe, unfiltered, all 12 src modules) > CLI flags, SubstrateHealthMonitor, Ripwire/FTA/FIA fail-closed paths, and JSON-RPC tools/call dispatch [64.80ms]
+
+ 2 pass
+ 0 fail
+ 60 expect() calls
+Ran 2 tests across 1 file. [273.00ms]

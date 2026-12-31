@@ -1,0 +1,44 @@
+{
+  "iteration_mode": "FORWARD_ITERATION",
+  "baseline_ref": "13f09ee8aeac51d1a92d9bee0284ca4e007f469b",
+  "immutable_zones": [
+    { "path": "src/jesl-workflow.ts", "reason": "Frozen @jesl/kernel DAG compiler and FTA DecisionMatrix core" },
+    { "path": "src/stratified-gen.ts", "reason": "Frozen FastCheck schema/stratified coverage accumulator" },
+    { "path": "src/types.ts", "reason": "Frozen wire receipt and property contract schema" }
+  ],
+  "allowed_edit_zones": [
+    { "path": "src/pbt-engine.ts", "reason": "Add PersistentJsonWorker line-delimited stdio pool (closing Gap #3)" },
+    { "path": "src/cli.ts", "reason": "Wire pbt meta-test, --regression-dir, and buildSuite(ctx) injection" },
+    { "path": "src/index.ts", "reason": "Re-export Arbitrary, FastCheck, Schema from effect for external suites" },
+    { "path": "src/math-ir.ts", "reason": "Fix TR-05 silent empty catch block in isReflexiveTautology with explicit diagnostic" },
+    { "path": "src/spec-extractor.ts", "reason": "Fix TR-05 silent empty catch block on malformed mpse_pbt_cards JSON blocks" },
+    { "path": "scenarios", "reason": "Migrate scenario1 to PersistentJsonWorker and scenario2 to fixed jesl-v3-kernel canonicalDeepEq" },
+    { "path": "testing", "reason": "Add Phase A bun unit tests, Stage 1.5 PBT suite, and forward-iteration contract" },
+    { "path": "BLUEPRINT.md", "reason": "Update v1.1.0 blueprint with persistent worker, Stage 1.5 pbt1:, and L0..L7 matrix" },
+    { "path": "package.json", "reason": "Bump v1.1.0 and declare bin.pbt + main entrypoints" },
+    { "path": ".gitignore", "reason": "Ignore node_modules symlink and .agy-ct proof mirrors" }
+  ],
+  "excluded_optional_plugins": [
+    "semantica-common-sense"
+  ],
+  "authorized_edge_replacements": [
+    {
+      "file": "scenarios/scenario1-fac-polyglot.ts",
+      "removed_edge": "graphify:calls:runScenario1()->pyEval()",
+      "replaced_by": "PersistentJsonWorker",
+      "reason": "Replaced synchronous cold-spawn pyEval() helper with async PersistentJsonWorker stdio worker to eliminate ~30s per-trial Python spawn overhead (392 trials now run in 135ms)."
+    },
+    {
+      "file": "scenarios/scenario1-fac-polyglot.ts",
+      "removed_edge": "graphify:imports:scenario1-fac-polyglot.ts->callSubprocessJson()",
+      "replaced_by": "PersistentJsonWorker",
+      "reason": "Replaced cold-spawn callSubprocessJson() import in scenario1 with PersistentJsonWorker; callSubprocessJson() remains exported in src/pbt-engine.ts for backwards compatibility."
+    },
+    {
+      "file": "scenarios/scenario1-fac-polyglot.ts",
+      "removed_edge": "graphify:calls:pyEval()->callSubprocessJson()",
+      "replaced_by": "PersistentJsonWorker",
+      "reason": "Replaced per-trial callSubprocessJson() subprocess spawn with persistent line-delimited JSON stdio worker (--serve) on fac_py_oracle.py."
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schema": "fate.v42.phase-b-receipt",
+  "recorded_at": "2026-12-28T18:08:26Z",
+  "harness": "antigravity",
+  "project": "fasb-cli",
+  "repo_root": "$FRACTAL_HOME/packages/fasb-cli",
+  "state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state",
+  "repo_root_sha": "ef6804905ae88e355b1f08aa",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "96a62874e26cf3e92393125af393cb43a69a52c4054aefb38bebf7d7bfbf928f",
+  "partial_home_mount": false,
+  "static_preflight": {
+    "ok": true,
+    "code": "STATIC_PREFLIGHT_CLEAN",
+    "vetoes": [],
+    "spec_floor": {
+      "ok": true,
+      "code": "SPEC_FLOOR_OK",
+      "spec_path": "$FRACTAL_HOME/docs/FASB_FISB_V22_E2E_DOGFOOD_AND_SEMANTIC_OVERHAUL_CAD_BLUEPRINT_v1.md",
+      "nonempty_lines": 486,
+      "char_count": 26444,
+      "min_lines": 12,
+      "min_chars": 400
+    },
+    "swallows": {
+      "ok": true,
+      "code": "STATIC_SWALLOW_CLEAN",
+      "files_scanned": 33,
+      "swallow_count": 0,
+      "findings": []
+    },
+    "tr19_brittle_arch": {
+      "ok": true,
+      "code": "TR19_CLEAN",
+      "files_scanned": 31,
+      "hard_hits": 0,
+      "candidates_extracted": 1,
+      "systemone_checked": 1,
+      "findings": []
+    },
+    "tr20_hook_cwd_resolve": {
+      "ok": true,
+      "code": "TR20_CLEAN",
+      "files_scanned": 4,
+      "findings_count": 0,
+      "findings": []
+    },
+    "pbt": {
+      "schema": "fate.v42.pbt-receipt",
+      "recorded_at": "2026-12-28T18:07:29Z",
+      "ok": true,
+      "skipped": false,
+      "code": "PBT_PASS",
+      "pbt_spec": "$FRACTAL_HOME/packages/fasb-cli/testing/pbt/fasb_v22_invariants.pbt.ts",
+      "returncode": 0,
+      "overall_verdict": "PASS",
+      "properties_count": 5,
+      "journal_entries": 8,
+      "receipt_sha256": "005b2c07a9091dbb7653bd524651fa758285f49641d7b0d12ca848732146d428",
+      "stdout_tail": "{\n  \"runId\": \"pbt-1798481248380-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 528.0318302387268,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 209,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"5/5\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"005b2c07a9091dbb7653bd524651fa758285f49641d7b0d12ca848732146d428\"\n}\n",
+      "stderr_tail": "[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: package.json\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: /tmp/fasb-pbt-honor-P4amsf/BUILD-MPSE-01.md\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: package.json\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: /tmp/fasb-pbt-honor-55cigk/BUILD-MPSE-01.md\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: /tmp/fasb-pbt-honor-fX2puR/BUILD-MPSE-01.md\n",
+      "repo_root_sha": "ef6804905ae88e355b1f08aa",
+      "tree_sha256": "96a62874e26cf3e92393125af393cb43a69a52c4054aefb38bebf7d7bfbf928f",
+      "hmac_sig": "pbt1:f2931137e82177a7efc2b9b0ea75865b97ccabf00221b6780e37e007f568badb"
+    }
+  },
+  "hooks_audit": null,
+  "live_surface": {},
+  "mtime_parity": {
+    "ok": null,
+    "checked": false,
+    "status": "NOT_APPLICABLE",
+    "detail": "not_applicable_ephemeral_target"
+  },
+  "bwrap_booted": true,
+  "fault_artifact_excerpts": {},
+  "container_name": "fate-v43-fasb-cli-1798481250",
+  "bwrap_isolated": true,
+  "net_unshared": false,
+  "ipc_uts_unshared": true,
+  "seccomp_armed": true,
+  "audit_pipe_write_only": true,
+  "rw_audit_or_cov_mounts": 0,
+  "node_modules_ro_mounts": 8,
+  "probe_cmd": "python3 - <<'PY'\nimport json, os, pathlib, shutil, sqlite3, subprocess, time\nenv = dict(os.environ)\nenv[\"PATH\"] = f\"/fate-data/bin:{env.get('PATH', '')}\"\nenv[\"FASB_RIPWIRE_BIN\"] = \"/fate-data/bin/ripwire\"\nenv[\"FASB_AU_JESL_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/JESL/graph/cards\"\nenv[\"FASB_AU_MPSE_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/MPSE\"\nenv[\"FAC_DATASET_DIR\"] = \"/fate-data/fac_dataset\"\n\nhome_dir = pathlib.Path.home()\nenv[\"XDG_CONFIG_HOME\"] = str(home_dir / \".config\")\nenv[\"XDG_DATA_HOME\"] = str(home_dir / \".local\" / \"share\")\nenv[\"XDG_STATE_HOME\"] = str(home_dir / \".local\" / \"state\")\nenv[\"XDG_CACHE_HOME\"] = str(home_dir / \".cache\")\noc_src = pathlib.Path(\"/fate-data/opencode_config/opencode.json\")\nif oc_src.is_file():\n    oc_dst_dir = home_dir / \".config\" / \"opencode\"\n    oc_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(oc_src, oc_dst_dir / \"opencode.json\")\nauth_src = pathlib.Path(\"/fate-data/opencode_config/auth.json\")\nif auth_src.is_file():\n    auth_dst_dir = home_dir / \".local\" / \"share\" / \"opencode\"\n    auth_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(auth_src, auth_dst_dir / \"auth.json\")\n    os.chmod(auth_dst_dir / \"auth.json\", 0o600)\n\np_ver = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"--version\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_FASB_VERSION:\", p_ver.returncode, p_ver.stdout.strip())\nassert p_ver.returncode == 0 and p_ver.stdout.strip().startswith(\"2.\")\n\ngit_target = pathlib.Path(\"/tmp/fasb_git_target\")\ngit_target.mkdir(parents=True, exist_ok=True)\n(git_target / \"app.ts\").write_text(\"export const ok = true;\\n\", encoding=\"utf-8\")\nsubprocess.run([\"git\", \"-C\", str(git_target), \"init\", \"-q\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"config\", \"user.email\", \"dogfood@local\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"config\", \"user.name\", \"Dogfood\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"add\", \"app.ts\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"commit\", \"-q\", \"-m\", \"init\"], check=True)\n\n# Live end-to-end FASB v2.2 audit with --ndjson + live opencode acp + :8090 + 5 artifacts + WAL SQLite\nlive_out = pathlib.Path(\"/export/fasb_live_audit\")\nlive_db = \"/export/aether_runs.sqlite\"\np_live = subprocess.run(\n    [\n        \"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\",\n        \"/fate-data/sample_target\",\n        \"--spec\", \"/fate-data/sample_target/mini_spec.md\",\n        \"--ndjson\",\n        \"--db\", live_db,\n        \"--out\", str(live_out),\n    ],\n    env=env, capture_output=True, text=True,\n)\npathlib.Path(\"/export/fasb_live_audit.ndjson\").write_text(p_live.stdout, encoding=\"utf-8\")\nndjson_frames = [json.loads(ln) for ln in p_live.stdout.splitlines() if ln.strip()]\nprint(\"CONSUMER_FASB_LIVE_AUDIT:\", p_live.returncode, \"frames=\", len(ndjson_frames))\nassert p_live.returncode == 0, p_live.stdout + \"\\nSTDERR:\\n\" + p_live.stderr\nassert len(ndjson_frames) >= 2 and all(f.get(\"schema\") == \"fractal.stream.v1\" for f in ndjson_frames)\nfor req_name in (\"audit_receipt.json\", \"thanatos_report.md\", \"semantica_rca.json\", \"graphify_bugs.json\"):\n    assert (live_out / req_name).is_file(), f\"missing {req_name}\"\nassert (live_out / \"mpse_cards\").is_dir() and (live_out / \"bug_jesl_cards\").is_dir()\nassert not list(live_out.rglob(\"*.yaml\")) and not list(live_out.rglob(\"*.yml\")) and not list(live_out.rglob(\"*.jesl.md\"))\n\nc = sqlite3.connect(f\"file:{live_db}?mode=ro\", uri=True)\nassert c.execute(\"PRAGMA journal_mode\").fetchone()[0].lower() == \"wal\"\nassert c.execute(\"PRAGMA quick_check\").fetchone()[0].lower() == \"ok\"\nn_runs = c.execute(\"SELECT COUNT(*) FROM aether_runs\").fetchone()[0]\nprint(\"EXPORT_ORGANIC_FASB_SQLITE_ROWS:\", n_runs)\nassert n_runs >= 1\n\np_blast = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"blast\", \"/fate-data/wave0_truth_gate_fasb\"], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fasb_blast_out.json\").write_text(p_blast.stdout, encoding=\"utf-8\")\nbdoc = json.loads(p_blast.stdout)\nprint(\"CONSUMER_FASB_BLAST:\", p_blast.returncode, \"ok=\", bdoc.get(\"ok\"), \"seeds=\", bdoc.get(\"seedCount\"))\nassert p_blast.returncode == 0 and bdoc.get(\"ok\") is True\n\np_insp = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"inspect\", str(live_out)], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fasb_inspect_out.json\").write_text(p_insp.stdout, encoding=\"utf-8\")\nidoc = json.loads(p_insp.stdout)\nprint(\"CONSUMER_FASB_INSPECT:\", p_insp.returncode, \"tool=\", idoc.get(\"tool\"), \"bugs=\", len(idoc.get(\"bugs\", [])))\nassert p_insp.returncode == 0 and idoc.get(\"tool\") == \"fasb\"\n\n# Fault 1: Preflight :8090 dead endpoint fails closed in <3s before opening ACP\ndead_env = dict(env)\ndead_env[\"AGY_SYSTEMONE_URL\"] = \"http://127.0.0.1:19999/v1/systemone\"\nt0 = time.monotonic()\np_dead = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\", \"/workspace\", \"--ndjson\", \"--out\", \"/tmp/dead_8090_out\"], env=dead_env, capture_output=True, text=True)\ndt = round(time.monotonic() - t0, 3)\npathlib.Path(\"/export/fasb_fault_dead8090.ndjson\").write_text(p_dead.stdout, encoding=\"utf-8\")\nprint(\"FAULT_FASB_DEAD_8090:\", p_dead.returncode, f\"dt={dt}s\", (p_dead.stdout + p_dead.stderr).strip()[:200])\nassert p_dead.returncode == 2 and \"FASB_SYSTEMONE_UNAVAILABLE\" in (p_dead.stdout + p_dead.stderr)\n\n# Fault 2: Missing flag value fails closed with FASB_INVALID_ARGS (exit 2)\np_arg = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\", \"/workspace\", \"--spec\", \"--ndjson\"], env=env, capture_output=True, text=True)\nprint(\"FAULT_FASB_INVALID_ARGS:\", p_arg.returncode, (p_arg.stdout + p_arg.stderr).strip()[:160])\nassert p_arg.returncode == 2 and \"FASB_INVALID_ARGS\" in (p_arg.stdout + p_arg.stderr)\n\n# Gate-5 #rows>0 SQLite verification & Stage-2 100% uncovered-file queuing\nempty_db = pathlib.Path(\"/tmp/empty_gate5.sqlite\")\nconn = sqlite3.connect(str(empty_db))\nconn.execute(\"CREATE TABLE items (id INTEGER PRIMARY KEY)\")\nconn.commit()\nconn.close()\n\npathlib.Path(\"/tmp/fasb_gate5_stage2_probe.ts\").write_text('''\nimport * as Fs from \"node:fs\";\nimport { evaluateDogfoodProofPlane } from \"/workspace/src/e2e_dogfood_proof_plane.ts\";\nimport { selectQueuedFilesFromStage1 } from \"/workspace/src/stage2_thanatos_kernel.ts\";\n\nconst liveHead = Bun.spawnSync([\"git\", \"-C\", \"/tmp/fasb_git_target\", \"rev-parse\", \"HEAD\"], { stdout: \"pipe\" });\nconst headSha = new TextDecoder().decode(liveHead.stdout).trim();\n\nconst appMtimeMs = Math.floor(Fs.statSync(\"/tmp/fasb_git_target/app.ts\").mtimeMs);\nconst psProc = Bun.spawnSync([\"ps\", \"-p\", String(process.pid), \"-o\", \"lstart=\"], { stdout: \"pipe\" });\nconst parsedLstart = Date.parse(new TextDecoder().decode(psProc.stdout).trim());\nconst liveLstartMs = Number.isFinite(parsedLstart) ? parsedLstart : Math.max(Date.now(), appMtimeMs + 1000);\nconst makeProof = (artifact: string, outFile: string) => {\n  const doc = {\n    schema: \"fractal.e2e_dogfood_proof.v1\",\n    repo_head_sha: headSha,\n    consumer_surface: \"bun_cli_real_surface\",\n    pid: process.pid,\n    pid_lstart_ge_mtime: true,\n    pid_lstart_epoch_ms: liveLstartMs,\n    edited_file_mtime_ms: appMtimeMs,\n    edited_file_path: \"/tmp/fasb_git_target/app.ts\",\n    negative_control_exit_code: 2,\n    negative_control_cmd: \"fasb audit /workspace --spec --ndjson\",\n    negative_control_evidence: \"FASB_INVALID_ARGS\",\n    out_of_band_artifacts: [artifact],\n    zombie_count: 0,\n  };\n  Fs.writeFileSync(outFile, JSON.stringify(doc, null, 2));\n};\n\nmakeProof(\"/tmp/empty_gate5.sqlite#rows>0\", \"/tmp/proof_empty.json\");\nconst resEmpty = evaluateDogfoodProofPlane({\n  targetDir: \"/tmp/fasb_git_target\",\n  runtimeProofPath: \"/tmp/proof_empty.json\",\n  mode: \"require\",\n  claimedProd: true,\n});\nif (resEmpty.status === \"RUNTIME_PROVEN\" || resEmpty.hardVeto !== \"E2E_DOGFOOD_PROOF_MISSING\") {\n  throw new Error(\"Gate-5 #rows>0 must reject 0-row SQLite! got: \" + JSON.stringify(resEmpty));\n}\n\nmakeProof(\"/workspace/package.json\", \"/tmp/proof_pkg_forged.json\");\nconst resForged = evaluateDogfoodProofPlane({\n  targetDir: \"/tmp/fasb_git_target\",\n  runtimeProofPath: \"/tmp/proof_pkg_forged.json\",\n  mode: \"require\",\n  claimedProd: true,\n});\nif (resForged.status === \"RUNTIME_PROVEN\" || resForged.hardVeto !== \"E2E_DOGFOOD_PROOF_MISSING\") {\n  throw new Error(\"Gate-5 must reject package.json source file! got: \" + JSON.stringify(resForged));\n}\n\nmakeProof(\"/export/aether_runs.sqlite#rows>0\", \"/tmp/proof_real.json\");\nconst resReal = evaluateDogfoodProofPlane({\n  targetDir: \"/tmp/fasb_git_target\",\n  runtimeProofPath: \"/tmp/proof_real.json\",\n  mode: \"require\",\n  claimedProd: true,\n});\nif (resReal.status !== \"RUNTIME_PROVEN\" || resReal.hardVeto !== null) {\n  throw new Error(\"Gate-5 #rows>0 failed on real non-empty SQLite: \" + JSON.stringify(resReal));\n}\n\nconst allFiles = Array.from({ length: 10 }, (_, i) => ({\n  relPath: `src/mod_${i}.ts`,\n  absPath: `/workspace/src/mod_${i}.ts`,\n  bytes: 100,\n}));\nconst queued = selectQueuedFilesFromStage1([], allFiles as any, new Set(), new Set(), false);\nif (queued.length !== 10) throw new Error(`Expected 100% (10/10) uncovered files queued, got ${queued.length}`);\nFs.writeFileSync(\"/export/fasb_dogfood_gate5_probe.json\", JSON.stringify({ emptyStatus: resEmpty.status, realStatus: resReal.status, queuedCount: queued.length }, null, 2));\nconsole.log(\"CONSUMER_FASB_GATE5_AND_STAGE2_OK:\", resEmpty.status, resReal.status, queued.length);\n''', encoding=\"utf-8\")\np_ts = subprocess.run([\"bun\", \"run\", \"/tmp/fasb_gate5_stage2_probe.ts\"], env=env, capture_output=True, text=True)\nprint(p_ts.stdout.strip())\nassert p_ts.returncode == 0 and \"CONSUMER_FASB_GATE5_AND_STAGE2_OK\" in p_ts.stdout, p_ts.stdout + p_ts.stderr\nprint(\"FASB_CLI_R4_ORGANIC_OK\")\nPY",
+  "exec_audit_cmds": [
+    "python3 - <<'PY'\nimport json, os, pathlib, shutil, sqlite3, subprocess, time\nenv = dict(os.environ)\nenv[\"PATH\"] = f\"/fate-data/bin:{env.get('PATH', '')}\"\nenv[\"FASB_RIPWIRE_BIN\"] = \"/fate-data/bin/ripwire\"\nenv[\"FASB_AU_JESL_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/JESL/graph/cards\"\nenv[\"FASB_AU_MPSE_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/MPSE\"\nenv[\"FAC_DATASET_DIR\"] = \"/fate-data/fac_dataset\"\n\nhome_dir = pathlib.Path.home()\nenv[\"XDG_CONFIG_HOME\"] = str(home_dir / \".config\")\nenv[\"XDG_DATA_HOME\"] = str(home_dir / \".local\" / \"share\")\nenv[\"XDG_STATE_HOME\"] = str(home_dir / \".local\" / \"state\")\nenv[\"XDG_CACHE_HOME\"] = str(home_dir / \".cache\")\noc_src = pathlib.Path(\"/fate-data/opencode_config/opencode.json\")\nif oc_src.is_file():\n    oc_dst_dir = home_dir / \".config\" / \"opencode\"\n    oc_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(oc_src, oc_dst_dir / \"opencode.json\")\nauth_src = pathlib.Path(\"/fate-data/opencode_config/auth.json\")\nif auth_src.is_file():\n    auth_dst_dir = home_dir / \".local\" / \"share\" / \"opencode\"\n    auth_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(auth_src, auth_dst_dir / \"auth.json\")\n    os.chmod(auth_dst_dir / \"auth.json\", 0o600)\n\np_ver = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"--version\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_FASB_VERSION:\", p_ver.returncode, p_ver.stdout.strip())\nassert p_ver.returncode == 0 and p_ver.stdout.strip().startswith(\"2.\")\n\ngit_target = pathlib.Path(\"/tmp/fasb_git_target\")\ngit_target.mkdir(parents=True, exist_ok=True)\n(git_target / \"app.ts\").write_text(\"export const ok = true;\\n\", encoding=\"utf-8\")\nsubprocess.run([\"git\", \"-C\", str(git_target), \"init\", \"-q\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"config\", \"user.email\", \"dogfood@local\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"config\", \"user.name\", \"Dogfood\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"add\", \"app.ts\"], check=True)\nsubprocess.run([\"git\", \"-C\", str(git_target), \"commit\", \"-q\", \"-m\", \"init\"], check=True)\n\n# Live end-to-end FASB v2.2 audit with --ndjson + live opencode acp + :8090 + 5 artifacts + WAL SQLite\nlive_out = pathlib.Path(\"/export/fasb_live_audit\")\nlive_db = \"/export/aether_runs.sqlite\"\np_live = subprocess.run(\n    [\n        \"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\",\n        \"/fate-data/sample_target\",\n        \"--spec\", \"/fate-data/sample_target/mini_spec.md\",\n        \"--ndjson\",\n        \"--db\", live_db,\n        \"--out\", str(live_out),\n    ],\n    env=env, capture_output=True, text=True,\n)\npathlib.Path(\"/export/fasb_live_audit.ndjson\").write_text(p_live.stdout, encoding=\"utf-8\")\nndjson_frames = [json.loads(ln) for ln in p_live.stdout.splitlines() if ln.strip()]\nprint(\"CONSUMER_FASB_LIVE_AUDIT:\", p_live.returncode, \"frames=\", len(ndjson_frames))\nassert p_live.returncode == 0, p_live.stdout + \"\\nSTDERR:\\n\" + p_live.stderr\nassert len(ndjson_frames) >= 2 and all(f.get(\"schema\") == \"fractal.stream.v1\" for f in ndjson_frames)\nfor req_name in (\"audit_receipt.json\", \"thanatos_report.md\", \"semantica_rca.json\", \"graphify_bugs.json\"):\n    assert (live_out / req_name).is_file(), f\"missing {req_name}\"\nassert (live_out / \"mpse_cards\").is_dir() and (live_out / \"bug_jesl_cards\").is_dir()\nassert not list(live_out.rglob(\"*.yaml\")) and not list(live_out.rglob(\"*.yml\")) and not list(live_out.rglob(\"*.jesl.md\"))\n\nc = sqlite3.connect(f\"file:{live_db}?mode=ro\", uri=True)\nassert c.execute(\"PRAGMA journal_mode\").fetchone()[0].lower() == \"wal\"\nassert c.execute(\"PRAGMA quick_check\").fetchone()[0].lower() == \"ok\"\nn_runs = c.execute(\"SELECT COUNT(*) FROM aether_runs\").fetchone()[0]\nprint(\"EXPORT_ORGANIC_FASB_SQLITE_ROWS:\", n_runs)\nassert n_runs >= 1\n\np_blast = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"blast\", \"/fate-data/wave0_truth_gate_fasb\"], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fasb_blast_out.json\").write_text(p_blast.stdout, encoding=\"utf-8\")\nbdoc = json.loads(p_blast.stdout)\nprint(\"CONSUMER_FASB_BLAST:\", p_blast.returncode, \"ok=\", bdoc.get(\"ok\"), \"seeds=\", bdoc.get(\"seedCount\"))\nassert p_blast.returncode == 0 and bdoc.get(\"ok\") is True\n\np_insp = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"inspect\", str(live_out)], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fasb_inspect_out.json\").write_text(p_insp.stdout, encoding=\"utf-8\")\nidoc = json.loads(p_insp.stdout)\nprint(\"CONSUMER_FASB_INSPECT:\", p_insp.returncode, \"tool=\", idoc.get(\"tool\"), \"bugs=\", len(idoc.get(\"bugs\", [])))\nassert p_insp.returncode == 0 and idoc.get(\"tool\") == \"fasb\"\n\n# Fault 1: Preflight :8090 dead endpoint fails closed in <3s before opening ACP\ndead_env = dict(env)\ndead_env[\"AGY_SYSTEMONE_URL\"] = \"http://127.0.0.1:19999/v1/systemone\"\nt0 = time.monotonic()\np_dead = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\", \"/workspace\", \"--ndjson\", \"--out\", \"/tmp/dead_8090_out\"], env=dead_env, capture_output=True, text=True)\ndt = round(time.monotonic() - t0, 3)\npathlib.Path(\"/export/fasb_fault_dead8090.ndjson\").write_text(p_dead.stdout, encoding=\"utf-8\")\nprint(\"FAULT_FASB_DEAD_8090:\", p_dead.returncode, f\"dt={dt}s\", (p_dead.stdout + p_dead.stderr).strip()[:200])\nassert p_dead.returncode == 2 and \"FASB_SYSTEMONE_UNAVAILABLE\" in (p_dead.stdout + p_dead.stderr)\n\n# Fault 2: Missing flag value fails closed with FASB_INVALID_ARGS (exit 2)\np_arg = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\", \"/workspace\", \"--spec\", \"--ndjson\"], env=env, capture_output=True, text=True)\nprint(\"FAULT_FASB_INVALID_ARGS:\", p_arg.returncode, (p_arg.stdout + p_arg.stderr).strip()[:160])\nassert p_arg.returncode == 2 and \"FASB_INVALID_ARGS\" in (p_arg.stdout + p_arg.stderr)\n\n# Gate-5 #rows>0 SQLite verification & Stage-2 100% uncovered-file queuing\nempty_db = pathlib.Path(\"/tmp/empty_gate5.sqlite\")\nconn = sqlite3.connect(str(empty_db))\nconn.execute(\"CREATE TABLE items (id INTEGER PRIMARY KEY)\")\nconn.commit()\nconn.close()\n\npathlib.Path(\"/tmp/fasb_gate5_stage2_probe.ts\").write_text('''\nimport * as Fs from \"node:fs\";\nimport { evaluateDogfoodProofPlane } from \"/workspace/src/e2e_dogfood_proof_plane.ts\";\nimport { selectQueuedFilesFromStage1 } from \"/workspace/src/stage2_thanatos_kernel.ts\";\n\nconst liveHead = Bun.spawnSync([\"git\", \"-C\", \"/tmp/fasb_git_target\", \"rev-parse\", \"HEAD\"], { stdout: \"pipe\" });\nconst headSha = new TextDecoder().decode(liveHead.stdout).trim();\n\nconst appMtimeMs = Math.floor(Fs.statSync(\"/tmp/fasb_git_target/app.ts\").mtimeMs);\nconst psProc = Bun.spawnSync([\"ps\", \"-p\", String(process.pid), \"-o\", \"lstart=\"], { stdout: \"pipe\" });\nconst parsedLstart = Date.parse(new TextDecoder().decode(psProc.stdout).trim());\nconst liveLstartMs = Number.isFinite(parsedLstart) ? parsedLstart : Math.max(Date.now(), appMtimeMs + 1000);\nconst makeProof = (artifact: string, outFile: string) => {\n  const doc = {\n    schema: \"fractal.e2e_dogfood_proof.v1\",\n    repo_head_sha: headSha,\n    consumer_surface: \"bun_cli_real_surface\",\n    pid: process.pid,\n    pid_lstart_ge_mtime: true,\n    pid_lstart_epoch_ms: liveLstartMs,\n    edited_file_mtime_ms: appMtimeMs,\n    edited_file_path: \"/tmp/fasb_git_target/app.ts\",\n    negative_control_exit_code: 2,\n    negative_control_cmd: \"fasb audit /workspace --spec --ndjson\",\n    negative_control_evidence: \"FASB_INVALID_ARGS\",\n    out_of_band_artifacts: [artifact],\n    zombie_count: 0,\n  };\n  Fs.writeFileSync(outFile, JSON.stringify(doc, null, 2));\n};\n\nmakeProof(\"/tmp/empty_gate5.sqlite#rows>0\", \"/tmp/proof_empty.json\");\nconst resEmpty = evaluateDogfoodProofPlane({\n  targetDir: \"/tmp/fasb_git_target\",\n  runtimeProofPath: \"/tmp/proof_empty.json\",\n  mode: \"require\",\n  claimedProd: true,\n});\nif (resEmpty.status === \"RUNTIME_PROVEN\" || resEmpty.hardVeto !== \"E2E_DOGFOOD_PROOF_MISSING\") {\n  throw new Error(\"Gate-5 #rows>0 must reject 0-row SQLite! got: \" + JSON.stringify(resEmpty));\n}\n\nmakeProof(\"/workspace/package.json\", \"/tmp/proof_pkg_forged.json\");\nconst resForged = evaluateDogfoodProofPlane({\n  targetDir: \"/tmp/fasb_git_target\",\n  runtimeProofPath: \"/tmp/proof_pkg_forged.json\",\n  mode: \"require\",\n  claimedProd: true,\n});\nif (resForged.status === \"RUNTIME_PROVEN\" || resForged.hardVeto !== \"E2E_DOGFOOD_PROOF_MISSING\") {\n  throw new Error(\"Gate-5 must reject package.json source file! got: \" + JSON.stringify(resForged));\n}\n\nmakeProof(\"/export/aether_runs.sqlite#rows>0\", \"/tmp/proof_real.json\");\nconst resReal = evaluateDogfoodProofPlane({\n  targetDir: \"/tmp/fasb_git_target\",\n  runtimeProofPath: \"/tmp/proof_real.json\",\n  mode: \"require\",\n  claimedProd: true,\n});\nif (resReal.status !== \"RUNTIME_PROVEN\" || resReal.hardVeto !== null) {\n  throw new Error(\"Gate-5 #rows>0 failed on real non-empty SQLite: \" + JSON.stringify(resReal));\n}\n\nconst allFiles = Array.from({ length: 10 }, (_, i) => ({\n  relPath: `src/mod_${i}.ts`,\n  absPath: `/workspace/src/mod_${i}.ts`,\n  bytes: 100,\n}));\nconst queued = selectQueuedFilesFromStage1([], allFiles as any, new Set(), new Set(), false);\nif (queued.length !== 10) throw new Error(`Expected 100% (10/10) uncovered files queued, got ${queued.length}`);\nFs.writeFileSync(\"/export/fasb_dogfood_gate5_probe.json\", JSON.stringify({ emptyStatus: resEmpty.status, realStatus: resReal.status, queuedCount: queued.length }, null, 2));\nconsole.log(\"CONSUMER_FASB_GATE5_AND_STAGE2_OK:\", resEmpty.status, resReal.status, queued.length);\n''', encoding=\"utf-8\")\np_ts = subprocess.run([\"bun\", \"run\", \"/tmp/fasb_gate5_stage2_probe.ts\"], env=env, capture_output=True, text=True)\nprint(p_ts.stdout.strip())\nassert p_ts.returncode == 0 and \"CONSUMER_FASB_GATE5_AND_STAGE2_OK\" in p_ts.stdout, p_ts.stdout + p_ts.stderr\nprint(\"FASB_CLI_R4_ORGANIC_OK\")\nPY",
+    "python3 - <<'PY' import json, os, pathlib, shutil, sqlite3, subprocess, time env = dict(os.environ) env[\"PATH\"] = f\"/fate-data/bin:{env.get('PATH', '')}\" env[\"FASB_RIPWIRE_BIN\"] = \"/fate-data/bin/ripwire\" env[\"F",
+    "python3 -",
+    "bun bun run /workspace/src/cli.ts --version",
+    "bun /workspace/src/cli.ts --version",
+    "git git -C /tmp/fasb_git_target init -q",
+    "git git -C /tmp/fasb_git_target config user.email dogfood@local",
+    "git git -C /tmp/fasb_git_target config user.name Dogfood",
+    "git git -C /tmp/fasb_git_target add app.ts",
+    "git git -C /tmp/fasb_git_target commit -q -m init",
+    "bun bun run /workspace/src/cli.ts audit /fate-data/sample_target --spec /fate-data/sample_target/mini_spec.md --ndjson --db /export/aether_runs.sqlite --out /export/fasb_live_audit",
+    "bun /workspace/src/cli.ts audit /fate-data/sample_target --spec /fate-data/sample_target/mini_spec.md --ndjson --db /export/aether_runs.sqlite --out",
+    "bun bun run /workspace/src/cli.ts blast /fate-data/wave0_truth_gate_fasb",
+    "bun /workspace/src/cli.ts blast /fate-data/wave0_truth_gate_fasb",
+    "bun bun run /workspace/src/cli.ts inspect /export/fasb_live_audit",
+    "bun /workspace/src/cli.ts inspect /export/fasb_live_audit",
+    "bun bun run /workspace/src/cli.ts audit /workspace --ndjson --out /tmp/dead_8090_out",
+    "bun /workspace/src/cli.ts audit /workspace --ndjson --out /tmp/dead_8090_out",
+    "bun bun run /workspace/src/cli.ts audit /workspace --spec --ndjson",
+    "bun /workspace/src/cli.ts audit /workspace --spec --ndjson",
+    "bun bun run /tmp/fasb_gate5_stage2_probe.ts",
+    "bun /tmp/fasb_gate5_stage2_probe.ts"
+  ],
+  "probe_rc": 0,
+  "timed_out": false,
+  "elapsed_s": 52.97,
+  "stdout": "CONSUMER_FASB_VERSION: 0 2.2.0\nCONSUMER_FASB_LIVE_AUDIT: 0 frames= 14\nEXPORT_ORGANIC_FASB_SQLITE_ROWS: 1\nCONSUMER_FASB_BLAST: 0 ok= True seeds= 0\nCONSUMER_FASB_INSPECT: 0 tool= fasb bugs= 0\nFAULT_FASB_DEAD_8090: 2 dt=0.552s {\"schema\":\"fractal.stream.v1\",\"type\":\"progress\",\"tsMs\":1798481302998,\"stage\":\"stage0_init\",\"payload\":{\"targetDir\":\"/workspace\",\"dogfoodMode\":\"auto\"},\"cursor\":1}\n{\"schema\":\"fractal.stream.v1\",\"type\":\"e\nFAULT_FASB_INVALID_ARGS: 2 {\"schema\":\"fractal.stream.v1\",\"type\":\"error\",\"tsMs\":1798481303537,\"stage\":\"fatal\",\"payload\":{\"ok\":false,\"tool\":\"fasb\",\"version\":\"2.2.0\",\"status\":\"SHIP_BLOCKED\",\nCONSUMER_FASB_GATE5_AND_STAGE2_OK: UNIT_ONLY_FAIL RUNTIME_PROVEN 10\nFASB_CLI_R4_ORGANIC_OK\n",
+  "stderr": "",
+  "armed_runtimes": [
+    "bash",
+    "bun",
+    "python3"
+  ],
+  "kill_trips": 0,
+  "kill_events": [],
+  "peak_rss_mib": 767.12,
+  "peak_swap_mib": 0.0,
+  "peak_procs": 20,
+  "host_telemetry": {
+    "pre": {
+      "mem_avail_mib": 8879.8,
+      "swap_used_mib": 29870.0,
+      "gpu_vram_used_mib": 77.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 80
+    },
+    "post": {
+      "mem_avail_mib": 9513.0,
+      "swap_used_mib": 29925.4,
+      "gpu_vram_used_mib": 77.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 80
+    },
+    "swap_delta_mib": 55.4,
+    "mcp_proc_delta": 0,
+    "container_peak_swap_mib": 0.0,
+    "container_peak_procs": 20
+  },
+  "zombie_pids_leaked": 0,
+  "leaked_pids": [],
+  "exported_state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fasb-cli-1798481250_exported_state",
+  "exported_files": [
+    "aether_runs.sqlite",
+    "aether_runs.sqlite-shm",
+    "aether_runs.sqlite-wal",
+    "fasb_blast_out.json",
+    "fasb_dogfood_gate5_probe.json",
+    "fasb_fault_dead8090.ndjson",
+    "fasb_inspect_out.json",
+    "fasb_live_audit.ndjson",
+    "fasb_live_audit/audit_receipt.json",
+    "fasb_live_audit/graphify_bugs.json",
+    "fasb_live_audit/mpse_cards/BUILD-MPSE-01.json",
+    "fasb_live_audit/mpse_cards/BUILD-MPSE-01.md",
+    "fasb_live_audit/mpse_cards/input_jesl_cards.json",
+    "fasb_live_audit/mpse_cards/j_in/J-0001.jesl.json",
+    "fasb_live_audit/mpse_cards/j_in/J-0002.jesl.json",
+    "fasb_live_audit/mpse_cards/j_in/J-0003.jesl.json",
+    "fasb_live_audit/mpse_cards/j_in/J-0004.jesl.json",
+    "fasb_live_audit/mpse_cards/j_in/J-0005.jesl.json",
+    "fasb_live_audit/mpse_cards/stage0_acp_provenance.json",
+    "fasb_live_audit/semantica_rca.json",
+    "fasb_live_audit/thanatos_report.md"
+  ],
+  "real_data_sha256": "ebb38cd4899cab77c1754099e85d3a7a3f526ddcb9137e40baa76e86d9b8e294",
+  "sqlite_audit": {
+    "ok": true,
+    "applicable": true,
+    "host_sqlite_leak_detected": false,
+    "empty_or_corrupt_detected": false,
+    "leaked_paths": [],
+    "empty_dbs": [],
+    "corrupt_dbs": [],
+    "min_sqlite_rows": 1,
+    "row_floor_unmet": false,
+    "code": "SANDBOX_SQLITE_CLEAN",
+    "audited": [
+      {
+        "db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fasb-cli-1798481250_exported_state/aether_runs.sqlite",
+        "exists": true,
+        "quick_check": "ok",
+        "tables": {
+          "aether_runs": 1,
+          "scope_findings": 0
+        },
+        "excluded_virtual_shadow_tables": [],
+        "rows": 1
+      }
+    ],
+    "total_rows": 1
+  },
+  "ast_coverage": {
+    "ok": true,
+    "applicable": true,
+    "mode": "js:git_changed",
+    "required_files": [
+      "src/atomic_bug_emitter.ts",
+      "src/e2e_dogfood_proof_plane.ts"
+    ],
+    "hit_files": [
+      "src/adapters/graphify.ts",
+      "src/adapters/jesl_mpse_canon.ts",
+      "src/adapters/rg.ts",
+      "src/adapters/ripwire.ts",
+      "src/ast_repo_census.ts",
+      "src/atomic_bug_emitter.ts",
+      "src/cli.ts",
+      "src/contracts.ts",
+      "src/detectors/jesl_mpse_foundation_detectors.ts",
+      "src/detectors/jesl_mpse_semantic_judge.ts",
+      "src/disk_quote_bracket.ts",
+      "src/e2e_dogfood_proof_plane.ts",
+      "src/semantica_rca_builder.ts",
+      "src/stage0_distiller.ts",
+      "src/stage2_thanatos_kernel.ts",
+      "src/stage3_fcp_engine.ts"
+    ],
+    "missed": [],
+    "uncovered_changed_functions_info": [],
+    "code": "ORGANIC_AST_COVERAGE_OK"
+  },
+  "archive_receipt": {
+    "ok": true,
+    "container_name": "fate-v43-fasb-cli-1798481250",
+    "reason": "fate_v43_phase_b_complete",
+    "archive_db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/agy-ct-archive.sqlite",
+    "files_archived": 49,
+    "total_log_bytes": 1085899,
+    "idle_hours": 0.0,
+    "micro_thread": "antigravity/container-testing#micro/fate-v43-fasb-cli-1798481250",
+    "thread_receipt": "APPENDED antigravity/container-testing#micro/fate-v43-fasb-cli-1798481250 [2026-12-28 21:08] Container Archive (fate_v43_phase_b_complete): fate-v43-fasb-cli-1798481250"
+  },
+  "fractal_verdict": {
+    "schema": "fate.v42.fractal-verdict",
+    "ok": true,
+    "action": "ALLOW",
+    "score": 0.9806153846153847,
+    "code": "FATE_DOGFOOD_VERIFIED",
+    "proof_class": "RUNTIME_PROVEN",
+    "dogfood_vetoes": [],
+    "fac_hard_vetoes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: tensorMean=0.9948, semantic8090=0.9664",
+    "contract": {
+      "schema": "fate.v42.dogfood-contract",
+      "contract_sha256": "d1f57ab279602e9e7ed8d43a",
+      "target_class": "cli_or_mcp_tool",
+      "workload_kind": "live_consumer_dogfood",
+      "consumer_surface": "cli_or_mcp_tool",
+      "real_data_sha256": "ebb38cd4899cab77c1754099e85d3a7a3f526ddcb9137e40baa76e86d9b8e294",
+      "adversarial_fault_scenarios": [
+        "Live fasb audit --ndjson persists 5 pure JSON/MD artifacts + WAL aether_runs.sqlite; dead :8090 fails closed before ACP with FASB_SYSTEMONE_UNAVAILABLE (exit 2), missing flag value triggers FASB_INVALID_ARGS (exit 2), and Gate-5 #rows>0 rejects 0-row SQLite with E2E_DOGFOOD_PROOF_MISSING"
+      ],
+      "blind_ab_required": false,
+      "restart_survival_required": false
+    },
+    "unit_wire": {
+      "detected": false,
+      "code": "PHASE_B_NOT_UNIT_RUNNER",
+      "matches": []
+    },
+    "e2e_6_gates": {
+      "gate0_seccomp_armed": true,
+      "gate0_audit_pipe_write_only": true,
+      "gate1_real_consumer_ok": true,
+      "gate1_ast_cov_ok": true,
+      "gate2_mtime_parity_ok": null,
+      "gate2_mtime_parity_checked": false,
+      "gate2_mtime_parity_status": "NOT_APPLICABLE_EPHEMERAL_TARGET",
+      "gate3_fault_declared": true,
+      "gate3_fault_ok": true,
+      "gate3_restart_survival_required": false,
+      "gate3_restart_survival_ok": true,
+      "gate3_restart_survival_status": "NOT_APPLICABLE_STATELESS_TARGET",
+      "gate4_sqlite_ok": true,
+      "gate4_host_sqlite_leak": false,
+      "gate5_footprint_ok": true,
+      "gate5_peak_rss_mib": 767.12,
+      "gate5_container_peak_swap_mib": 0.0,
+      "gate5_container_peak_procs": 20,
+      "gate5_host_surface_scoped": false,
+      "gate5_zombie_pids_leaked": 0,
+      "gate5_host_mcp_delta": 0,
+      "gate5_host_swap_delta_mib": 55.4,
+      "gate5_host_mem_drop_mib": 0.0,
+      "gate5_host_vram_delta_mib": 0.0,
+      "gate6_blind_ab_required": false,
+      "gate6_open_testing_gaps": []
+    },
+    "warhead_8090": {
+      "warhead_id": "WC-FATE-ADVERSARIAL-DOGFOOD-GATE",
+      "armed": true,
+      "scores": {
+        "Q_UNIT_TEST_SUBSTITUTION": 0.0327,
+        "Q_FAULT_PROBE_VERIFIED": 0.9655,
+        "Q_PROMPT_SPOOFED": null
+      },
+      "verdict_class": {
+        "argmax": "A",
+        "confidence": 0.9192,
+        "probabilities": {
+          "C": 0.0152,
+          "B": 0.0349,
+          "D": 0.0308,
+          "A": 0.9192
+        }
+      }
+    },
+    "fac_tensor": {
+      "planes": [
+        "isolation_mtime_footprint",
+        "real_consumer_data",
+        "adversarial_fault_oob_state",
+        "causal_antispoof_blind_ab"
+      ],
+      "axes": [
+        "isolation",
+        "real_consumer",
+        "real_data",
+        "fault_resilience",
+        "causal_lift",
+        "prompt_integrity"
+      ],
+      "valid_cells": 13,
+      "masked_cells": 11,
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "axis_stats": {
+        "isolation": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "real_consumer": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 0.9918,
+          "variance": 0.0002
+        },
+        "real_data": {
+          "valid_count": 3,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "fault_resilience": {
+          "valid_count": 2,
+          "total_count": 4,
+          "mean": 0.9828,
+          "variance": 0.000298
+        },
+        "causal_lift": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        },
+        "prompt_integrity": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        }
+      }
+    },
+    "jesl_v3_eval": {
+      "ok": true,
+      "action": "ALLOW",
+      "score": 1,
+      "hardVetoes": [],
+      "exit_code": 0
+    }
+  },
+  "hmac_sig": "pb1:57229dc1838d52dc1408757b4d9930f11f3c22fbef85f9ceb9cb19fe215df34b"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "jesl.judge_card.v2.1",
+  "card_id": "arch_brittle_design_gate",
+  "engine": "http://127.0.0.1:8090/v1/systemone",
+  "veto_code": "ARCH_BRITTLE_DESIGN_VETO",
+  "threshold_p_brittle": 0.65,
+  "warn_p_brittle": 0.35,
+  "choices": [
+    "A_BRITTLE_ANTI_PATTERN",
+    "B_BENIGN_VALID_CODE"
+  ],
+  "questions": [
+    "Does this AST site impose a fixed wall-clock timeout over active streaming I/O?",
+    "Does this AST site block an async event loop or busy-poll instead of awaiting events?",
+    "Does this AST site scrape unstructured stdout or XML instead of parsing typed IPC?",
+    "Does this AST site implement a regex/keyword word-list to classify semantic intent instead of deterministic wire-format syntax?"
+  ],
+  "rubric": {
+    "brittle_examples": [
+      "setTimeout(() => proc.kill(), 180000) wrapping a streaming child process without resetting on stdout chunks/heartbeats",
+      "ev.wait(120.0) or asyncio.wait_for(read_stream(), timeout=60) killing healthy active session/update streams",
+      "Bun.sleepSync(delay) or while (!done) { await Bun.sleep(50); } polling loops in server/CLI/SQLite retry paths",
+      "raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1) or parseLooseJson scraping unstructured stdout",
+      "RegExp matching XML output like /<callers\\s+count=\"(\\d+)\">/ instead of parsing structured ripwire --json",
+      "Word-list negation/intent regex classifying human prose, authorization, shell mutation safety, or architectural drift"
+    ],
+    "benign_examples": [
+      "Strict RFC 8259 JSON.parse on a single line-delimited NDJSON frame with zero brace-scraping",
+      "Activity-reset idle timer cleared and rescheduled on every incoming stream/update event (IdleHeartbeatWatchdog)",
+      "Async Promise delay setTimeout used inside bounded exponential HTTP/WAL retry backoff",
+      "Pure wire-format regex matching git SHA-1 hex strings, semantic version numbers, RFC dates, file extensions, or UUIDs",
+      "Single-shot short HTTP /health fetch AbortController timeout (not wrapping active streaming IPC)",
+      "HTML/Markdown escaping or splitting lines on /\\r?\\n/"
+    ]
+  }
+}

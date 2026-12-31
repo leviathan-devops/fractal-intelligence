@@ -1,0 +1,491 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-29T16:46:11Z",
+  "project": "afmc-v2",
+  "repoPath": "$FRACTAL_HOME/packages/afmc-v2",
+  "activeBranch": "main",
+  "headSha": "55ecbe5b61054cf778128f15eae4cc5ac69ddd40",
+  "headSha7": "55ecbe5",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/afmc-v2",
+      "head": "55ecbe5b6105",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "55ecbe5b6105",
+      "updatedAt": "2026-12-29T19:46:10+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified",
+      "commitSha12": "339e4cc4f38e",
+      "tagObjSha12": "c26447d6772a",
+      "subject": "checkpoint(AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified): Wave 1B B4 sealed: AFMC (Aether Fractal Machine Code) bench swallows closed, clean docs/AFMC_V2_SPEC.md authored, 19/19 pytest + FASB (0.7819) + FISB (0.9366) EXIT=0."
+    },
+    {
+      "tag": "AFMC-v2.1-FATE-v2.2-PhaseZ-Unlocked",
+      "commitSha12": "b99b8311ec87",
+      "tagObjSha12": "50ecae6698b1",
+      "subject": "FATE v2.2 RELEASE_GATE_UNLOCKED: 31/31 pytest, 14 directives + fac_core, Lock-20/21 0-defect, C1+C2 READY"
+    },
+    {
+      "tag": "AFMC-v2.1.1-FATE-v3.7-Verified",
+      "commitSha12": "d522c8f68c69",
+      "tagObjSha12": "9c56c5ba3728",
+      "subject": "AFMC v2.1.1 FATE v3.7 RELEASE_GATE_UNLOCKED (tree_sha256=13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8, PBT=132/132 3/3 mutants, C1/C2 READY 0 defects, Stage 4.5 ZT PASS)"
+    },
+    {
+      "tag": "AFMC-v2.2.0-EventDriven-E2E-Verified",
+      "commitSha12": "fa9297df54ea",
+      "tagObjSha12": "0d9fe14325c6",
+      "subject": "afmc-v2: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "55ecbe5b6105",
+      "tagObjSha12": "d4c859e1b1e8",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (afmc-v2@a780de3, tree=fc13b1564929, pb1/pbt1/tg1/ar1 PASS, C1=PASS(31) C2=PASS(14), 6db850af verified)"
+    }
+  ],
+  "commitCount": 34,
+  "commits": [
+    {
+      "sha": "55ecbe5b61054cf778128f15eae4cc5ac69ddd40",
+      "sha7": "55ecbe5",
+      "parents": [
+        "a780de3"
+      ],
+      "date": "2026-12-29T19:46:10+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (afmc-v2@a780de3, tree=fc13b1564929, pb1/pbt1/tg1/ar1 PASS, C1=PASS(31) C2=PASS(14), 6db850af verified)"
+    },
+    {
+      "sha": "a780de37883f8666988846e495cd0050a06d3a7b",
+      "sha7": "a780de3",
+      "parents": [
+        "79d7ac1"
+      ],
+      "date": "2026-12-28T05:25:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): close C1 F1..F5 (AST-backed regex_scorers_removed, computed verify_external, fail-closed CLI exit-2 I/O handling, Spec tier-cache doc, approved_cards + is_file ref checks)"
+    },
+    {
+      "sha": "79d7ac1bbeb059b6570f1ae2f6c81a8a9ee15065",
+      "sha7": "79d7ac1",
+      "parents": [
+        "88d857d"
+      ],
+      "date": "2026-12-28T04:58:48+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): guard agy-resolve-model subprocess so tier cache fallback runs on transient error"
+    },
+    {
+      "sha": "88d857d3e290b8c8052ce1a4d953c85430005f19",
+      "sha7": "88d857d",
+      "parents": [
+        "18974b7"
+      ],
+      "date": "2026-12-28T04:50:04+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): close C1 F1..F5 (require_axis_spread=True + real headroom cell, FASB status allowlist, @ORACLE min_score wiring, CLI subprocess bwrap probe, SPEC line sync)"
+    },
+    {
+      "sha": "18974b7c57cf335e4ea99a0ecd5b3c77c4bfd4eb",
+      "sha7": "18974b7",
+      "parents": [
+        "7e5a5c9"
+      ],
+      "date": "2026-12-28T04:33:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): use task.repo_fixture_dir in run_live_benchmark pre-execution baseline check"
+    },
+    {
+      "sha": "7e5a5c9a6dd8a130b5a2d6ba038cf130925f15dd",
+      "sha7": "7e5a5c9",
+      "parents": [
+        "d92f15d"
+      ],
+      "date": "2026-12-28T04:29:25+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): close all 4 C1 findings (fail-closed unknown --target & zero codename, live baseline-fail enforcement, full \u00a77.3 bwrap probe, 4/4 PBT spec sync)"
+    },
+    {
+      "sha": "d92f15d607f8a38ba0af8337f36484860b66d640",
+      "sha7": "d92f15d",
+      "parents": [
+        "b7c9bb6"
+      ],
+      "date": "2026-12-28T03:59:13+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): close ARG Macro findings (pin canonical trust roots, explicit --kg-root CLI flag, portable test fixture)"
+    },
+    {
+      "sha": "b7c9bb68a768424528ebb8b3b7c767627bf84aff",
+      "sha7": "b7c9bb6",
+      "parents": [
+        "dd10aeb"
+      ],
+      "date": "2026-12-28T03:48:26+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(afmc-v2): honor AFMC_KNOWLEDGE_GRAPHS_DIR and AFMC_AU_MAILBOX_APPROVED_DIR env overrides in link_verifier"
+    },
+    {
+      "sha": "dd10aeb57149b39ddc0f7f71a90cd0630a60c89e",
+      "sha7": "dd10aeb",
+      "parents": [
+        "21d8931"
+      ],
+      "date": "2026-12-28T03:45:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): close C1 findings (resolver-first light model, verify_links taint FAC veto, fail-closed unknown gate, manifest, 4/4 PBT mutants)"
+    },
+    {
+      "sha": "21d8931c3d408e757d445b36dd2dab903fcf0c4d",
+      "sha7": "21d8931",
+      "parents": [
+        "1ba702f"
+      ],
+      "date": "2026-12-28T03:16:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "docs(afmc): close C1 findings (sync 523B/22+0 conduit spec, live dogfood+PBT verification contract, exact line counts, compiler.py:116 regex)"
+    },
+    {
+      "sha": "1ba702fb9f40b6909b444af27408233e6c7b515e",
+      "sha7": "1ba702f",
+      "parents": [
+        "6907b80"
+      ],
+      "date": "2026-12-28T02:00:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(afmc): pin approved_mailbox_cards against real Fractal_Intelligence_Core card and fail-closed missing card"
+    },
+    {
+      "sha": "6907b8036aaa0555c426b4baac37ee9d35359145",
+      "sha7": "6907b80",
+      "parents": [
+        "db941b0"
+      ],
+      "date": "2026-12-28T01:41:18+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(pbt): fail closed in afmc_pbt_oracle when both delta_val and total_delta are absent"
+    },
+    {
+      "sha": "db941b01421b039f1a83e3bdb29e5794684c2fa9",
+      "sha7": "db941b0",
+      "parents": [
+        "6cce04e"
+      ],
+      "date": "2026-12-28T01:35:32+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): eliminate PGID close swallows, restore 60s idle cap, pin approved_mailbox_cards, and disambiguate PBT key"
+    },
+    {
+      "sha": "6cce04ef7a5edb161309556ffd66552467df8423",
+      "sha7": "6cce04e",
+      "parents": [
+        "122c696"
+      ],
+      "date": "2026-12-28T01:00:02+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(conduit): align afmc-v2.1 conduit check assertions to certified 22-card FIC v1.2"
+    },
+    {
+      "sha": "122c6966a8d6ab245050dadc71147bec7c40b8cd",
+      "sha7": "122c696",
+      "parents": [
+        "cd07312"
+      ],
+      "date": "2026-12-28T00:52:00+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(acp-close): guard os.getpgid when proc lacks pid attribute (fixes regression in test_acp_session_close)"
+    },
+    {
+      "sha": "cd073126def8cee94985fdba7b50c013e8537bae",
+      "sha7": "cd07312",
+      "parents": [
+        "91a5983"
+      ],
+      "date": "2026-12-28T00:50:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(acp-reader): guard _fail_all_pending when closed and align test_k03 to NDJSON_PROTOCOL_CORRUPT contract"
+    },
+    {
+      "sha": "91a59833edd6d640ea96c7d2ce31e56dfb4c6f4b",
+      "sha7": "91a5983",
+      "parents": [
+        "db99f6a"
+      ],
+      "date": "2026-12-28T00:50:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fail-closed): taint verify_links=False & reject in CLI, remove 60s clamp in semantic_judge watchdog, PGID teardown in LiveAcpSession"
+    },
+    {
+      "sha": "db99f6adb0977cbb40400fdd5c8b1c20fa248b40",
+      "sha7": "db99f6a",
+      "parents": [
+        "d2a5a22"
+      ],
+      "date": "2026-12-27T21:30:40+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2b): replace subprocess.run timeout in semantic_judge.py:428 with PyStreamWatchdog (TR-19)"
+    },
+    {
+      "sha": "d2a5a221ab62d454dfc9ddd1066993bdd36ea739",
+      "sha7": "d2a5a22",
+      "parents": [
+        "1195af2"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): replace hand-rolled polling loop & fixed subprocess timeouts with PyStreamWatchdog in afmc_live_acp_bench and verify_compiler"
+    },
+    {
+      "sha": "1195af272faa564e5d35dec4dd4e4934e82ff820",
+      "sha7": "1195af2",
+      "parents": [
+        "fa9297d"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy): lazy-load fac_core stream_watchdog for standalone isolation and fix probe swallows"
+    },
+    {
+      "sha": "fa9297df54ea6e1239c84b89d6625a42834bc4e3",
+      "sha7": "fa9297d",
+      "parents": [
+        "508c44b"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "AFMC-v2.2.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(afmc-v2): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "508c44bd1669fc83f9c09d2415b6e700969b5259",
+      "sha7": "508c44b",
+      "parents": [
+        "48d6f23"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(afmc-v2): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "48d6f23588b3ebf9e819d41909af380a96409a46",
+      "sha7": "48d6f23",
+      "parents": [
+        "1b92870"
+      ],
+      "date": "2026-12-27T00:55:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): wire PyStreamWatchdog + NDJSON into semantic_judge and verify_compiler (0 TR-19)"
+    },
+    {
+      "sha": "1b92870d3ceeea3ac38f101f88a45179f206078d",
+      "sha7": "1b92870",
+      "parents": [
+        "d522c8f"
+      ],
+      "date": "2026-12-27T00:37:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): remove stdout brace-scraping and replace ACP RPC wall-clock wait with activity-reset idle watchdog"
+    },
+    {
+      "sha": "d522c8f68c691ec8dcfb42151cc65891159355ad",
+      "sha7": "d522c8f",
+      "parents": [
+        "d499a43"
+      ],
+      "date": "2026-12-24T02:10:14+03:00",
+      "token": "",
+      "tags": [
+        "AFMC-v2.1.1-FATE-v3.7-Verified"
+      ],
+      "subject": "test(afmc-v2): emit explicit per-control negative rejection pass lines in bwrap_runtime_probe.py"
+    },
+    {
+      "sha": "d499a432d931f281b471e0207a8ab9fd11d409ba",
+      "sha7": "d499a43",
+      "parents": [
+        "5e7cc9e"
+      ],
+      "date": "2026-12-24T01:39:42+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): lazy PEP 562 DEFAULT_LIGHT_MODEL in afmc_live_acp_bench so bwrap probe runs with masked HOME"
+    },
+    {
+      "sha": "5e7cc9e8cc43c6ec73fa9429b8437c015bd5b222",
+      "sha7": "5e7cc9e",
+      "parents": [
+        "b86a6cd"
+      ],
+      "date": "2026-12-24T01:37:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(afmc-v2): add zero-stub stdlib bwrap_runtime_probe.py for FATE v3.0 isolated runtime verification"
+    },
+    {
+      "sha": "b86a6cd4458ec7aab8cc412312b16f25a6544748",
+      "sha7": "b86a6cd",
+      "parents": [
+        "08d3da7"
+      ],
+      "date": "2026-12-24T01:05:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): lazy PEP 562 verify_compiler exports in __init__.py so compiler works in isolated bwrap with zero stubs"
+    },
+    {
+      "sha": "08d3da72966a7e3f4064d5e19b5b97f37712b525",
+      "sha7": "08d3da7",
+      "parents": [
+        "b99b831"
+      ],
+      "date": "2026-12-24T01:00:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2): lazy verify_compiler import (zero probe stubs), fail-closed A/B regression gate (+0.0699 verified), and Stage 1.5 PBT invariants"
+    },
+    {
+      "sha": "b99b8311ec877ded6be8938dc55273a7497e3df0",
+      "sha7": "b99b831",
+      "parents": [
+        "64c1a36"
+      ],
+      "date": "2026-12-23T20:15:52+03:00",
+      "token": "",
+      "tags": [
+        "AFMC-v2.1-FATE-v2.2-PhaseZ-Unlocked"
+      ],
+      "subject": "fix(afmc-v2.1): reject bool atomicBugCount and non-list hardVetoes (K-01), record ACP reader close_errors (K-03)"
+    },
+    {
+      "sha": "64c1a36720b243609665786591eef2a5b8b9d2ea",
+      "sha7": "64c1a36",
+      "parents": [
+        "8692ba7"
+      ],
+      "date": "2026-12-23T20:04:59+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(afmc-v2.1): fail closed on FAC vetoes in CLI, out-of-range :8090 scores, unparseable FASB receipts, and zero-ref/approved edges"
+    },
+    {
+      "sha": "8692ba7bccbf710aee6ee0739410ad1f01d859a7",
+      "sha7": "8692ba7",
+      "parents": [
+        "339e4cc"
+      ],
+      "date": "2026-12-23T18:41:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(afmc-v2.1): add @CONDUIT/@DEEP_REF (14 directives), frozen fac_core bridge, bench CLI, and zero-regex :8090+FASB coding A/B fixtures"
+    },
+    {
+      "sha": "339e4cc4f38e2e2dbf0ceccb5e9f3033dfe24337",
+      "sha7": "339e4cc",
+      "parents": [
+        "282caa6"
+      ],
+      "date": "2026-12-23T01:14:45+03:00",
+      "token": "AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified",
+      "tags": [
+        "AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified"
+      ],
+      "subject": "checkpoint(AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified): Wave 1B B4 sealed: AFMC (Aether Fractal Machine Code) bench swallows closed, clean docs/AFMC_V2_SPEC.md authored, 19/19 pytest + FASB (0.7819) + FISB (0.9366) EXIT=0."
+    },
+    {
+      "sha": "282caa6749e9722204e1a7c976afed7b5afc5c37",
+      "sha7": "282caa6",
+      "parents": [],
+      "date": "2026-12-18T00:01:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(afmc-v2): verification-first AFMC v2 compiler, afmc-test sub-library, and live Hydrogen ACP bench"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified.png",
+      "sha16": "441dccbc2646f9e8",
+      "bytes": "155638"
+    },
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "a2712f78ca7cc919",
+      "bytes": "163924"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "a2712f78ca7cc919",
+      "bytes": "163924"
+    }
+  ],
+  "codegraphStats": {
+    "nodeCount": 444,
+    "edgeCount": 1472,
+    "fileCount": 27,
+    "nodesByKind": {
+      "class": 48,
+      "constant": 1,
+      "file": 27,
+      "function": 131,
+      "import": 144,
+      "method": 59,
+      "variable": 34
+    },
+    "edgesByKind": {
+      "calls": 623,
+      "contains": 417,
+      "extends": 10,
+      "imports": 191,
+      "instantiates": 150,
+      "references": 81
+    },
+    "filesByLanguage": {
+      "python": 26,
+      "typescript": 1
+    },
+    "dbSizeBytes": 1949696,
+    "walSizeBytes": 9521352,
+    "lastUpdated": 1798562772458
+  },
+  "mermaidDag": "flowchart TD\n  c_1195af2[\"1195af2 \u00b7 1195af2\"]\n  c_d2a5a22[\"d2a5a22 \u00b7 d2a5a22\"]\n  c_db99f6a[\"db99f6a \u00b7 db99f6a\"]\n  c_91a5983[\"91a5983 \u00b7 91a5983\"]\n  c_cd07312[\"cd07312 \u00b7 cd07312\"]\n  c_122c696[\"122c696 \u00b7 122c696\"]\n  c_6cce04e[\"6cce04e \u00b7 6cce04e\"]\n  c_db941b0[\"db941b0 \u00b7 db941b0\"]\n  c_6907b80[\"6907b80 \u00b7 6907b80\"]\n  c_1ba702f[\"1ba702f \u00b7 1ba702f\"]\n  c_21d8931[\"21d8931 \u00b7 21d8931\"]\n  c_dd10aeb[\"dd10aeb \u00b7 dd10aeb\"]\n  c_b7c9bb6[\"b7c9bb6 \u00b7 b7c9bb6\"]\n  c_d92f15d[\"d92f15d \u00b7 d92f15d\"]\n  c_7e5a5c9[\"7e5a5c9 \u00b7 7e5a5c9\"]\n  c_18974b7[\"18974b7 \u00b7 18974b7\"]\n  c_88d857d[\"88d857d \u00b7 88d857d\"]\n  c_79d7ac1[\"79d7ac1 \u00b7 79d7ac1\"]\n  c_a780de3[\"a780de3 \u00b7 a780de3\"]\n  c_55ecbe5[\"55ecbe5 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_1195af2 --> c_d2a5a22\n  c_d2a5a22 --> c_db99f6a\n  c_db99f6a --> c_91a5983\n  c_91a5983 --> c_cd07312\n  c_cd07312 --> c_122c696\n  c_122c696 --> c_6cce04e\n  c_6cce04e --> c_db941b0\n  c_db941b0 --> c_6907b80\n  c_6907b80 --> c_1ba702f\n  c_1ba702f --> c_21d8931\n  c_21d8931 --> c_dd10aeb\n  c_dd10aeb --> c_b7c9bb6\n  c_b7c9bb6 --> c_d92f15d\n  c_d92f15d --> c_7e5a5c9\n  c_7e5a5c9 --> c_18974b7\n  c_18974b7 --> c_88d857d\n  c_88d857d --> c_79d7ac1\n  c_79d7ac1 --> c_a780de3\n  c_a780de3 --> c_55ecbe5\n  br_main([\"branch: main\"]) -.-> c_55ecbe5"
+}

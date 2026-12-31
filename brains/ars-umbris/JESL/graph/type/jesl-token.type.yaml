@@ -1,0 +1,10 @@
+#: A frozen refusal token — one of the eight. The refusal vocabulary is closed.
+fields:
+  #: The exact bracketed token string.
+  id: String
+  #: The condition that fires it.
+  trigger: String
+  #: How to fix the card.
+  remedy: String
+  #: The file:line anchor, grep-verified.
+  anchor: String

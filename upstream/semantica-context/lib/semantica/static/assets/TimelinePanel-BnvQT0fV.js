@@ -1,0 +1,36 @@
+import{a as p,j as s}from"./query-vendor-CCrh9h3E.js";import{c as me}from"./index-eySgV_R-.js";import{D as ce,T as ue}from"./timeline-vendor-WyY-t3YQ.js";import{G as i}from"./graphTheme-BXdCqQkE.js";const re=new Date("1970-01-01T00:00:00Z"),pe=1e3*60*60*24,de=60;function oe(n,e){if(!n)return e;const t=new Date(n);return Number.isNaN(t.getTime())?e:t}function fe(n,e,t){return n<e?e:n>t?t:n}function xe({minDate:n,maxDate:e,now:t}){const a=oe(n,re),f=oe(e,t),x=f>a?f:a;return{minBound:a,maxBound:x,defaultTime:fe(t,a,x)}}function he(n,e){const t=e.getTime()-n.getTime();return Math.max(pe,Math.round(t/de))}const d="playhead",ge=500,be=1e3*60*60*24,ye=`
+  .sem-timeline-wrap .vis-timeline { border: none !important; background: transparent !important; overflow: visible !important; }
+  .sem-timeline-wrap .vis-panel.vis-background, .sem-timeline-wrap .vis-panel.vis-center { background: transparent !important; }
+  .sem-timeline-wrap .vis-panel { border-color: ${i.ui.timeline.border} !important; }
+  .sem-timeline-wrap .vis-time-axis .vis-text {
+    color: ${i.ui.timeline.text} !important;
+    font-size: 11px !important;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace !important;
+    padding-top: 3px !important;
+  }
+  .sem-timeline-wrap .vis-time-axis .vis-text.vis-major {
+    color: ${i.ui.timeline.textStrong} !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+  }
+  .sem-timeline-wrap .vis-time-axis .vis-grid.vis-minor { border-color: ${i.ui.timeline.gridMinor} !important; }
+  .sem-timeline-wrap .vis-time-axis .vis-grid.vis-major { border-color: ${i.ui.timeline.gridMajor} !important; }
+  .sem-timeline-wrap .vis-custom-time.${d} {
+    background: ${i.ui.timeline.playheadSoft} !important;
+    width: 2px !important;
+    cursor: ew-resize !important;
+    z-index: 5 !important;
+  }
+  .sem-timeline-wrap .vis-custom-time.${d} > .vis-custom-time-marker {
+    background: ${i.ui.timeline.playhead} !important;
+    color: ${i.ui.text.inverse} !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    border-radius: 3px !important;
+    padding: 1px 5px !important;
+    white-space: nowrap !important;
+    box-shadow: 0 0 8px rgba(98, 226, 205, 0.45) !important;
+  }
+  .sem-timeline-wrap .vis-current-time { display: none !important; }
+  .sem-timeline-wrap .vis-panel.vis-left { display: none !important; }
+`;function R(n){return`${n.getFullYear()}/${String(n.getMonth()+1).padStart(2,"0")}`}function Te(n){const e=me.c(55),{onTimeChange:t,minDate:a,maxDate:f}=n,x=p.useRef(null),$=p.useRef(null),j=p.useRef(re),D=p.useRef(null),[m,se]=p.useState(!1);let k;e[0]===Symbol.for("react.memo_cache_sentinel")?(k=R(re),e[0]=k):k=e[0];const[Z,P]=p.useState(k);let C;e[1]===Symbol.for("react.memo_cache_sentinel")?(C=new Date,e[1]=C):C=e[1];const le=C;let I;e[2]!==f||e[3]!==a?(I=xe({minDate:a,maxDate:f,now:le}),e[2]=f,e[3]=a,e[4]=I):I=e[4];const{minBound:r,maxBound:o,defaultTime:l}=I;let B,z;e[5]!==l||e[6]!==o||e[7]!==r||e[8]!==t?(B=()=>{if(!x.current)return;const c=$.current;if(!c){const u=new ce([]),ae={height:"100%",min:r,max:o,start:r,end:o,showCurrentTime:!1,zoomable:!0,moveable:!0,zoomMin:be,zoomMax:252288e7,showMajorLabels:!0,showMinorLabels:!0,orientation:{axis:"bottom"},margin:{item:0,axis:0},selectable:!1,stack:!1},E=new ue(x.current,u,ae);return $.current=E,j.current=l,E.addCustomTime(l,d),E.on("timechange",M=>{M.id===d&&(j.current=M.time,E.setCustomTime(M.time,d),t(M.time),P(R(M.time)))}),t(l),P(R(l)),()=>{E.destroy(),$.current=null}}c.setOptions({min:r,max:o,start:r,end:o}),j.current=l,c.setCustomTime(l,d),t(l),P(R(l))},z=[l,o,r,t],e[5]=l,e[6]=o,e[7]=r,e[8]=t,e[9]=B,e[10]=z):(B=e[9],z=e[10]),p.useEffect(B,z);let A;e[11]!==o||e[12]!==r||e[13]!==t?(A=()=>{D.current||(D.current=setInterval(()=>{const c=$.current;if(!c)return;const u=new Date(j.current.getTime()+he(r,o));u>=o&&u.setTime(r.getTime()),j.current=u,c.setCustomTime(u,d),t(u),P(R(u))},ge))},e[11]=o,e[12]=r,e[13]=t,e[14]=A):A=e[14];const q=A;let F;e[15]===Symbol.for("react.memo_cache_sentinel")?(F=()=>{D.current&&(clearInterval(D.current),D.current=null)},e[15]=F):F=e[15];const K=F;let L;e[16]!==q?(L=()=>{se(c=>c?(K(),!1):(q(),!0))},e[16]=q,e[17]=L):L=e[17];const Q=L;let N,Y;e[18]===Symbol.for("react.memo_cache_sentinel")?(Y=()=>()=>K(),N=[K],e[18]=N,e[19]=Y):(N=e[18],Y=e[19]),p.useEffect(Y,N);let O,H,V;e[20]===Symbol.for("react.memo_cache_sentinel")?(O={position:"relative",width:"100%",height:"90px",borderTop:`1px solid ${i.ui.timeline.border}`,background:i.ui.timeline.background,backdropFilter:"blur(16px)",WebkitBackdropFilter:"blur(16px)",display:"flex",alignItems:"stretch",flexShrink:0},H=s.jsx("style",{children:ye}),V={display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:4,padding:"0 16px",borderRight:`1px solid ${i.ui.timeline.border}`,minWidth:80,flexShrink:0},e[20]=O,e[21]=H,e[22]=V):(O=e[20],H=e[21],V=e[22]);const X=m?"Pause Evolution":"Play Evolution",ee=`1.5px solid ${m?i.ui.control.activeBorder:i.ui.control.defaultBorder}`,te=m?i.ui.timeline.playheadSoft:i.ui.control.defaultBg,ie=m?"0 0 10px rgba(98, 226, 205, 0.32)":"none";let h;e[23]!==ee||e[24]!==te||e[25]!==ie?(h={width:34,height:34,borderRadius:"50%",border:ee,background:te,color:i.ui.timeline.playhead,cursor:"pointer",display:"flex",alignItems:"center",justifyContent:"center",transition:"all 0.2s",boxShadow:ie},e[23]=ee,e[24]=te,e[25]=ie,e[26]=h):h=e[26];let g;e[27]!==m?(g=m?s.jsxs("svg",{width:"14",height:"14",viewBox:"0 0 24 24",fill:"currentColor",children:[s.jsx("rect",{x:"6",y:"4",width:"4",height:"16"}),s.jsx("rect",{x:"14",y:"4",width:"4",height:"16"})]}):s.jsx("svg",{width:"14",height:"14",viewBox:"0 0 24 24",fill:"currentColor",children:s.jsx("polygon",{points:"5,3 19,12 5,21"})}),e[27]=m,e[28]=g):g=e[28];let b;e[29]!==X||e[30]!==h||e[31]!==g||e[32]!==Q?(b=s.jsx("button",{id:"temporal-play-btn",onClick:Q,title:X,style:h,children:g}),e[29]=X,e[30]=h,e[31]=g,e[32]=Q,e[33]=b):b=e[33];const ne=m?i.ui.timeline.playhead:i.ui.timeline.text;let y;e[34]!==ne?(y={fontSize:10,color:ne,fontFamily:"monospace",letterSpacing:"0.04em",transition:"color 0.2s"},e[34]=ne,e[35]=y):y=e[35];let v;e[36]!==Z||e[37]!==y?(v=s.jsx("span",{style:y,children:Z}),e[36]=Z,e[37]=y,e[38]=v):v=e[38];let w;e[39]!==b||e[40]!==v?(w=s.jsxs("div",{style:V,children:[b,v]}),e[39]=b,e[40]=v,e[41]=w):w=e[41];let W;e[42]===Symbol.for("react.memo_cache_sentinel")?(W={position:"absolute",top:5,left:100,fontSize:10,fontWeight:600,letterSpacing:"0.1em",color:i.ui.text.subtle,textTransform:"uppercase",pointerEvents:"none",zIndex:2},e[42]=W):W=e[42];let S;e[43]!==r?(S=r.getFullYear(),e[43]=r,e[44]=S):S=e[44];let _;e[45]!==o?(_=o.getFullYear(),e[45]=o,e[46]=_):_=e[46];let T;e[47]!==S||e[48]!==_?(T=s.jsxs("div",{style:W,children:["Temporal Scrubber · ",S,"-",_]}),e[47]=S,e[48]=_,e[49]=T):T=e[49];let G;e[50]===Symbol.for("react.memo_cache_sentinel")?(G={flex:1,overflow:"hidden",position:"relative"},e[50]=G):G=e[50];let J;e[51]===Symbol.for("react.memo_cache_sentinel")?(J=s.jsx("div",{className:"sem-timeline-wrap",style:G,children:s.jsx("div",{ref:x,style:{width:"100%",height:"100%",position:"relative"}})}),e[51]=J):J=e[51];let U;return e[52]!==w||e[53]!==T?(U=s.jsxs("div",{style:O,children:[H,w,T,J]}),e[52]=w,e[53]=T,e[54]=U):U=e[54],U}export{Te as TimelinePanel};

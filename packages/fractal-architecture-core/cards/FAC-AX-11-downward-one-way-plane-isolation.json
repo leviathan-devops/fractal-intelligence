@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-11",
+  "name": "Downward One-Way Plane Isolation & Zero Orphan Modules",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "L4→L0 Strict Stratum Ordering & Root-to-Module Reachability",
+  "jesl_guard": "DAG_CYCLE_VIOLATION",
+  "csa_ref": "fac_core.fcp_dag | ripwire:impact+find_referencing_symbols",
+  "tldr": "Every codebase MUST organize modules into strict downward dependency strata (L4 → L3 → L2 → L1 → L0) with zero upward or cross-plane import edges, zero circular dependencies, and zero unwired orphan production files (OBJECT_UNWIRED == 0 verified via Ripwire AST and Graphify).",
+  "impulse_root_cured": "Adding quick upward imports from L1/L0 into L3/L4 helpers or writing clean unit-tested modules that are never wired to any live CLI, hook, or API entrypoint.",
+  "anchor": "FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §1, §12; SPRINT_1_E1_TENSOR_DAG_CAD_BLUEPRINT.md §1",
+  "companion_md": "FAC-AX-11-downward-one-way-plane-isolation.md"
+}

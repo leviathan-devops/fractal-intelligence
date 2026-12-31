@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0003",
+  "claimSource": "src/fac_sdk_bridge.ts:2",
+  "targetFiles": [
+    "src/fac_sdk_bridge.ts",
+    "src/canon_reader.ts"
+  ],
+  "claimText": "fac_sdk_bridge.ts runs @fac/core and @fac/effect in-process with golden-24 parity <=1e-9 and no shadow classes; canon_reader.ts reads AU cards strictly O_RDONLY.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1723
+}

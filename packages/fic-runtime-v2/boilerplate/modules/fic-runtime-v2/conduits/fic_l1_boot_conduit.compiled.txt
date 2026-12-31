@@ -1,0 +1,6 @@
+[FIC-V2-L1|AFMC2.1|CAP=950B]
+SOLVE:parent_before_leaf:pin schemas,ports,exit_walls FIRST;freeze parent;inpaint leaves;async parallel default
+TENSOR:ValidMask+Var>0:stratify axes;mask missing valid=false(0 infill);Var(axis)>0 anti-clone;zero regex intent
+VETO:-Infinity(fail-closed):EXERCISED_EMPTY|ROW_AS_PROOF|SELF_MIRROR_THEATER|HOOK_CWD_DEFECT|UNTESTED_INFLUENCE_H1
+GATES:au_read_card|semantica_query_decisions|jesl-v3-kernel fta-eval -|fasb+fisb
+DEEP_REF:Fractal_Intelligence_Core via au_read_card[AX-01..15,EP-01..07]

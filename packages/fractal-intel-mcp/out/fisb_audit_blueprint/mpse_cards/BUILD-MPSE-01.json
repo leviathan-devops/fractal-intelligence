@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "companion_md": "BUILD-MPSE-01.md",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "Fractal Intelligence Unified MCP CAD Blueprint — Deterministic Mode-A Distillation",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FCP fractal-intelligence-unified-mcp: deterministic substrate compilation, scale-stratified async job routing, read-only canon, and fail-closed output firewall",
+  "jesl_guard": "YAML_FORBIDDEN: pure RFC 8259 JSON and pure Markdown only; no .yaml/.yml writes or YAML frontmatter. JESL D-10/D-11/F023: no LLM nodes inside deterministic verification kernels, no non-JSON JESL cards, no channel swallows. MPSE-MATH-WINS: explicit equations, thresholds, and exit-2/HARD_DENY/-Infinity gates over prose-only cards.",
+  "csa_ref": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md §0-§7; FIC-AX-01/02/03/04/06/08/09/10; AU_RO_MOUNT; YAML_FORBIDDEN; Semantica SEALED decisions: none active",
+  "tldr": "One deterministic Bun/Effect-TS stdio JSON-RPC 2.0 server exposes 16 typed fi_* MCP tools across six frozen substrates plus rg and ripwire; long FASB/FISB audits run as detached SQLite WAL jobs, canon is read-only, child FD-1 is isolated, payloads are <=32 KB with file:// artifacts, and every failure is a typed fail-closed token.",
+  "impulse_root_cured": "Consolidates six ad-hoc Fractal CLI/SDK surfaces behind one typed contract, removing shell interpolation, shadow engines, YAML drift, blocking stdio audits, silent fallback, and mixed rg/ripwire responsibilities.",
+  "anchor": "src/mcp_server.ts; src/runtime_layers.ts; src/tool_validator.ts; src/output_firewall.ts; src/job_supervisor.ts; runs.sqlite WAL; fasb-cli@e843bef; fisb-cli@b66c4f3; fractal-architecture-core@c7b8470; jesl-v3-kernel@9c23544; fia-fta-core@3bc328f",
+  "pass2_fcp_enrichment": {
+    "status": "FIC_ALIGNED",
+    "matrix_score": 0.8242941176470588,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "risk_prob": 0.0019,
+    "blast_hops": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

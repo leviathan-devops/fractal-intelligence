@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0003",
+  "claimSource": "src/fac_sdk_bridge.ts:1",
+  "targetFiles": [
+    "src/fac_sdk_bridge.ts",
+    "src/contracts.ts"
+  ],
+  "claimText": "fac_sdk_bridge.ts calls real @fac/core in-process and enforces golden-24 parity drift <= 1e-9 with zero local BmtcaMatcher, DecisionMatrix, or FcpDag classes.",
+  "boundAxioms": [
+    "FAC-AX-11",
+    "FAC-AX-01"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.2849
+}

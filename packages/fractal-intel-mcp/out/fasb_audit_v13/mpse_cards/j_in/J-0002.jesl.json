@@ -1,0 +1,17 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0002",
+  "claimSource": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:48",
+  "targetFiles": [
+    "src/brain_job_supervisor.ts",
+    "src/job_store.ts",
+    "src/mcp_server.ts"
+  ],
+  "claimText": "brain_job_supervisor.ts detaches fasb/fisb audits into runs.sqlite WAL (busy_timeout=15000), returning a run_id so mcp_server.ts keeps answering fi_substrate_health in <=500ms.",
+  "boundAxioms": [
+    "FAC-AX-03",
+    "FAC-AX-04"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1455
+}

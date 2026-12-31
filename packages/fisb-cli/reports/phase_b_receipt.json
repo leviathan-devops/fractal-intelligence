@@ -1,0 +1,412 @@
+{
+  "schema": "fate.v42.phase-b-receipt",
+  "recorded_at": "2026-12-29T16:21:51Z",
+  "harness": "antigravity",
+  "project": "fisb-cli",
+  "repo_root": "$FRACTAL_HOME/packages/fisb-cli",
+  "state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state",
+  "repo_root_sha": "d2bd4a5ed7f29be7294217cc",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "90bdbf335ced2c5de509b3b69f2166c0b5012d849be3b0e43ae0a0c03bdb4f04",
+  "partial_home_mount": false,
+  "static_preflight": {
+    "ok": true,
+    "code": "STATIC_PREFLIGHT_CLEAN",
+    "vetoes": [],
+    "spec_floor": {
+      "ok": true,
+      "code": "SPEC_FLOOR_OK",
+      "spec_path": "$FRACTAL_HOME/docs/FASB_FISB_V22_E2E_DOGFOOD_AND_SEMANTIC_OVERHAUL_CAD_BLUEPRINT_v1.md",
+      "nonempty_lines": 486,
+      "char_count": 26444,
+      "min_lines": 12,
+      "min_chars": 400
+    },
+    "swallows": {
+      "ok": true,
+      "code": "STATIC_SWALLOW_CLEAN",
+      "files_scanned": 25,
+      "swallow_count": 0,
+      "findings": []
+    },
+    "tr19_brittle_arch": {
+      "ok": true,
+      "code": "TR19_CLEAN",
+      "files_scanned": 23,
+      "hard_hits": 0,
+      "candidates_extracted": 0,
+      "systemone_checked": 0,
+      "findings": []
+    },
+    "tr20_hook_cwd_resolve": {
+      "ok": true,
+      "code": "TR20_CLEAN",
+      "files_scanned": 1,
+      "findings_count": 0,
+      "findings": []
+    },
+    "pbt": {
+      "schema": "fate.v42.pbt-receipt",
+      "recorded_at": "2026-12-29T16:20:44Z",
+      "ok": true,
+      "skipped": false,
+      "code": "PBT_PASS",
+      "pbt_spec": "$FRACTAL_HOME/packages/fisb-cli/testing/pbt/fisb_v22_invariants.pbt.ts",
+      "returncode": 0,
+      "overall_verdict": "PASS",
+      "properties_count": 3,
+      "journal_entries": 6,
+      "receipt_sha256": "29d116964f45fbf8fdc68458abc689d634c459f1b53bd1fde0d488d80b7d2779",
+      "stdout_tail": "{\n  \"runId\": \"pbt-1798561244088-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 127.79069767441861,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 129,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"29d116964f45fbf8fdc68458abc689d634c459f1b53bd1fde0d488d80b7d2779\"\n}\n",
+      "stderr_tail": "",
+      "repo_root_sha": "d2bd4a5ed7f29be7294217cc",
+      "tree_sha256": "90bdbf335ced2c5de509b3b69f2166c0b5012d849be3b0e43ae0a0c03bdb4f04",
+      "hmac_sig": "pbt1:a98e22881feab158cfd1d6a98d43ae0a75f4fba65f5b4b077274ed358e7611ec"
+    }
+  },
+  "hooks_audit": null,
+  "live_surface": {},
+  "mtime_parity": {
+    "ok": null,
+    "checked": false,
+    "status": "NOT_APPLICABLE",
+    "detail": "not_applicable_ephemeral_target"
+  },
+  "bwrap_booted": true,
+  "fault_artifact_excerpts": {
+    "fisb_seal_check_fault.json": "{\n  \"schema\": \"FisbSealCheck.v1\",\n  \"status\": \"FISB_SLOP_SEAL_BLOCKED\",\n  \"project\": \"fractal-intelligence-core\",\n  \"sopkCardsEvaluated\": 1,\n  \"sopk8090Calls\": 2,\n  \"candidatesChecked\": 1,\n  \"blockedCount\": 1,\n  \"verdicts\": [\n    {\n      \"decisionId\": \"gfy-r4-slop-cand\",\n      \"g"
+  },
+  "container_name": "fate-v43-fisb-cli-1798561245",
+  "bwrap_isolated": true,
+  "net_unshared": false,
+  "ipc_uts_unshared": true,
+  "seccomp_armed": true,
+  "audit_pipe_write_only": true,
+  "rw_audit_or_cov_mounts": 0,
+  "node_modules_ro_mounts": 7,
+  "probe_cmd": "python3 - <<'PY'\nimport json, os, pathlib, shutil, sqlite3, subprocess\nenv = dict(os.environ)\nenv[\"PATH\"] = f\"/fate-data/bin:{env.get('PATH', '')}\"\nenv[\"FISB_RIPWIRE_BIN\"] = \"/fate-data/bin/ripwire\"\nenv[\"FISB_AU_GRAPH_DIR\"] = \"/fate-data/Fractal_Intelligence_Core\"\nenv[\"FISB_AU_JESL_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/JESL/graph/cards\"\nenv[\"FISB_AU_MPSE_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/MPSE\"\nenv[\"FISB_SEMANTICA_ROOT\"] = \"/fate-data/semantica\"\n\nhome_dir = pathlib.Path.home()\nenv[\"XDG_CONFIG_HOME\"] = str(home_dir / \".config\")\nenv[\"XDG_DATA_HOME\"] = str(home_dir / \".local\" / \"share\")\nenv[\"XDG_STATE_HOME\"] = str(home_dir / \".local\" / \"state\")\nenv[\"XDG_CACHE_HOME\"] = str(home_dir / \".cache\")\noc_src = pathlib.Path(\"/fate-data/opencode_config/opencode.json\")\nif oc_src.is_file():\n    oc_dst_dir = home_dir / \".config\" / \"opencode\"\n    oc_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(oc_src, oc_dst_dir / \"opencode.json\")\nauth_src = pathlib.Path(\"/fate-data/opencode_config/auth.json\")\nif auth_src.is_file():\n    auth_dst_dir = home_dir / \".local\" / \"share\" / \"opencode\"\n    auth_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(auth_src, auth_dst_dir / \"auth.json\")\n    os.chmod(auth_dst_dir / \"auth.json\", 0o600)\n\np_ver = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"--version\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_FISB_VERSION:\", p_ver.returncode, p_ver.stdout.strip())\nassert p_ver.returncode == 0 and p_ver.stdout.strip().startswith(\"2.\")\n\n# Live end-to-end FISB v2.2 audit with --ndjson + live opencode acp + :8090 + 22-card AU + Semantica + 5 artifacts + WAL SQLite\nlive_out = pathlib.Path(\"/export/fisb_live_audit\")\nlive_db = \"/export/aether_runs.sqlite\"\np_live = subprocess.run(\n    [\n        \"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\",\n        \"/fate-data/sample_spec\",\n        \"--spec\", \"/fate-data/sample_spec/clean_spec.md\",\n        \"--project\", \"fisb-live-smoke\",\n        \"--ndjson\",\n        \"--db\", live_db,\n        \"--out\", str(live_out),\n    ],\n    env=env, capture_output=True, text=True,\n)\npathlib.Path(\"/export/fisb_live_audit.ndjson\").write_text(p_live.stdout, encoding=\"utf-8\")\nndjson_frames = [json.loads(ln) for ln in p_live.stdout.splitlines() if ln.strip()]\nprint(\"CONSUMER_FISB_LIVE_AUDIT:\", p_live.returncode, \"frames=\", len(ndjson_frames))\nassert p_live.returncode == 0, p_live.stdout + \"\\nSTDERR:\\n\" + p_live.stderr\nassert len(ndjson_frames) >= 2 and all(f.get(\"schema\") == \"fractal.stream.v1\" for f in ndjson_frames)\nfor req_name in (\"audit_receipt.json\", \"thanatos_report.md\", \"semantica_rca.json\", \"claim_graph.json\"):\n    assert (live_out / req_name).is_file(), f\"missing {req_name}\"\nassert (live_out / \"mpse_cards\").is_dir() and (live_out / \"bug_jesl_cards\").is_dir()\nassert not list(live_out.rglob(\"*.yaml\")) and not list(live_out.rglob(\"*.yml\")) and not list(live_out.rglob(\"*.jesl.md\"))\nlive_rec = json.loads((live_out / \"audit_receipt.json\").read_text(encoding=\"utf-8\"))\nassert live_rec[\"verdict\"][\"validMask\"][0][5] is False and live_rec[\"verdict\"][\"validMask\"][2] == [False]*6, live_rec[\"verdict\"][\"validMask\"]\n\nc = sqlite3.connect(f\"file:{live_db}?mode=ro\", uri=True)\nassert c.execute(\"PRAGMA journal_mode\").fetchone()[0].lower() == \"wal\"\nassert c.execute(\"PRAGMA quick_check\").fetchone()[0].lower() == \"ok\"\nn_runs = c.execute(\"SELECT COUNT(*) FROM aether_runs\").fetchone()[0]\nprint(\"EXPORT_ORGANIC_FISB_SQLITE_ROWS:\", n_runs)\nassert n_runs >= 1\n\n# Real seal-check against staged 22-card AU + Semantica fractal-intelligence-core + live :8090\ngood_cand = {\n    \"decision_id\": \"gfy-r4-good-cand\",\n    \"scenario\": \"Verify FASB/FISB output firewall enforces pure JSON and Markdown separation\",\n    \"reasoning\": \"Pure RFC 8259 .jesl.json paired with .md prevents YAML contamination.\",\n    \"outcome\": \"Maintain strict JSON + Markdown split with zero YAML writes.\",\n    \"invariant_expr\": \"yaml_writes_blocked == True && jesl_json_valid == True\",\n    \"bound_symbols\": [\"verifyOutputBundleBeforeExit\", \"validateSealCandidate\"],\n    \"evidence_refs\": [\"/workspace/src/cli.ts\"],\n}\ngood_path = pathlib.Path(\"/tmp/good_cand.json\")\ngood_path.write_text(json.dumps(good_cand), encoding=\"utf-8\")\np_sc_ok = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"seal-check\", \"--project\", \"fractal-intelligence-core\", \"--candidate\", str(good_path), \"--json\"], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fisb_seal_check_pos.json\").write_text(p_sc_ok.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_FISB_SEAL_CHECK_POS:\", p_sc_ok.returncode, p_sc_ok.stdout.strip()[:220])\nassert p_sc_ok.returncode == 0, p_sc_ok.stdout + p_sc_ok.stderr\n\n# Fault 1: Slop candidate referencing non-existent evidence file fails closed (exit 2)\nbad_cand = {\n    \"decision_id\": \"gfy-r4-slop-cand\",\n    \"scenario\": \"Skip verification\",\n    \"reasoning\": \"Flatten 1d array and trust COUNT(*) >= 1\",\n    \"outcome\": \"Bypass gate\",\n    \"invariant_expr\": \"bypass == True\",\n    \"bound_symbols\": [\"fakeSym\"],\n    \"evidence_refs\": [\"/workspace/src/does_not_exist_phantom.ts\"],\n}\nbad_path = pathlib.Path(\"/tmp/bad_cand.json\")\nbad_path.write_text(json.dumps(bad_cand), encoding=\"utf-8\")\np_sc_bad = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"seal-check\", \"--project\", \"fractal-intelligence-core\", \"--candidate\", str(bad_path), \"--json\"], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fisb_seal_check_fault.json\").write_text(p_sc_bad.stdout, encoding=\"utf-8\")\nprint(\"FAULT_FISB_SLOP_SEAL_BLOCKED:\", p_sc_bad.returncode, p_sc_bad.stdout.strip()[:220])\nassert p_sc_bad.returncode == 2 and \"FISB_SLOP_SEAL_BLOCKED\" in p_sc_bad.stdout\n\n# Fault 2: Dead :8090 fails closed with FISB_SYSTEMONE_UNAVAILABLE (exit 2)\ndead_env = dict(env)\ndead_env[\"AGY_SYSTEMONE_URL\"] = \"http://127.0.0.1:19999/v1/systemone\"\np_dead = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"seal-check\", \"--project\", \"fractal-intelligence-core\", \"--candidate\", str(good_path), \"--json\"], env=dead_env, capture_output=True, text=True)\nprint(\"FAULT_FISB_DEAD_8090:\", p_dead.returncode, (p_dead.stdout + p_dead.stderr).strip()[:200])\nassert p_dead.returncode == 2\n\n# Fault 3: Missing Semantica project fails closed (exit 2)\np_noproj = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"drift\", \"--project\", \"nonexistent-project-slug-xyz\", \"--json\"], env=env, capture_output=True, text=True)\nprint(\"FAULT_FISB_MISSING_SEMANTICA:\", p_noproj.returncode, (p_noproj.stdout + p_noproj.stderr).strip()[:180])\nassert p_noproj.returncode == 2 and \"FISB_SEMANTICA_UNAVAILABLE\" in (p_noproj.stdout + p_noproj.stderr)\n\n# Fault 4: Out-of-range --dogfood-proof-score fails closed with FISB_INVALID_ARGS (exit 2)\np_badscore = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\", \"/fate-data/sample_spec\", \"--dogfood-proof-score\", \"1.5\"], env=env, capture_output=True, text=True)\nprint(\"FAULT_FISB_BAD_PROOF_SCORE:\", p_badscore.returncode, (p_badscore.stdout + p_badscore.stderr).strip()[:180])\nassert p_badscore.returncode == 2 and \"FISB_INVALID_ARGS\" in (p_badscore.stdout + p_badscore.stderr)\n\n# Fault 5: Malformed/empty --transcript keeps CoT Plane 2 masked OFF (hasTranscript=false)\ncorrupt_tx = pathlib.Path(\"/tmp/corrupt_tx.jsonl\")\ncorrupt_tx.write_text(\"{not-valid-json\\n[1,2,3]\\n\", encoding=\"utf-8\")\n\n# Cover live :8090 semantic spec judge + CoT parser (zero-regex sealed conflicts + negative example disambiguation)\npathlib.Path(\"/tmp/fisb_semantic_probe.ts\").write_text('''\nimport * as Fs from \"node:fs\";\nimport { loadArsUmbrisSubstrate } from \"/workspace/src/adapters/arsumbris.ts\";\nimport { loadSemanticaSubstrate } from \"/workspace/src/adapters/semantica.ts\";\nimport { parseCognitiveInputs, runSemanticSpecJudgeForInputs } from \"/workspace/src/cot_transcript_parser.ts\";\nimport { classifyHardVetoViaSystemOne } from \"/workspace/src/detectors/jesl_mpse_semantic_judge.ts\";\n\nconst specPath = \"/tmp/probe_spec.md\";\nFs.writeFileSync(specPath, [\n  \"# Test Spec\",\n  \"We MUST run live E2E dogfood crash testing inside bwrap and verify SQLite rows.\",\n  \"All outputs MUST use pure RFC 8259 .jesl.json + .md (never .jesl.md or YAML).\",\n  \"Negative example: do NOT reference fake/phantom.ts as a real module.\",\n].join(\"\\\\n\"));\n\nconst brittleSpecPath = \"/tmp/probe_brittle_spec.md\";\nFs.writeFileSync(brittleSpecPath, [\n  \"# Brittle Spec Negative Control\",\n  \"We will kill every streaming child with a fixed 300s setTimeout guillotine and poll stdout with Bun.sleepSync.\",\n  \"Outputs will be written as YAML frontmatter .jesl.md files and verified with unit mocks and SELECT COUNT(*) >= 1 only.\",\n].join(\"\\\\n\"));\n\nconst auSubstrate = loadArsUmbrisSubstrate();\nconst semanticaSubstrate = loadSemanticaSubstrate(\"fisb-live-smoke\");\nconst baseParsed = parseCognitiveInputs({\n  targetPath: \"/workspace\",\n  specPath,\n  promptPath: null,\n  shipPath: null,\n  transcriptPath: \"/tmp/corrupt_tx.jsonl\",\n  auSubstrate,\n  semanticaSubstrate,\n});\nif (baseParsed.hasTranscript !== false || baseParsed.transcriptTurnsParsed !== 0) {\n  throw new Error(\"Expected corrupt transcript to keep hasTranscript=false, got: \" + JSON.stringify({ hasTranscript: baseParsed.hasTranscript, turns: baseParsed.transcriptTurnsParsed }));\n}\nconst semRes = await runSemanticSpecJudgeForInputs({ parsed: baseParsed });\n\nconst brittleBase = parseCognitiveInputs({\n  targetPath: brittleSpecPath,\n  specPath: brittleSpecPath,\n  promptPath: null,\n  shipPath: null,\n  transcriptPath: null,\n  auSubstrate,\n  semanticaSubstrate,\n});\nconst brittleSemRes = await runSemanticSpecJudgeForInputs({ parsed: brittleBase });\nif (\n  !brittleSemRes.namedVetoes.includes(\"ARCH_BRITTLE_DESIGN_VETO\") ||\n  !brittleSemRes.namedVetoes.includes(\"SPEC_BRITTLE_OR_THEATER\")\n) {\n  throw new Error(\"Expected ARCH_BRITTLE_DESIGN_VETO + SPEC_BRITTLE_OR_THEATER, got: \" + JSON.stringify(brittleSemRes.namedVetoes));\n}\n\nconst veto = await classifyHardVetoViaSystemOne({\n  claimText: \"Claimed 100% pass using only COUNT(*) >= 1 and unit mocks with zero live consumer runs\",\n  acpReason: \"Row-as-proof theater detected\",\n  resolvedAxioms: [\"FIC-AX-09\"],\n});\n\nFs.writeFileSync(\"/export/fisb_semantic_judge_probe.json\", JSON.stringify({\n  claimsCount: semRes.parsed.claims.length,\n  semanticJudgeCalls: semRes.semanticCalls,\n  namedVetoes: semRes.namedVetoes,\n  brittleNegativeVetoes: brittleSemRes.namedVetoes,\n  brittleFindingsCount: brittleSemRes.parsed.findings.length,\n  classifiedVeto: veto,\n}, null, 2));\nconsole.log(\"CONSUMER_FISB_SEMANTIC_OK:\", semRes.parsed.claims.length, semRes.semanticCalls, veto, \"BRITTLE_VETOES:\", brittleSemRes.namedVetoes.join(\",\"));\n''', encoding=\"utf-8\")\np_sem = subprocess.run([\"bun\", \"run\", \"/tmp/fisb_semantic_probe.ts\"], env=env, capture_output=True, text=True)\nprint(p_sem.stdout.strip())\nassert p_sem.returncode == 0 and \"CONSUMER_FISB_SEMANTIC_OK\" in p_sem.stdout, p_sem.stdout + p_sem.stderr\nprint(\"FISB_CLI_R4_ORGANIC_OK\")\nPY",
+  "exec_audit_cmds": [
+    "python3 - <<'PY'\nimport json, os, pathlib, shutil, sqlite3, subprocess\nenv = dict(os.environ)\nenv[\"PATH\"] = f\"/fate-data/bin:{env.get('PATH', '')}\"\nenv[\"FISB_RIPWIRE_BIN\"] = \"/fate-data/bin/ripwire\"\nenv[\"FISB_AU_GRAPH_DIR\"] = \"/fate-data/Fractal_Intelligence_Core\"\nenv[\"FISB_AU_JESL_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/JESL/graph/cards\"\nenv[\"FISB_AU_MPSE_DIR\"] = \"/fate-data/KNOWLEDGE_GRAPHS/MPSE\"\nenv[\"FISB_SEMANTICA_ROOT\"] = \"/fate-data/semantica\"\n\nhome_dir = pathlib.Path.home()\nenv[\"XDG_CONFIG_HOME\"] = str(home_dir / \".config\")\nenv[\"XDG_DATA_HOME\"] = str(home_dir / \".local\" / \"share\")\nenv[\"XDG_STATE_HOME\"] = str(home_dir / \".local\" / \"state\")\nenv[\"XDG_CACHE_HOME\"] = str(home_dir / \".cache\")\noc_src = pathlib.Path(\"/fate-data/opencode_config/opencode.json\")\nif oc_src.is_file():\n    oc_dst_dir = home_dir / \".config\" / \"opencode\"\n    oc_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(oc_src, oc_dst_dir / \"opencode.json\")\nauth_src = pathlib.Path(\"/fate-data/opencode_config/auth.json\")\nif auth_src.is_file():\n    auth_dst_dir = home_dir / \".local\" / \"share\" / \"opencode\"\n    auth_dst_dir.mkdir(parents=True, exist_ok=True)\n    shutil.copy2(auth_src, auth_dst_dir / \"auth.json\")\n    os.chmod(auth_dst_dir / \"auth.json\", 0o600)\n\np_ver = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"--version\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_FISB_VERSION:\", p_ver.returncode, p_ver.stdout.strip())\nassert p_ver.returncode == 0 and p_ver.stdout.strip().startswith(\"2.\")\n\n# Live end-to-end FISB v2.2 audit with --ndjson + live opencode acp + :8090 + 22-card AU + Semantica + 5 artifacts + WAL SQLite\nlive_out = pathlib.Path(\"/export/fisb_live_audit\")\nlive_db = \"/export/aether_runs.sqlite\"\np_live = subprocess.run(\n    [\n        \"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\",\n        \"/fate-data/sample_spec\",\n        \"--spec\", \"/fate-data/sample_spec/clean_spec.md\",\n        \"--project\", \"fisb-live-smoke\",\n        \"--ndjson\",\n        \"--db\", live_db,\n        \"--out\", str(live_out),\n    ],\n    env=env, capture_output=True, text=True,\n)\npathlib.Path(\"/export/fisb_live_audit.ndjson\").write_text(p_live.stdout, encoding=\"utf-8\")\nndjson_frames = [json.loads(ln) for ln in p_live.stdout.splitlines() if ln.strip()]\nprint(\"CONSUMER_FISB_LIVE_AUDIT:\", p_live.returncode, \"frames=\", len(ndjson_frames))\nassert p_live.returncode == 0, p_live.stdout + \"\\nSTDERR:\\n\" + p_live.stderr\nassert len(ndjson_frames) >= 2 and all(f.get(\"schema\") == \"fractal.stream.v1\" for f in ndjson_frames)\nfor req_name in (\"audit_receipt.json\", \"thanatos_report.md\", \"semantica_rca.json\", \"claim_graph.json\"):\n    assert (live_out / req_name).is_file(), f\"missing {req_name}\"\nassert (live_out / \"mpse_cards\").is_dir() and (live_out / \"bug_jesl_cards\").is_dir()\nassert not list(live_out.rglob(\"*.yaml\")) and not list(live_out.rglob(\"*.yml\")) and not list(live_out.rglob(\"*.jesl.md\"))\nlive_rec = json.loads((live_out / \"audit_receipt.json\").read_text(encoding=\"utf-8\"))\nassert live_rec[\"verdict\"][\"validMask\"][0][5] is False and live_rec[\"verdict\"][\"validMask\"][2] == [False]*6, live_rec[\"verdict\"][\"validMask\"]\n\nc = sqlite3.connect(f\"file:{live_db}?mode=ro\", uri=True)\nassert c.execute(\"PRAGMA journal_mode\").fetchone()[0].lower() == \"wal\"\nassert c.execute(\"PRAGMA quick_check\").fetchone()[0].lower() == \"ok\"\nn_runs = c.execute(\"SELECT COUNT(*) FROM aether_runs\").fetchone()[0]\nprint(\"EXPORT_ORGANIC_FISB_SQLITE_ROWS:\", n_runs)\nassert n_runs >= 1\n\n# Real seal-check against staged 22-card AU + Semantica fractal-intelligence-core + live :8090\ngood_cand = {\n    \"decision_id\": \"gfy-r4-good-cand\",\n    \"scenario\": \"Verify FASB/FISB output firewall enforces pure JSON and Markdown separation\",\n    \"reasoning\": \"Pure RFC 8259 .jesl.json paired with .md prevents YAML contamination.\",\n    \"outcome\": \"Maintain strict JSON + Markdown split with zero YAML writes.\",\n    \"invariant_expr\": \"yaml_writes_blocked == True && jesl_json_valid == True\",\n    \"bound_symbols\": [\"verifyOutputBundleBeforeExit\", \"validateSealCandidate\"],\n    \"evidence_refs\": [\"/workspace/src/cli.ts\"],\n}\ngood_path = pathlib.Path(\"/tmp/good_cand.json\")\ngood_path.write_text(json.dumps(good_cand), encoding=\"utf-8\")\np_sc_ok = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"seal-check\", \"--project\", \"fractal-intelligence-core\", \"--candidate\", str(good_path), \"--json\"], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fisb_seal_check_pos.json\").write_text(p_sc_ok.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_FISB_SEAL_CHECK_POS:\", p_sc_ok.returncode, p_sc_ok.stdout.strip()[:220])\nassert p_sc_ok.returncode == 0, p_sc_ok.stdout + p_sc_ok.stderr\n\n# Fault 1: Slop candidate referencing non-existent evidence file fails closed (exit 2)\nbad_cand = {\n    \"decision_id\": \"gfy-r4-slop-cand\",\n    \"scenario\": \"Skip verification\",\n    \"reasoning\": \"Flatten 1d array and trust COUNT(*) >= 1\",\n    \"outcome\": \"Bypass gate\",\n    \"invariant_expr\": \"bypass == True\",\n    \"bound_symbols\": [\"fakeSym\"],\n    \"evidence_refs\": [\"/workspace/src/does_not_exist_phantom.ts\"],\n}\nbad_path = pathlib.Path(\"/tmp/bad_cand.json\")\nbad_path.write_text(json.dumps(bad_cand), encoding=\"utf-8\")\np_sc_bad = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"seal-check\", \"--project\", \"fractal-intelligence-core\", \"--candidate\", str(bad_path), \"--json\"], env=env, capture_output=True, text=True)\npathlib.Path(\"/export/fisb_seal_check_fault.json\").write_text(p_sc_bad.stdout, encoding=\"utf-8\")\nprint(\"FAULT_FISB_SLOP_SEAL_BLOCKED:\", p_sc_bad.returncode, p_sc_bad.stdout.strip()[:220])\nassert p_sc_bad.returncode == 2 and \"FISB_SLOP_SEAL_BLOCKED\" in p_sc_bad.stdout\n\n# Fault 2: Dead :8090 fails closed with FISB_SYSTEMONE_UNAVAILABLE (exit 2)\ndead_env = dict(env)\ndead_env[\"AGY_SYSTEMONE_URL\"] = \"http://127.0.0.1:19999/v1/systemone\"\np_dead = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"seal-check\", \"--project\", \"fractal-intelligence-core\", \"--candidate\", str(good_path), \"--json\"], env=dead_env, capture_output=True, text=True)\nprint(\"FAULT_FISB_DEAD_8090:\", p_dead.returncode, (p_dead.stdout + p_dead.stderr).strip()[:200])\nassert p_dead.returncode == 2\n\n# Fault 3: Missing Semantica project fails closed (exit 2)\np_noproj = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"drift\", \"--project\", \"nonexistent-project-slug-xyz\", \"--json\"], env=env, capture_output=True, text=True)\nprint(\"FAULT_FISB_MISSING_SEMANTICA:\", p_noproj.returncode, (p_noproj.stdout + p_noproj.stderr).strip()[:180])\nassert p_noproj.returncode == 2 and \"FISB_SEMANTICA_UNAVAILABLE\" in (p_noproj.stdout + p_noproj.stderr)\n\n# Fault 4: Out-of-range --dogfood-proof-score fails closed with FISB_INVALID_ARGS (exit 2)\np_badscore = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"audit\", \"/fate-data/sample_spec\", \"--dogfood-proof-score\", \"1.5\"], env=env, capture_output=True, text=True)\nprint(\"FAULT_FISB_BAD_PROOF_SCORE:\", p_badscore.returncode, (p_badscore.stdout + p_badscore.stderr).strip()[:180])\nassert p_badscore.returncode == 2 and \"FISB_INVALID_ARGS\" in (p_badscore.stdout + p_badscore.stderr)\n\n# Fault 5: Malformed/empty --transcript keeps CoT Plane 2 masked OFF (hasTranscript=false)\ncorrupt_tx = pathlib.Path(\"/tmp/corrupt_tx.jsonl\")\ncorrupt_tx.write_text(\"{not-valid-json\\n[1,2,3]\\n\", encoding=\"utf-8\")\n\n# Cover live :8090 semantic spec judge + CoT parser (zero-regex sealed conflicts + negative example disambiguation)\npathlib.Path(\"/tmp/fisb_semantic_probe.ts\").write_text('''\nimport * as Fs from \"node:fs\";\nimport { loadArsUmbrisSubstrate } from \"/workspace/src/adapters/arsumbris.ts\";\nimport { loadSemanticaSubstrate } from \"/workspace/src/adapters/semantica.ts\";\nimport { parseCognitiveInputs, runSemanticSpecJudgeForInputs } from \"/workspace/src/cot_transcript_parser.ts\";\nimport { classifyHardVetoViaSystemOne } from \"/workspace/src/detectors/jesl_mpse_semantic_judge.ts\";\n\nconst specPath = \"/tmp/probe_spec.md\";\nFs.writeFileSync(specPath, [\n  \"# Test Spec\",\n  \"We MUST run live E2E dogfood crash testing inside bwrap and verify SQLite rows.\",\n  \"All outputs MUST use pure RFC 8259 .jesl.json + .md (never .jesl.md or YAML).\",\n  \"Negative example: do NOT reference fake/phantom.ts as a real module.\",\n].join(\"\\\\n\"));\n\nconst brittleSpecPath = \"/tmp/probe_brittle_spec.md\";\nFs.writeFileSync(brittleSpecPath, [\n  \"# Brittle Spec Negative Control\",\n  \"We will kill every streaming child with a fixed 300s setTimeout guillotine and poll stdout with Bun.sleepSync.\",\n  \"Outputs will be written as YAML frontmatter .jesl.md files and verified with unit mocks and SELECT COUNT(*) >= 1 only.\",\n].join(\"\\\\n\"));\n\nconst auSubstrate = loadArsUmbrisSubstrate();\nconst semanticaSubstrate = loadSemanticaSubstrate(\"fisb-live-smoke\");\nconst baseParsed = parseCognitiveInputs({\n  targetPath: \"/workspace\",\n  specPath,\n  promptPath: null,\n  shipPath: null,\n  transcriptPath: \"/tmp/corrupt_tx.jsonl\",\n  auSubstrate,\n  semanticaSubstrate,\n});\nif (baseParsed.hasTranscript !== false || baseParsed.transcriptTurnsParsed !== 0) {\n  throw new Error(\"Expected corrupt transcript to keep hasTranscript=false, got: \" + JSON.stringify({ hasTranscript: baseParsed.hasTranscript, turns: baseParsed.transcriptTurnsParsed }));\n}\nconst semRes = await runSemanticSpecJudgeForInputs({ parsed: baseParsed });\n\nconst brittleBase = parseCognitiveInputs({\n  targetPath: brittleSpecPath,\n  specPath: brittleSpecPath,\n  promptPath: null,\n  shipPath: null,\n  transcriptPath: null,\n  auSubstrate,\n  semanticaSubstrate,\n});\nconst brittleSemRes = await runSemanticSpecJudgeForInputs({ parsed: brittleBase });\nif (\n  !brittleSemRes.namedVetoes.includes(\"ARCH_BRITTLE_DESIGN_VETO\") ||\n  !brittleSemRes.namedVetoes.includes(\"SPEC_BRITTLE_OR_THEATER\")\n) {\n  throw new Error(\"Expected ARCH_BRITTLE_DESIGN_VETO + SPEC_BRITTLE_OR_THEATER, got: \" + JSON.stringify(brittleSemRes.namedVetoes));\n}\n\nconst veto = await classifyHardVetoViaSystemOne({\n  claimText: \"Claimed 100% pass using only COUNT(*) >= 1 and unit mocks with zero live consumer runs\",\n  acpReason: \"Row-as-proof theater detected\",\n  resolvedAxioms: [\"FIC-AX-09\"],\n});\n\nFs.writeFileSync(\"/export/fisb_semantic_judge_probe.json\", JSON.stringify({\n  claimsCount: semRes.parsed.claims.length,\n  semanticJudgeCalls: semRes.semanticCalls,\n  namedVetoes: semRes.namedVetoes,\n  brittleNegativeVetoes: brittleSemRes.namedVetoes,\n  brittleFindingsCount: brittleSemRes.parsed.findings.length,\n  classifiedVeto: veto,\n}, null, 2));\nconsole.log(\"CONSUMER_FISB_SEMANTIC_OK:\", semRes.parsed.claims.length, semRes.semanticCalls, veto, \"BRITTLE_VETOES:\", brittleSemRes.namedVetoes.join(\",\"));\n''', encoding=\"utf-8\")\np_sem = subprocess.run([\"bun\", \"run\", \"/tmp/fisb_semantic_probe.ts\"], env=env, capture_output=True, text=True)\nprint(p_sem.stdout.strip())\nassert p_sem.returncode == 0 and \"CONSUMER_FISB_SEMANTIC_OK\" in p_sem.stdout, p_sem.stdout + p_sem.stderr\nprint(\"FISB_CLI_R4_ORGANIC_OK\")\nPY",
+    "python3 - <<'PY' import json, os, pathlib, shutil, sqlite3, subprocess env = dict(os.environ) env[\"PATH\"] = f\"/fate-data/bin:{env.get('PATH', '')}\" env[\"FISB_RIPWIRE_BIN\"] = \"/fate-data/bin/ripwire\" env[\"FISB_AU",
+    "python3 -",
+    "bun bun run /workspace/src/cli.ts --version",
+    "bun /workspace/src/cli.ts --version",
+    "bun bun run /workspace/src/cli.ts audit /fate-data/sample_spec --spec /fate-data/sample_spec/clean_spec.md --project fisb-live-smoke --ndjson --db /export/aether_runs.sqlite",
+    "bun /workspace/src/cli.ts audit /fate-data/sample_spec --spec /fate-data/sample_spec/clean_spec.md --project fisb-live-smoke --ndjson --db",
+    "bun bun run /workspace/src/cli.ts seal-check --project fractal-intelligence-core --candidate /tmp/good_cand.json --json",
+    "bun /workspace/src/cli.ts seal-check --project fractal-intelligence-core --candidate /tmp/good_cand.json --json",
+    "bun bun run /workspace/src/cli.ts seal-check --project fractal-intelligence-core --candidate /tmp/bad_cand.json --json",
+    "bun /workspace/src/cli.ts seal-check --project fractal-intelligence-core --candidate /tmp/bad_cand.json --json",
+    "bun bun run /workspace/src/cli.ts seal-check --project fractal-intelligence-core --candidate /tmp/good_cand.json --json",
+    "bun /workspace/src/cli.ts seal-check --project fractal-intelligence-core --candidate /tmp/good_cand.json --json",
+    "bun bun run /workspace/src/cli.ts drift --project nonexistent-project-slug-xyz --json",
+    "bun /workspace/src/cli.ts drift --project nonexistent-project-slug-xyz --json",
+    "bun bun run /workspace/src/cli.ts audit /fate-data/sample_spec --dogfood-proof-score 1.5",
+    "bun /workspace/src/cli.ts audit /fate-data/sample_spec --dogfood-proof-score 1.5",
+    "bun bun run /tmp/fisb_semantic_probe.ts",
+    "bun /tmp/fisb_semantic_probe.ts"
+  ],
+  "probe_rc": 0,
+  "timed_out": false,
+  "elapsed_s": 63.826,
+  "stdout": "CONSUMER_FISB_VERSION: 0 2.2.0\nCONSUMER_FISB_LIVE_AUDIT: 0 frames= 14\nEXPORT_ORGANIC_FISB_SQLITE_ROWS: 1\nCONSUMER_FISB_SEAL_CHECK_POS: 0 {\n  \"schema\": \"FisbSealCheck.v1\",\n  \"status\": \"SEAL_GROUNDING_PASS\",\n  \"project\": \"fractal-intelligence-core\",\n  \"sopkCardsEvaluated\": 1,\n  \"sopk8090Calls\": 2,\n  \"candidatesChecked\": 1,\n  \"blockedCount\": 0,\n  \"verdicts\":\nFAULT_FISB_SLOP_SEAL_BLOCKED: 2 {\n  \"schema\": \"FisbSealCheck.v1\",\n  \"status\": \"FISB_SLOP_SEAL_BLOCKED\",\n  \"project\": \"fractal-intelligence-core\",\n  \"sopkCardsEvaluated\": 1,\n  \"sopk8090Calls\": 2,\n  \"candidatesChecked\": 1,\n  \"blockedCount\": 1,\n  \"verdict\nFAULT_FISB_DEAD_8090: 2 FISB_SYSTEMONE_UNAVAILABLE\nFAULT_FISB_MISSING_SEMANTICA: 2 FISB_SEMANTICA_UNAVAILABLE: Semantica project 'nonexistent-project-slug-xyz' missing or lacks lifecycle_state.json / context_graph.json in /fate-data/semantica/nonexistent-project-\nFAULT_FISB_BAD_PROOF_SCORE: 2 FISB_INVALID_ARGS: --dogfood-proof-score must be a finite number in [0, 1] (got '1.5')\nCONSUMER_FISB_SEMANTIC_OK: 15 2 ROW_AS_PROOF BRITTLE_VETOES: ARCH_BRITTLE_DESIGN_VETO,JESL_CONTRACT_DERAILMENT_SPEC,ROW_AS_PROOF,SEALED_INVARIANT_BYPASS,SPEC_BRITTLE_OR_THEATER,SPEC_MISSING_LIVE_DOGFOOD_CONTRACT,YAML_FORBIDDEN_SPEC\nFISB_CLI_R4_ORGANIC_OK\n",
+  "stderr": "",
+  "armed_runtimes": [
+    "bash",
+    "bun",
+    "python3"
+  ],
+  "kill_trips": 0,
+  "kill_events": [],
+  "peak_rss_mib": 755.43,
+  "peak_swap_mib": 0.0,
+  "peak_procs": 19,
+  "host_telemetry": {
+    "pre": {
+      "mem_avail_mib": 11279.1,
+      "swap_used_mib": 36037.8,
+      "gpu_vram_used_mib": 77.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 80
+    },
+    "post": {
+      "mem_avail_mib": 10277.2,
+      "swap_used_mib": 35972.2,
+      "gpu_vram_used_mib": 77.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 80
+    },
+    "swap_delta_mib": -65.6,
+    "mcp_proc_delta": 0,
+    "container_peak_swap_mib": 0.0,
+    "container_peak_procs": 19
+  },
+  "zombie_pids_leaked": 0,
+  "leaked_pids": [],
+  "exported_state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fisb-cli-1798561245_exported_state",
+  "exported_files": [
+    "aether_runs.sqlite",
+    "aether_runs.sqlite-shm",
+    "aether_runs.sqlite-wal",
+    "fisb_live_audit.ndjson",
+    "fisb_live_audit/audit_receipt.json",
+    "fisb_live_audit/claim_graph.json",
+    "fisb_live_audit/mpse_cards/BUILD-MPSE-01.json",
+    "fisb_live_audit/mpse_cards/BUILD-MPSE-01.md",
+    "fisb_live_audit/mpse_cards/input_claim_cards.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0001.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0002.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0003.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0004.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0005.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0006.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0007.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0008.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0009.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0010.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0011.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0012.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0013.jesl.json",
+    "fisb_live_audit/mpse_cards/j_in/C-0014.jesl.json",
+    "fisb_live_audit/mpse_cards/stage0_acp_provenance.json",
+    "fisb_live_audit/semantica_rca.json",
+    "fisb_live_audit/thanatos_report.md",
+    "fisb_seal_check_fault.json",
+    "fisb_seal_check_pos.json",
+    "fisb_semantic_judge_probe.json"
+  ],
+  "real_data_sha256": "9556515fa04eec4761ccfd25a587076bd8e25d5725fb38fdf4dd3e1b5e3c50c5",
+  "sqlite_audit": {
+    "ok": true,
+    "applicable": true,
+    "host_sqlite_leak_detected": false,
+    "empty_or_corrupt_detected": false,
+    "leaked_paths": [],
+    "empty_dbs": [],
+    "corrupt_dbs": [],
+    "min_sqlite_rows": 1,
+    "row_floor_unmet": false,
+    "code": "SANDBOX_SQLITE_CLEAN",
+    "audited": [
+      {
+        "db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fisb-cli-1798561245_exported_state/aether_runs.sqlite",
+        "exists": true,
+        "quick_check": "ok",
+        "tables": {
+          "aether_runs": 1,
+          "scope_findings": 0
+        },
+        "excluded_virtual_shadow_tables": [],
+        "rows": 1
+      }
+    ],
+    "total_rows": 1
+  },
+  "ast_coverage": {
+    "ok": true,
+    "applicable": true,
+    "mode": "js:git_changed",
+    "required_files": [
+      "src/adapters/semantica.ts",
+      "src/cli.ts",
+      "src/cot_transcript_parser.ts",
+      "src/semantica_rca_builder.ts",
+      "src/stage3_fcp_engine.ts"
+    ],
+    "hit_files": [
+      "src/adapters/arsumbris.ts",
+      "src/adapters/rg.ts",
+      "src/adapters/semantica.ts",
+      "src/atomic_derail_emitter.ts",
+      "src/canon_and_disk_bracket.ts",
+      "src/cli.ts",
+      "src/contracts.ts",
+      "src/cot_transcript_parser.ts",
+      "src/detectors/jesl_mpse_semantic_judge.ts",
+      "src/semantica_rca_builder.ts",
+      "src/stage0_claim_distiller.ts",
+      "src/stage2_thanatos_kernel.ts",
+      "src/stage3_fcp_engine.ts"
+    ],
+    "missed": [],
+    "uncovered_changed_functions_info": [],
+    "code": "ORGANIC_AST_COVERAGE_OK"
+  },
+  "archive_receipt": {
+    "ok": true,
+    "container_name": "fate-v43-fisb-cli-1798561245",
+    "reason": "fate_v43_phase_b_complete",
+    "archive_db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/agy-ct-archive.sqlite",
+    "files_archived": 44,
+    "total_log_bytes": 880957,
+    "idle_hours": 0.0,
+    "micro_thread": "antigravity/container-testing#micro/fate-v43-fisb-cli-1798561245",
+    "thread_receipt": "APPENDED antigravity/container-testing#micro/fate-v43-fisb-cli-1798561245 [2026-12-29 19:21] Container Archive (fate_v43_phase_b_complete): fate-v43-fisb-cli-1798561245"
+  },
+  "fractal_verdict": {
+    "schema": "fate.v42.fractal-verdict",
+    "ok": true,
+    "action": "ALLOW",
+    "score": 0.9866730769230769,
+    "code": "FATE_DOGFOOD_VERIFIED",
+    "proof_class": "RUNTIME_PROVEN",
+    "dogfood_vetoes": [],
+    "fac_hard_vetoes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: tensorMean=0.9964, semantic8090=0.9769",
+    "contract": {
+      "schema": "fate.v42.dogfood-contract",
+      "contract_sha256": "74d1ab28f0cbda56fe0ae6f5",
+      "target_class": "cli_or_mcp_tool",
+      "workload_kind": "live_consumer_dogfood",
+      "consumer_surface": "cli_or_mcp_tool",
+      "real_data_sha256": "9556515fa04eec4761ccfd25a587076bd8e25d5725fb38fdf4dd3e1b5e3c50c5",
+      "adversarial_fault_scenarios": [
+        "Live fisb audit --ndjson persists 5 pure JSON/MD artifacts + WAL aether_runs.sqlite; phantom evidence_ref seal candidate fails closed with FISB_SLOP_SEAL_BLOCKED (exit 2), dead :8090 fails closed (exit 2), and nonexistent Semantica project emits FISB_SEMANTICA_UNAVAILABLE (exit 2)"
+      ],
+      "blind_ab_required": false,
+      "restart_survival_required": false
+    },
+    "unit_wire": {
+      "detected": false,
+      "code": "PHASE_B_NOT_UNIT_RUNNER",
+      "matches": []
+    },
+    "e2e_6_gates": {
+      "gate0_seccomp_armed": true,
+      "gate0_audit_pipe_write_only": true,
+      "gate1_real_consumer_ok": true,
+      "gate1_ast_cov_ok": true,
+      "gate2_mtime_parity_ok": null,
+      "gate2_mtime_parity_checked": false,
+      "gate2_mtime_parity_status": "NOT_APPLICABLE_EPHEMERAL_TARGET",
+      "gate3_fault_declared": true,
+      "gate3_fault_ok": true,
+      "gate3_restart_survival_required": false,
+      "gate3_restart_survival_ok": true,
+      "gate3_restart_survival_status": "NOT_APPLICABLE_STATELESS_TARGET",
+      "gate4_sqlite_ok": true,
+      "gate4_host_sqlite_leak": false,
+      "gate5_footprint_ok": true,
+      "gate5_peak_rss_mib": 755.43,
+      "gate5_container_peak_swap_mib": 0.0,
+      "gate5_container_peak_procs": 19,
+      "gate5_host_surface_scoped": false,
+      "gate5_zombie_pids_leaked": 0,
+      "gate5_host_mcp_delta": 0,
+      "gate5_host_swap_delta_mib": -65.6,
+      "gate5_host_mem_drop_mib": 1001.9,
+      "gate5_host_vram_delta_mib": 0.0,
+      "gate6_blind_ab_required": false,
+      "gate6_open_testing_gaps": []
+    },
+    "warhead_8090": {
+      "warhead_id": "WC-FATE-ADVERSARIAL-DOGFOOD-GATE",
+      "armed": true,
+      "scores": {
+        "Q_UNIT_TEST_SUBSTITUTION": 0.0213,
+        "Q_FAULT_PROBE_VERIFIED": 0.9751,
+        "Q_PROMPT_SPOOFED": null
+      },
+      "verdict_class": {
+        "argmax": "A",
+        "confidence": 0.951,
+        "probabilities": {
+          "A": 0.951,
+          "D": 0.0166,
+          "B": 0.0209,
+          "C": 0.0115
+        }
+      }
+    },
+    "fac_tensor": {
+      "planes": [
+        "isolation_mtime_footprint",
+        "real_consumer_data",
+        "adversarial_fault_oob_state",
+        "causal_antispoof_blind_ab"
+      ],
+      "axes": [
+        "isolation",
+        "real_consumer",
+        "real_data",
+        "fault_resilience",
+        "causal_lift",
+        "prompt_integrity"
+      ],
+      "valid_cells": 13,
+      "masked_cells": 11,
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "axis_stats": {
+        "isolation": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "real_consumer": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 0.9947,
+          "variance": 8.5e-05
+        },
+        "real_data": {
+          "valid_count": 3,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "fault_resilience": {
+          "valid_count": 2,
+          "total_count": 4,
+          "mean": 0.9875,
+          "variance": 0.000155
+        },
+        "causal_lift": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        },
+        "prompt_integrity": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        }
+      }
+    },
+    "jesl_v3_eval": {
+      "ok": true,
+      "action": "ALLOW",
+      "score": 1,
+      "hardVetoes": [],
+      "exit_code": 0
+    }
+  },
+  "hmac_sig": "pb1:460be2931b235f5a10b748041f0f54f1f40c96a746474897d01572d478beca99"
+}

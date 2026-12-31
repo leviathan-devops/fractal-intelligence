@@ -1,0 +1,325 @@
+/**
+ * job_store.ts — Persistent SQLite WAL registry for async FASB/FISB audit jobs (`fractal_jobs.sqlite`).
+ * Enforces PRAGMA busy_timeout = 15000 BEFORE journal_mode = WAL + quick_check (H2 Law).
+ */
+
+import { AsyncSqliteLock, withAsyncSqliteRetry } from "@fac/brain-core";
+import { Database } from "bun:sqlite";
+import * as Fs from "node:fs";
+import * as Path from "node:path";
+import {
+  CANONICAL_JOBS_DB_NAME,
+  FiMcpError,
+  LEGACY_JOBS_DB_ALIAS,
+  SQLITE_BUSY_TIMEOUT_MS,
+} from "./contracts";
+
+export type FiJobStatus = "QUEUED" | "RUNNING" | "DONE" | "FAILED" | "TIMEOUT";
+
+export interface FiJobRow {
+  readonly run_id: string;
+  readonly tool_name: string;
+  readonly target_path: string;
+  readonly out_dir: string;
+  readonly pid: number | null;
+  readonly status: FiJobStatus;
+  readonly exit_code: number | null;
+  readonly verdict_status: string | null;
+  readonly atomic_bug_count: number | null;
+  readonly matrix_score: string | null;
+  readonly receipt_path: string | null;
+  readonly error_token: string | null;
+  readonly started_at: string;
+  readonly updated_at: string;
+}
+
+export interface FiJobUpdate {
+  readonly pid?: number | null;
+  readonly status?: FiJobStatus;
+  readonly exit_code?: number | null;
+  readonly verdict_status?: string | null;
+  readonly atomic_bug_count?: number | null;
+  readonly matrix_score?: string | null;
+  readonly receipt_path?: string | null;
+  readonly error_token?: string | null;
+}
+
+const SCHEMA_SQL = `
+CREATE TABLE IF NOT EXISTS fi_jobs (
+  run_id TEXT PRIMARY KEY,
+  tool_name TEXT NOT NULL,
+  target_path TEXT NOT NULL,
+  out_dir TEXT NOT NULL,
+  pid INTEGER,
+  status TEXT NOT NULL CHECK(status IN ('QUEUED','RUNNING','DONE','FAILED','TIMEOUT')),
+  exit_code INTEGER,
+  verdict_status TEXT,
+  atomic_bug_count INTEGER,
+  matrix_score TEXT,
+  receipt_path TEXT,
+  error_token TEXT,
+  started_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS fi_job_events (
+  event_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  run_id TEXT NOT NULL,
+  stage TEXT NOT NULL,
+  message TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  FOREIGN KEY(run_id) REFERENCES fi_jobs(run_id)
+);
+CREATE INDEX IF NOT EXISTS idx_fi_jobs_status ON fi_jobs(status);
+CREATE INDEX IF NOT EXISTS idx_fi_job_events_run ON fi_job_events(run_id, event_id);
+`;
+
+export class JobStore {
+  readonly dbPath: string;
+  readonly asyncLock: AsyncSqliteLock;
+  private readonly db: Database;
+
+  constructor(dbPath: string) {
+    this.dbPath = Path.resolve(dbPath);
+    this.asyncLock = new AsyncSqliteLock(this.dbPath, {
+      busyTimeoutMs: SQLITE_BUSY_TIMEOUT_MS,
+      maxAttempts: 12,
+    });
+    Fs.mkdirSync(Path.dirname(this.dbPath), { recursive: true });
+    this.db = new Database(this.dbPath, { create: true, readwrite: true });
+
+    // H2 Law: busy_timeout MUST execute BEFORE journal_mode = WAL & quick_check.
+    this.db.exec(`PRAGMA busy_timeout = ${SQLITE_BUSY_TIMEOUT_MS};`);
+    this.db.exec("PRAGMA journal_mode = WAL;");
+    this.db.exec("PRAGMA synchronous = NORMAL;");
+    this.db.exec("PRAGMA foreign_keys = ON;");
+
+    const qc = this.db.query("PRAGMA quick_check;").get() as { quick_check?: string } | null;
+    if (qc?.quick_check !== "ok") {
+      this.db.close();
+      throw new FiMcpError(
+        "FI_MCP_SQLITE_CORRUPT",
+        `${Path.basename(this.dbPath)} failed PRAGMA quick_check: ${JSON.stringify(qc)}`,
+        { dbPath: this.dbPath },
+      );
+    }
+    this.db.exec(SCHEMA_SQL);
+    this.migrateLegacyRunsDbIfNeeded();
+  }
+
+  /**
+   * Preserves persisted async job history across the runs.sqlite -> fractal_jobs.sqlite
+   * rename by migrating legacy fi_jobs and fi_job_events rows on first canonical boot.
+   */
+  private migrateLegacyRunsDbIfNeeded(): void {
+    if (Path.basename(this.dbPath) !== CANONICAL_JOBS_DB_NAME) return;
+    const legacyPath = Path.join(Path.dirname(this.dbPath), LEGACY_JOBS_DB_ALIAS);
+    if (legacyPath === this.dbPath || !Fs.existsSync(legacyPath)) return;
+    const existing = this.db.query("SELECT COUNT(*) AS cnt FROM fi_jobs").get() as { cnt?: number } | null;
+    if ((existing?.cnt ?? 0) > 0) return;
+
+    let legacyDb: Database | null = null;
+    try {
+      legacyDb = new Database(legacyPath, { readonly: true });
+      legacyDb.exec(`PRAGMA busy_timeout = ${SQLITE_BUSY_TIMEOUT_MS};`);
+      const tables = new Set(
+        (
+          legacyDb
+            .query("SELECT name FROM sqlite_master WHERE type='table'")
+            .all() as Array<{ name: string }>
+        ).map((r) => r.name),
+      );
+      if (!tables.has("fi_jobs")) return;
+
+      const jobs = legacyDb
+        .query(
+          `SELECT run_id, tool_name, target_path, out_dir, pid, status, exit_code,
+                  verdict_status, atomic_bug_count, matrix_score, receipt_path,
+                  error_token, started_at, updated_at
+           FROM fi_jobs`,
+        )
+        .all() as FiJobRow[];
+      const events = tables.has("fi_job_events")
+        ? (legacyDb
+            .query("SELECT run_id, stage, message, created_at FROM fi_job_events ORDER BY event_id ASC")
+            .all() as Array<{ run_id: string; stage: string; message: string; created_at: string }>)
+        : [];
+      if (jobs.length === 0) return;
+
+      const insJob = this.db.query(
+        `INSERT OR IGNORE INTO fi_jobs (
+          run_id, tool_name, target_path, out_dir, pid, status, exit_code,
+          verdict_status, atomic_bug_count, matrix_score, receipt_path,
+          error_token, started_at, updated_at
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      );
+      const insEv = this.db.query(
+        "INSERT INTO fi_job_events (run_id, stage, message, created_at) VALUES (?, ?, ?, ?)",
+      );
+      const tx = this.db.transaction(() => {
+        for (const j of jobs) {
+          insJob.run(
+            j.run_id,
+            j.tool_name,
+            j.target_path,
+            j.out_dir,
+            j.pid,
+            j.status,
+            j.exit_code,
+            j.verdict_status,
+            j.atomic_bug_count,
+            j.matrix_score,
+            j.receipt_path,
+            j.error_token,
+            j.started_at,
+            j.updated_at,
+          );
+        }
+        for (const ev of events) {
+          insEv.run(ev.run_id, ev.stage, ev.message, ev.created_at);
+        }
+      });
+      tx();
+    } catch (err) {
+      throw new FiMcpError(
+        "FI_MCP_SQLITE_CORRUPT",
+        `Failed to migrate legacy ${LEGACY_JOBS_DB_ALIAS} into ${CANONICAL_JOBS_DB_NAME}: ${err instanceof Error ? err.message : String(err)}`,
+        { legacyPath, dbPath: this.dbPath },
+      );
+    } finally {
+      if (legacyDb) legacyDb.close();
+    }
+  }
+
+  /**
+   * Non-blocking async retry wrapper backed by @fac/brain-core AsyncSqliteLock
+   * (zero Bun.sleepSync, zero event-loop blocking).
+   */
+  async withLock<T>(fn: () => T | Promise<T>): Promise<T> {
+    return this.asyncLock.runExclusive(fn);
+  }
+
+  async withAsyncRetry<T>(fn: () => T | Promise<T>): Promise<T> {
+    return withAsyncSqliteRetry(fn, { dbPath: this.dbPath, maxAttempts: 12 });
+  }
+
+  getBusyTimeoutMs(): number {
+    const row = this.db.query("PRAGMA busy_timeout;").get() as { timeout?: number } | null;
+    if (row === null || typeof row.timeout !== "number" || !Number.isFinite(row.timeout)) {
+      throw new FiMcpError("FI_MCP_SQLITE_READ_FAIL", "PRAGMA busy_timeout returned missing or non-finite value", {
+        dbPath: this.dbPath,
+      });
+    }
+    return row.timeout;
+  }
+
+  getJournalMode(): string {
+    const row = this.db.query("PRAGMA journal_mode;").get() as { journal_mode?: string } | null;
+    if (row === null || typeof row.journal_mode !== "string" || !row.journal_mode.trim()) {
+      throw new FiMcpError("FI_MCP_SQLITE_READ_FAIL", "PRAGMA journal_mode returned missing value", {
+        dbPath: this.dbPath,
+      });
+    }
+    return row.journal_mode.toLowerCase();
+  }
+
+  createJob(params: {
+    readonly run_id: string;
+    readonly tool_name: string;
+    readonly target_path: string;
+    readonly out_dir: string;
+    readonly status?: FiJobStatus;
+  }): FiJobRow {
+    const now = new Date().toISOString();
+    const status: FiJobStatus = params.status ?? "QUEUED";
+    this.db
+      .query(
+        `INSERT INTO fi_jobs (run_id, tool_name, target_path, out_dir, status, started_at, updated_at)
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)`,
+      )
+      .run(params.run_id, params.tool_name, params.target_path, params.out_dir, status, now, now);
+    const row = this.getJob(params.run_id);
+    if (!row) {
+      throw new FiMcpError("FI_MCP_SQLITE_WRITE_FAIL", `Failed to read back inserted job ${params.run_id}`);
+    }
+    return row;
+  }
+
+  createJobAsync(params: {
+    readonly run_id: string;
+    readonly tool_name: string;
+    readonly target_path: string;
+    readonly out_dir: string;
+    readonly status?: FiJobStatus;
+  }): Promise<FiJobRow> {
+    return this.asyncLock.runExclusive(() => this.createJob(params));
+  }
+
+  updateJob(runId: string, patch: FiJobUpdate): FiJobRow {
+    const fields: string[] = [];
+    const values: Array<string | number | null> = [];
+    let idx = 1;
+    for (const [k, v] of Object.entries(patch)) {
+      if (v === undefined) continue;
+      fields.push(`${k} = ?${idx++}`);
+      values.push(v as string | number | null);
+    }
+    const now = new Date().toISOString();
+    fields.push(`updated_at = ?${idx++}`);
+    values.push(now);
+    values.push(runId);
+
+    this.db
+      .query(`UPDATE fi_jobs SET ${fields.join(", ")} WHERE run_id = ?${idx}`)
+      .run(...values);
+    const row = this.getJob(runId);
+    if (!row) {
+      throw new FiMcpError("FI_MCP_RUN_NOT_FOUND", `Job not found after update: ${runId}`);
+    }
+    return row;
+  }
+
+  updateJobAsync(runId: string, patch: FiJobUpdate): Promise<FiJobRow> {
+    return this.asyncLock.runExclusive(() => this.updateJob(runId, patch));
+  }
+
+  appendEvent(runId: string, stage: string, message: string): void {
+    const now = new Date().toISOString();
+    this.db
+      .query(
+        `INSERT INTO fi_job_events (run_id, stage, message, created_at)
+         VALUES (?1, ?2, ?3, ?4)`,
+      )
+      .run(runId, stage, message.slice(0, 2048), now);
+  }
+
+  appendEventAsync(runId: string, stage: string, message: string): Promise<void> {
+    return this.asyncLock.runExclusive(() => this.appendEvent(runId, stage, message));
+  }
+
+  getJob(runId: string): FiJobRow | null {
+    const row = this.db.query("SELECT * FROM fi_jobs WHERE run_id = ?1").get(runId) as FiJobRow | null;
+    return row ?? null;
+  }
+
+  listJobs(limit = 20): ReadonlyArray<FiJobRow> {
+    const safeLimit = Math.max(1, Math.min(200, Math.trunc(limit)));
+    return this.db
+      .query("SELECT * FROM fi_jobs ORDER BY started_at DESC LIMIT ?1")
+      .all(safeLimit) as FiJobRow[];
+  }
+
+  getRecentEvents(runId: string, limit = 20): ReadonlyArray<{ stage: string; message: string; created_at: string }> {
+    const safeLimit = Math.max(1, Math.min(200, Math.trunc(limit)));
+    const rows = this.db
+      .query(
+        `SELECT stage, message, created_at FROM fi_job_events
+         WHERE run_id = ?1 ORDER BY event_id DESC LIMIT ?2`,
+      )
+      .all(runId, safeLimit) as Array<{ stage: string; message: string; created_at: string }>;
+    return rows.reverse();
+  }
+
+  close(): void {
+    this.db.close();
+  }
+}

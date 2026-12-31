@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0001",
+  "claimSource": "src/mcp_server.ts:3",
+  "targetFiles": [
+    "src/mcp_server.ts",
+    "src/runtime_layers.ts"
+  ],
+  "claimText": "Persistent Bun stdio loop serializes only RFC 8259 JSON-RPC 2.0 frames to FD-1 while runtime_layers.ts routes 16 fi_* tools without blocking on long audits.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-11"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1793
+}

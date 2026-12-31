@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0001",
+  "claimSource": "src/mcp_server.ts:1",
+  "targetFiles": [
+    "src/mcp_server.ts",
+    "src/runtime_layers.ts"
+  ],
+  "claimText": "mcp_server.ts writes only serialized JSON-RPC 2.0 frames to FD 1; all child subprocesses use stdout:pipe so no stray byte corrupts framing (AP-02).",
+  "boundAxioms": [
+    "FAC-AX-11",
+    "FAC-AX-01"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0978
+}
