@@ -1,0 +1,16 @@
+{
+  "project": "fractal-architecture-core",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-architecture-core",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "aa8f7feebbc55d33b2c625316487cb2503714bd753550581e68fb6a541dbd2cd",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fractal-architecture-core/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fractal-architecture-core/fractal-architecture-core_crash_test_dossier.md",
+  "pb1_hmac": "pb1:4d0f54485944907663de886df73e1d680a8469769207bffc4a26f78d6fecf307",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-29T19:07:33Z",
+  "hmac_sig": "cf2:f134f763de3148dba40c04db7fed41522bd771baca4cedb6c64461511597dce4",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fractal-architecture-core/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fractal-architecture-core/c2_receipt.json"
+}

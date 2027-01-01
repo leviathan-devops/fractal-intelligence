@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:08:31.636Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-architecture-core",
+  "base_sha": "9b6a8980a431025e0b177e3a543a40fcdb13058e",
+  "head_sha": "501060f9a8880a1b1a6dc3fcad82af635a882a47",
+  "head_tree_sha256": "47b164bd19c9d634610282abfb2b89e4283cf43b148e0910519b37eb10fea3ec",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "33dbcaa5efdd9ca97645a43a4aa1d80c42d6f6b6856a29a3c04e0fbcd2f1c64d",
+  "hmac_sig": "ar1:940da74af48af448b7605fc17ce45eda11b5f388b7c402755cd15c43a74fbda3"
+}

@@ -1,0 +1,39 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "fractal-architecture-core",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "fec8998ad301055bbf1bac22fe456d616abd57ef",
+  "role": "Core 3D BM-TCA [N,P=4,D=6] SDK (TS/Python/Effect) + @fac/brain-core persistent 12-slot warm ACP broker (SQLite+FTS5), anti-bypass Stage-0 Merkle cache, event-driven watchdog & semantic arch gate",
+  "language": "ts+python",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "MPSE"
+    ],
+    "semantica": [
+      "fractal-intelligence-architecture",
+      "fractal-intelligence-core"
+    ],
+    "codebase_graphs": [
+      "fractal-architecture-core"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fractal-consciousness",
+    "mpse-card-writing",
+    "mpse-pbt-kernel",
+    "arsumbris",
+    "semantica-context"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

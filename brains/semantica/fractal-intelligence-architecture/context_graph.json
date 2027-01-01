@@ -1,0 +1,462 @@
+{
+  "graph_id": "719f0876-f53b-4204-938b-5a157d310523",
+  "nodes": [
+    {
+      "id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "type": "decision",
+      "properties": {
+        "category": "fcp-kernel-and-global-machinery",
+        "outcome": "FIC v1.1.1 @ 0d9f11c (84 pytest, live :8090 8/8 pos+neg) + Universal FIA v1.0.1 @ 754df36 (71 pytest, 14/14 Tensor-Kernel boilerplate) verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-2b with 0.0% Lock-20 dead modules",
+        "confidence": 0.99,
+        "timestamp": 1797461610.271059,
+        "scenario": "Overnight build and double-auditor production verification of Universal FIA v1.0.1 and FIC v1.1.1",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Materialized universal FCP computation floor (StratifiedTensor w/ ValidMask & Var>0, IntervalTree, MonotonicFSM, SplitMergeDAG, -inf DecisionMatrix, DualPolarityField, 2-Best Viterbi, CauchyFactorGraph with unanchored component rejection) plus sibling global machinery (zero-age-decay 5D FIE, context-aware 3-signal anti-lobotomy, RLock-safe N=12 WAL 140:60 RPM shield with rolling 60s prune, CH-LAW-01 deterministic substrate compiler) wired 100% into fia-ctl and Tensor-Kernel-FCP-Edition-v1.0 boilerplate.\n[INVARIANT] Var(axis)>0 AND K_way_ablation>eps AND every_FG_component_anchored AND d_w/d_epoch==0 AND Lock20_dead_code_pct==0.0\n[REJECTED_ALTERNATIVES] 1D if/else proxy without Var>0 or K-way ablation; Unconditional LM damping masking singular unanchored factor graphs; Non-reentrant threading.Lock causing WAL init self-deadlock\n[EVIDENCE] $FRACTAL_HOME/packages/fractal-intelligence-architecture@754df36, $FRACTAL_HOME/packages/fractal-intelligence-core@0d9f11c, $FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md",
+        "recorded_at": "2026-12-16T22:53:30.271263",
+        "project": "fractal-intelligence-architecture",
+        "lifecycle": "PROVISIONAL",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "src/fia_core/tensor_kernel.py:StratifiedTensor",
+          "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+          "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+          "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+        ],
+        "invariant_expr": "Var(axis)>0 AND K_way_ablation>eps AND every_FG_component_anchored AND d_w/d_epoch==0 AND Lock20_dead_code_pct==0.0",
+        "rejected_alternatives": [
+          "1D if/else proxy without Var>0 or K-way ablation",
+          "Unconditional LM damping masking singular unanchored factor graphs",
+          "Non-reentrant threading.Lock causing WAL init self-deadlock"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fractal-intelligence-architecture@754df36",
+          "$FRACTAL_HOME/packages/fractal-intelligence-core@0d9f11c",
+          "$FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md"
+        ],
+        "source_layer": "build-session",
+        "content": "Overnight build and double-auditor production verification of Universal FIA v1.0.1 and FIC v1.1.1"
+      }
+    },
+    {
+      "id": "src/fia_core/tensor_kernel.py:StratifiedTensor",
+      "type": "entity",
+      "properties": {
+        "name": "src/fia_core/tensor_kernel.py:StratifiedTensor",
+        "content": "src/fia_core/tensor_kernel.py:StratifiedTensor"
+      }
+    },
+    {
+      "id": "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+      "type": "entity",
+      "properties": {
+        "name": "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+        "content": "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components"
+      }
+    },
+    {
+      "id": "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+      "type": "entity",
+      "properties": {
+        "name": "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+        "content": "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy"
+      }
+    },
+    {
+      "id": "src/fia_core/rpm_shield.py:RpmMicroBurstShield",
+      "type": "entity",
+      "properties": {
+        "name": "src/fia_core/rpm_shield.py:RpmMicroBurstShield",
+        "content": "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+      }
+    },
+    {
+      "id": "category_fcp-kernel-and-global-machinery",
+      "type": "category",
+      "properties": {
+        "name": "fcp-kernel-and-global-machinery",
+        "content": "category_fcp-kernel-and-global-machinery"
+      }
+    },
+    {
+      "id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "decision_maker",
+      "properties": {
+        "name": "f602c583-b090-4af4-826b-89b229f83d83",
+        "content": "maker_f602c583-b090-4af4-826b-89b229f83d83"
+      }
+    },
+    {
+      "id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "type": "decision",
+      "properties": {
+        "category": "audit-retraction",
+        "outcome": "RETRACTED_AND_QUARANTINED: Overnight FIC v1.1.1 (0% live host wiring) and FIA v1.0.1 (3 anti_lobotomy AST bypasses + hardcoded path) moved to _quarantine_2026-12-17/repos/ per operator A2 clean-slate reset.",
+        "confidence": 1.0,
+        "timestamp": 1797514271.802078,
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed clean-slate quarantine (A2) pending proper E2E-EF / JESL v3 / Psychoscript rebuild.\n[INVARIANT] fia_fic_production_verified == FALSE UNTIL live_host_hook_wired_and_e2e_ef_runtime_proven\n[REJECTED_ALTERNATIVES] Prior decision f5e4c9cb-5110-4f64-a979-69c16aa50712: FIC v1.1.1 @ 0d9f11c (84 pytest, live :8090 8/8 pos+neg) + Universal FIA v1.0.1 @ 754df36 (71 pytest, 14/14 Tensor-Kernel boilerplate) verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-2b with 0.0% Lock-20 dead modules\n[EVIDENCE] $FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md, $FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md",
+        "recorded_at": "2026-12-17T13:31:11.802090",
+        "project": "fractal-intelligence-architecture",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "src/fia_core/tensor_kernel.py:StratifiedTensor",
+          "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+          "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+          "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+        ],
+        "invariant_expr": "fia_fic_production_verified == FALSE UNTIL live_host_hook_wired_and_e2e_ef_runtime_proven",
+        "rejected_alternatives": [
+          "Prior decision f5e4c9cb-5110-4f64-a979-69c16aa50712: FIC v1.1.1 @ 0d9f11c (84 pytest, live :8090 8/8 pos+neg) + Universal FIA v1.0.1 @ 754df36 (71 pytest, 14/14 Tensor-Kernel boilerplate) verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-2b with 0.0% Lock-20 dead modules"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+          "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+        ],
+        "source_layer": "explicit-override",
+        "content": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1"
+      }
+    },
+    {
+      "id": "category_audit-retraction",
+      "type": "category",
+      "properties": {
+        "name": "audit-retraction",
+        "content": "category_audit-retraction"
+      }
+    },
+    {
+      "id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "type": "decision",
+      "properties": {
+        "category": "system-brain-enforcement-substrate",
+        "outcome": "Delivered runtime-proven frozen FAC v1.0 SDK (1bd98cd) plus battle-hardened enforcement brains FASB v2.0.3 (b9f31c2, 47/47) and FISB v2.0.3 (266f463, 47/47) as the mandatory mechanical pre-build and post-build gate before promoting any rebuilt FIA/FIC/AFMC/EpochSeal/Plutus artifacts (preserving retraction cecb7391 on quarantined overnight v1 builds).",
+        "confidence": 0.99,
+        "timestamp": 1797892241.915676,
+        "scenario": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Following the 2026-12-17 quarantine retraction (cecb7391), operator directed building FASB and FISB atop frozen FAC v1.0 so no future FIA/FIC/AFMC/EpochSeal/Plutus build can ship 1D tensor cosplay, fake ablation infills, or unverified prose theater. Both system brains are now battle-hardened across 244-file polyglot scale, 1.5MB transcripts, live Helium container remediation, and N=6 concurrent swarms.\n[INVARIANT] pre_build_gate(fisb_exit==0) AND post_build_gate(fasb_exit==0) AND fac_sdk_frozen=='1bd98cd' AND unfiltered_suites=='94/94'\n[REJECTED_ALTERNATIVES] Promoting quarantined overnight FIA/FIC/AFMC builds without live FISB+FASB mechanical gates; Relying on prompt prose or self-audit rubber stamps to prevent fractal regression\n[EVIDENCE] $FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts, $FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts, $FRACTAL_HOME/packages/fisb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+        "recorded_at": "2026-12-21T22:30:41.915696",
+        "project": "fractal-intelligence-architecture",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+          "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+          "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+        ],
+        "invariant_expr": "pre_build_gate(fisb_exit==0) AND post_build_gate(fasb_exit==0) AND fac_sdk_frozen=='1bd98cd' AND unfiltered_suites=='94/94'",
+        "rejected_alternatives": [
+          "Promoting quarantined overnight FIA/FIC/AFMC builds without live FISB+FASB mechanical gates",
+          "Relying on prompt prose or self-audit rubber stamps to prevent fractal regression"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts",
+          "$FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+          "$FRACTAL_HOME/packages/fisb-cli/tests/w6_leviathan_scale_hardening.test.ts"
+        ],
+        "source_layer": "build-session",
+        "content": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion"
+      }
+    },
+    {
+      "id": "fractal-architecture-core",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core",
+        "content": "fractal-architecture-core"
+      }
+    },
+    {
+      "id": "fasb-cli",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli",
+        "content": "fasb-cli"
+      }
+    },
+    {
+      "id": "fisb-cli",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli",
+        "content": "fisb-cli"
+      }
+    },
+    {
+      "id": "fia-enforcement",
+      "type": "entity",
+      "properties": {
+        "name": "fia-enforcement",
+        "content": "fia-enforcement"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+        "content": "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "content": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+        "content": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      }
+    },
+    {
+      "id": "category_system-brain-enforcement-substrate",
+      "type": "category",
+      "properties": {
+        "name": "system-brain-enforcement-substrate",
+        "content": "category_system-brain-enforcement-substrate"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "0c2717f1-3c3a-5ca9-b6aa-4dce199c63e5",
+      "familyId": "0c2717f1-3c3a-5ca9-b6aa-4dce199c63e5",
+      "source_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "target_id": "src/fia_core/tensor_kernel.py:StratifiedTensor",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "57df0e3b-bc43-574d-8e72-9fd7c1b28ef2",
+      "familyId": "57df0e3b-bc43-574d-8e72-9fd7c1b28ef2",
+      "source_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "target_id": "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "da9c5952-5a5d-5501-ac5a-38e34c66e144",
+      "familyId": "da9c5952-5a5d-5501-ac5a-38e34c66e144",
+      "source_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "target_id": "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9864fb8c-07c2-57a0-b05b-a72ec736fdf5",
+      "familyId": "9864fb8c-07c2-57a0-b05b-a72ec736fdf5",
+      "source_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "target_id": "src/fia_core/rpm_shield.py:RpmMicroBurstShield",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "4860e752-dc42-5b5e-8454-fbd1247e19f0",
+      "familyId": "4860e752-dc42-5b5e-8454-fbd1247e19f0",
+      "source_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "target_id": "category_fcp-kernel-and-global-machinery",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "b66ea9e5-73b8-57f4-b4e8-7b23d4cb4f2a",
+      "familyId": "b66ea9e5-73b8-57f4-b4e8-7b23d4cb4f2a",
+      "source_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "bdad8bc9-c0eb-57ba-aaae-d1af5cf94274",
+      "familyId": "bdad8bc9-c0eb-57ba-aaae-d1af5cf94274",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "src/fia_core/tensor_kernel.py:StratifiedTensor",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "8af72f5e-aff8-5c55-9feb-d3605c9295c3",
+      "familyId": "8af72f5e-aff8-5c55-9feb-d3605c9295c3",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "d2ea17cf-5717-560c-8e52-a200e3806136",
+      "familyId": "d2ea17cf-5717-560c-8e52-a200e3806136",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "b9b3aedb-57ab-554c-888a-327138030c91",
+      "familyId": "b9b3aedb-57ab-554c-888a-327138030c91",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "src/fia_core/rpm_shield.py:RpmMicroBurstShield",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "46fe3a27-bf15-5846-a84e-8410fbc61521",
+      "familyId": "46fe3a27-bf15-5846-a84e-8410fbc61521",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "category_audit-retraction",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "7c3cadb0-697c-519a-a4f9-0dc07038165a",
+      "familyId": "7c3cadb0-697c-519a-a4f9-0dc07038165a",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "596daa19-a04a-50ab-afca-cae73fdecea6",
+      "familyId": "596daa19-a04a-50ab-afca-cae73fdecea6",
+      "source_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "target_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "type": "OVERRIDES",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "928e54f4-e7a9-5b77-83c3-288c9828ddfd",
+      "familyId": "928e54f4-e7a9-5b77-83c3-288c9828ddfd",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fractal-architecture-core",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e04b76be-6209-54b8-9f5c-063c1c2865b0",
+      "familyId": "e04b76be-6209-54b8-9f5c-063c1c2865b0",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fasb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e475888f-d4a8-5089-89bd-7896d06d0299",
+      "familyId": "e475888f-d4a8-5089-89bd-7896d06d0299",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fisb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "bd1647cd-449a-5888-81d0-c36391ae6675",
+      "familyId": "bd1647cd-449a-5888-81d0-c36391ae6675",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fia-enforcement",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c6ce3a93-1227-51fc-b90f-a7a73f37e9d4",
+      "familyId": "c6ce3a93-1227-51fc-b90f-a7a73f37e9d4",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "da9f784d-99fc-51af-af02-f8bdf4c5bf9b",
+      "familyId": "da9f784d-99fc-51af-af02-f8bdf4c5bf9b",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "bf5a9e34-913d-5170-a72f-b06213fb8177",
+      "familyId": "bf5a9e34-913d-5170-a72f-b06213fb8177",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b6651781-b561-57be-9c6f-7d33fe4923b3",
+      "familyId": "b6651781-b561-57be-9c6f-7d33fe4923b3",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "category_system-brain-enforcement-substrate",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "c516f866-69cf-5ea2-884c-9b78c08af69d",
+      "familyId": "c516f866-69cf-5ea2-884c-9b78c08af69d",
+      "source_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    }
+  ],
+  "links": []
+}

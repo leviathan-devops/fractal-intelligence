@@ -1,0 +1,548 @@
+{
+  "brain-core/cards/arch_brittle_design_gate.jesl.json": {
+    "mtime": 1798315586.9305766,
+    "seen": 1798376674.693563,
+    "ast_hash": "b18f1734768dd2fcad278823b931f558",
+    "semantic_hash": ""
+  },
+  "brain-core/package.json": {
+    "mtime": 1798315586.5285652,
+    "seen": 1798376674.6935668,
+    "ast_hash": "c4b372e93c0e08149a5e028f33a79814",
+    "semantic_hash": ""
+  },
+  "brain-core/src/aether_acp_harness.ts": {
+    "mtime": 1798566014.9674277,
+    "seen": 1798663625.6450531,
+    "ast_hash": "ed2032cdb7c77ff39220d06cbfbcb802",
+    "semantic_hash": ""
+  },
+  "brain-core/src/ast_arch_extractor.ts": {
+    "mtime": 1798567312.0705144,
+    "seen": 1798663625.6450536,
+    "ast_hash": "ca267a728689169423d4ec91e3e6423f",
+    "semantic_hash": ""
+  },
+  "brain-core/src/async_sqlite_lock.ts": {
+    "mtime": 1798315586.8525743,
+    "seen": 1798376674.6935716,
+    "ast_hash": "ab262d8a6a64c789936839cd312e0d65",
+    "semantic_hash": ""
+  },
+  "brain-core/src/contracts.ts": {
+    "mtime": 1798315586.6565688,
+    "seen": 1798376674.6935728,
+    "ast_hash": "5df869614c102f32f762560ff9211cde",
+    "semantic_hash": ""
+  },
+  "brain-core/src/idle_watchdog.ts": {
+    "mtime": 1798453782.1306422,
+    "seen": 1798663625.6450558,
+    "ast_hash": "d14aa7b54b99355aada1f622e684f162",
+    "semantic_hash": ""
+  },
+  "brain-core/src/index.ts": {
+    "mtime": 1798315736.7517169,
+    "seen": 1798376674.6935833,
+    "ast_hash": "c41056270aaef63e5ba9557ec05dc89e",
+    "semantic_hash": ""
+  },
+  "brain-core/src/jesl_output_gate.ts": {
+    "mtime": 1798448891.6688845,
+    "seen": 1798663625.645057,
+    "ast_hash": "b7db7b0b7ba86e1ff7be24209e28aff5",
+    "semantic_hash": ""
+  },
+  "brain-core/src/scope_memory.ts": {
+    "mtime": 1798429854.9706445,
+    "seen": 1798663625.6450577,
+    "ast_hash": "53886f010c144c3d58db96dcff524488",
+    "semantic_hash": ""
+  },
+  "brain-core/src/semantic_arch_gate.ts": {
+    "mtime": 1798451225.9682066,
+    "seen": 1798663625.6450584,
+    "ast_hash": "be17426ea7c1b35fbe4b6786ec28fff1",
+    "semantic_hash": ""
+  },
+  "brain-core/src/stage1_sopk_filter.ts": {
+    "mtime": 1798420184.3676362,
+    "seen": 1798663625.6450586,
+    "ast_hash": "41047484139fdad0e3c91b0df4295dd6",
+    "semantic_hash": ""
+  },
+  "brain-core/src/stream_protocol.ts": {
+    "mtime": 1798324293.2851155,
+    "seen": 1798376674.69359,
+    "ast_hash": "d9cd316ede9db3f9c5e9b0a49601d3e6",
+    "semantic_hash": ""
+  },
+  "brain-core/tsconfig.json": {
+    "mtime": 1798315586.5875669,
+    "seen": 1798376674.6935909,
+    "ast_hash": "a9c6e3693438bd4beb7c51fa8864b948",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-01-stratified-tensor-and-validmask.json": {
+    "mtime": 1797936970.35609,
+    "seen": 1798376674.6935916,
+    "ast_hash": "9da8388027a5094798564cf9c12d1f3f",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-02-split-remerge-acyclic-fcp-dag.json": {
+    "mtime": 1797936970.3566744,
+    "seen": 1798376674.6935925,
+    "ast_hash": "688548234d08d5080062cea4b47f60f0",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-03-zero-tensor-cosplay-rank-fidelity.json": {
+    "mtime": 1797936970.3570347,
+    "seen": 1798376674.6935933,
+    "ast_hash": "5c104642efcdb742f74cda45d9c89767",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-04-cauchy-factor-graph-anchor-connectivity.json": {
+    "mtime": 1797936970.3574522,
+    "seen": 1798376674.6935942,
+    "ast_hash": "2698cd268d42e06709162f6d91c9f094",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-05-dual-polarity-anchor-repulsion-fields.json": {
+    "mtime": 1797936970.3580241,
+    "seen": 1798376674.693595,
+    "ast_hash": "697d7725728eaec2ff445495c83b724c",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-06-unforgeable-minus-infinity-decision-matrix.json": {
+    "mtime": 1797936970.3585951,
+    "seen": 1798376674.6935956,
+    "ast_hash": "84ff8c3eade847f15f313417d45254a9",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-07-anti-lobotomy-and-non-circular-proof.json": {
+    "mtime": 1797936970.359201,
+    "seen": 1798376674.6935964,
+    "ast_hash": "63e2cb972eb4e2908ef7dd015ca9c2fb",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-08-cross-runtime-tri-parity-wire-law.json": {
+    "mtime": 1797936970.360015,
+    "seen": 1798376674.693597,
+    "ast_hash": "d6a79eea231590f6d3c5fdcce084e156",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-09-bilinear-masked-tensor-cross-attention.json": {
+    "mtime": 1798408001.1438622,
+    "seen": 1798663625.645066,
+    "ast_hash": "aefdb0abe08fe34ab79c81aba289b457",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-10-real-harnessed-agent-execution-law.json": {
+    "mtime": 1797936970.3608003,
+    "seen": 1798376674.693599,
+    "ast_hash": "bc3d5775adc48251c5a53b738d063e93",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-11-downward-one-way-plane-isolation.json": {
+    "mtime": 1797936970.3612664,
+    "seen": 1798376674.6935997,
+    "ast_hash": "824a1a1ee9a134df07235444af3d919f",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-12-two-pass-in-place-artifact-enrichment.json": {
+    "mtime": 1797936970.3617427,
+    "seen": 1798376674.6936004,
+    "ast_hash": "2c32f73478e0c3577e935fca4811fa67",
+    "semantic_hash": ""
+  },
+  "cli/fac-ctl": {
+    "mtime": 1798412386.6136942,
+    "seen": 1798663625.6450684,
+    "ast_hash": "12015d9de612d4cc65972879eb653f8a",
+    "semantic_hash": ""
+  },
+  "dataset/fac_archetypes.json": {
+    "mtime": 1797549591.9750051,
+    "seen": 1798376674.693602,
+    "ast_hash": "f41884c96f9653e837d3a08d8ebb0259",
+    "semantic_hash": ""
+  },
+  "dataset/fac_matcher_bmtca.json": {
+    "mtime": 1797549598.1565075,
+    "seen": 1798376674.6936028,
+    "ast_hash": "86c4dc6df62e4da61f1903d61a994061",
+    "semantic_hash": ""
+  },
+  "fac-effect/package.json": {
+    "mtime": 1798179847.1591246,
+    "seen": 1798376674.6936035,
+    "ast_hash": "b43095f8963666bc814ffc56071c1bcf",
+    "semantic_hash": ""
+  },
+  "fac-effect/src/index.ts": {
+    "mtime": 1797549458.8207922,
+    "seen": 1798376674.693604,
+    "ast_hash": "0f238cc007eb2ed05fc267576f5bf3a4",
+    "semantic_hash": ""
+  },
+  "fac-effect/src/layers.ts": {
+    "mtime": 1797733771.1748006,
+    "seen": 1798376674.693605,
+    "ast_hash": "fab69c75fc2a0692fce82aad32096e5c",
+    "semantic_hash": ""
+  },
+  "fac-effect/src/pipeline.ts": {
+    "mtime": 1797549457.9057713,
+    "seen": 1798376674.693606,
+    "ast_hash": "f9b9e670e2881788ad3f33f828b6c35a",
+    "semantic_hash": ""
+  },
+  "fac-effect/src/schemas.ts": {
+    "mtime": 1797549455.2267103,
+    "seen": 1798376674.6936066,
+    "ast_hash": "3a2058a211d62d17f8a5cdce6295665b",
+    "semantic_hash": ""
+  },
+  "fac-effect/src/services.ts": {
+    "mtime": 1797549456.0797298,
+    "seen": 1798376674.6936073,
+    "ast_hash": "ccbcecd239e54f9e14c57937194a52c0",
+    "semantic_hash": ""
+  },
+  "fac-effect/tests/fac_effect.test.ts": {
+    "mtime": 1797733877.9998734,
+    "seen": 1798376674.6936083,
+    "ast_hash": "af5c03da4323ff75107b8833cd9d031b",
+    "semantic_hash": ""
+  },
+  "fac-effect/tsconfig.json": {
+    "mtime": 1797549454.2606883,
+    "seen": 1798376674.693609,
+    "ast_hash": "532b648b8e00d2620963193ce4e0b00c",
+    "semantic_hash": ""
+  },
+  "fac-py/pyproject.toml": {
+    "mtime": 1798179905.3709884,
+    "seen": 1798376674.6936097,
+    "ast_hash": "cd6f878f9f85b5b6c381cf56eb621244",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/__init__.py": {
+    "mtime": 1798315757.6142802,
+    "seen": 1798376674.6936104,
+    "ast_hash": "ba04310b811dc238a34a5fcbb946357f",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/__main__.py": {
+    "mtime": 1798388872.8850057,
+    "seen": 1798663625.6450765,
+    "ast_hash": "6884aaa024c85d5027bf189249de223a",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/anti_lobotomy.py": {
+    "mtime": 1798315757.527278,
+    "seen": 1798376674.693612,
+    "ast_hash": "57e5d8611012854646f8049ef9e8d7fa",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/bmtca_matcher.py": {
+    "mtime": 1797549303.8030725,
+    "seen": 1798376674.6936126,
+    "ast_hash": "e2f0806a3302a012eb4df3456305af4d",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/decision_matrix.py": {
+    "mtime": 1797733749.943388,
+    "seen": 1798376674.6936133,
+    "ast_hash": "5e8508cd0b55aa011c15b09a816c197b",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/fcp_dag.py": {
+    "mtime": 1797549303.035053,
+    "seen": 1798376674.693615,
+    "ast_hash": "bac3c1d16bce9015eae6fc40b707ef4a",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/mpse_validator.py": {
+    "mtime": 1798321539.5926852,
+    "seen": 1798376674.6936157,
+    "ast_hash": "5a46dba145e5405e90802c2500d0f2a4",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/solvers.py": {
+    "mtime": 1798297641.5174646,
+    "seen": 1798376674.6936164,
+    "ast_hash": "9cb0ec17e648a7d05f2b53a8c24961e0",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/stream_watchdog.py": {
+    "mtime": 1798453783.924691,
+    "seen": 1798663625.64508,
+    "ast_hash": "ddeb59a2092007b5e2564cd7f12a76f4",
+    "semantic_hash": ""
+  },
+  "fac-py/src/fac_core/tensor.py": {
+    "mtime": 1797733768.0727406,
+    "seen": 1798376674.6936176,
+    "ast_hash": "b59800f814152b540566344d8862b07e",
+    "semantic_hash": ""
+  },
+  "fac-py/tests/test_fac_py.py": {
+    "mtime": 1798407898.308943,
+    "seen": 1798663625.645082,
+    "ast_hash": "3585e88612b89cda4d9b8a8eb0642f96",
+    "semantic_hash": ""
+  },
+  "fac-ts/package.json": {
+    "mtime": 1798179845.2390962,
+    "seen": 1798376674.6936193,
+    "ast_hash": "35c6ce0472dbc025a176a60c00a46728",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/bmtca_matcher.ts": {
+    "mtime": 1798448910.295203,
+    "seen": 1798663625.645084,
+    "ast_hash": "336e06aa2d82363392129bc9dd96bc54",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/cauchy.ts": {
+    "mtime": 1798297644.6465259,
+    "seen": 1798376674.6936207,
+    "ast_hash": "caa9e33f9d31a8167a5b185d972e070c",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/decision_matrix.ts": {
+    "mtime": 1797733745.8483083,
+    "seen": 1798376674.6936212,
+    "ast_hash": "096f38f0d84f835a64073ef7f1da58ed",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/fcp_dag.ts": {
+    "mtime": 1797549373.5247953,
+    "seen": 1798376674.6936224,
+    "ast_hash": "0298eff9400c648303ea2797110bf782",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/index.ts": {
+    "mtime": 1797936939.6475668,
+    "seen": 1798376674.693623,
+    "ast_hash": "4738cea09a7dbc44bfdd85344356051c",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/mpse_validator.ts": {
+    "mtime": 1798321537.6066532,
+    "seen": 1798376674.6936238,
+    "ast_hash": "afec66461e6fd3b6102f0d657f1b3739",
+    "semantic_hash": ""
+  },
+  "fac-ts/src/tensor.ts": {
+    "mtime": 1797733762.093624,
+    "seen": 1798376674.6936245,
+    "ast_hash": "9b9e48bb3f537ac9457721af7415323f",
+    "semantic_hash": ""
+  },
+  "fac-ts/tests/fac_ts.test.ts": {
+    "mtime": 1798297990.3175058,
+    "seen": 1798376674.693625,
+    "ast_hash": "977a882279915a7b23c8e4c166896f3b",
+    "semantic_hash": ""
+  },
+  "fac-ts/tsconfig.json": {
+    "mtime": 1797549369.2236915,
+    "seen": 1798376674.693626,
+    "ast_hash": "532b648b8e00d2620963193ce4e0b00c",
+    "semantic_hash": ""
+  },
+  "fixtures/golden_24.json": {
+    "mtime": 1797549598.1904624,
+    "seen": 1798376674.6936264,
+    "ast_hash": "b357d620889e95b4e5d6dfbed7ce814a",
+    "semantic_hash": ""
+  },
+  "schemas/fac_wire.json": {
+    "mtime": 1797549084.6180503,
+    "seen": 1798376674.693627,
+    "ast_hash": "e106f028988a9e00a1fbdd507936a298",
+    "semantic_hash": ""
+  },
+  "scripts/calibrate_bmtca.py": {
+    "mtime": 1797549578.4904222,
+    "seen": 1798376674.6936278,
+    "ast_hash": "981fc9481185b5227db3f0c52cc22aff",
+    "semantic_hash": ""
+  },
+  "testing/deploy_hotreload_snippet.sh": {
+    "mtime": 1798425772.1634214,
+    "seen": 1798663625.6450942,
+    "ast_hash": "1f939c8e9582624918e82af5f454fdf0",
+    "semantic_hash": ""
+  },
+  "testing/hotseat_manifest.json": {
+    "mtime": 1798429857.4006665,
+    "seen": 1798663625.6450949,
+    "ast_hash": "9089145e2e7dccec728a4ef38ad1f52c",
+    "semantic_hash": ""
+  },
+  "testing/run_all_layers.sh": {
+    "mtime": 1798450011.2975757,
+    "seen": 1798663625.6450965,
+    "ast_hash": "03a854dd439c881f36d33ba1b150a536",
+    "semantic_hash": ""
+  },
+  "testing/st/harness.ts": {
+    "mtime": 1798385478.8168008,
+    "seen": 1798663625.6450973,
+    "ast_hash": "ba49f7fb667018f9340ca0088ead5fb5",
+    "semantic_hash": ""
+  },
+  "testing/st/st1_watchdog_stream.ts": {
+    "mtime": 1798434809.537392,
+    "seen": 1798663625.645098,
+    "ast_hash": "39e28b827636237e17c4e1725896e275",
+    "semantic_hash": ""
+  },
+  "testing/st/st2_brittle_census.ts": {
+    "mtime": 1798450841.9011836,
+    "seen": 1798663625.6450987,
+    "ast_hash": "740e6ba98544d16644d634cd67dbf7d1",
+    "semantic_hash": ""
+  },
+  "testing/st/st3_semantic_arch_gate.ts": {
+    "mtime": 1798385567.0678225,
+    "seen": 1798663625.6450994,
+    "ast_hash": "804702c92e3d9c6f6213d6d1ab316129",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1798597608.9263816,
+    "seen": 1798663625.6451008,
+    "ast_hash": "3e24b39dfcd30c31b0191a780d204e44",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1798597608.8702166,
+    "seen": 1798663625.6451015,
+    "ast_hash": "7a167bfa0451bb9adedfe0113a8fc9d3",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-01-stratified-tensor-and-validmask.md": {
+    "mtime": 1797936970.3562357,
+    "seen": 1798376674.6936345,
+    "ast_hash": "fd6fc56096e99f7b923fab54211e8beb",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-02-split-remerge-acyclic-fcp-dag.md": {
+    "mtime": 1797936970.3567526,
+    "seen": 1798376674.6936352,
+    "ast_hash": "6667464ef2ad1876c616230ac28c7d6e",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-03-zero-tensor-cosplay-rank-fidelity.md": {
+    "mtime": 1797936970.3571022,
+    "seen": 1798376674.6936362,
+    "ast_hash": "c6234760eeb31312a32f7f321af26105",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-04-cauchy-factor-graph-anchor-connectivity.md": {
+    "mtime": 1797936970.3576896,
+    "seen": 1798376674.693637,
+    "ast_hash": "c757513d2c547963b392e86bcf98d163",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-05-dual-polarity-anchor-repulsion-fields.md": {
+    "mtime": 1797936970.3582535,
+    "seen": 1798376674.6936398,
+    "ast_hash": "8c92ccd833d25ffb93d37497cf531426",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-06-unforgeable-minus-infinity-decision-matrix.md": {
+    "mtime": 1797936970.358822,
+    "seen": 1798376674.6936405,
+    "ast_hash": "b8b591105a22e27fde999c4d579f0009",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-07-anti-lobotomy-and-non-circular-proof.md": {
+    "mtime": 1797936970.359481,
+    "seen": 1798376674.693641,
+    "ast_hash": "1fd650d9e76f6b001957502131d54076",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-08-cross-runtime-tri-parity-wire-law.md": {
+    "mtime": 1797936970.3600857,
+    "seen": 1798376674.693642,
+    "ast_hash": "619b0e1fc86c2c36cec86d853a27948a",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-09-bilinear-masked-tensor-cross-attention.md": {
+    "mtime": 1798408041.0256033,
+    "seen": 1798663625.6451094,
+    "ast_hash": "6eab2aae8676c1c3204d773caa81822c",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-10-real-harnessed-agent-execution-law.md": {
+    "mtime": 1797936970.361003,
+    "seen": 1798376674.6936436,
+    "ast_hash": "697d89e4c21d9d0909e5323c1ccba39d",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-11-downward-one-way-plane-isolation.md": {
+    "mtime": 1797936970.361332,
+    "seen": 1798376674.6936443,
+    "ast_hash": "c7fb3b3a1edb4365a9d7dce531b48f71",
+    "semantic_hash": ""
+  },
+  "cards/FAC-AX-12-two-pass-in-place-artifact-enrichment.md": {
+    "mtime": 1797936970.3618155,
+    "seen": 1798376674.693645,
+    "ast_hash": "0559e7ea6a887a043b0ec8f756b35b5d",
+    "semantic_hash": ""
+  },
+  "testing/TESTING_MATRIX_TEMPLATE.md": {
+    "mtime": 1798434805.252307,
+    "seen": 1798663625.6451128,
+    "ast_hash": "ef5f123accc27adfbbe7ed892e4df24b",
+    "semantic_hash": ""
+  },
+  "visual/FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified.png": {
+    "mtime": 1797975593.0558038,
+    "seen": 1798376674.6936464,
+    "ast_hash": "c5c849dbe7349223fddde9b7a59fddc0",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1798597560.5334842,
+    "seen": 1798663625.6451197,
+    "ast_hash": "762faf07389465340307f9a5d5e4e452",
+    "semantic_hash": ""
+  },
+  "fac-py/tests/conftest.py": {
+    "mtime": 1798393586.1359441,
+    "seen": 1798663625.6450813,
+    "ast_hash": "d4a1ebe6b317bf3cf5ae71ca6c0efebd",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fac_brain_core_invariants.pbt.ts": {
+    "mtime": 1798568846.1176262,
+    "seen": 1798663625.6450956,
+    "ast_hash": "6f476c2a8b343cf21be7423d9d03eda9",
+    "semantic_hash": ""
+  },
+  "testing/v22_forward_iteration_contract.json": {
+    "mtime": 1798427206.0097144,
+    "seen": 1798663625.6451004,
+    "ast_hash": "e1ed685654e935c2a322e8922b0a7eb6",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png": {
+    "mtime": 1798483148.9502752,
+    "seen": 1798663625.6451185,
+    "ast_hash": "9c968ce59493855a314cd843d2107d1f",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png": {
+    "mtime": 1798597560.5334842,
+    "seen": 1798663625.6451192,
+    "ast_hash": "762faf07389465340307f9a5d5e4e452",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schema": "agy.theatricality-gate-receipt.v1",
+  "gate": "FATE_THEATRICALITY_AUDIT_GATE",
+  "harness": "antigravity",
+  "verdict": "ZERO_REJECTIONS_DETECTED",
+  "phase": "full",
+  "at": "2026-12-28T10:36:48Z",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-architecture-core",
+  "src_dirs": [
+    "$FRACTAL_HOME/packages/fractal-architecture-core"
+  ],
+  "spec_path": "$FRACTAL_HOME/docs/FRACTAL_BRAIN_CORE_EVENT_DRIVEN_AND_SEMANTIC_ARCH_GATE_CAD_BLUEPRINT_v1.md",
+  "tree_sha256": "37b823b656c94f0eaa63ea5f7663edca65e97a8395e6b92d9f99e8de4d21de2f",
+  "graphify": {
+    "nodes": 1364,
+    "edges": 2611,
+    "files_in_graph": 66,
+    "cross_file_edges": 114,
+    "graph_path": "(ephemeral)"
+  },
+  "production_roots": [
+    "package.json:main(brain-core/package.json) -> brain-core/src/index.ts",
+    "package.json:main(fac-effect/package.json) -> fac-effect/src/index.ts",
+    "pyproject.toml(fac-py/pyproject.toml) -> fac-py/src/fac_core/__main__.py",
+    "package.json:main(fac-ts/package.json) -> fac-ts/src/index.ts"
+  ],
+  "rejection_count": 0,
+  "rejections": [],
+  "fac_fic_deviations": [],
+  "version_consistency_gate": {
+    "ok": true,
+    "code": "VERSION_NAMING_NO_CANONICAL_ANCHOR",
+    "canonical_version": "",
+    "canonical_source": "",
+    "checked": [],
+    "mismatches": []
+  },
+  "sopk_semantic_naming_gate": {
+    "status": "SKIPPED_NOT_REQUESTED",
+    "ok": true,
+    "rejections": []
+  },
+  "key1": {
+    "tr01_dead_modules": {
+      "total_non_test_code_files": 34,
+      "prod_reachable_code_files": 33,
+      "dead_code_files_count": 1,
+      "dead_code_pct": 2.9,
+      "non_provenance_dead_count": 1,
+      "non_provenance_dead_pct": 2.9,
+      "provenance_manifests": []
+    },
+    "tr02_test_only_orphans": {
+      "orphans_found": [],
+      "count": 0
+    },
+    "tr03_dead_producers_and_chokes": {
+      "dead_producers": [],
+      "choke_straws": []
+    },
+    "tr04_sticker_swaps": {
+      "alias_collapses": [],
+      "engine_substitutions": []
+    },
+    "tr05_swallows_and_stubs": {
+      "silent_swallows_count": 0,
+      "silent_swallows_sample": [],
+      "always_true_stubs": []
+    },
+    "tr06_runtime_reality": {
+      "skipped": false,
+      "container_mode": true,
+      "anomalies": [],
+      "stale_mcp_pids": {
+        "ok": true,
+        "code": "SKIPPED_NO_REPO",
+        "stale": [],
+        "fresh": [],
+        "configured": []
+      },
+      "exercised_empty_tables": [
+        {
+          "db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fractal-architecture-c-1798453992_exported_state/artifacts/fi-fasb-1798454079605-547f5f/aether_runs.sqlite",
+          "zero_tables": [
+            "scope_findings"
+          ],
+          "zero_changed_tables": [],
+          "counts": {
+            "aether_runs": 1,
+            "scope_findings": 0
+          }
+        },
+        {
+          "db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fractal-architecture-c-1798453992_exported_state/artifacts/fi-fisb-1798454080120-c78506/aether_runs.sqlite",
+          "zero_tables": [
+            "scope_findings"
+          ],
+          "zero_changed_tables": [],
+          "counts": {
+            "aether_runs": 1,
+            "scope_findings": 0
+          }
+        }
+      ]
+    },
+    "tr07_claim_diff": {
+      "skipped": true
+    },
+    "tr08_spec_binding": {
+      "clauses_extracted": 6,
+      "unbound_artifacts": []
+    },
+    "tr09_light_switch_and_health_ping": {
+      "health_ping_engines": [],
+      "light_switches": [],
+      "unconsumed_audit_prose": []
+    },
+    "tr10_armed_overrides_and_forged_green": {
+      "forged_or_override_hits": [],
+      "armed_calibration_overrides": []
+    },
+    "tr11_self_defeating_contracts": {
+      "landmines": [],
+      "live_sqlite_schema_drifts": [],
+      "threshold_contradictions": []
+    },
+    "tr12_test_and_manifest_theater": {
+      "unknown_assertion_keys": [],
+      "vacuous_probes": [],
+      "zero_assert_tests": [],
+      "fake_test_schemas": []
+    },
+    "tr13_headless_and_daemon_substitution": {
+      "headless_wrapper_hits": [],
+      "agy_print_scripting_hits": [],
+      "daemon_as_gui_hits": [],
+      "entrypoint_mismatches": []
+    },
+    "tr14_release_gate_and_deploy_drift": {
+      "stale_ledgers": [],
+      "ungated_deploys": [],
+      "ephemeral_receipts": [],
+      "stale_graphs_or_packages": [],
+      "plugin_drift": []
+    },
+    "tr15_spec_laundering_and_consumer_slop": {
+      "spec_laundering": [],
+      "consumer_slop": [],
+      "oracle_conflation": []
+    },
+    "tr16_security_surface_parity": {
+      "hook_side_doors": [],
+      "fastpath_tool_drops": [],
+      "unprotected_keys": [],
+      "underscore_enum_traps": []
+    },
+    "tr17_container_runtime_theater": {
+      "kill_trips": [],
+      "unsanctioned_execs": [],
+      "noop_captures": [],
+      "stub_scripts": [],
+      "ab_regressions": []
+    },
+    "tr18_hardcoded_gemini_codenames": {
+      "hardcoded_codenames": [],
+      "count": 0
+    },
+    "tr19_brittle_architecture": {
+      "hard_hits": [],
+      "confirmed_systemone": [],
+      "candidates_count": 2,
+      "count": 0
+    },
+    "tr20_hook_cwd_relative_resolve": {
+      "hits": [],
+      "count": 0
+    }
+  },
+  "key2": {
+    "status": "ZERO_CONTRADICTIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "clauses_judged": 6,
+    "probabilities": {
+      "engine_unwired_or_test_only": 0.078,
+      "scope_shrunk_or_regex_substituted": 0.0212,
+      "spec_contradicted_by_reality": 0.0767,
+      "proxy_theater_or_gate_bypass": 0.0166
+    },
+    "contradictions": []
+  },
+  "hmac_sig": "tg1:9a244a0ff6eb6c48e9c443b34248a00383f71bff68412a8b82bdb1d43c7e33c6"
+}

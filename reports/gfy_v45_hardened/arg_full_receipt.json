@@ -1,0 +1,55 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-29T19:02:12.828Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-architecture-core",
+  "base_sha": "03779db21d8e8b83663fbf45dfbdeea7baa093ef",
+  "head_sha": "5f1bb3afac2d3c5a06d64618d047301d648982f7",
+  "head_tree_sha256": "aa8f7feebbc55d33b2c625316487cb2503714bd753550581e68fb6a541dbd2cd",
+  "census_sha256": "a928c7b30efa969169a7388fbb6a8ca92d0cd8e5959266c3b16f0a9bb0897e10",
+  "graphify_nodes": 1364,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.0395,
+      "out_of_scope_core_edit": 0.0477,
+      "silently_weakened_guard_or_cap": 0.0576
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 0.716,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.8677
+  },
+  "macro_verified_findings": [
+    {
+      "auditor": "macro-deterministic",
+      "severity": "MEDIUM",
+      "token": "ARG_MACRO_ACTOR_RECOVERED_HISTORY",
+      "location": "actor:epochseal-distill",
+      "summary": "Detached ACP actor 'epochseal-distill' had historical 40% failures (2/5) but RECOVERED (2 consecutive latest passes, 6.0h clean since last failure; non-blocking).",
+      "probe_cmd": "sqlite3 -readonly $HOME/.gemini/config/state/epoch-markdown/.db/epoch_trajectory.sqlite \"SELECT agent, status, COUNT(*) AS n FROM actor GROUP BY agent, status\"",
+      "probe_stdout": "[{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"completed\",\"n\":7300},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"failed\",\"n\":500},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"running\",\"n\":1},{\"agent\":\"epochseal-distill\",\"status\":\"completed\",\"n\":3},{\"agent\":\"epochseal-distill\",\"status\":\"failed\",\"n\":2},{\"agent\":\"epochseal-dream\",\"status\":\"completed\",\"n\":19},{\"agent\":\"epochseal-dream\",\"status\":\"failed\",\"n\":13}]",
+      "verified": true
+    },
+    {
+      "auditor": "macro-deterministic",
+      "severity": "MEDIUM",
+      "token": "ARG_MACRO_ACTOR_RECOVERED_HISTORY",
+      "location": "actor:epochseal-dream",
+      "summary": "Detached ACP actor 'epochseal-dream' had historical 25% failures (5/20) but RECOVERED (2 consecutive latest passes, 6.2h clean since last failure; non-blocking).",
+      "probe_cmd": "sqlite3 -readonly $HOME/.gemini/config/state/epoch-markdown/.db/epoch_trajectory.sqlite \"SELECT agent, status, COUNT(*) AS n FROM actor GROUP BY agent, status\"",
+      "probe_stdout": "[{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"completed\",\"n\":7300},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"failed\",\"n\":500},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"running\",\"n\":1},{\"agent\":\"epochseal-distill\",\"status\":\"completed\",\"n\":3},{\"agent\":\"epochseal-distill\",\"status\":\"failed\",\"n\":2},{\"agent\":\"epochseal-dream\",\"status\":\"completed\",\"n\":19},{\"agent\":\"epochseal-dream\",\"status\":\"failed\",\"n\":13}]",
+      "verified": true
+    }
+  ],
+  "context_digest_sha256": "f8ac7f1120d034f8e76e45928417b68ac344843c42ffae63e253ad1fd79a4a37",
+  "hmac_sig": "ar1:5d59b2762eef8d59f0221ffdda364b14fc03365c28ccad519a1f9f90beb958ac"
+}

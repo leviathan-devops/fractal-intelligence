@@ -1,0 +1,21 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-29T18:58:06Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/fractal-architecture-core/testing/pbt/fac_brain_core_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 5,
+  "total_trials": 215,
+  "mutants_tested": 5,
+  "mutants_caught": 5,
+  "journal_entries": 8,
+  "receipt_sha256": "927f2c4ab53b5bb6813ccb448e98a23ab1be52fdb56b8a15befcac7050608760",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798570686142-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 247.45116279069768,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 215,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"5/5\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"927f2c4ab53b5bb6813ccb448e98a23ab1be52fdb56b8a15befcac7050608760\"\n}\n",
+  "stderr_tail": "",
+  "repo_root_sha": "6b9b9bbd1ffa565d9f5533d5",
+  "tree_sha256": "aa8f7feebbc55d33b2c625316487cb2503714bd753550581e68fb6a541dbd2cd",
+  "hmac_sig": "pbt1:63a4b1b3b33f2287ef01a6999dc1058f001b4eb869e0bfa167e4e4909cf1c3df"
+}

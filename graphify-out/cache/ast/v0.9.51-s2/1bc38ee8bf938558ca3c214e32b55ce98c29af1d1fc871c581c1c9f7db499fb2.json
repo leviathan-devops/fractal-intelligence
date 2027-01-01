@@ -1,0 +1,1 @@
+{"nodes": [{"id": "pkg_fac_core", "label": "fac-core", "file_type": "code", "type": "package", "ecosystem": "python", "source_file": "fac-py/pyproject.toml", "source_location": "L1", "version": "1.0.0"}], "edges": []}

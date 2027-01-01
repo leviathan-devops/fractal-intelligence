@@ -1,0 +1,98 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-29T19:07:22Z",
+  "repo_root_sha": "6b9b9bbd1ffa565d9f5533d5",
+  "tree_sha256": "aa8f7feebbc55d33b2c625316487cb2503714bd753550581e68fb6a541dbd2cd",
+  "pb1_hmac": "pb1:4d0f54485944907663de886df73e1d680a8469769207bffc4a26f78d6fecf307",
+  "evidence_manifest": {
+    "total_files": 85,
+    "inlined_files": 17,
+    "un_inlined_files": 68
+  },
+  "role": "C1",
+  "session_id": "ses_d3cd15a3fffeRh2qd9M2ZOMkZI",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 72,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 277.87,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "id": "C1-LOW-01",
+        "severity": "LOW",
+        "category": "verification_hygiene_zero_unit_test_boundary",
+        "files": [
+          "testing/hotseat_manifest.json:57-64",
+          "testing/run_all_layers.sh:39",
+          "tools/agy-container-test/goal_closure_ledger.py:1017-1035"
+        ],
+        "finding": "The L7 hotseat probe `library-full-census` and run_all_layers.sh invoke `goal_closure_ledger.py run-test-census`, whose `run_full_repo_test_census` executes `pytest` on `test_*.py` (goal_closure_ledger.py:1024-1030) and `bun test` on `*.test.ts` (line 1032) over the repo's pre-existing unit suites (fac-ts/tests/fac_ts.test.ts, fac-py/tests/test_fac_py.py, fac-effect/tests/fac_effect.test.ts; `bun test` test scripts in fac-effect/package.json:8, fasb-cli/package.json:13, fractal-intel-mcp/package.json:13). Its `FULL_CENSUS_PASS` token must NOT be counted as unit-test proof of T-1..T-5 under the immutable zero-unit-test law. Verified the primary acceptance evidence is NOT unit tests: testing/st/st1_watchdog_stream.ts (real child processes 76.5s TS / 75.8s Py, silent-stall kill, flood stall, corrupt NDJSON, 4-writer WAL), st2_brittle_census.ts (AST adversarial + live 6-repo census), st3_semantic_arch_gate.ts (10 brittle + 10 benign + offline :8090 fail-closed), and testing/pbt/fac_brain_core_invariants.pbt.ts (5 properties with strata, boundary corpus, mutation probes). No FATE_UNIT_TEST_SUBSTITUTION_REFUSED: no substitution detected."
+      },
+      {
+        "id": "C1-LOW-02",
+        "severity": "LOW",
+        "category": "spec_transcription_mismatch",
+        "files": [
+          "SPEC \u00a72 IMMUTABLE_ZONES table",
+          "testing/v22_forward_iteration_contract.json:29-32"
+        ],
+        "finding": "Blueprint \u00a72 table lists `fractal-architecture-core/fac-py/fac_core/tensor.py` with hash prefix `171b2646d98c698c`, which is actually the `fac-ts/src/tensor.ts` hash in the manifest. The real frozen `fac-py/src/fac_core/tensor.py` on disk is `bd4b31c0c583...` and is correctly frozen in testing/v22_forward_iteration_contract.json:29-32. All other immutable pins match disk prefixes exactly (cauchy.ts 255165ed5c67, decision_matrix.ts 99e22f8e2110, tensor.ts 171b2646d98c, decision_matrix.py 50a088a5daef). Blueprint documentation typo, zero disk mutation."
+      },
+      {
+        "id": "C1-LOW-03",
+        "severity": "LOW",
+        "category": "watchdog_result_frame_semantics",
+        "files": [
+          "brain-core/src/idle_watchdog.ts:437-445",
+          "brain-core/src/idle_watchdog.ts:472-482",
+          "brain-core/src/idle_watchdog.ts:505-515"
+        ],
+        "finding": "`handleFrame` records `resultEvent = frame` (idle_watchdog.ts:440) but never calls `watchdog.complete()`; outcome depends solely on stdout EOF/exit code, so a child emitting a valid `result` frame and then idling silently is killed with STREAM_IDLE_STALL_DETECTED rather than completing as COMPLETE (blueprint \u00a75 FSM `result -> COMPLETE EXIT 0`). Additionally, on NDJSON corruption the `StreamWatchdogError` detail `{rawLine}` (idle_watchdog.ts:476-480) is dropped from `WatchedSubprocessResult` (lines 505-515 only expose `errorMessage`), so blueprint \u00a78 switch [3] 'route to stderr log' is not literally honored in `runWatchedNdjsonSubprocess` (st2/supervisor paths do log the offending line to stderr). Edge-case semantics only; ST-1 slow child exits after result so acceptance evidence unaffected."
+      },
+      {
+        "id": "C1-LOW-04",
+        "severity": "LOW",
+        "category": "consumer_bridge_stderr_bump_defeats_progress_stall_guard",
+        "files": [
+          "fractal-intel-mcp/src/brain_job_supervisor.ts:326",
+          "fractal-intel-mcp/src/brain_job_supervisor.ts:520-525",
+          "fractal-intel-mcp/src/fta_fia_bridge.ts:47-52",
+          "brain-core/src/idle_watchdog.ts:322",
+          "brain-core/src/idle_watchdog.ts:415"
+        ],
+        "finding": "`brain-core` intentionally defaults `bumpOnStderr` to false ('so stderr log chatter cannot mask a hung stdout/IPC stream', idle_watchdog.ts:322,415). However `brain_job_supervisor.ts` pipes stderr through `streamPipeToLogAndWatchdog` without `onNdjsonEvent` (lines 520-525), landing on plain `params.watchdog.bump()` at line 326 per chunk; `fta_fia_bridge.ts` bumps the same watchdog on both stdout and stderr readers (lines 47-52). Plain `bump()` resets `lastProgressKey`/`repeatedCursorCount` (idle_watchdog.ts bump else-branch), so stderr chatter from a hung child could extend the idle window and defeat blueprint \u00a715 CRITICAL mitigation (`STREAM_PROGRESS_STALL` on >12 repeated stage/cursor beats). Core watchdog itself and ST-1 flood test are unaffected; recommend not bumping on stderr or routing stderr bumps through a monotonic stage token."
+      },
+      {
+        "id": "C1-INFO-05",
+        "severity": "LOW",
+        "category": "bounded_single_shot_timeout_residual",
+        "files": [
+          "fia-fta-core/src/fia_fta_core/jesl_bridge.py:120-135"
+        ],
+        "finding": "fia-fta-core still uses `subprocess.run(..., timeout=timeout_sec)` for the single-shot non-streaming `fta-eval` CLI call. Not flagged by the AST gate (rule targets streaming `ev.wait`/`wait_for` and satisfies the benign single-shot bounded-timeout rubric), and the repo has no streaming ACP path; recorded as transparent residual against SPEC Scope's 'migrate fia-fta-core off wall-clock timeouts'."
+      }
+    ],
+    "summary": "C1 code & spec integrity PASS. Independently read primary files on disk (brain-core/src/{semantic_arch_gate,ast_arch_extractor,idle_watchdog,stream_protocol,async_sqlite_lock,aether_acp_harness,jesl_output_gate,stage1_sopk_filter,contracts}.ts, fac-py/src/fac_core/{stream_watchdog,anti_lobotomy}.py, testing/st/st{1,2,3}, testing/pbt/fac_brain_core_invariants.pbt.ts, testing/run_all_layers.sh, testing/hotseat_manifest.json, testing/v22_forward_iteration_contract.json, testing/deploy_hotreload_snippet.sh, fac-ts/src/decision_matrix.ts, and the migrated consumers fractal-intel-mcp/src/{brain_job_supervisor,fta_fia_bridge,job_store,mcp_server}.ts, fia-engine/src/connectors/swe.ts, fasb-cli/src/*, fisb-cli/src/*, fic-runtime-v2/src/fic_v2/ab_harness.py, fia-fta-core/src/fia_fta_core/jesl_bridge.py). Verified: (a) 0 stubs/TODOs/silent swallows in brain-core \u2014 zero-candidate and error paths fail closed (unavailableResult uses DecisionMatrix proofClass BROKEN -> HARD_DENY -Infinity), :8090 gate maps P(brittle)>=0.65 -> cleanliness<=0.35 -> immutable DecisionMatrix HARD_DENY -Infinity (decision_matrix.ts:143-151), see semantic_arch_gate.ts:477-516; (b) IdleHeartbeatWatchdog/PyStreamWatchdog reset on advancing frames, trip STREAM_IDLE_STALL_DETECTED / STREAM_PROGRESS_STALL (>12 repeated cursor/stage), SIGTERM->3s->SIGKILL PGID teardown, verified via real-subprocess ST-1; (c) immutable zone SHA prefixes match SPEC table on disk (cauchy.ts 255165ed5c67, decision_matrix.ts 99e22f8e2110, tensor.ts 171b2646d98c, decision_matrix.py 50a088a5daef); (d) consumers genuinely import @fac/brain-core (AcpShardSessionPool, runStage1SopkFilter, recordAetherRun, IdleHeartbeatWatchdog, AsyncSqliteLock, terminateProcessGroupCleanly) and postinstall symlink scripts are present; grep found 0 sleepSync/parseLooseJson/busy-poll/XML-scrape in production sources; (e) no hardcoded pb1 receipts, no mocks in ST/PBT, primary proof is live script-test + PBT (not unit-test substitution \u2014 see C1-LOW-01). Verdict PASS is based on code/spec integrity re-derived from raw files; runtime gate execution results (tsc, ST-1..3, :8090 live, symlink lstat, MCP PID reload) are exercised by the committed live runners and are the C2/runtime layers' evidence, not re-executed in this read-only C1 pass. 4 LOW + 1 INFO non-blocking findings recorded (unit-test census probe scope, blueprint tensor.py hash typo, result-frame/rawLine edge semantics, stderr-bump hardening gap in two consumer bridges, single-shot subprocess timeout in fia-fta-core)."
+  },
+  "raw_tail": " teardown, verified via real-subprocess ST-1; (c) immutable zone SHA prefixes match SPEC table on disk (cauchy.ts 255165ed5c67, decision_matrix.ts 99e22f8e2110, tensor.ts 171b2646d98c, decision_matrix.py 50a088a5daef); (d) consumers genuinely import @fac/brain-core (AcpShardSessionPool, runStage1SopkFilter, recordAetherRun, IdleHeartbeatWatchdog, AsyncSqliteLock, terminateProcessGroupCleanly) and postinstall symlink scripts are present; grep found 0 sleepSync/parseLooseJson/busy-poll/XML-scrape in production sources; (e) no hardcoded pb1 receipts, no mocks in ST/PBT, primary proof is live script-test + PBT (not unit-test substitution \u2014 see C1-LOW-01). Verdict PASS is based on code/spec integrity re-derived from raw files; runtime gate execution results (tsc, ST-1..3, :8090 live, symlink lstat, MCP PID reload) are exercised by the committed live runners and are the C2/runtime layers' evidence, not re-executed in this read-only C1 pass. 4 LOW + 1 INFO non-blocking findings recorded (unit-test census probe scope, blueprint tensor.py hash typo, result-frame/rawLine edge semantics, stderr-bump hardening gap in two consumer bridges, single-shot subprocess timeout in fia-fta-core).\"\n}\n```",
+  "hmac_sig": "c1:cf1c4324a7016a6aad0a2a04f946dde9684a3148f70b406f7b28a47b94547aff"
+}
