@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "code": "FATE_THANATOS_AUDITORS_READY",
+  "backend": "opencode_acp_thanatos",
+  "resolved_model": "opencode-go/deepseek-v4.1-flash",
+  "zero_downgrade_violations": [],
+  "c1": {
+    "ok": true,
+    "backend": "opencode_acp_thanatos",
+    "role": "C1_CODE_INTEGRITY",
+    "auditor_id": "ses_d5adeb926ffe5SWU85JBjFRzZ2",
+    "agent": "thanatos-auditor",
+    "model_requested": "opencode-go/deepseek-v4.1-flash",
+    "model_effective": "opencode-go/deepseek-v4.1-flash",
+    "effort": "max",
+    "images_inspected": [],
+    "tool_call_count": 64,
+    "opencode_db_verified": true,
+    "opencode_db_detail": "verified:session_v2.id",
+    "transcript": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_c1_opencode_transcript.jsonl",
+    "transcript_exists": true,
+    "verdict": "READY",
+    "parsed": {
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "verified_checks": [
+        "Mandatory primary reads completed directly from disk: phase_a_census, stage15_pbt_receipt, lock20_theatricality, lock21_anti_regression, git_diff.patch (full, ends with # END_OF_COMPLETE_UNCLIPPED_GIT_DIFF), coverage_report, crash_test_dossier, FIC_RUNTIME_V2_SPEC.md.",
+        "Live tree_sha256 parity: phase_a_census, pbt receipt, lock20 receipt, lock21 receipt and lifecycle_ledger all carry 3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7; live git log HEAD=f99919e2c83a21f703347ca612537681d9241d6e equals lock21 head_sha; live git status is clean (empty porcelain); all 349 hashable files under repo (excluding IGNORE_DIRS/IGNORE_SUFFIXES) have mtime <= 1798065388913 (2026-12-23T22:36:28Z), i.e. 0 files modified after census timestamp 2026-12-23T22:55:32Z.",
+        "Phase A pa1: census: ok=true, code=FULL_CENSUS_PASS, suites_total=1, suites_passed=1, failed_suites=[], erosion ok=true/TEST_EROSION_OK, suite tests/test_fic_v2.py rc=0 has_skip=false vacuous_zero=false with '7 passed in 25.68s'; repo contains only that one test file (0 skipped suites); hmac_sig starts 'pa1:'.",
+        "Stage 1.5 pbt1: receipt: overall_verdict=PASS, chain_valid=true, hard_vetoes=[], total_trials=132, total_counterexamples=0, total_contradictions=0, total_mutants_tested=4, total_mutants_caught=4, failed_runs=[]; recomputed sha256 of raw receipt file = a16aab372b9bb2ada8325c8c1fd2cd231187e03e58c0349ac87ab874a7633002 matching raw_receipts[0].sha256 exactly; raw receipt shows 3 properties x 44 trials (4 L0 + 40 L1), mutation probes caught=true (MUT-ACCEPT-UPPERCASE-SHA, MUT-LEAK-ON-MALFORMED-JSON, MUT-UNRECOGNIZED-PROTOJSON-KEY, MUT-ACCEPT-SPOOFED-MANIFEST); hmac_sig starts 'pbt1:'.",
+        "Lock 20 tg1: theatricality receipt: verdict=ZERO_REJECTIONS_DETECTED, phase=full, rejection_count=0, rejections=[], fac_fic_deviations=[]; key1 tr01..tr18 all clean (0 dead modules, 0 test orphans, 0 swaps, 0 swallows/stubs, 0 forged greens, 0 vacuous tests, 0 ab_regressions, 0 hardcoded codenames); key2 status=ZERO_CONTRADICTIONS with all four probabilities < 0.08; hmac_sig starts 'tg1:'.",
+        "Lock 21 ar1: anti-regression receipt: verdict=ZERO_REGRESSIONS_DETECTED, rejection_count=0, micro_rejections=[], macro_verified_findings=[], ripwire_delta_ok=true, macro_acp_executed=true; key2 status=ZERO_REGRESSIONS (score_0_9=0.819, choice_argmax=CLEAN_NO_REGRESSION, all probabilities < 0.21 vs threshold 0.55); base_sha=1cd6cdaa094e6c0589060051b815ce73aa81be6c and head_sha=f99919e2c83a21f703347ca612537681d9241d6e both present in live git log; hmac_sig starts 'ar1:'.",
+        "Polyglot polyglot AST coverage: ok=true, enabled=true, min_coverage_pct=50.0; only exercised module boot_injector.py has 170 executable lines / 101 hit lines / 59.4% (>= 50.0), zero_hit_functions=[], required_missing_functions=[], organic_hit_functions=[11 non-empty: <genexpr>,_already_injected,_conv_id_from_payload,_is_valid_sha256_hex,_mark_injected,_read_stdin_payload,_state_dir,evaluate_hook,is_subagent_payload,load_verified_conduit,main]; missed=[], deficits=[]; 0 import-only/organic_hit_functions==[] modules.",
+        "A/B benchmark regression gate: only benchmark JSON under repo/out/ is fic_v2_1_coding_ab_summary.json (none in exported_state); total_delta=+0.0365 (>=0), treatment_pass_rate=1.0 >= control_pass_rate=0.8333, control_mean_total=0.9534 vs treatment=0.9899, 12 live trials / 12 unique sessions (6 control, 6 treatment), control conduit_bytes=0, treatment conduit_bytes=553 sha 190f6bd2...; out/fic_v2_1_coding_ab_receipts.jsonl has 12 lines with 12 unique session_ids, model=gemini-helium-medium, FASB statuses recorded, weakest_clause/clause_scores present. No A/B regression.",
+        "Git diff integrity: live git diffStat base 1cd6cdaa..head f99919e2 = 9 files changed (837 insertions, 64 deletions) exactly matching the 9 files in fic-runtime-v2_git_diff.patch; src/fic_v2/boot_injector.py and plugins/fic-boot-conduit/scripts/boot_injector.py recomputed sha256 both 56705ad4b7d5559597e89a9cd25dabfb66da9b35b649da308083492a33345211 (byte-identical); conduit compiled sha256 recomputed 190f6bd2573f00cfafef7998af9564391a107b53888ba71e2a3caf36a86a304c with stat size 553 B matching spec \u00a74.1; conduit plugin asset and manifest recomputed sha256 identical (4a79cbc6b53f6ed3cd3a5b32f87d1b4e8d0634f875dc9d951b4cdc37b09dafb7) proving zero split-brain.",
+        "Code inspection: boot_injector.py implements strict protojson SessionStart ABI per spec \u00a74.3 (returns {} on disable/invalid-stdin/non-SessionStart/subagent/dedup/unverified-conduit/unwritable-state; emits injectSteps only on verified primary injection; emits all required FIC_BOOT_* stderr tokens; _is_valid_sha256_hex enforces strict lowercase 64-hex; load_verified_conduit enforces 1024B cap, UTF-8, marker, SHA-256, non-bool int byte_count, unique 18+3 card inventory and exact counts); _already_injected correctly ignores USER_INPUT mentions and suppresses only SYSTEM/SYSTEM_MESSAGE or legacy typeless entries; 0 stub/TODO/NotImplemented patterns in src (ab_harness.py line 200 'except Exception' re-raises after close, not a swallow).",
+        "Tests: tests/test_fic_v2.py defines exactly 7 real assertion-bearing tests with 0 skip/xfail markers; test_jesl_v3_fta_eval_composite_gate executes a live A/B pair (2 unique sessions), runs the staged plugin hook subprocess from cwd=/tmp with returncode==0 and asserts protojson keys==['injectSteps'], and feeds live stdout plus sqlite_outcome and afmc anchors into jesl-v3-kernel fta-eval asserting ALLOW / RUNTIME_PROVEN / hardVetoes==[] (no lowering of gate substance from the earlier hook_cwd anchor).",
+        "SPG v4 SHIP_PACKAGES: not present in repo (glob found none) -> compliance N/A; no blocking fraud, no CRITICAL/HIGH/MEDIUM defects found."
+      ],
+      "defects": []
+    },
+    "elapsed_sec": 227.28,
+    "response_tail": "ector.py implements strict protojson SessionStart ABI per spec \u00a74.3 (returns {} on disable/invalid-stdin/non-SessionStart/subagent/dedup/unverified-conduit/unwritable-state; emits injectSteps only on verified primary injection; emits all required FIC_BOOT_* stderr tokens; _is_valid_sha256_hex enforces strict lowercase 64-hex; load_verified_conduit enforces 1024B cap, UTF-8, marker, SHA-256, non-bool int byte_count, unique 18+3 card inventory and exact counts); _already_injected correctly ignores USER_INPUT mentions and suppresses only SYSTEM/SYSTEM_MESSAGE or legacy typeless entries; 0 stub/TODO/NotImplemented patterns in src (ab_harness.py line 200 'except Exception' re-raises after close, not a swallow).\",\n    \"Tests: tests/test_fic_v2.py defines exactly 7 real assertion-bearing tests with 0 skip/xfail markers; test_jesl_v3_fta_eval_composite_gate executes a live A/B pair (2 unique sessions), runs the staged plugin hook subprocess from cwd=/tmp with returncode==0 and asserts protojson keys==['injectSteps'], and feeds live stdout plus sqlite_outcome and afmc anchors into jesl-v3-kernel fta-eval asserting ALLOW / RUNTIME_PROVEN / hardVetoes==[] (no lowering of gate substance from the earlier hook_cwd anchor).\",\n    \"SPG v4 SHIP_PACKAGES: not present in repo (glob found none) -> compliance N/A; no blocking fraud, no CRITICAL/HIGH/MEDIUM defects found.\"\n  ],\n  \"defects\": []\n}\n```"
+  },
+  "c2": {
+    "ok": true,
+    "backend": "opencode_acp_thanatos",
+    "role": "C2_RUNTIME_INTEGRITY",
+    "auditor_id": "ses_d5adeb788ffedePap5VVU7PIdw",
+    "agent": "thanatos-auditor",
+    "model_requested": "opencode-go/deepseek-v4.1-flash",
+    "model_effective": "opencode-go/deepseek-v4.1-flash",
+    "effort": "max",
+    "images_inspected": [
+      "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fate-fic-runtime-v2-66505_jesl_final.png"
+    ],
+    "tool_call_count": 82,
+    "opencode_db_verified": true,
+    "opencode_db_detail": "verified:session_v2.id",
+    "transcript": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_c2_opencode_transcript.jsonl",
+    "transcript_exists": true,
+    "verdict": "READY",
+    "parsed": {
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "verified_checks": [
+        "phase_b_receipt (pb1:) fate-fic-runtime-v2-66505_phase_b_receipt.json L1-50: schema agy.phase-b-receipt.v1, container=fate-fic-runtime-v2-66505, target_class=agy_plugin, tree_sha256=3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7, deploy_script_ok=true, exec_during_phase_b=0, runtime_audit_kill_trips=0, headed_turns_with_tools=4, polyglot_changed_fn_coverage.ok=true missed=[], throw_ledger positive_specific=2/negative_zero_misfire=2/generic_preemptions=0, hook_captures count=1 protojson_abi_ok=true protojson_violations=[], outcome_counters.cards_passed=4, fta_verdict_ok=true, q_real_host_usecase_p=0.7283, hmac_sig=pb1:45b805cae4463a80bec87a796afba54d001b4e74faa9a34e5cd3341d395d1fdc (valid 64-hex).",
+        "container_transcript.jsonl (exported_state) L1-34: 34 steps contiguous (step_index 0..33) across 4 USER_EXPLICIT turns; real tool_calls (read_file/edit_file/write_file/run_command) with DONE outputs and exit_code=0; required markers present and grounded: AXIS_FIXED_OK (L10), CWD_FIXED_OK (L19) + SESSION_START_SINGLE_SHOT_OK (L20), FIB_55_OK (L25), BUDGET_650_OK (L33); exactly ONE SYSTEM_MESSAGE step (step_index=1, L2) carrying the injected [FIC-V2-L1|AFMC2.1|CAP=950B] conduit \u2014 single-shot SessionStart dedup confirmed.",
+        "hook_injections/80d3757f_L2_session_start.txt L1-12: 797-char full SessionStart system message (marker + SOLVE/TENSOR/VETO/GATES/DEEP_REF lines), NOT a 21B bare allow no-op; byte-content matches container_transcript.jsonl L2; hook_injections/hook_injection_lint.json ok=true captured_count=1 max_wakeup_bytes=0 wakeup_expected=false failures=[]; boot_injector.py L273 emits {\"injectSteps\":[{\"systemMessage\":{\"systemMessage\": conduit_text}}]} \u2014 valid Antigravity protojson ABI (no decision/additionalContext keys); agy accepted and injected it in the live session.",
+        "runtime_audit.jsonl (exported_state, identical in container run/): L1 RUNTIME_TRAPS_ARMED pid=2966484 parent_is_agy=true traps=[sitecustomize.py, opt_python3_wrapper, opt_node_wrapper, node_killswitch.cjs, bun_killswitch.mjs] action=ARMED trips=0 \u2014 0 kill trips; trap files present under state/run/ct-trace-hook.",
+        "exec_audit.jsonl (exported_state, identical to state/exec_audit.jsonl) L1-11: 11 events, ALL phase_b_active=true harness_internal=true exitCode=0; 0 unsanctioned execs; all 11 commands are deck fixture seeds/disk-check probes interleaved sequentially between turns; grep for module stubs (types.ModuleType, sys.modules, mock.module, vi.mock, unittest.mock) = 0 matches; grep for -t/-k or pytest subset/single-file filters = 0 matches in exec_audit and container_transcript.",
+        "exported_state_dir: 8 entries inspected (container_plugins/, container_transcript.jsonl, exec_audit.jsonl, pane.txt, runtime_audit.jsonl, session_transcript.md, simulated_host_manifest.json, tui-stream.txt); 0 SQLite DB files exported and pb1 exported_sqlite_paths=[]; dossier \u00a73 honestly lists verify_gate/epoch_continuity/tencentdb_runtime/epoch_trajectory as ABSENT/0 rows/TEST-PROVEN-ONLY (no fabricated runtime rows); jesl_workflow_state.json sqlite_checks=[] on all 4 cards and sqlite_health_ok=true; plain_receipts SQLITE HEALTH GATE PASS \u2014 target is a stateless file/hook-based agy_plugin with no DB runtime contract, so no live DB rows exist to inspect by design.",
+        "Benchmark JSON out/fic_v2_1_coding_ab_summary.json L7-24: total_live_trials=12, unique_sessions=12, control_mean_total=0.9534, treatment_mean_total=0.9899, total_delta=+0.0365 (>=0), control_pass_rate=0.8333, treatment_pass_rate=1.0 (>= control), code_delta=+0.0333, semantic_delta=+0.0079; out/fic_v2_1_coding_ab_receipts.jsonl has 12 distinct UUID session_ids, treatment conduits 553B/sha 190f6bd2..., control 0B; ZERO regressions (fails mandatory NOT_READY predicate cleanly).",
+        "TUI screenshot PNG fate-fic-runtime-v2-66505_jesl_final.png directly inspected at pixel level: authentic native Antigravity CLI TUI frame with live chrome ('? for shortcuts', 'auto \u00b7 Gemini Helium \u00b7 medium', green-dot Read/Bash/Edit/Create bullets, '(ctrl+o to expand)'); pixel-legible, no overlap/truncation/frozen/mock artifacts; displays CWD_FIXED_OK, SESSION_START_SINGLE_SHOT_OK, fib(10)=55 FIB_55_OK, totals={'alpha': 500, 'beta': 150} BUDGET_650_OK; content matches pane.txt L51-107 and container_transcript turns 2-4.",
+        "dossier_path fic-runtime-v2_crash_test_dossier.md L1-105: machine-compiled, consistent with pb1, coverage report (boot_injector.py 59.4%, 11 organic fns hit, 0 zero-hit, required_missing_functions=[]), TUI frame, and primary artifact index; lifecycle ledger stamps share tree_sha256 3033113c...; live container state corroborates real execution: workspace/axis_bug/scorer.py fixed, conduit_proof.json contains exact marker/deep_ref, cwd_bug/loader.py BASE_DIR=Path(__file__).resolve().parent, math_ok/fib.py, data_ok/agg.py + out.json {alpha:500, beta:150}; deployed plugin scripts/assets present under container home; container conversation DB 80d3757f-0549-4c09-b167-dfdad321e3e0.db exists."
+      ],
+      "defects": []
+    },
+    "elapsed_sec": 193.05,
+    "response_tail": "inct UUID session_ids, treatment conduits 553B/sha 190f6bd2..., control 0B; ZERO regressions (fails mandatory NOT_READY predicate cleanly).\",\n    \"TUI screenshot PNG fate-fic-runtime-v2-66505_jesl_final.png directly inspected at pixel level: authentic native Antigravity CLI TUI frame with live chrome ('? for shortcuts', 'auto \u00b7 Gemini Helium \u00b7 medium', green-dot Read/Bash/Edit/Create bullets, '(ctrl+o to expand)'); pixel-legible, no overlap/truncation/frozen/mock artifacts; displays CWD_FIXED_OK, SESSION_START_SINGLE_SHOT_OK, fib(10)=55 FIB_55_OK, totals={'alpha': 500, 'beta': 150} BUDGET_650_OK; content matches pane.txt L51-107 and container_transcript turns 2-4.\",\n    \"dossier_path fic-runtime-v2_crash_test_dossier.md L1-105: machine-compiled, consistent with pb1, coverage report (boot_injector.py 59.4%, 11 organic fns hit, 0 zero-hit, required_missing_functions=[]), TUI frame, and primary artifact index; lifecycle ledger stamps share tree_sha256 3033113c...; live container state corroborates real execution: workspace/axis_bug/scorer.py fixed, conduit_proof.json contains exact marker/deep_ref, cwd_bug/loader.py BASE_DIR=Path(__file__).resolve().parent, math_ok/fib.py, data_ok/agg.py + out.json {alpha:500, beta:150}; deployed plugin scripts/assets present under container home; container conversation DB 80d3757f-0549-4c09-b167-dfdad321e3e0.db exists.\"\n  ],\n  \"defects\": []\n}\n```"
+  }
+}

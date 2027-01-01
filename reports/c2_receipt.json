@@ -1,0 +1,86 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T04:29:26Z",
+  "repo_root_sha": "9ba0b957f30e942eaea85f59",
+  "tree_sha256": "67b39fe214176f9d13a09a58495755c86d99d1188468f5d1145fb101e63d5717",
+  "pb1_hmac": "pb1:0c2a2d3dbe883640d3e1470e5a0851981a9a6741525c1e64cb0c98f9e691e4d3",
+  "evidence_manifest": {
+    "total_files": 23,
+    "inlined_files": 17,
+    "un_inlined_files": 6
+  },
+  "role": "C2",
+  "session_id": "ses_d45192058ffeI7aEupB3mIY84p",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 31,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 137.39,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "code": "PRIMARY_EVIDENCE_READ_CONFIRMED",
+        "anchor": "src/fic_v2/boot_injector.py:22-344; src/fic_v2/ab_harness.py:130-418; src/fic_v2/conduit_compiler.py:136-444; testing/pbt/fic_runtime_invariants.pbt.ts:13-159; testing/pbt/fic_pbt_oracle.py:37-112; reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/phase_b_receipt.json; exported_state/fic_hook_primary.json; exported_state/fic_afmc_check.json; exported_state/fic_fault_stdin.txt; exported_state/fic_fault_missing_conv_id.txt",
+        "detail": "Independently read primary source files, the PBT suite/oracle, PBT receipt/kernel raw output, Phase-B receipt, blind A/B receipt, anti-regression and theatricality receipts, and all four exported sandbox artifacts from fate-v43-fic-runtime-v2-1798431926_exported_state. The receipt binds tree_sha256 67b39fe214176f9d13a09a58495755c86d99d1188468f5d1145fb101e63d5717 and the exported artifacts are non-empty and hash-consistent with the inlined outputs."
+      },
+      {
+        "severity": "INFO",
+        "code": "LIVE_CONSUMER_EXECUTION_ON_REAL_DATA_VERIFIED",
+        "anchor": "src/fic_v2/boot_injector.py:303-340; plugins/fic-boot-conduit/hooks.json:1-11; phase_b_receipt.json:89-100,132-175; exported_state/fic_hook_primary.json:1; exported_state/fic_afmc_check.json:1-23",
+        "detail": "The probe runs the real staged plugin boot_injector.py and src/fic_v2/boot_injector.py as separate OS subprocesses from cwd=/tmp inside bwrap with net/ipc/uts unshared and seccomp armed. Primary SessionStart injection emits 586 B strict `{injectSteps:[{systemMessage:{systemMessage:...}}]}` containing `[FIC-V2-L1|AFMC2.1|CAP=950B]` and `AX-01..15,EP-01..07`. Separate turn-2 process returns `{}` proving cross-process dedup state persistence; subagent payload is skipped; `python3 -m fic_v2.cli hook` matches. Live `afmc_v2.cli check` verifies l1_bytes=523, deep_ref_cards_verified=22, approved_mailbox_cards_verified=0; live conduit compile + `--verify-only` exits 0 with byte_count=523, conduit_sha256=81e75d62...d1e, verified_card_count=22, approved_mailbox_card_count=0."
+      },
+      {
+        "severity": "INFO",
+        "code": "REAL_ADVERSARIAL_FAULT_PROBES_VERIFIED",
+        "anchor": "src/fic_v2/boot_injector.py:43-57,149-300; src/fic_v2/ab_harness.py:247-332,334-362; phase_b_receipt.json:102,135; exported_state/fic_fault_stdin.txt; exported_state/fic_fault_missing_conv_id.txt",
+        "detail": "Real fault probes produce fail-closed results: corrupt stdin -> `{}` plus `FIC_BOOT_INVALID_STDIN_JSON`; empty conversationId -> `{}` plus `FIC_BOOT_MISSING_CONV_ID`; tampered manifest conduit_sha256 -> load_verified_conduit returns None with `FIC_BOOT_MANIFEST_SHA_MISMATCH`; tampered card SHA-256 -> `FIC_BOOT_MANIFEST_CARD_FIELD_INVALID`; banned model `google/gemini-2.5-flash` -> `BANNED_MODEL_TIER_REFUSED`; corrupt ACP stdout child printing `NOT_JSON_BANNER` -> `NDJSON_PROTOCOL_CORRUPT`; closed session -> `ACP_SESSION_CLOSED`. These exercise real production functions and child processes, not mocks or hardcoded pass flags."
+      },
+      {
+        "severity": "INFO",
+        "code": "SANDBOX_FILE_PERSISTENCE_AND_HOST_ISOLATION_VERIFIED",
+        "anchor": "phase_b_receipt.json:89-100,146-175,176-210; fic-runtime-v2_crash_test_dossier.md:11-19; exported_state/",
+        "detail": "Non-empty sandbox file persistence is proven both by the four exported non-empty artifacts (586 B primary hook output, 568 B afmc check, 105 B corrupt-stdin stderr, 81 B missing-conv-id stderr) and by cross-process turn-2 dedup reading the marker written by the first process in FIC_BOOT_STATE_DIR. The plugin has no SQLite persistence surface; file-marker state is the actual persistence mechanism. Isolation shows bwrap_isolated=true, net_unshared=true, seccomp_armed=true, audit_pipe_write_only=true, partial_home_mount=false, host mcp delta=0, host VRAM delta=0, host swap delta=-0.2 MiB, 0 zombie PIDs, and host_sqlite_leak_detected=false."
+      },
+      {
+        "severity": "INFO",
+        "code": "ORGANIC_PIPE_COVERAGE_AND_ZERO_UNIT_TEST_THEATER",
+        "anchor": "phase_b_receipt.json:190-210,245-249,278-295; exec_audit_cmds; pbt_receipt.json:1-17; pbt_kernel_raw.json:1-20; testing/pbt/fic_pbt_oracle.py:15-16,51-74,95-111",
+        "detail": "AST coverage mode py:git_changed hit all required files: plugins/fic-boot-conduit/scripts/boot_injector.py, src/fic_v2/ab_harness.py, and src/fic_v2/boot_injector.py (missed=[]), with actual python3 child commands in exec_audit_cmds. No pytest/unittest/vitest/bun-test invocation appears in the Phase-B probe or exec audit; unit_wire.detected=false. The PBT oracle imports real production modules, runs 132 trials with 0 counterexamples and 4/4 mutants caught, and exercises real `_read_stdin_payload`, `evaluate_hook`, and `verify_manifest`. `tests/test_fic_v2.py` is a supplementary pytest file in-repo but is not invoked or cited as proof in the external receipts; pytest mentions in ab_harness.py are the external coding-fixture grading contract, not proof of fic-runtime-v2."
+      },
+      {
+        "severity": "LOW",
+        "code": "SPEC_6_2_VALIDATOR_RECEIPT_ABSENT",
+        "anchor": "docs/FIC_RUNTIME_V2_SPEC.md:172; reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/phase_b_receipt.json:102-104; tests/test_fic_v2.py:97-114",
+        "detail": "SPEC \u00a76.2 requires `validate_standalone_plugin.py --plugin-dir plugins/fic-boot-conduit --plugin-name fic-boot-conduit` to exit 0 with `ok: true, errors: []`. The current phase_b_receipt probe asserts byte-identity between the staged plugin script and src/fic_v2/boot_injector.py and executes the plugin live, but does not run or receipt `validate_standalone_plugin.py`; `hooks_audit` only validates hooks JSON. Static primary evidence confirms boot_injector.py imports stdlib only (lines 22-28), so this is a non-blocking receipt-completeness gap rather than a runtime isolation failure."
+      },
+      {
+        "severity": "INFO",
+        "code": "NO_PNG_SCREENSHOTS_ATTACHED",
+        "anchor": "prompt attachments; target_class=agy_plugin",
+        "detail": "No PNG screenshots were attached to this Phase-B evidence set. The target class is a non-TUI agy_plugin hook; the visual surface was verified from exact artifact bytes and JSON output rather than pixels."
+      }
+    ],
+    "summary": "PASS. Primary-evidence read confirms genuine live consumer dogfooding of the staged Lock-1 plugin and CLI from cwd=/tmp on real 22-card Fractal_Intelligence_Core data, with strict protojson primary injection, cross-process turn-2 dedup persistence, subagent skip, and live afmc_v2/conduit compile+verify. Real adversarial faults all fail closed with exact FIC_BOOT_*/BANNED_MODEL_TIER_REFUSED/NDJSON_PROTOCOL_CORRUPT/ACP_SESSION_CLOSED tokens. Sandbox file persistence is non-empty and cross-process, organic AST coverage has zero missed files, bwrap/net/seccomp isolation shows zero host/MCP/VRAM/swap/zombie leakage, and no pytest/unittest proof substitution appears in the Phase-B probe or receipts. PBT is genuine production-module PBT (132 trials, 0 counterexamples, 4/4 mutants caught); no unit-test theater or host leakage found. Only non-blocking LOW: the external receipt does not include the literal SPEC \u00a76.2 validate_standalone_plugin.py exit-0 output, although static imports and live plugin execution substantiate the underlying isolation."
+  },
+  "raw_tail": "UI agy_plugin hook; the visual surface was verified from exact artifact bytes and JSON output rather than pixels.\"\n    }\n  ],\n  \"summary\": \"PASS. Primary-evidence read confirms genuine live consumer dogfooding of the staged Lock-1 plugin and CLI from cwd=/tmp on real 22-card Fractal_Intelligence_Core data, with strict protojson primary injection, cross-process turn-2 dedup persistence, subagent skip, and live afmc_v2/conduit compile+verify. Real adversarial faults all fail closed with exact FIC_BOOT_*/BANNED_MODEL_TIER_REFUSED/NDJSON_PROTOCOL_CORRUPT/ACP_SESSION_CLOSED tokens. Sandbox file persistence is non-empty and cross-process, organic AST coverage has zero missed files, bwrap/net/seccomp isolation shows zero host/MCP/VRAM/swap/zombie leakage, and no pytest/unittest proof substitution appears in the Phase-B probe or receipts. PBT is genuine production-module PBT (132 trials, 0 counterexamples, 4/4 mutants caught); no unit-test theater or host leakage found. Only non-blocking LOW: the external receipt does not include the literal SPEC \u00a76.2 validate_standalone_plugin.py exit-0 output, although static imports and live plugin execution substantiate the underlying isolation.\"\n}\n```",
+  "hmac_sig": "c2:d67a6f9ce736ec4cc16b091b461a2067aef04fe93fe8223311cdfd86f14da775"
+}

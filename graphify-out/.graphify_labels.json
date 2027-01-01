@@ -1,0 +1,15 @@
+{
+  "0": "ab_harness.py",
+  "1": "verify_manifest",
+  "2": "fic_v2/boot_injector.py",
+  "3": "scripts/boot_injector.py",
+  "4": "FIC Runtime v2.1 Specification",
+  "5": "test_fic_v2.py",
+  "6": "AFMC v2 L1 Conduit Compiler",
+  "7": "FIA / FTA Tensor Kernel",
+  "8": "fic-runtime-v2 — Checkpoint Manifest",
+  "9": "__init__.py",
+  "10": "fic_runtime_invariants.pbt.ts",
+  "11": "VISUAL_CHECKPOINTS_LOG.md",
+  "12": "fic-runtime-v2"
+}

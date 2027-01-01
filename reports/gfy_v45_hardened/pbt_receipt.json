@@ -1,0 +1,21 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-30T20:35:09Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/fic-runtime-v2/testing/pbt/fic_runtime_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 3,
+  "total_trials": 132,
+  "mutants_tested": 4,
+  "mutants_caught": 4,
+  "journal_entries": 6,
+  "receipt_sha256": "2acd3ca00ca621094df471930535e53b7af536f04db2ba96b8df930c48757eb5",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798662908696-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 14.450757575757576,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 132,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"2acd3ca00ca621094df471930535e53b7af536f04db2ba96b8df930c48757eb5\"\n}\n",
+  "stderr_tail": "",
+  "repo_root_sha": "9ba0b957f30e942eaea85f59",
+  "tree_sha256": "d9e1329959131e6dc7d063b415f6c383c056dcb72a41133f20d0bec5bf334801",
+  "hmac_sig": "pbt1:67093d0310c284ded459e119fe4e956e683ac34b2f71f99fa317001d8ee1125e"
+}

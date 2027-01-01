@@ -1,0 +1,40 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "fic-runtime-v2",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "ad3fb99c553f4398f4ad8216ab5dd72f81e84cdc",
+  "role": "Fractal Intelligence Core v2.1 L1 boot conduit plugin (<1 KB, 12 axioms + 4 episodes) & zero-regex A/B harness",
+  "language": "python",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core",
+    "afmc-v2"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Intelligence_Core",
+      "Fractal_Architecture_Stack"
+    ],
+    "semantica": [
+      "fractal-intelligence-core",
+      "fractal-intelligence-core-failures"
+    ],
+    "codebase_graphs": [
+      "fic-runtime-v2"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fractal-consciousness",
+    "afmc-v2-compiler",
+    "fia-tensor-kernel"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

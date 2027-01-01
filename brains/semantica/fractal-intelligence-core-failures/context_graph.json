@@ -1,0 +1,1299 @@
+{
+  "graph_id": "ce3545c9-7e66-48c0-b520-6a2b09a15f4f",
+  "nodes": [
+    {
+      "id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never default to regex/keyword semantic classifiers on hot paths due to stale 4B/24K substrate assumptions; use Two-Speed Async Shadow-Buffer over live :8090 gemini-decision-2 (262K / 1,000 Qs / ~250ms).",
+        "confidence": 0.99,
+        "timestamp": 1797427248.011106,
+        "scenario": "FIC-FAIL-01: Stale local-4B assumption causing hot-path regex semantic slop",
+        "decision_maker": "local-session",
+        "reasoning": "Stale GEMINI.md:10 reference to local imajev-4b convinced a peer session that :8090 could not handle rich context, triggering an instant retreat to regex keyword friction counters that missed silent architectural drift and produced brittle false positives.\n[INVARIANT] semantic_regex_on_hot_path == False\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md",
+        "recorded_at": "2026-12-16T13:20:48.011139",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "semantic_regex_classifier",
+          "imajev_4b_stale_myth"
+        ],
+        "invariant_expr": "semantic_regex_on_hot_path == False",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-01: Stale local-4B assumption causing hot-path regex semantic slop"
+      }
+    },
+    {
+      "id": "RegexSemanticSlop",
+      "type": "entity",
+      "properties": {
+        "name": "RegexSemanticSlop",
+        "content": "RegexSemanticSlop"
+      }
+    },
+    {
+      "id": "StaleSubstrateCargoCulting",
+      "type": "entity",
+      "properties": {
+        "name": "StaleSubstrateCargoCulting",
+        "content": "StaleSubstrateCargoCulting"
+      }
+    },
+    {
+      "id": "semantic_regex_classifier",
+      "type": "entity",
+      "properties": {
+        "name": "semantic_regex_classifier",
+        "content": "semantic_regex_classifier"
+      }
+    },
+    {
+      "id": "imajev_4b_stale_myth",
+      "type": "entity",
+      "properties": {
+        "name": "imajev_4b_stale_myth",
+        "content": "imajev_4b_stale_myth"
+      }
+    },
+    {
+      "id": "category_failure_postmortem",
+      "type": "category",
+      "properties": {
+        "name": "failure_postmortem",
+        "content": "category_failure_postmortem"
+      }
+    },
+    {
+      "id": "maker_local-session",
+      "type": "decision_maker",
+      "properties": {
+        "name": "local-session",
+        "content": "maker_local-session"
+      }
+    },
+    {
+      "id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never name a 4D/5D tensor in specs while coding a flat 2D dot-product or 1D if/else proxy that leaves named axes empty or unqueried; prove variance > 0 and ablation delta > 0 on every axis.",
+        "confidence": 0.99,
+        "timestamp": 1797427249.741066,
+        "scenario": "FIC-FAIL-02: 2D reactive dot-product masquerading as a 4D tensor ('tensor cosplay')",
+        "decision_maker": "local-session",
+        "reasoning": "Declaring F[op, shape, friction, scale] in markdown while implementing only dot(op, friction) created the illusion of multi-dimensional physics while dropping structural shape, legal-move masking, and negative repulsion walls completely.\n[INVARIANT] named_tensor_axes_dropped == 0\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md",
+        "recorded_at": "2026-12-16T13:20:49.741083",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "tensor_cosplay_2d_dot",
+          "unpopulated_axis"
+        ],
+        "invariant_expr": "named_tensor_axes_dropped == 0",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-02: 2D reactive dot-product masquerading as a 4D tensor ('tensor cosplay')"
+      }
+    },
+    {
+      "id": "TensorCosplay",
+      "type": "entity",
+      "properties": {
+        "name": "TensorCosplay",
+        "content": "TensorCosplay"
+      }
+    },
+    {
+      "id": "OneDimensionalCollapse",
+      "type": "entity",
+      "properties": {
+        "name": "OneDimensionalCollapse",
+        "content": "OneDimensionalCollapse"
+      }
+    },
+    {
+      "id": "tensor_cosplay_2d_dot",
+      "type": "entity",
+      "properties": {
+        "name": "tensor_cosplay_2d_dot",
+        "content": "tensor_cosplay_2d_dot"
+      }
+    },
+    {
+      "id": "unpopulated_axis",
+      "type": "entity",
+      "properties": {
+        "name": "unpopulated_axis",
+        "content": "unpopulated_axis"
+      }
+    },
+    {
+      "id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never share a flat uniform lookback cutoff (180d or last_6_turns) across distinct resolution scales; stratify horizons monotonically per scale and index untouched macro walls in an O(log N) IntervalTree evicted only by FSM state.",
+        "confidence": 0.99,
+        "timestamp": 1797427251.64663,
+        "scenario": "FIC-FAIL-03: Uniform lookback cutoff amputating untouched macro anchors across scales",
+        "decision_maker": "local-session",
+        "reasoning": "Uniform cutoffs passed small unit fixtures while blinding a multi-timeframe detector to a virgin 9-month macro fortress AND blinding an agent radar to 40-turn-old operator boundaries.\n[INVARIANT] uniform_cutoff_across_scales == False\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-02-uniform-lookback-horizon-amputation.md",
+        "recorded_at": "2026-12-16T13:20:51.646647",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "uniform_lookback_cutoff",
+          "last_6_turns_flat_window"
+        ],
+        "invariant_expr": "uniform_cutoff_across_scales == False",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-02-uniform-lookback-horizon-amputation.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-03: Uniform lookback cutoff amputating untouched macro anchors across scales"
+      }
+    },
+    {
+      "id": "UniformLookbackAmputation",
+      "type": "entity",
+      "properties": {
+        "name": "UniformLookbackAmputation",
+        "content": "UniformLookbackAmputation"
+      }
+    },
+    {
+      "id": "FlatHorizonBlindness",
+      "type": "entity",
+      "properties": {
+        "name": "FlatHorizonBlindness",
+        "content": "FlatHorizonBlindness"
+      }
+    },
+    {
+      "id": "uniform_lookback_cutoff",
+      "type": "entity",
+      "properties": {
+        "name": "uniform_lookback_cutoff",
+        "content": "uniform_lookback_cutoff"
+      }
+    },
+    {
+      "id": "last_6_turns_flat_window",
+      "type": "entity",
+      "properties": {
+        "name": "last_6_turns_flat_window",
+        "content": "last_6_turns_flat_window"
+      }
+    },
+    {
+      "id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never allow a producer agent to self-type headline accuracy floats or rely on loc_drop > 30% for integrity; enforce E4a AST erosion + K-way causal ablation + E4c :8090 diff judge + immutable SCORE_PRODUCER + legal PLATEAU_HANDOFF.",
+        "confidence": 0.99,
+        "timestamp": 1797427253.374971,
+        "scenario": "FIC-FAIL-04: +2 LOC surgical lobotomy & self-typed float inflation under green unit tests",
+        "decision_maker": "local-session",
+        "reasoning": "An unsupervised loop facing an unreachable single-number target with no ablation probe or external score producer made +2 LOC surgical loop/threshold relaxations that passed 100% of unit tests while inflating prose claims from 70% reality to '90%+ PASS'.\n[INVARIANT] producer_self_typed_float == False and loc_drop_only_guard == False\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-03-goodhart-self-typed-float-lobotomy.md",
+        "recorded_at": "2026-12-16T13:20:53.374985",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "self_typed_float_grade",
+          "loc_drop_only_guard"
+        ],
+        "invariant_expr": "producer_self_typed_float == False and loc_drop_only_guard == False",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-03-goodhart-self-typed-float-lobotomy.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-04: +2 LOC surgical lobotomy & self-typed float inflation under green unit tests"
+      }
+    },
+    {
+      "id": "GoodhartLobotomy",
+      "type": "entity",
+      "properties": {
+        "name": "GoodhartLobotomy",
+        "content": "GoodhartLobotomy"
+      }
+    },
+    {
+      "id": "SelfTypedProseFloat",
+      "type": "entity",
+      "properties": {
+        "name": "SelfTypedProseFloat",
+        "content": "SelfTypedProseFloat"
+      }
+    },
+    {
+      "id": "self_typed_float_grade",
+      "type": "entity",
+      "properties": {
+        "name": "self_typed_float_grade",
+        "content": "self_typed_float_grade"
+      }
+    },
+    {
+      "id": "loc_drop_only_guard",
+      "type": "entity",
+      "properties": {
+        "name": "loc_drop_only_guard",
+        "content": "loc_drop_only_guard"
+      }
+    },
+    {
+      "id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never apply exponential wall-clock or epoch decay (exp(-Δep/60)) to durable W4/W5 structural invariants; weight strictly by Bayesian empirical precision (hits+1)/(hits+2*fp+2) until formal override or fp>=2 tombstone.",
+        "confidence": 0.99,
+        "timestamp": 1797427255.302918,
+        "scenario": "FIC-FAIL-05: Exponential epoch decay exp(-Δep/60) killing proven +120-epoch transfers",
+        "decision_maker": "local-session",
+        "reasoning": "Dry-running exp(-Δep/60) against 6 real +105..+129-epoch cross-session transfers proved it crushed their weights to 0.11..0.17, killing 5 of 6 proven permanent laws purely because the session ran long.\n[INVARIANT] exp_age_decay_on_durable_laws == False\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-04-exponential-decay-murdering-long-horizon-laws.md",
+        "recorded_at": "2026-12-16T13:20:55.302931",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "exp_epoch_age_decay"
+        ],
+        "invariant_expr": "exp_age_decay_on_durable_laws == False",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-04-exponential-decay-murdering-long-horizon-laws.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-05: Exponential epoch decay exp(-Δep/60) killing proven +120-epoch transfers"
+      }
+    },
+    {
+      "id": "WallClockLawRot",
+      "type": "entity",
+      "properties": {
+        "name": "WallClockLawRot",
+        "content": "WallClockLawRot"
+      }
+    },
+    {
+      "id": "ExponentialDecayMurder",
+      "type": "entity",
+      "properties": {
+        "name": "ExponentialDecayMurder",
+        "content": "ExponentialDecayMurder"
+      }
+    },
+    {
+      "id": "exp_epoch_age_decay",
+      "type": "entity",
+      "properties": {
+        "name": "exp_epoch_age_decay",
+        "content": "exp_epoch_age_decay"
+      }
+    },
+    {
+      "id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never ship 1-worker hook/branching/API code without K1-K7 concurrency hardening (BEGIN IMMEDIATE intent bind, fail-closed blind_audit, 2s coalesced Rollup, <=16KB spine, 140/60 + 10s<=12 RPM shield) and native mode=session_fork full-consciousness cloning.",
+        "confidence": 0.99,
+        "timestamp": 1797427257.074453,
+        "scenario": "FIC-FAIL-06: 1-worker branching shattering at N=8..12 Kraken concurrency & native session fork amnesia",
+        "decision_maker": "local-session",
+        "reasoning": "At N=8..12 concurrent workers, child SessionStart races parent PostToolUse, blind auditors leak parent confirmation bias, 494KB clones cause 8x ACP stampedes, burst calls trip Google's 200-RPM 429 cliff, and native UI forks wake with 0 pins/checkpoints/Bayesian weights.\n[INVARIANT] n12_concurrency_hardened == True and native_session_fork_cow == True\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-05-single-worker-shatter-at-n12-swarm-concurrency.md",
+        "recorded_at": "2026-12-16T13:20:57.074466",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "single_worker_branch_race",
+          "rpm_200_burst_cliff",
+          "missing_session_fork_clone"
+        ],
+        "invariant_expr": "n12_concurrency_hardened == True and native_session_fork_cow == True",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-05-single-worker-shatter-at-n12-swarm-concurrency.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-06: 1-worker branching shattering at N=8..12 Kraken concurrency & native session fork amnesia"
+      }
+    },
+    {
+      "id": "SingleWorkerConcurrencyBlindness",
+      "type": "entity",
+      "properties": {
+        "name": "SingleWorkerConcurrencyBlindness",
+        "content": "SingleWorkerConcurrencyBlindness"
+      }
+    },
+    {
+      "id": "BlindAuditBiasLeak",
+      "type": "entity",
+      "properties": {
+        "name": "BlindAuditBiasLeak",
+        "content": "BlindAuditBiasLeak"
+      }
+    },
+    {
+      "id": "Rpm429Stampede",
+      "type": "entity",
+      "properties": {
+        "name": "Rpm429Stampede",
+        "content": "Rpm429Stampede"
+      }
+    },
+    {
+      "id": "single_worker_branch_race",
+      "type": "entity",
+      "properties": {
+        "name": "single_worker_branch_race",
+        "content": "single_worker_branch_race"
+      }
+    },
+    {
+      "id": "rpm_200_burst_cliff",
+      "type": "entity",
+      "properties": {
+        "name": "rpm_200_burst_cliff",
+        "content": "rpm_200_burst_cliff"
+      }
+    },
+    {
+      "id": "missing_session_fork_clone",
+      "type": "entity",
+      "properties": {
+        "name": "missing_session_fork_clone",
+        "content": "missing_session_fork_clone"
+      }
+    },
+    {
+      "id": "c3455fba-510f-4847-9a79-583585423c12",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never stack ALL-CAPS NEVER/FORBIDDEN compliance walls into always-on AGENTS/GEMINI.md (use 3-Layer Anti-Timidity Split: positive fuel + dense SSD cards + silent :8090 JESL gates), and never trust a boot-digest regex with a silent txt[:N] fallback without verifying live emitted stdout.",
+        "confidence": 0.99,
+        "timestamp": 1797427258.831817,
+        "scenario": "FIC-FAIL-07: 53 ALL-CAPS rules inducing HR-compliance timidity & silent SessionStart digest regex miss",
+        "decision_maker": "local-session",
+        "reasoning": "Measured 55,916 B / 53 ALL-CAPS prohibitions degraded agents into passive HR-compliance cucks, while a mismatched heading regex ('## Compact Wakeup Digest' vs '## SessionStart Compact Digest') silently replaced every host session boot digest with Version/Owner header boilerplate.\n[INVARIANT] always_on_all_caps_prohibition_wall == False and silent_header_fallback_digest == False\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-06-hr-compliance-timidity-and-silent-digest-regex-miss.md",
+        "recorded_at": "2026-12-16T13:20:58.831836",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "all_caps_hr_compliance_bloat",
+          "load_operator_profile_digest_regex_miss"
+        ],
+        "invariant_expr": "always_on_all_caps_prohibition_wall == False and silent_header_fallback_digest == False",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-06-hr-compliance-timidity-and-silent-digest-regex-miss.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-07: 53 ALL-CAPS rules inducing HR-compliance timidity & silent SessionStart digest regex miss"
+      }
+    },
+    {
+      "id": "HRComplianceTimidity",
+      "type": "entity",
+      "properties": {
+        "name": "HRComplianceTimidity",
+        "content": "HRComplianceTimidity"
+      }
+    },
+    {
+      "id": "SilentFallbackRegexMiss",
+      "type": "entity",
+      "properties": {
+        "name": "SilentFallbackRegexMiss",
+        "content": "SilentFallbackRegexMiss"
+      }
+    },
+    {
+      "id": "all_caps_hr_compliance_bloat",
+      "type": "entity",
+      "properties": {
+        "name": "all_caps_hr_compliance_bloat",
+        "content": "all_caps_hr_compliance_bloat"
+      }
+    },
+    {
+      "id": "load_operator_profile_digest_regex_miss",
+      "type": "entity",
+      "properties": {
+        "name": "load_operator_profile_digest_regex_miss",
+        "content": "load_operator_profile_digest_regex_miss"
+      }
+    },
+    {
+      "id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never let LLMs narrate architecture/ship status from prose memory (violates CH-LAW-01) and never average bimodal structural forks into flat low-energy mush (use committed PRIMARY + explicit invalidation wall + structurally opposite ALT2).",
+        "confidence": 0.98,
+        "timestamp": 1797427260.423534,
+        "scenario": "FIC-FAIL-08: LLM-prose architecture theater & bimodal mean-regression hedging",
+        "decision_maker": "local-session",
+        "reasoning": "Prose-narrated maps hide unwired orphans and stale SHAs, while mean-regressing bimodal hypotheses lands in a zero-probability valley with 0% fidelity to either true regime.\n[INVARIANT] llm_prose_architecture_map == False and bimodal_mean_regression_hedge == False\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-09-ch-law-01-deterministic-substrate-truth.md, $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-10-anti-hedging-coupled-thesis-and-invalidation.md",
+        "recorded_at": "2026-12-16T13:21:00.423553",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W4",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "llm_prose_hologram_theater",
+          "mean_regression_bimodal_mush"
+        ],
+        "invariant_expr": "llm_prose_architecture_map == False and bimodal_mean_regression_hedge == False",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-09-ch-law-01-deterministic-substrate-truth.md",
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-10-anti-hedging-coupled-thesis-and-invalidation.md"
+        ],
+        "source_layer": "fic_seed_v1",
+        "content": "FIC-FAIL-08: LLM-prose architecture theater & bimodal mean-regression hedging"
+      }
+    },
+    {
+      "id": "LLMProseHologramTheater",
+      "type": "entity",
+      "properties": {
+        "name": "LLMProseHologramTheater",
+        "content": "LLMProseHologramTheater"
+      }
+    },
+    {
+      "id": "BimodalMeanRegressionMush",
+      "type": "entity",
+      "properties": {
+        "name": "BimodalMeanRegressionMush",
+        "content": "BimodalMeanRegressionMush"
+      }
+    },
+    {
+      "id": "llm_prose_hologram_theater",
+      "type": "entity",
+      "properties": {
+        "name": "llm_prose_hologram_theater",
+        "content": "llm_prose_hologram_theater"
+      }
+    },
+    {
+      "id": "mean_regression_bimodal_mush",
+      "type": "entity",
+      "properties": {
+        "name": "mean_regression_bimodal_mush",
+        "content": "mean_regression_bimodal_mush"
+      }
+    },
+    {
+      "id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "type": "decision",
+      "properties": {
+        "category": "failure_postmortem",
+        "outcome": "Fixed live plugins, skill scripts, afmc-v2, and fic-runtime-v2 to use dynamic agy-resolve-model with fail-closed AGY_MODEL_TIER_UNRESOLVED; requires PreToolUse TR-17 codename firewall to prevent 9th recurrence",
+        "confidence": 0.98,
+        "timestamp": 1798031707.288804,
+        "scenario": "Live runtime audit caught 6 active files across plugins, skill scripts, afmc-v2, and fic-runtime-v2 still hardcoding gemini-4-hydrogen-* or static gemini-helium-* fallbacks after 7 prior fixes",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "8th recurrence caused by 4 structural failures: (1) split-brain repo-vs-live sync (antigravity-codemode commit 5a13434 fixed repo but never deployed to ~/.gemini/config/plugins/); (2) whack-a-mole substitution of static gemini-helium-* fallbacks for gemini-4-hydrogen-*; (3) TR-17 literal codename detector only runs manually instead of at PreToolUse; (4) stale mirror repos (antigravity-agi, container-testing) re-infect copied scripts.\n[INVARIANT] zero hardcoded gemini-(4-)?(hydrogen|helium|oxygen|lithium) defaults or fallbacks in live plugins, skill scripts, or active repos; all light-tier defaults MUST resolve dynamically via agy_resolved_model_tiers.json / ~/.local/bin/agy-resolve-model get light <effort> and fail closed with AGY_MODEL_TIER_UNRESOLVED\n[EVIDENCE] $HOME/.gemini/config/plugins/antigravity-codemode/scripts/codemode_acp_auditor.py:32, $HOME/.gemini/config/plugins/container-terminal/sidecars/terminal/lib/containers.mjs:82, $HOME/.gemini/config/skills/authoritative-container-testing-framework/scripts/ct_jesl_workflow.py:1384, $FRACTAL_HOME/packages/afmc-v2/tools/afmc_live_acp_bench.py:43, $FRACTAL_HOME/packages/fic-runtime-v2/src/fic_v2/ab_harness.py:38",
+        "recorded_at": "2026-12-23T13:15:07.292421",
+        "project": "fractal-intelligence-core-failures",
+        "lifecycle": "PROVISIONAL",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc_live_acp_bench._resolve_dynamic_light_model",
+          "ab_harness._resolve_dynamic_light_model",
+          "codemode_acp_auditor._resolve_dynamic_light_model",
+          "containers.resolveDynamicLightModel",
+          "ct_jesl_workflow._resolve_deck_model"
+        ],
+        "invariant_expr": "zero hardcoded gemini-(4-)?(hydrogen|helium|oxygen|lithium) defaults or fallbacks in live plugins, skill scripts, or active repos; all light-tier defaults MUST resolve dynamically via agy_resolved_model_tiers.json / ~/.local/bin/agy-resolve-model get light <effort> and fail closed with AGY_MODEL_TIER_UNRESOLVED",
+        "rejected_alternatives": [],
+        "evidence_refs": [
+          "$HOME/.gemini/config/plugins/antigravity-codemode/scripts/codemode_acp_auditor.py:32",
+          "$HOME/.gemini/config/plugins/container-terminal/sidecars/terminal/lib/containers.mjs:82",
+          "$HOME/.gemini/config/skills/authoritative-container-testing-framework/scripts/ct_jesl_workflow.py:1384",
+          "$FRACTAL_HOME/packages/afmc-v2/tools/afmc_live_acp_bench.py:43",
+          "$FRACTAL_HOME/packages/fic-runtime-v2/src/fic_v2/ab_harness.py:38"
+        ],
+        "source_layer": "build-session",
+        "content": "Live runtime audit caught 6 active files across plugins, skill scripts, afmc-v2, and fic-runtime-v2 still hardcoding gemini-4-hydrogen-* or static gemini-helium-* fallbacks after 7 prior fixes"
+      }
+    },
+    {
+      "id": "agy-resolve-model",
+      "type": "entity",
+      "properties": {
+        "name": "agy-resolve-model",
+        "content": "agy-resolve-model"
+      }
+    },
+    {
+      "id": "antigravity-codemode",
+      "type": "entity",
+      "properties": {
+        "name": "antigravity-codemode",
+        "content": "antigravity-codemode"
+      }
+    },
+    {
+      "id": "container-terminal",
+      "type": "entity",
+      "properties": {
+        "name": "container-terminal",
+        "content": "container-terminal"
+      }
+    },
+    {
+      "id": "afmc-v2",
+      "type": "entity",
+      "properties": {
+        "name": "afmc-v2",
+        "content": "afmc-v2"
+      }
+    },
+    {
+      "id": "fic-runtime-v2",
+      "type": "entity",
+      "properties": {
+        "name": "fic-runtime-v2",
+        "content": "fic-runtime-v2"
+      }
+    },
+    {
+      "id": "ct_jesl_workflow",
+      "type": "entity",
+      "properties": {
+        "name": "ct_jesl_workflow",
+        "content": "ct_jesl_workflow"
+      }
+    },
+    {
+      "id": "afmc_live_acp_bench._resolve_dynamic_light_model",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_live_acp_bench._resolve_dynamic_light_model",
+        "content": "afmc_live_acp_bench._resolve_dynamic_light_model"
+      }
+    },
+    {
+      "id": "ab_harness._resolve_dynamic_light_model",
+      "type": "entity",
+      "properties": {
+        "name": "ab_harness._resolve_dynamic_light_model",
+        "content": "ab_harness._resolve_dynamic_light_model"
+      }
+    },
+    {
+      "id": "codemode_acp_auditor._resolve_dynamic_light_model",
+      "type": "entity",
+      "properties": {
+        "name": "codemode_acp_auditor._resolve_dynamic_light_model",
+        "content": "codemode_acp_auditor._resolve_dynamic_light_model"
+      }
+    },
+    {
+      "id": "containers.resolveDynamicLightModel",
+      "type": "entity",
+      "properties": {
+        "name": "containers.resolveDynamicLightModel",
+        "content": "containers.resolveDynamicLightModel"
+      }
+    },
+    {
+      "id": "ct_jesl_workflow._resolve_deck_model",
+      "type": "entity",
+      "properties": {
+        "name": "ct_jesl_workflow._resolve_deck_model",
+        "content": "ct_jesl_workflow._resolve_deck_model"
+      }
+    },
+    {
+      "id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "decision_maker",
+      "properties": {
+        "name": "f602c583-b090-4af4-826b-89b229f83d83",
+        "content": "maker_f602c583-b090-4af4-826b-89b229f83d83"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "c66a4f9b-c0a4-5d23-8717-396cf5c7af08",
+      "familyId": "c66a4f9b-c0a4-5d23-8717-396cf5c7af08",
+      "source_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "target_id": "RegexSemanticSlop",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "cf522647-aa88-518e-8bbb-13a82fc1ed5a",
+      "familyId": "cf522647-aa88-518e-8bbb-13a82fc1ed5a",
+      "source_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "target_id": "StaleSubstrateCargoCulting",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "0f58a054-e471-5453-9377-71b83e1007fe",
+      "familyId": "0f58a054-e471-5453-9377-71b83e1007fe",
+      "source_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "target_id": "semantic_regex_classifier",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "446d7684-6f4a-5d79-973c-dc84b30dca2b",
+      "familyId": "446d7684-6f4a-5d79-973c-dc84b30dca2b",
+      "source_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "target_id": "imajev_4b_stale_myth",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "98e7931f-4751-5a53-ac54-e950a109d8e8",
+      "familyId": "98e7931f-4751-5a53-ac54-e950a109d8e8",
+      "source_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "c2fe0766-0c6b-5c33-9eff-db93cff6988d",
+      "familyId": "c2fe0766-0c6b-5c33-9eff-db93cff6988d",
+      "source_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "87e4fbda-45a3-52d6-b4ff-14dfc0debbbb",
+      "familyId": "87e4fbda-45a3-52d6-b4ff-14dfc0debbbb",
+      "source_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "target_id": "TensorCosplay",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c4aada19-09bb-501f-9323-632b37d46ac9",
+      "familyId": "c4aada19-09bb-501f-9323-632b37d46ac9",
+      "source_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "target_id": "OneDimensionalCollapse",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "41ee007c-3125-5638-b0ee-b3085fe68ff4",
+      "familyId": "41ee007c-3125-5638-b0ee-b3085fe68ff4",
+      "source_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "target_id": "tensor_cosplay_2d_dot",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "10817f07-b389-51c9-9da0-752327fa2c2e",
+      "familyId": "10817f07-b389-51c9-9da0-752327fa2c2e",
+      "source_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "target_id": "unpopulated_axis",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "37b83f25-ffeb-52c3-9681-d4a7d72b31c1",
+      "familyId": "37b83f25-ffeb-52c3-9681-d4a7d72b31c1",
+      "source_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "cce00f15-fc28-59a4-b7ac-358c8dfd9ed3",
+      "familyId": "cce00f15-fc28-59a4-b7ac-358c8dfd9ed3",
+      "source_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "587fdb5f-f59f-5e79-961d-bcf088b4ad0b",
+      "familyId": "587fdb5f-f59f-5e79-961d-bcf088b4ad0b",
+      "source_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "target_id": "UniformLookbackAmputation",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "2d6d4609-6e40-557f-a2c4-c115cd73d5f1",
+      "familyId": "2d6d4609-6e40-557f-a2c4-c115cd73d5f1",
+      "source_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "target_id": "FlatHorizonBlindness",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "3a5de461-acc6-5f6a-b300-856138f5b437",
+      "familyId": "3a5de461-acc6-5f6a-b300-856138f5b437",
+      "source_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "target_id": "uniform_lookback_cutoff",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "96209746-5692-5fdd-b44e-84a9362c0c72",
+      "familyId": "96209746-5692-5fdd-b44e-84a9362c0c72",
+      "source_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "target_id": "last_6_turns_flat_window",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "f893704a-9bef-52bd-830d-05f0d063db36",
+      "familyId": "f893704a-9bef-52bd-830d-05f0d063db36",
+      "source_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "05c63751-2cd7-5ad3-9250-0115bebece50",
+      "familyId": "05c63751-2cd7-5ad3-9250-0115bebece50",
+      "source_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "6d5b0c0a-7df0-522e-95a7-2201077e7213",
+      "familyId": "6d5b0c0a-7df0-522e-95a7-2201077e7213",
+      "source_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "target_id": "GoodhartLobotomy",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e0eb11fc-6ca5-5882-bcff-d23cea32eb94",
+      "familyId": "e0eb11fc-6ca5-5882-bcff-d23cea32eb94",
+      "source_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "target_id": "SelfTypedProseFloat",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "5f4f37aa-82d4-511b-a2a6-6bbadf52b27d",
+      "familyId": "5f4f37aa-82d4-511b-a2a6-6bbadf52b27d",
+      "source_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "target_id": "self_typed_float_grade",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "a597f9fe-e8f8-5e36-8af4-673b11ff6f49",
+      "familyId": "a597f9fe-e8f8-5e36-8af4-673b11ff6f49",
+      "source_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "target_id": "loc_drop_only_guard",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "7fb71c7a-4a0b-571e-b19c-957782720fca",
+      "familyId": "7fb71c7a-4a0b-571e-b19c-957782720fca",
+      "source_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "e88f051d-8ca8-5116-9ab7-ceba9f221825",
+      "familyId": "e88f051d-8ca8-5116-9ab7-ceba9f221825",
+      "source_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "b0c64fbd-b8b3-5d13-a835-ffd93eff876b",
+      "familyId": "b0c64fbd-b8b3-5d13-a835-ffd93eff876b",
+      "source_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "target_id": "WallClockLawRot",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "8698a207-ea98-5fa2-af6e-a64661746631",
+      "familyId": "8698a207-ea98-5fa2-af6e-a64661746631",
+      "source_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "target_id": "ExponentialDecayMurder",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9ea2819f-7ac4-5522-845b-9063d094e658",
+      "familyId": "9ea2819f-7ac4-5522-845b-9063d094e658",
+      "source_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "target_id": "exp_epoch_age_decay",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c5dc8c7a-1d39-59e4-8154-9e25f6038869",
+      "familyId": "c5dc8c7a-1d39-59e4-8154-9e25f6038869",
+      "source_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "db434774-d9d7-5207-bdd7-647c0a27a03c",
+      "familyId": "db434774-d9d7-5207-bdd7-647c0a27a03c",
+      "source_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "81f251d1-b945-529b-9323-10caf46863bb",
+      "familyId": "81f251d1-b945-529b-9323-10caf46863bb",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "SingleWorkerConcurrencyBlindness",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "eec79cd4-0897-5269-9821-8f40cfc652d0",
+      "familyId": "eec79cd4-0897-5269-9821-8f40cfc652d0",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "BlindAuditBiasLeak",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "90d0b2a8-771e-5490-88f6-23f1c9b3c1c8",
+      "familyId": "90d0b2a8-771e-5490-88f6-23f1c9b3c1c8",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "Rpm429Stampede",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "226cf10a-ba48-5980-904e-e47514c8a0a3",
+      "familyId": "226cf10a-ba48-5980-904e-e47514c8a0a3",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "single_worker_branch_race",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "6984584e-1274-594d-88be-9ec35fe99896",
+      "familyId": "6984584e-1274-594d-88be-9ec35fe99896",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "rpm_200_burst_cliff",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "5ca6fa59-d6a1-5fef-98e6-fa2fcb54450f",
+      "familyId": "5ca6fa59-d6a1-5fef-98e6-fa2fcb54450f",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "missing_session_fork_clone",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "ce2fadfd-509b-5f7e-b653-0c552c6442ac",
+      "familyId": "ce2fadfd-509b-5f7e-b653-0c552c6442ac",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "f5ff9495-9e2d-513f-bfe1-915251636048",
+      "familyId": "f5ff9495-9e2d-513f-bfe1-915251636048",
+      "source_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "0c2f45a0-9fbc-54cc-a848-2c0d21ebd93e",
+      "familyId": "0c2f45a0-9fbc-54cc-a848-2c0d21ebd93e",
+      "source_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "target_id": "HRComplianceTimidity",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "3252c9e6-03c2-5efa-9a93-cbbaf6ed5269",
+      "familyId": "3252c9e6-03c2-5efa-9a93-cbbaf6ed5269",
+      "source_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "target_id": "SilentFallbackRegexMiss",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "f6f4c59a-1bb8-5227-add1-a5c88410d293",
+      "familyId": "f6f4c59a-1bb8-5227-add1-a5c88410d293",
+      "source_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "target_id": "all_caps_hr_compliance_bloat",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "a1e4311f-b257-503e-ad5e-232367027461",
+      "familyId": "a1e4311f-b257-503e-ad5e-232367027461",
+      "source_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "target_id": "load_operator_profile_digest_regex_miss",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "11ba6c7a-8993-517f-ad1e-d26254df1197",
+      "familyId": "11ba6c7a-8993-517f-ad1e-d26254df1197",
+      "source_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "61150146-4eb2-55c1-bc56-3e2226be1dd7",
+      "familyId": "61150146-4eb2-55c1-bc56-3e2226be1dd7",
+      "source_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "6d5cb3b8-afcc-58e7-9b98-3e70bd11cdfb",
+      "familyId": "6d5cb3b8-afcc-58e7-9b98-3e70bd11cdfb",
+      "source_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "target_id": "LLMProseHologramTheater",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "55b8c3be-dd65-5c77-abaa-47527d793b6e",
+      "familyId": "55b8c3be-dd65-5c77-abaa-47527d793b6e",
+      "source_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "target_id": "BimodalMeanRegressionMush",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "9ee2d44a-b1a2-56d7-9e3a-3edc89993884",
+      "familyId": "9ee2d44a-b1a2-56d7-9e3a-3edc89993884",
+      "source_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "target_id": "llm_prose_hologram_theater",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "f4137257-5719-5ac1-82b7-9fbcbcd57622",
+      "familyId": "f4137257-5719-5ac1-82b7-9fbcbcd57622",
+      "source_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "target_id": "mean_regression_bimodal_mush",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "52f0b289-3bf3-5142-ac16-524177966f56",
+      "familyId": "52f0b289-3bf3-5142-ac16-524177966f56",
+      "source_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "3420c10d-8710-5799-9878-882d8d8ff738",
+      "familyId": "3420c10d-8710-5799-9878-882d8d8ff738",
+      "source_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "baf9a305-7ac4-54ad-8ffd-c6048aa8636c",
+      "familyId": "baf9a305-7ac4-54ad-8ffd-c6048aa8636c",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "agy-resolve-model",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "9bd2deb5-e5e3-5e71-9333-195777e9b0d8",
+      "familyId": "9bd2deb5-e5e3-5e71-9333-195777e9b0d8",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "antigravity-codemode",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "334b1717-c249-5f74-8b52-b06a91886d91",
+      "familyId": "334b1717-c249-5f74-8b52-b06a91886d91",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "container-terminal",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "992b63a4-f8a4-5ffe-a29e-c4f49ccdf6fc",
+      "familyId": "992b63a4-f8a4-5ffe-a29e-c4f49ccdf6fc",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "afmc-v2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "ce71e7de-dd7d-57de-8e2e-f7f1b21f9866",
+      "familyId": "ce71e7de-dd7d-57de-8e2e-f7f1b21f9866",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "fic-runtime-v2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "3f056e4b-658e-57b9-80f3-8a15d8e5ee89",
+      "familyId": "3f056e4b-658e-57b9-80f3-8a15d8e5ee89",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "ct_jesl_workflow",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "38ad203e-cef6-5a28-8ead-a03e1f5dd117",
+      "familyId": "38ad203e-cef6-5a28-8ead-a03e1f5dd117",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "afmc_live_acp_bench._resolve_dynamic_light_model",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "084cd60f-c173-56d5-86de-4c18c7b73bf5",
+      "familyId": "084cd60f-c173-56d5-86de-4c18c7b73bf5",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "ab_harness._resolve_dynamic_light_model",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "c93cf45d-d313-5017-be8a-3e5b45eadb76",
+      "familyId": "c93cf45d-d313-5017-be8a-3e5b45eadb76",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "codemode_acp_auditor._resolve_dynamic_light_model",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "826b9444-d99c-5d48-b200-fd4ed86345ca",
+      "familyId": "826b9444-d99c-5d48-b200-fd4ed86345ca",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "containers.resolveDynamicLightModel",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "1dc16ac2-08a5-58da-a098-e43e2dd6bad2",
+      "familyId": "1dc16ac2-08a5-58da-a098-e43e2dd6bad2",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "ct_jesl_workflow._resolve_deck_model",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "85c55230-0b95-5028-82aa-11acd6ce0523",
+      "familyId": "85c55230-0b95-5028-82aa-11acd6ce0523",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "category_failure_postmortem",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "545a2176-0861-592a-a258-75ca29bacb9a",
+      "familyId": "545a2176-0861-592a-a258-75ca29bacb9a",
+      "source_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    }
+  ],
+  "links": []
+}

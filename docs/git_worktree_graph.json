@@ -1,0 +1,413 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-29T16:46:16Z",
+  "project": "fic-runtime-v2",
+  "repoPath": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "activeBranch": "main",
+  "headSha": "0d541f3f0326a377a37825b2e5e5e6ad9a593f20",
+  "headSha7": "0d541f3",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/fic-runtime-v2",
+      "head": "0d541f3f0326",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "0d541f3f0326",
+      "updatedAt": "2026-12-29T19:46:15+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified",
+      "commitSha12": "edc1d2f6a7e6",
+      "tagObjSha12": "965d931ec2c2",
+      "subject": "checkpoint(FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified): Wave 1B B3 sealed: 4 exception swallows closed, fail-closed boot_injector.py SHA-256 verification enforced, docs/FIC_RUNTIME_V2_SPEC.md aligned, 7/7 pytest + FASB (0.7651) + FISB (0.9460) EXIT=0."
+    },
+    {
+      "tag": "FIC-Runtime-v2.1-FATE-v2.2-PhaseZ-Unlocked",
+      "commitSha12": "1cd6cdaa094e",
+      "tagObjSha12": "98265e84aec4",
+      "subject": "FATE v2.2 RELEASE_GATE_UNLOCKED: 7/7 pytest, Lock-20/21 0-defect, C1+C2 READY, live fic-boot-conduit deployed, A/B +0.0365"
+    },
+    {
+      "tag": "FIC-Runtime-v2.1.1-FATE-v3.1-Verified",
+      "commitSha12": "f99919e2c83a",
+      "tagObjSha12": "a034bb5c25cf",
+      "subject": "FATE v3.1 RELEASE_GATE_UNLOCKED (headed agy_plugin fate-fic-runtime-v2-66505, 132/132 PBT 4/4 mut, C1/C2 0 defects, zt1: signed, SPG v4 A0..A5 + audit-ship-package PASS)"
+    },
+    {
+      "tag": "FIC-Runtime-v2.2.0-EventDriven-E2E-Verified",
+      "commitSha12": "1f26df43cb1c",
+      "tagObjSha12": "27d2c7941cb7",
+      "subject": "fic-runtime-v2: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "0d541f3f0326",
+      "tagObjSha12": "68cb9224bc8c",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fic-runtime-v2@a0c6534, tree=67b39fe21417, pb1/pbt1/tg1/ar1 PASS, C1=PASS(22) C2=PASS(31), 6db850af verified)"
+    }
+  ],
+  "commitCount": 27,
+  "commits": [
+    {
+      "sha": "0d541f3f0326a377a37825b2e5e5e6ad9a593f20",
+      "sha7": "0d541f3",
+      "parents": [
+        "a0c6534"
+      ],
+      "date": "2026-12-29T19:46:15+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fic-runtime-v2@a0c6534, tree=67b39fe21417, pb1/pbt1/tg1/ar1 PASS, C1=PASS(22) C2=PASS(31), 6db850af verified)"
+    },
+    {
+      "sha": "a0c6534d906156d8ceb324a550278c8f4ea09e2d",
+      "sha7": "a0c6534",
+      "parents": [
+        "c82cc86"
+      ],
+      "date": "2026-12-28T06:54:19+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic): restrict FIC_GRAPH_DIR to AGY_CT_SANDBOX /fate-data, bump/log unmatched JSON-RPC frames in ab_harness, restore historical checkpoint manifests"
+    },
+    {
+      "sha": "c82cc86cea2af9e9c1e4f718113ee689a6e09b56",
+      "sha7": "c82cc86",
+      "parents": [
+        "fe3eeef"
+      ],
+      "date": "2026-12-28T06:28:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic): remove residual 120s default and wall-clock subtraction from ab_harness (pure PyStreamWatchdog idle-reset)"
+    },
+    {
+      "sha": "fe3eeef0ede289c4fe3e0e5420d70ade11120e54",
+      "sha7": "fe3eeef",
+      "parents": [
+        "d7b91e3"
+      ],
+      "date": "2026-12-28T03:46:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic): close all 10 C1 audit findings (canonical graph-root card SHA, real closed-pipe & stdin PBT, dynamic deck model, non-empty conv_id, spec/manifest sync)"
+    },
+    {
+      "sha": "d7b91e3b994154fc084320c868894e89af144be1",
+      "sha7": "d7b91e3",
+      "parents": [
+        "5551d95"
+      ],
+      "date": "2026-12-28T03:29:50+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic): fail closed in boot_injector when anchored card path is unreachable"
+    },
+    {
+      "sha": "5551d952cfb4b349eb89b5c3fcdebcc000656059",
+      "sha7": "5551d95",
+      "parents": [
+        "e82461b"
+      ],
+      "date": "2026-12-28T03:19:27+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic): verify per-card disk SHA-256 and manifest schema/compiler in boot_injector and sync all 523B/22+0 spec & plugin metadata (closes C1-001..005)"
+    },
+    {
+      "sha": "e82461b5622b32b91cd492f35025557d0c98cee5",
+      "sha7": "e82461b",
+      "parents": [
+        "57592c2"
+      ],
+      "date": "2026-12-28T02:01:44+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic): sync 4 spec card stems to manifest and bump fta-eval verified_cards floor to 22"
+    },
+    {
+      "sha": "57592c259985956c47bfc40ac613a2515d979e1c",
+      "sha7": "57592c2",
+      "parents": [
+        "27654fb"
+      ],
+      "date": "2026-12-28T01:48:09+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "docs(spec): sync certified 22+0=22 523B (2.092%) FIC L1 conduit inventory"
+    },
+    {
+      "sha": "27654fbb0096bf411505abd6d839f18674adfbf6",
+      "sha7": "27654fb",
+      "parents": [
+        "c5f2b1f"
+      ],
+      "date": "2026-12-28T01:00:02+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(conduit): upgrade L1 boot conduit and injector to certified 22-card FIC v1.2 (523B)"
+    },
+    {
+      "sha": "c5f2b1f3d8dd55e0d0162ec28e306319782a4662",
+      "sha7": "c5f2b1f",
+      "parents": [
+        "6f81b7e"
+      ],
+      "date": "2026-12-28T00:50:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(ab-harness): restore 120.0s default idle timeout for run_single_trial and prompt (fixes AB_TIMEOUT_DEFAULT_HALVED)"
+    },
+    {
+      "sha": "6f81b7eee164f7259480b10b7a7f0fcaea967b65",
+      "sha7": "6f81b7e",
+      "parents": [
+        "143bf07"
+      ],
+      "date": "2026-12-27T21:23:37+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): lazy-resolve DEFAULT_LIGHT_MODEL via PEP 562 __getattr__ and unify 60s default idle watchdog across ab_harness & cli"
+    },
+    {
+      "sha": "143bf079d4ce55afe6733cf7a343f5c46d091fdd",
+      "sha7": "143bf07",
+      "parents": [
+        "c1dc4fa"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): fail closed on corrupt ACP stdout with NDJSON_PROTOCOL_CORRUPT, 60s default idle window, align host skill parity check"
+    },
+    {
+      "sha": "c1dc4fa8177c618745d6d4c25f41dc8f5b42fdf9",
+      "sha7": "c1dc4fa",
+      "parents": [
+        "1f26df4"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy): log corrupt JSONL skips in boot_injector instead of silent continue"
+    },
+    {
+      "sha": "1f26df43cb1c1c5344a62232f95dbf916435e15f",
+      "sha7": "1f26df4",
+      "parents": [
+        "3e59668"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "FIC-Runtime-v2.2.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(fic-runtime-v2): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "3e59668acfce500179751a4642459dadf49bdda1",
+      "sha7": "3e59668",
+      "parents": [
+        "8219e48"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fic-runtime-v2): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "8219e4841b2a46e65d6faf76cbee9a10ae185544",
+      "sha7": "8219e48",
+      "parents": [
+        "f99919e"
+      ],
+      "date": "2026-12-26T23:24:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(ab_harness): replace fixed ev.wait/proc.wait timeouts with PyStreamWatchdog + process-group teardown"
+    },
+    {
+      "sha": "f99919e2c83a21f703347ca612537681d9241d6e",
+      "sha7": "f99919e",
+      "parents": [
+        "0358e9a"
+      ],
+      "date": "2026-12-24T01:37:21+03:00",
+      "token": "",
+      "tags": [
+        "FIC-Runtime-v2.1.1-FATE-v3.1-Verified"
+      ],
+      "subject": "test(fic-runtime-v2): restore strict assert not host_skill.exists() guard in test_staged_skills_size_and_not_deployed"
+    },
+    {
+      "sha": "0358e9ac7af24031fdba2852b9d6ae9fbb752ede",
+      "sha7": "0358e9a",
+      "parents": [
+        "237851d"
+      ],
+      "date": "2026-12-24T01:00:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fic-runtime-v2): replace synthetic P2 one-liner with real multi-turn engineering bugfix cards in headed agy_plugin deck"
+    },
+    {
+      "sha": "237851d28600b11a83ed0b6ab2ef768cbbe47b66",
+      "sha7": "237851d",
+      "parents": [
+        "0cfa376"
+      ],
+      "date": "2026-12-24T00:54:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic-runtime-v2): ignore USER_INPUT mentions in _already_injected transcript scan and expand headed agy_plugin deck to 4 scenarios"
+    },
+    {
+      "sha": "0cfa376fab002c2252fb1d50bcef047331722490",
+      "sha7": "0cfa376",
+      "parents": [
+        "fdcf6da"
+      ],
+      "date": "2026-12-24T00:50:25+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fic-runtime-v2): use clear standalone naming in headed agy_plugin FATE deck"
+    },
+    {
+      "sha": "fdcf6dadc211d318d35523770056d967ea162e15",
+      "sha7": "fdcf6da",
+      "parents": [
+        "1cd6cda"
+      ],
+      "date": "2026-12-24T00:48:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic-runtime-v2): adopt strict Antigravity protojson SessionStart injectSteps ABI, fix elapsed_ms teardown timing, add Stage 1.5 PBT and headed agy_plugin FATE deck"
+    },
+    {
+      "sha": "1cd6cdaa094e6c0589060051b815ce73aa81be6c",
+      "sha7": "1cd6cda",
+      "parents": [
+        "2da5d17"
+      ],
+      "date": "2026-12-23T20:29:01+03:00",
+      "token": "",
+      "tags": [
+        "FIC-Runtime-v2.1-FATE-v2.2-PhaseZ-Unlocked"
+      ],
+      "subject": "fix(fic-runtime-v2.1): reject invalid stdin JSON (K-02), record TrialReceipt.close_errors (K-03), enforce fixed manifest caps/schema and lowercase SHA-256"
+    },
+    {
+      "sha": "2da5d17f9098234e18ea8140e7299200b4dd28b7",
+      "sha7": "2da5d17",
+      "parents": [
+        "0c568d2"
+      ],
+      "date": "2026-12-23T19:53:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic-runtime-v2.1): align non-bricking fail-closed boot injector, record ACP close_errors, gate A/B pass on FASB receipts"
+    },
+    {
+      "sha": "0c568d257b97baab918f11ddef33e98a7a669e91",
+      "sha7": "0c568d2",
+      "parents": [
+        "edc1d2f"
+      ],
+      "date": "2026-12-23T18:41:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fic-runtime-v2.1): compile 18+3 AU conduit via afmc_v2, stage Lock-1 plugin, unify CLI, zero-regex :8090+FASB coding A/B"
+    },
+    {
+      "sha": "edc1d2f6a7e68d555d51b58ff053d8aa3c6a9988",
+      "sha7": "edc1d2f",
+      "parents": [
+        "fc459b2"
+      ],
+      "date": "2026-12-23T01:14:44+03:00",
+      "token": "FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified",
+      "tags": [
+        "FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified"
+      ],
+      "subject": "checkpoint(FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified): Wave 1B B3 sealed: 4 exception swallows closed, fail-closed boot_injector.py SHA-256 verification enforced, docs/FIC_RUNTIME_V2_SPEC.md aligned, 7/7 pytest + FASB (0.7651) + FISB (0.9460) EXIT=0."
+    },
+    {
+      "sha": "fc459b237f0d697ffe466edd9c5751661414b04a",
+      "sha7": "fc459b2",
+      "parents": [
+        "5689f26"
+      ],
+      "date": "2026-12-18T00:12:05+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic-v2): verify manifest read-only in run_ab_suite so A/B runs never dirty git tree (6/6 pass)"
+    },
+    {
+      "sha": "5689f267b2f1404b56fb62cadf8e0f4d7397c459",
+      "sha7": "5689f26",
+      "parents": [],
+      "date": "2026-12-18T00:01:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fic-v2): build <1KB AFMC L1 conduit, foreign-CWD injector, cold Hydrogen ACP A/B harness, and staged skills"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified.png",
+      "sha16": "441dccbc2646f9e8",
+      "bytes": "155638"
+    },
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "9c681be36f455b8e",
+      "bytes": "169806"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "9c681be36f455b8e",
+      "bytes": "169806"
+    }
+  ],
+  "codegraphStats": {
+    "nodeCount": 190,
+    "edgeCount": 477,
+    "fileCount": 9,
+    "nodesByKind": {
+      "class": 4,
+      "constant": 1,
+      "file": 9,
+      "function": 49,
+      "import": 71,
+      "method": 11,
+      "variable": 45
+    },
+    "edgesByKind": {
+      "calls": 121,
+      "contains": 181,
+      "imports": 43,
+      "instantiates": 52,
+      "references": 80
+    },
+    "filesByLanguage": {
+      "python": 8,
+      "typescript": 1
+    },
+    "dbSizeBytes": 978944,
+    "walSizeBytes": 5339552,
+    "lastUpdated": 1798562777355
+  },
+  "mermaidDag": "flowchart TD\n  c_0cfa376[\"0cfa376 \u00b7 0cfa376\"]\n  c_237851d[\"237851d \u00b7 237851d\"]\n  c_0358e9a[\"0358e9a \u00b7 0358e9a\"]\n  c_f99919e[\"f99919e \u00b7 FIC-Runtime-v2.1.1-FATE-v3.1-Verified\"]\n  c_8219e48[\"8219e48 \u00b7 8219e48\"]\n  c_3e59668[\"3e59668 \u00b7 3e59668\"]\n  c_1f26df4[\"1f26df4 \u00b7 FIC-Runtime-v2.2.0-EventDriven-E2E-Verified\"]\n  c_c1dc4fa[\"c1dc4fa \u00b7 c1dc4fa\"]\n  c_143bf07[\"143bf07 \u00b7 143bf07\"]\n  c_6f81b7e[\"6f81b7e \u00b7 6f81b7e\"]\n  c_c5f2b1f[\"c5f2b1f \u00b7 c5f2b1f\"]\n  c_27654fb[\"27654fb \u00b7 27654fb\"]\n  c_57592c2[\"57592c2 \u00b7 57592c2\"]\n  c_e82461b[\"e82461b \u00b7 e82461b\"]\n  c_5551d95[\"5551d95 \u00b7 5551d95\"]\n  c_d7b91e3[\"d7b91e3 \u00b7 d7b91e3\"]\n  c_fe3eeef[\"fe3eeef \u00b7 fe3eeef\"]\n  c_c82cc86[\"c82cc86 \u00b7 c82cc86\"]\n  c_a0c6534[\"a0c6534 \u00b7 a0c6534\"]\n  c_0d541f3[\"0d541f3 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_0cfa376 --> c_237851d\n  c_237851d --> c_0358e9a\n  c_0358e9a --> c_f99919e\n  c_f99919e --> c_8219e48\n  c_8219e48 --> c_3e59668\n  c_3e59668 --> c_1f26df4\n  c_1f26df4 --> c_c1dc4fa\n  c_c1dc4fa --> c_143bf07\n  c_143bf07 --> c_6f81b7e\n  c_6f81b7e --> c_c5f2b1f\n  c_c5f2b1f --> c_27654fb\n  c_27654fb --> c_57592c2\n  c_57592c2 --> c_e82461b\n  c_e82461b --> c_5551d95\n  c_5551d95 --> c_d7b91e3\n  c_d7b91e3 --> c_fe3eeef\n  c_fe3eeef --> c_c82cc86\n  c_c82cc86 --> c_a0c6534\n  c_a0c6534 --> c_0d541f3\n  br_main([\"branch: main\"]) -.-> c_0d541f3"
+}

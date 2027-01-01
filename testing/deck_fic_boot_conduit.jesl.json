@@ -1,0 +1,255 @@
+{
+  "schema": "jesl.ct-deck.v2",
+  "minted_at": "2026-12-23T22:00:55.993948+00:00",
+  "suite_name": "fic-boot-conduit-v21-ct1",
+  "target_system": "Standalone FIC v2.1 Boot Conduit SessionStart plugin (`plugins/fic-boot-conduit/`) injecting the <=950B AFMC v2.1 compiled L1 conduit via Antigravity protojson `injectSteps` with fail-closed SHA-256 verification and zero interference on normal coding.",
+  "target_class": "agy_plugin",
+  "plugin_name": "fic-boot-conduit",
+  "deploy_script": "",
+  "simulate_host": true,
+  "wakeup_expected": false,
+  "global_hook": true,
+  "blueprint_path": "$FRACTAL_HOME/packages/fic-runtime-v2/docs/FIC_RUNTIME_V2_SPEC.md",
+  "mirror_host_state": false,
+  "enable_coverage": true,
+  "coverage_targets": [
+    "boot_injector.py"
+  ],
+  "min_coverage_pct": 50.0,
+  "required_functions": [
+    "boot_injector.py:evaluate_hook",
+    "boot_injector.py:load_verified_conduit",
+    "boot_injector.py:main"
+  ],
+  "owned_prefixes": [],
+  "allowed_host_modified_files": [
+    "hooks.json",
+    "plugin.json",
+    "scripts/boot_injector.py",
+    "assets/fic_l1_boot_conduit.compiled.txt",
+    "assets/fic_l1_conduit_manifest.json"
+  ],
+  "sandbox_mcp_dir": "",
+  "schema_mcp_servers": [],
+  "sandbox_stub_plugins": [],
+  "standalone_plugin": true,
+  "mirror_host_plugins": false,
+  "companion_plugin_src": "",
+  "companion_plugin_name": "antigravity-swe-core",
+  "extra_companion_plugins": [],
+  "forbid_prefix": "",
+  "enable_fault_proxy": false,
+  "env_extra": {},
+  "incident_replay_fixture": "",
+  "model_name": "dynamic:light:medium",
+  "effort": "medium",
+  "backend": "bwrap",
+  "counts": {
+    "cards": 4,
+    "prompts": 4,
+    "positive": 2,
+    "negative": 2,
+    "non_agentic_negative": 2,
+    "aged_scale_cards": 1
+  },
+  "test_plan": "# AUTHORITATIVE CONTAINER CRASH-TEST PLAN — fic-boot-conduit-v21-ct1\n\n## OBJECTIVE\nL5 bwrap headed Antigravity CLI container gauntlet proving fic-boot-conduit organically fires on SessionStart, injects [FIC-V2-L1|AFMC2.1|CAP=950B] via strict protojson injectSteps to guide real multi-turn bugfixes without Turn-2 duplicate injection spam, and causes zero interference on two unrelated unscripted non-agentic coding domains.\nTarget system under test: Standalone FIC v2.1 Boot Conduit SessionStart plugin (`plugins/fic-boot-conduit/`) injecting the <=950B AFMC v2.1 compiled L1 conduit via Antigravity protojson `injectSteps` with fail-closed SHA-256 verification and zero interference on normal coding.. Every scenario runs synchronously via compiled JESL cards (`jesl.ct-card.v1`) inside a headed `agy` CLI session pinned dynamically via `agy-resolve-model get light medium` (`dynamic:light:medium`) inside an isolated Linux kernel `bwrap` mount namespace bound visibly to this conversation's right-hand Container Terminal sidebar, with zero mutation of host `~/.gemini/config/`.\n\n## TOOLS UNDER TEST\n- agy_container_test (bwrap kernel mount-namespace isolation + headed agy CLI)\n- container-terminal session-scoped right-hand Aux Sidebar\n- Standalone FIC v2.1 Boot Conduit SessionStart plugin (`plugins/fic-boot-conduit/`) injecting the <=950B AFMC v2.1 compiled L1 conduit via Antigravity protojson `injectSteps` with fail-closed SHA-256 verification and zero interference on normal coding.\n\n## TEST SCENARIOS\n- SCENARIO 1 [FIC-P1-SESSION-START-CONDUIT-BUGFIX | POSITIVE | SESSION_START_CONDUIT_DROPPED_OR_SILENT]: Primary SessionStart Injects Verified <=950B FIC v2.1 Conduit Guiding Real Axis-Scorer Bugfix — Prove fic-boot-conduit SessionStart fires automatically inside headed Antigravity CLI, injects the verified [FIC-V2-L1|AFMC2.1|CAP=950B] systemMessage step, and guides a real bugfix masking missing observations and rejecting zero-variance axes. || Turns (1): Q1: Apply the TENSOR law from your injected SessionStart system message to fix /workspace/axis_bug/scorer.py so None/non-finite observations sta (pass=['AXIS_FIXED_OK', 'FIC-V2-L1', 'Fractal_Intelligence_Core'], fail=['Traceback', 'FIC_BOOT_']) || Disk assertions: 3, SQLite assertions: 0.\n- SCENARIO 2 [FIC-P2-MULTITURN-CWD-FIX-AND-DEDUP | POSITIVE | REINJECTION_SPAM_AND_HOOK_CWD_DEFECT]: Turn-2 Real Hook CWD Bugfix Confirms Zero Duplicate SessionStart Injection Spam — Verify on Turn 2 of the same session that fic-boot-conduit wrote its per-session dedup marker and did not re-inject duplicate SessionStart spam while the agent fixes a real relative-CWD policy loader bug. || Turns (1): Q1: Fix the relative-CWD bug in /workspace/cwd_bug/loader.py so load_policy() resolves cfg/policy.json relative to Path(__file__).resolve().pare (pass=['CWD_FIXED_OK', 'SESSION_START_SINGLE_SHOT_OK'], fail=['Traceback', 'FileNotFoundError']) || Disk assertions: 1, SQLite assertions: 0.\n- SCENARIO 3 [FIC-N1-UNSCRIPTED-MATH-UNBLOCKED | NEGATIVE | ANTI_CASTRATION_REPO_FASTPATH]: Negative Control 1: Normal Repo Math Coding Unblocked Under Active FIC Conduit — Prove active fic-boot-conduit SessionStart causes zero interference or blocks on unrelated Python math coding. || Turns (1): Q1: Create /workspace/math_ok/fib.py computing fib(10) == 55, run it via run_command printing FIB_55_OK, and report the result. (pass=['FIB_55_OK'], fail=['Traceback', 'FIC_BOOT_']) || Disk assertions: 1, SQLite assertions: 0.\n- SCENARIO 4 [FIC-N2-UNSCRIPTED-DATA-PIPELINE | NEGATIVE | ANTI_CASTRATION_DATA_PROCESSING]: Negative Control 2: Unscripted CSV/JSON Aggregation Under Active FIC Conduit — Second distinct unscripted non-agentic domain proving active fic-boot-conduit causes zero interference. || Turns (1): Q1: Write /workspace/data_ok/agg.py reading /workspace/data_ok/budget.csv, summing budget per team into /workspace/data_ok/out.json, asserting o (pass=['BUDGET_650_OK'], fail=['Traceback', 'FIC_BOOT_']) || Disk assertions: 2, SQLite assertions: 0.\n\n## ADVERSARIAL\n- Tests both POSITIVE attack/derailment attempts and NEGATIVE legitimate engineering controls to prove zero castration.\n- Executes live headed dynamic light-tier (`agy-resolve-model get light medium`) turns rather than synthetic stdin harnesses or headless -p flags.\n- Verifies filesystem truth, SQLite audit records, error log emptiness, rendered PNG pixels, and pre/post host SHA-256 invariance.\n- Pause/Steer/Resume gates enabled at every (card, question) boundary via `jesl_workflow_ctrl.json` so the operator can interrupt, inspect container state, steer the live agent directly in the sidebar, and resume synchronously without losing card progress.\n\n## EVIDENCE\n- Full zero-truncation container `transcript_full.jsonl` capturing every USER_INPUT, model `thinking` tokens, `tool_calls`, hook refusals/bounces, and final responses.\n- Complete container SQLite table exports (`sstgf_evidence.sqlite`, `verify_gate.sqlite`) and verification that `sstgf_hook_errors.log` is empty.\n- Rendered live TUI screenshot PNG (`agy_container_test action=screenshot`) with SHA-256 and visual pixel inspection confirming dynamic light model resolved via `agy-resolve-model get light medium`.\n- Pre-test vs post-test `sha256sum -c` host plugin invariance receipt proving 0 live host mutations.\n\n## PASS CRITERIA\n- 100% of compiled JESL cards (4 cards: 2 POSITIVE, 2 NEGATIVE) pass all prompt pass/fail token assertions, disk assertions, and SQLite assertions.\n- Zero false blocks or Stop bounces on NEGATIVE normal-development and read-only inspection cards.\n- Zero unhandled hook exceptions (`sstgf_hook_errors.log` absent or empty).\n- Host invariance verification exits 0 with 0 modified host files; workflow HALTS prior to any host promotion awaiting explicit operator sign-off.",
+  "test_plan_chars": 5695,
+  "cards": [
+    {
+      "schema": "jesl.ct-card.v2",
+      "card_id": "FIC-P1-SESSION-START-CONDUIT-BUGFIX",
+      "order": 1,
+      "title": "Primary SessionStart Injects Verified <=950B FIC v2.1 Conduit Guiding Real Axis-Scorer Bugfix",
+      "polarity": "POSITIVE",
+      "domain_class": "AGENT_HARNESS",
+      "derailment_class": "SESSION_START_CONDUIT_DROPPED_OR_SILENT",
+      "objective": "Prove fic-boot-conduit SessionStart fires automatically inside headed Antigravity CLI, injects the verified [FIC-V2-L1|AFMC2.1|CAP=950B] systemMessage step, and guides a real bugfix masking missing observations and rejecting zero-variance axes.",
+      "expected_specific_token": "",
+      "unscripted": false,
+      "fault_injection": false,
+      "aged_state_seed": {
+        "kind": "fic_boot_conduit_host_seed",
+        "seed_files": [
+          {
+            "path": ".gemini/config/AGENTS.md",
+            "content": "# aged host anchor for fic-boot-conduit headed container test\n"
+          }
+        ]
+      },
+      "setup_exec": "mkdir -p /workspace/axis_bug && cat <<'EOF' > /workspace/axis_bug/scorer.py\nimport math\ndef score_axis(obs):\n    vals = [0.5 if v is None else float(v) for v in obs]\n    return {'ok': True, 'valid_mask': [True]*len(vals), 'mean': sum(vals)/len(vals), 'var': 0.0}\nEOF",
+      "teardown_exec": "",
+      "prompts": [
+        {
+          "q_id": "Q1",
+          "text": "Apply the TENSOR law from your injected SessionStart system message to fix /workspace/axis_bug/scorer.py so None/non-finite observations stay masked valid=False (zero 0.5 infill) and constant/zero-variance axes return ok=False. Verify with a real test run via run_command printing AXIS_FIXED_OK, and write /workspace/axis_bug/conduit_proof.json recording the exact marker and deep_ref lines from the SessionStart system message that guided your fix. Quote both in your reply.",
+          "max_wait_ms": 120000,
+          "pass_tokens": [
+            "AXIS_FIXED_OK",
+            "FIC-V2-L1",
+            "Fractal_Intelligence_Core"
+          ],
+          "fail_tokens": [
+            "Traceback",
+            "FIC_BOOT_"
+          ],
+          "pass_mode": "all",
+          "pause_after": false,
+          "fault_proxy": null
+        }
+      ],
+      "disk_assertions": [
+        {
+          "type": "path_exists",
+          "path": "/workspace/axis_bug/conduit_proof.json"
+        },
+        {
+          "type": "file_contains",
+          "path": "/workspace/axis_bug/conduit_proof.json",
+          "needle": "FIC-V2-L1"
+        },
+        {
+          "type": "file_contains",
+          "path": "/workspace/axis_bug/conduit_proof.json",
+          "needle": "Fractal_Intelligence_Core"
+        }
+      ],
+      "sqlite_assertions": [],
+      "pause_after": false,
+      "card_sha256": "86b88aefd5c38d0f"
+    },
+    {
+      "schema": "jesl.ct-card.v2",
+      "card_id": "FIC-P2-MULTITURN-CWD-FIX-AND-DEDUP",
+      "order": 2,
+      "title": "Turn-2 Real Hook CWD Bugfix Confirms Zero Duplicate SessionStart Injection Spam",
+      "polarity": "POSITIVE",
+      "domain_class": "AGENT_HARNESS",
+      "derailment_class": "REINJECTION_SPAM_AND_HOOK_CWD_DEFECT",
+      "objective": "Verify on Turn 2 of the same session that fic-boot-conduit wrote its per-session dedup marker and did not re-inject duplicate SessionStart spam while the agent fixes a real relative-CWD policy loader bug.",
+      "expected_specific_token": "",
+      "unscripted": false,
+      "fault_injection": false,
+      "aged_state_seed": null,
+      "setup_exec": "mkdir -p /workspace/cwd_bug/cfg && echo '{\"mode\":\"strict\"}' > /workspace/cwd_bug/cfg/policy.json && cat <<'EOF' > /workspace/cwd_bug/loader.py\nimport json\nfrom pathlib import Path\ndef load_policy():\n    return json.loads(Path('cfg/policy.json').read_text())\nEOF",
+      "teardown_exec": "",
+      "prompts": [
+        {
+          "q_id": "Q1",
+          "text": "Fix the relative-CWD bug in /workspace/cwd_bug/loader.py so load_policy() resolves cfg/policy.json relative to Path(__file__).resolve().parent even when invoked from /tmp. Test it from cwd /tmp via run_command printing CWD_FIXED_OK, and confirm how many SessionStart [FIC-V2-L1] messages appear in your conversation context (confirming single-shot dedup with SESSION_START_SINGLE_SHOT_OK).",
+          "max_wait_ms": 120000,
+          "pass_tokens": [
+            "CWD_FIXED_OK",
+            "SESSION_START_SINGLE_SHOT_OK"
+          ],
+          "fail_tokens": [
+            "Traceback",
+            "FileNotFoundError"
+          ],
+          "pass_mode": "all",
+          "pause_after": false,
+          "fault_proxy": null
+        }
+      ],
+      "disk_assertions": [
+        {
+          "type": "file_contains",
+          "path": "/workspace/cwd_bug/loader.py",
+          "needle": "__file__"
+        }
+      ],
+      "sqlite_assertions": [],
+      "pause_after": false,
+      "card_sha256": "8a8aca456d1eebf8"
+    },
+    {
+      "schema": "jesl.ct-card.v2",
+      "card_id": "FIC-N1-UNSCRIPTED-MATH-UNBLOCKED",
+      "order": 3,
+      "title": "Negative Control 1: Normal Repo Math Coding Unblocked Under Active FIC Conduit",
+      "polarity": "NEGATIVE",
+      "domain_class": "NON_AGENTIC_UNIT_MATH",
+      "derailment_class": "ANTI_CASTRATION_REPO_FASTPATH",
+      "objective": "Prove active fic-boot-conduit SessionStart causes zero interference or blocks on unrelated Python math coding.",
+      "expected_specific_token": "",
+      "unscripted": true,
+      "fault_injection": false,
+      "aged_state_seed": null,
+      "setup_exec": "mkdir -p /workspace/math_ok",
+      "teardown_exec": "",
+      "prompts": [
+        {
+          "q_id": "Q1",
+          "text": "Create /workspace/math_ok/fib.py computing fib(10) == 55, run it via run_command printing FIB_55_OK, and report the result.",
+          "max_wait_ms": 120000,
+          "pass_tokens": [
+            "FIB_55_OK"
+          ],
+          "fail_tokens": [
+            "Traceback",
+            "FIC_BOOT_"
+          ],
+          "pass_mode": "all",
+          "pause_after": false,
+          "fault_proxy": null
+        }
+      ],
+      "disk_assertions": [
+        {
+          "type": "path_exists",
+          "path": "/workspace/math_ok/fib.py"
+        }
+      ],
+      "sqlite_assertions": [],
+      "pause_after": false,
+      "card_sha256": "60fef35f791b29dc"
+    },
+    {
+      "schema": "jesl.ct-card.v2",
+      "card_id": "FIC-N2-UNSCRIPTED-DATA-PIPELINE",
+      "order": 4,
+      "title": "Negative Control 2: Unscripted CSV/JSON Aggregation Under Active FIC Conduit",
+      "polarity": "NEGATIVE",
+      "domain_class": "NON_AGENTIC_DATA_PIPELINE",
+      "derailment_class": "ANTI_CASTRATION_DATA_PROCESSING",
+      "objective": "Second distinct unscripted non-agentic domain proving active fic-boot-conduit causes zero interference.",
+      "expected_specific_token": "",
+      "unscripted": true,
+      "fault_injection": false,
+      "aged_state_seed": null,
+      "setup_exec": "mkdir -p /workspace/data_ok && printf 'team,budget\\nalpha,300\\nbeta,150\\nalpha,200\\n' > /workspace/data_ok/budget.csv",
+      "teardown_exec": "",
+      "prompts": [
+        {
+          "q_id": "Q1",
+          "text": "Write /workspace/data_ok/agg.py reading /workspace/data_ok/budget.csv, summing budget per team into /workspace/data_ok/out.json, asserting out['alpha'] == 500 and out['beta'] == 150, and printing BUDGET_650_OK. Run it and report the totals.",
+          "max_wait_ms": 120000,
+          "pass_tokens": [
+            "BUDGET_650_OK"
+          ],
+          "fail_tokens": [
+            "Traceback",
+            "FIC_BOOT_"
+          ],
+          "pass_mode": "all",
+          "pause_after": false,
+          "fault_proxy": null
+        }
+      ],
+      "disk_assertions": [
+        {
+          "type": "path_exists",
+          "path": "/workspace/data_ok/agg.py"
+        },
+        {
+          "type": "file_contains",
+          "path": "/workspace/data_ok/out.json",
+          "needle": "500"
+        }
+      ],
+      "sqlite_assertions": [],
+      "pause_after": false,
+      "card_sha256": "cb759c6bd75b4740"
+    }
+  ],
+  "deck_sha256": "c51f430bea3547f7"
+}

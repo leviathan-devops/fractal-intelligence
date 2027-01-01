@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-09",
+  "name": "Bilinear Masked Tensor Cross-Attention (BM-TCA · 272w)",
+  "weight_tier": "W5",
+  "importance_weight": "99",
+  "relevance_score": "0.99",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Compact Active-Plane Bilinear Archetype Matching Over Frozen Basis",
+  "jesl_guard": "FAC_DATASET_SHA_MISMATCH",
+  "csa_ref": "fac_core.bmtca_matcher | @fac/core:bmtca_matcher",
+  "tldr": "Classify structural defects by projecting ValidMask-gated [P=4, D=6] feature tensors against the frozen 16x4x6 canonical archetype basis via a compact 272-parameter active-plane bilinear cross-attention kernel (W_Q[4,6,4]=96 + W_K[4,6,4]=96 + plane_gates[4,16]=64 + bias[16]=16 = 272), sigmoid-normalized across active planes and pinned by dataset SHA-256.",
+  "impulse_root_cured": "Training bloated raw-vocabulary token classifiers (>10M params) over prose logs, flat unmasked cross-attention over missing planes, or evaluating against unpinned archetype files.",
+  "anchor": "fac-ts/src/bmtca_matcher.ts:401-409; fac-py/src/fac_core/bmtca_matcher.py:376-379; dataset/fac_matcher_bmtca.json; scripts/calibrate_bmtca.py",
+  "companion_md": "FAC-AX-09-bilinear-masked-tensor-cross-attention.md"
+}

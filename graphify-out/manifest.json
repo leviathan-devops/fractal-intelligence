@@ -1,0 +1,158 @@
+{
+  "conduits/fic_l1_conduit_manifest.json": {
+    "mtime": 1798408699.9862487,
+    "seen": 1798663629.991221,
+    "ast_hash": "6648e4ddcbfcbba882edb0e0908089a1",
+    "semantic_hash": ""
+  },
+  "plugins/fic-boot-conduit/assets/fic_l1_conduit_manifest.json": {
+    "mtime": 1798408699.9863696,
+    "seen": 1798663629.991224,
+    "ast_hash": "6648e4ddcbfcbba882edb0e0908089a1",
+    "semantic_hash": ""
+  },
+  "plugins/fic-boot-conduit/hooks.json": {
+    "mtime": 1798038759.091712,
+    "seen": 1798376679.4355443,
+    "ast_hash": "bb9573e44e841c391817195001b72e5a",
+    "semantic_hash": ""
+  },
+  "plugins/fic-boot-conduit/plugin.json": {
+    "mtime": 1798417099.0788918,
+    "seen": 1798663629.991228,
+    "ast_hash": "43f22be601b272234814df8340c08043",
+    "semantic_hash": ""
+  },
+  "plugins/fic-boot-conduit/scripts/boot_injector.py": {
+    "mtime": 1798430019.1172419,
+    "seen": 1798663629.9912295,
+    "ast_hash": "7ec5a01b27bdd2908a74f3d15416e6ad",
+    "semantic_hash": ""
+  },
+  "pyproject.toml": {
+    "mtime": 1798039126.7720742,
+    "seen": 1798376679.435547,
+    "ast_hash": "342d62eb825f852fe173d962a0df87c5",
+    "semantic_hash": ""
+  },
+  "src/fic_v2/__init__.py": {
+    "mtime": 1798038976.1025665,
+    "seen": 1798376679.435548,
+    "ast_hash": "b926b8d81860b17a0818d6a750f856b4",
+    "semantic_hash": ""
+  },
+  "src/fic_v2/ab_harness.py": {
+    "mtime": 1798430009.8821883,
+    "seen": 1798663629.9912329,
+    "ast_hash": "a5ff3572081e3d83215d88f867e9fcca",
+    "semantic_hash": ""
+  },
+  "src/fic_v2/boot_injector.py": {
+    "mtime": 1798430006.3151498,
+    "seen": 1798663629.9912336,
+    "ast_hash": "7ec5a01b27bdd2908a74f3d15416e6ad",
+    "semantic_hash": ""
+  },
+  "src/fic_v2/cli.py": {
+    "mtime": 1798417096.3418407,
+    "seen": 1798663629.9912343,
+    "ast_hash": "3d32c3f29d78aed60b52742a8d0c7482",
+    "semantic_hash": ""
+  },
+  "src/fic_v2/conduit_compiler.py": {
+    "mtime": 1798418447.466812,
+    "seen": 1798663629.991235,
+    "ast_hash": "d8f3f01605e053d03c24f3261784aca6",
+    "semantic_hash": ""
+  },
+  "testing/deck_fic_boot_conduit.jesl.json": {
+    "mtime": 1798418519.3896723,
+    "seen": 1798663629.9912357,
+    "ast_hash": "ffa247a997c89c5aa823031db85c7a19",
+    "semantic_hash": ""
+  },
+  "testing/deck_fic_boot_conduit.spec.json": {
+    "mtime": 1798418521.4057083,
+    "seen": 1798663629.991237,
+    "ast_hash": "affd0511a6a54ee2fb0d2877abaae43c",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fic_pbt_oracle.py": {
+    "mtime": 1798418453.6674914,
+    "seen": 1798663629.9912379,
+    "ast_hash": "6cd16f44ca66aa7055f9a86a3b484185",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fic_runtime_invariants.pbt.ts": {
+    "mtime": 1798062051.536688,
+    "seen": 1798376679.435563,
+    "ast_hash": "2c7b3160ce034afb6343ef4e17cd92ce",
+    "semantic_hash": ""
+  },
+  "tests/test_fic_v2.py": {
+    "mtime": 1798418528.0648282,
+    "seen": 1798663629.9912398,
+    "ast_hash": "bfbf9ccbb1231cd293362b1ee1f999bd",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1798562775.9151895,
+    "seen": 1798663629.9912405,
+    "ast_hash": "26c7ffa73049be6249730690475ea33d",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1798562775.887447,
+    "seen": 1798663629.991241,
+    "ast_hash": "12e2be17e355f7d9cd2e8ea14c470023",
+    "semantic_hash": ""
+  },
+  "conduits/fic_l1_boot_conduit.compiled.txt": {
+    "mtime": 1798408699.985973,
+    "seen": 1798663629.9912417,
+    "ast_hash": "64b95ef0b1325f9d2194a9284e56046e",
+    "semantic_hash": ""
+  },
+  "docs/FIC_RUNTIME_V2_SPEC.md": {
+    "mtime": 1798418517.2706342,
+    "seen": 1798663629.9912424,
+    "ast_hash": "cde5e6b9d0fa66cf2206cea0bfe52684",
+    "semantic_hash": ""
+  },
+  "plugins/fic-boot-conduit/assets/fic_l1_boot_conduit.compiled.txt": {
+    "mtime": 1798408699.9863353,
+    "seen": 1798663629.9912436,
+    "ast_hash": "64b95ef0b1325f9d2194a9284e56046e",
+    "semantic_hash": ""
+  },
+  "skills/afmc-v2-compiler/SKILL.md": {
+    "mtime": 1797541098.2034752,
+    "seen": 1798376679.4355676,
+    "ast_hash": "530a61ef9ef3806591e63ee6dde61d03",
+    "semantic_hash": ""
+  },
+  "skills/fia-tensor-kernel/SKILL.md": {
+    "mtime": 1797541098.8914824,
+    "seen": 1798376679.4355688,
+    "ast_hash": "e2509bffb5d9e4da8734790795b30821",
+    "semantic_hash": ""
+  },
+  "visual/FIC-Runtime-v2-Wave1B-ZeroSwallows-Verified.png": {
+    "mtime": 1797977643.6194088,
+    "seen": 1798376679.4355698,
+    "ast_hash": "7d3e36f40431fdbcc1526a57865d36f5",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1798483148.7272716,
+    "seen": 1798663629.991249,
+    "ast_hash": "0eb0103481ac7d0c09f754db8af35246",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png": {
+    "mtime": 1798483148.7272716,
+    "seen": 1798663629.9912481,
+    "ast_hash": "0eb0103481ac7d0c09f754db8af35246",
+    "semantic_hash": ""
+  }
+}

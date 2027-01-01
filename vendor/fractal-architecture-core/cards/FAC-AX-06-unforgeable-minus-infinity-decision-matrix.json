@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-06",
+  "name": "Unforgeable -Infinity DecisionMatrix & Hard-Veto Dominance",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Discrete Legality Lattice & IEEE -Infinity Dominance",
+  "jesl_guard": "FTA_DECISION_MATRIX_HARD_VETO",
+  "csa_ref": "fac_core.decision_matrix.DecisionMatrix | @fac/core:decision_matrix",
+  "tldr": "Illegal structural states and active HardVetoCodes MUST resolve to IEEE -Infinity (HARD_DENY) BEFORE any continuous semantic or confidence scoring runs, so no amount of persuasive LLM prose or high finite confidence can ever outweigh a violated invariant (-Inf + p = -Inf).",
+  "impulse_root_cured": "Using soft additive penalties (score -= 0.25) for fatal structural defects, letting high prose confidence override a broken proof or mock bypass.",
+  "anchor": "fia-fta-core/decision_matrix.py:11-200; jesl-v3-kernel/core/fta-tensor.ts:16-36; FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §6",
+  "companion_md": "FAC-AX-06-unforgeable-minus-infinity-decision-matrix.md"
+}

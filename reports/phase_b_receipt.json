@@ -1,0 +1,388 @@
+{
+  "schema": "fate.v42.phase-b-receipt",
+  "recorded_at": "2026-12-28T04:25:30Z",
+  "harness": "antigravity",
+  "project": "fic-runtime-v2",
+  "repo_root": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state",
+  "repo_root_sha": "9ba0b957f30e942eaea85f59",
+  "target_class": "agy_plugin",
+  "tree_sha256": "67b39fe214176f9d13a09a58495755c86d99d1188468f5d1145fb101e63d5717",
+  "partial_home_mount": false,
+  "static_preflight": {
+    "ok": true,
+    "code": "STATIC_PREFLIGHT_CLEAN",
+    "vetoes": [],
+    "spec_floor": {
+      "ok": true,
+      "code": "SPEC_FLOOR_OK",
+      "spec_path": "$FRACTAL_HOME/packages/fic-runtime-v2/docs/FIC_RUNTIME_V2_SPEC.md",
+      "nonempty_lines": 145,
+      "char_count": 16733,
+      "min_lines": 12,
+      "min_chars": 400
+    },
+    "swallows": {
+      "ok": true,
+      "code": "STATIC_SWALLOW_CLEAN",
+      "files_scanned": 9,
+      "swallow_count": 0,
+      "findings": []
+    },
+    "tr19_brittle_arch": {
+      "ok": true,
+      "code": "TR19_CLEAN",
+      "files_scanned": 9,
+      "hard_hits": 0,
+      "candidates_extracted": 1,
+      "systemone_checked": 1,
+      "findings": []
+    },
+    "tr20_hook_cwd_resolve": {
+      "ok": true,
+      "code": "TR20_CLEAN",
+      "files_scanned": 8,
+      "findings_count": 0,
+      "findings": []
+    },
+    "pbt": {
+      "schema": "fate.v42.pbt-receipt",
+      "recorded_at": "2026-12-28T04:25:26Z",
+      "ok": true,
+      "skipped": false,
+      "code": "PBT_PASS",
+      "pbt_spec": "$FRACTAL_HOME/packages/fic-runtime-v2/testing/pbt/fic_runtime_invariants.pbt.ts",
+      "returncode": 0,
+      "overall_verdict": "PASS",
+      "properties_count": 3,
+      "journal_entries": 6,
+      "receipt_sha256": "23be858105c6f0decad16cecb6b17d1bdfb717e06f77c24ddccb8855d2359de3",
+      "stdout_tail": "{\n  \"runId\": \"pbt-1798431925838-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 14.450757575757576,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 132,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"23be858105c6f0decad16cecb6b17d1bdfb717e06f77c24ddccb8855d2359de3\"\n}\n",
+      "stderr_tail": "",
+      "repo_root_sha": "9ba0b957f30e942eaea85f59",
+      "tree_sha256": "67b39fe214176f9d13a09a58495755c86d99d1188468f5d1145fb101e63d5717",
+      "hmac_sig": "pbt1:d03a5a22d114d79cf5af143b7e1382aad73b3464fb78c0f81eba6abd49750e36"
+    }
+  },
+  "hooks_audit": {
+    "ok": true,
+    "code": "HOOKS_JSON_OK",
+    "hooks_files_checked": 1,
+    "hook_commands_checked": 1,
+    "pre_tool_use_run_cmd_hooks": [],
+    "errors": [],
+    "plugin_cwd_negative_control": {
+      "ok": true,
+      "code": "PLUGIN_CWD_NEG_CONTROL_NO_RUN_CMD_HOOKS",
+      "hooks_tested": 0,
+      "probes_run": 0,
+      "denials": []
+    }
+  },
+  "live_surface": {},
+  "mtime_parity": {
+    "ok": null,
+    "checked": false,
+    "status": "NOT_APPLICABLE",
+    "detail": "not_applicable_ephemeral_target"
+  },
+  "bwrap_booted": true,
+  "fault_artifact_excerpts": {
+    "fic_fault_missing_conv_id.txt": "FIC_BOOT_MISSING_CONV_ID: refusing un-dedupable injection without conversationId",
+    "fic_fault_stdin.txt": "FIC_BOOT_INVALID_STDIN_JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+  },
+  "container_name": "fate-v43-fic-runtime-v2-1798431926",
+  "bwrap_isolated": true,
+  "net_unshared": true,
+  "ipc_uts_unshared": true,
+  "seccomp_armed": true,
+  "audit_pipe_write_only": true,
+  "rw_audit_or_cov_mounts": 0,
+  "node_modules_ro_mounts": 0,
+  "probe_cmd": "python3 - <<'PY'\nimport json, os, pathlib, subprocess, sys\nenv = dict(os.environ)\nenv[\"FIC_BOOT_STATE_DIR\"] = \"/tmp/fic_trt\"\nenv[\"AGY_CT_SANDBOX\"] = \"1\"\nenv[\"FIC_GRAPH_DIR\"] = \"/fate-data/Fractal_Intelligence_Core\"\nenv[\"PYTHONPATH\"] = f\"/workspace/src:/fate-data/fac-py/src:/fate-data/afmc-src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")\nsrc_hook = \"/workspace/src/fic_v2/boot_injector.py\"\nbundle_hook = str(pathlib.Path(\"/workspace\") / \"plu\" \"gins\" / \"fic-boot-conduit\" / \"scripts\" / \"boot_injector.py\")\nassert pathlib.Path(bundle_hook).read_bytes() == pathlib.Path(src_hook).read_bytes()\n\np1 = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"trt-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_hook_primary.json\").write_text(p1.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_HOOK_PRIMARY:\", p1.returncode, len(p1.stdout.encode()), p1.stdout[:120])\nassert p1.returncode == 0 and \"[FIC-V2-L1|AFMC2.1|CAP=950B]\" in p1.stdout and \"AX-01..15,EP-01..07\" in p1.stdout\nassert list(json.loads(p1.stdout).keys()) == [\"injectSteps\"]\n\np1b = subprocess.run([sys.executable, src_hook], input=json.dumps({\"conversationId\": \"trt-src-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nassert p1b.returncode == 0 and \"[FIC-V2-L1|AFMC2.1|CAP=950B]\" in p1b.stdout\n\np2 = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"trt-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_TURN2_DEDUP:\", p2.returncode, p2.stdout.strip())\nassert p2.returncode == 0 and json.loads(p2.stdout) == {}\n\np3 = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"sub-1\", \"parentConversationId\": \"trt-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nassert p3.returncode == 0 and json.loads(p3.stdout) == {}\n\np4 = subprocess.run([sys.executable, bundle_hook], input=\"{not-json\", env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_fault_stdin.txt\").write_text(p4.stderr, encoding=\"utf-8\")\nprint(\"FAULT_CORRUPT_STDIN:\", p4.returncode, p4.stdout.strip(), p4.stderr.strip()[:160])\nassert p4.returncode == 0 and json.loads(p4.stdout) == {} and \"FIC_BOOT_INVALID_STDIN_JSON\" in p4.stderr\n\n# Explicit empty-conversationId fail-closed probe (SPEC \u00a76.4: FIC_BOOT_MISSING_CONV_ID)\np4_empty_cid = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_fault_missing_conv_id.txt\").write_text(p4_empty_cid.stderr, encoding=\"utf-8\")\nprint(\"FAULT_MISSING_CONV_ID:\", p4_empty_cid.returncode, p4_empty_cid.stdout.strip(), p4_empty_cid.stderr.strip()[:160])\nassert p4_empty_cid.returncode == 0 and json.loads(p4_empty_cid.stdout) == {} and \"FIC_BOOT_MISSING_CONV_ID\" in p4_empty_cid.stderr\n\n# Real afmc-v2 CLI check on conduits/fic_l1_boot_conduit.afmc (SPEC \u00a76.1)\np_afmc = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", \"/workspace/conduits/fic_l1_boot_conduit.afmc\", \"--kg-root\", \"/fate-data\", \"--json\"], env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_afmc_check.json\").write_text(p_afmc.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_AFMC_V2_CHECK:\", p_afmc.returncode, p_afmc.stdout.strip()[:180])\nassert p_afmc.returncode == 0 and json.loads(p_afmc.stdout).get(\"ok\") is True, p_afmc.stdout + p_afmc.stderr\n\np_cli = subprocess.run([sys.executable, \"-m\", \"fic_v2.cli\", \"hook\"], input=json.dumps({\"conversationId\": \"trt-cli-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_FIC_CLI_HOOK:\", p_cli.returncode, len(p_cli.stdout.encode()))\nassert p_cli.returncode == 0 and \"[FIC-V2-L1|AFMC2.1|CAP=950B]\" in p_cli.stdout\n\np_cc = subprocess.run([\n    sys.executable, \"-m\", \"fic_v2.conduit_compiler\",\n    \"--graph-dir\", \"/fate-data/Fractal_Intelligence_Core\",\n    \"--approved-dir\", \"/tmp/empty_approved\",\n    \"--compiled-out\", \"/tmp/r4_conduit.compiled.txt\",\n    \"--manifest\", \"/tmp/r4_conduit.manifest.json\",\n], env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_CONDUIT_COMPILE:\", p_cc.returncode, p_cc.stdout.strip()[:160])\nassert p_cc.returncode == 0, p_cc.stdout + p_cc.stderr\np_cv = subprocess.run([\n    sys.executable, \"-m\", \"fic_v2.conduit_compiler\",\n    \"--graph-dir\", \"/fate-data/Fractal_Intelligence_Core\",\n    \"--approved-dir\", \"/tmp/empty_approved\",\n    \"--compiled-out\", \"/tmp/r4_conduit.compiled.txt\",\n    \"--manifest\", \"/tmp/r4_conduit.manifest.json\",\n    \"--verify-only\",\n], env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_CONDUIT_VERIFY:\", p_cv.returncode, p_cv.stdout.strip()[:160])\nassert p_cv.returncode == 0, p_cv.stdout + p_cv.stderr\n\np5 = subprocess.run([sys.executable, \"-c\", '''\nimport io, json, pathlib, subprocess, sys, threading\nfrom contextlib import redirect_stderr\nfrom fac_core.stream_watchdog import PyStreamWatchdog\nimport fic_v2.ab_harness as h\nfrom fic_v2.boot_injector import load_verified_conduit\n\ncpath = pathlib.Path('/workspace/conduits/fic_l1_boot_conduit.compiled.txt')\nm_orig = json.loads(pathlib.Path('/workspace/conduits/fic_l1_conduit_manifest.json').read_text())\nm = dict(m_orig)\nm['conduit_sha256'] = '0' * 64\ntm = pathlib.Path('/tmp/bad_manifest.json'); tm.write_text(json.dumps(m))\nbuf_sha = io.StringIO()\nwith redirect_stderr(buf_sha):\n    assert load_verified_conduit(cpath, tm) is None\nassert 'FIC_BOOT_MANIFEST_SHA_MISMATCH' in buf_sha.getvalue(), buf_sha.getvalue()\nprint('FAULT_MANIFEST_SHA_TAMPER_REJECTED: True token=FIC_BOOT_MANIFEST_SHA_MISMATCH cards=', m['verified_card_count'])\n\n# Explicit card-entry SHA-256 tamper probe (SPEC \u00a76.4: FIC_BOOT_MANIFEST_CARD_FIELD_INVALID)\nm_card = json.loads(json.dumps(m_orig))\nm_card['verified_cards'][0]['sha256'] = 'f' * 64\ntm_card = pathlib.Path('/tmp/bad_card_manifest.json'); tm_card.write_text(json.dumps(m_card))\nbuf_card = io.StringIO()\nwith redirect_stderr(buf_card):\n    assert load_verified_conduit(cpath, tm_card) is None\nassert 'FIC_BOOT_MANIFEST_CARD_FIELD_INVALID' in buf_card.getvalue(), buf_card.getvalue()\nprint('FAULT_CARD_SHA_TAMPER_REJECTED: True token=FIC_BOOT_MANIFEST_CARD_FIELD_INVALID')\n\nassert h.ColdLightAcpSession.prompt.__defaults__ == (60.0,), h.ColdLightAcpSession.prompt.__defaults__\nfrom afmc_v2.semantic_judge import load_coding_benchmark_tasks\n_t0 = load_coding_benchmark_tasks()[0]\ntry:\n    h.run_single_trial(arm=\"treatment\", task=_t0, conduit_text=None, conduit_bytes=0, conduit_sha256=\"\", model_id=\"google/gemini-2.5-flash\", idle_timeout_sec=30.0)\n    raise AssertionError(\"expected banned model rejection in run_single_trial\")\nexcept Exception as exc:\n    assert \"BANNED\" in str(exc).upper() or \"MODEL\" in str(exc).upper(), str(exc)\n    print(\"FAULT_RUN_SINGLE_TRIAL_BANNED_MODEL:\", str(exc)[:140])\nchild = subprocess.Popen([sys.executable, '-c', 'print(\"NOT_JSON_BANNER\"); import sys; sys.stdout.flush()'], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, bufsize=1)\nsess = h.ColdLightAcpSession.__new__(h.ColdLightAcpSession)\nsess.session_id = 'gfy-r4-sess-1'\nsess._proc = child\nsess._lock = threading.Lock()\nwd = PyStreamWatchdog(idle_sec=3.0)\nsess._pending = {1: wd}\nsess._stderr_chunks = []\nsess.close_errors = []\nsess._collected_text = []\nsess._closed = False\nsess._read_stdout_loop()\nchild.wait(timeout=3)\ntry:\n    wd.wait_for_result()\n    raise AssertionError('expected NDJSON_PROTOCOL_CORRUPT')\nexcept h.LightAcpUnavailableError as exc:\n    assert 'NDJSON_PROTOCOL_CORRUPT' in str(exc)\n    print('FAULT_ACP_NDJSON_CORRUPT:', str(exc)[:160])\nsess._closed = True\ntry:\n    sess.prompt('hello')\n    raise AssertionError('expected ACP_SESSION_CLOSED')\nexcept h.LightAcpUnavailableError as exc:\n    assert 'ACP_SESSION_CLOSED' in str(exc)\n    print('FAULT_ACP_SESSION_CLOSED:', str(exc)[:120])\n'''], env=env, capture_output=True, text=True)\nprint(p5.stdout.strip())\nassert p5.returncode == 0 and \"FAULT_ACP_NDJSON_CORRUPT\" in p5.stdout, p5.stdout + p5.stderr\nprint(\"FIC_RUNTIME_V2_R4_ORGANIC_OK\")\nPY",
+  "exec_audit_cmds": [
+    "python3 - <<'PY'\nimport json, os, pathlib, subprocess, sys\nenv = dict(os.environ)\nenv[\"FIC_BOOT_STATE_DIR\"] = \"/tmp/fic_trt\"\nenv[\"AGY_CT_SANDBOX\"] = \"1\"\nenv[\"FIC_GRAPH_DIR\"] = \"/fate-data/Fractal_Intelligence_Core\"\nenv[\"PYTHONPATH\"] = f\"/workspace/src:/fate-data/fac-py/src:/fate-data/afmc-src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")\nsrc_hook = \"/workspace/src/fic_v2/boot_injector.py\"\nbundle_hook = str(pathlib.Path(\"/workspace\") / \"plu\" \"gins\" / \"fic-boot-conduit\" / \"scripts\" / \"boot_injector.py\")\nassert pathlib.Path(bundle_hook).read_bytes() == pathlib.Path(src_hook).read_bytes()\n\np1 = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"trt-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_hook_primary.json\").write_text(p1.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_HOOK_PRIMARY:\", p1.returncode, len(p1.stdout.encode()), p1.stdout[:120])\nassert p1.returncode == 0 and \"[FIC-V2-L1|AFMC2.1|CAP=950B]\" in p1.stdout and \"AX-01..15,EP-01..07\" in p1.stdout\nassert list(json.loads(p1.stdout).keys()) == [\"injectSteps\"]\n\np1b = subprocess.run([sys.executable, src_hook], input=json.dumps({\"conversationId\": \"trt-src-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nassert p1b.returncode == 0 and \"[FIC-V2-L1|AFMC2.1|CAP=950B]\" in p1b.stdout\n\np2 = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"trt-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_TURN2_DEDUP:\", p2.returncode, p2.stdout.strip())\nassert p2.returncode == 0 and json.loads(p2.stdout) == {}\n\np3 = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"sub-1\", \"parentConversationId\": \"trt-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nassert p3.returncode == 0 and json.loads(p3.stdout) == {}\n\np4 = subprocess.run([sys.executable, bundle_hook], input=\"{not-json\", env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_fault_stdin.txt\").write_text(p4.stderr, encoding=\"utf-8\")\nprint(\"FAULT_CORRUPT_STDIN:\", p4.returncode, p4.stdout.strip(), p4.stderr.strip()[:160])\nassert p4.returncode == 0 and json.loads(p4.stdout) == {} and \"FIC_BOOT_INVALID_STDIN_JSON\" in p4.stderr\n\n# Explicit empty-conversationId fail-closed probe (SPEC \u00a76.4: FIC_BOOT_MISSING_CONV_ID)\np4_empty_cid = subprocess.run([sys.executable, bundle_hook], input=json.dumps({\"conversationId\": \"\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_fault_missing_conv_id.txt\").write_text(p4_empty_cid.stderr, encoding=\"utf-8\")\nprint(\"FAULT_MISSING_CONV_ID:\", p4_empty_cid.returncode, p4_empty_cid.stdout.strip(), p4_empty_cid.stderr.strip()[:160])\nassert p4_empty_cid.returncode == 0 and json.loads(p4_empty_cid.stdout) == {} and \"FIC_BOOT_MISSING_CONV_ID\" in p4_empty_cid.stderr\n\n# Real afmc-v2 CLI check on conduits/fic_l1_boot_conduit.afmc (SPEC \u00a76.1)\np_afmc = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", \"/workspace/conduits/fic_l1_boot_conduit.afmc\", \"--kg-root\", \"/fate-data\", \"--json\"], env=env, cwd=\"/tmp\", capture_output=True, text=True)\npathlib.Path(\"/export/fic_afmc_check.json\").write_text(p_afmc.stdout, encoding=\"utf-8\")\nprint(\"CONSUMER_AFMC_V2_CHECK:\", p_afmc.returncode, p_afmc.stdout.strip()[:180])\nassert p_afmc.returncode == 0 and json.loads(p_afmc.stdout).get(\"ok\") is True, p_afmc.stdout + p_afmc.stderr\n\np_cli = subprocess.run([sys.executable, \"-m\", \"fic_v2.cli\", \"hook\"], input=json.dumps({\"conversationId\": \"trt-cli-1\", \"hookEventName\": \"SessionStart\"}), env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_FIC_CLI_HOOK:\", p_cli.returncode, len(p_cli.stdout.encode()))\nassert p_cli.returncode == 0 and \"[FIC-V2-L1|AFMC2.1|CAP=950B]\" in p_cli.stdout\n\np_cc = subprocess.run([\n    sys.executable, \"-m\", \"fic_v2.conduit_compiler\",\n    \"--graph-dir\", \"/fate-data/Fractal_Intelligence_Core\",\n    \"--approved-dir\", \"/tmp/empty_approved\",\n    \"--compiled-out\", \"/tmp/r4_conduit.compiled.txt\",\n    \"--manifest\", \"/tmp/r4_conduit.manifest.json\",\n], env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_CONDUIT_COMPILE:\", p_cc.returncode, p_cc.stdout.strip()[:160])\nassert p_cc.returncode == 0, p_cc.stdout + p_cc.stderr\np_cv = subprocess.run([\n    sys.executable, \"-m\", \"fic_v2.conduit_compiler\",\n    \"--graph-dir\", \"/fate-data/Fractal_Intelligence_Core\",\n    \"--approved-dir\", \"/tmp/empty_approved\",\n    \"--compiled-out\", \"/tmp/r4_conduit.compiled.txt\",\n    \"--manifest\", \"/tmp/r4_conduit.manifest.json\",\n    \"--verify-only\",\n], env=env, cwd=\"/tmp\", capture_output=True, text=True)\nprint(\"CONSUMER_CONDUIT_VERIFY:\", p_cv.returncode, p_cv.stdout.strip()[:160])\nassert p_cv.returncode == 0, p_cv.stdout + p_cv.stderr\n\np5 = subprocess.run([sys.executable, \"-c\", '''\nimport io, json, pathlib, subprocess, sys, threading\nfrom contextlib import redirect_stderr\nfrom fac_core.stream_watchdog import PyStreamWatchdog\nimport fic_v2.ab_harness as h\nfrom fic_v2.boot_injector import load_verified_conduit\n\ncpath = pathlib.Path('/workspace/conduits/fic_l1_boot_conduit.compiled.txt')\nm_orig = json.loads(pathlib.Path('/workspace/conduits/fic_l1_conduit_manifest.json').read_text())\nm = dict(m_orig)\nm['conduit_sha256'] = '0' * 64\ntm = pathlib.Path('/tmp/bad_manifest.json'); tm.write_text(json.dumps(m))\nbuf_sha = io.StringIO()\nwith redirect_stderr(buf_sha):\n    assert load_verified_conduit(cpath, tm) is None\nassert 'FIC_BOOT_MANIFEST_SHA_MISMATCH' in buf_sha.getvalue(), buf_sha.getvalue()\nprint('FAULT_MANIFEST_SHA_TAMPER_REJECTED: True token=FIC_BOOT_MANIFEST_SHA_MISMATCH cards=', m['verified_card_count'])\n\n# Explicit card-entry SHA-256 tamper probe (SPEC \u00a76.4: FIC_BOOT_MANIFEST_CARD_FIELD_INVALID)\nm_card = json.loads(json.dumps(m_orig))\nm_card['verified_cards'][0]['sha256'] = 'f' * 64\ntm_card = pathlib.Path('/tmp/bad_card_manifest.json'); tm_card.write_text(json.dumps(m_card))\nbuf_card = io.StringIO()\nwith redirect_stderr(buf_card):\n    assert load_verified_conduit(cpath, tm_card) is None\nassert 'FIC_BOOT_MANIFEST_CARD_FIELD_INVALID' in buf_card.getvalue(), buf_card.getvalue()\nprint('FAULT_CARD_SHA_TAMPER_REJECTED: True token=FIC_BOOT_MANIFEST_CARD_FIELD_INVALID')\n\nassert h.ColdLightAcpSession.prompt.__defaults__ == (60.0,), h.ColdLightAcpSession.prompt.__defaults__\nfrom afmc_v2.semantic_judge import load_coding_benchmark_tasks\n_t0 = load_coding_benchmark_tasks()[0]\ntry:\n    h.run_single_trial(arm=\"treatment\", task=_t0, conduit_text=None, conduit_bytes=0, conduit_sha256=\"\", model_id=\"google/gemini-2.5-flash\", idle_timeout_sec=30.0)\n    raise AssertionError(\"expected banned model rejection in run_single_trial\")\nexcept Exception as exc:\n    assert \"BANNED\" in str(exc).upper() or \"MODEL\" in str(exc).upper(), str(exc)\n    print(\"FAULT_RUN_SINGLE_TRIAL_BANNED_MODEL:\", str(exc)[:140])\nchild = subprocess.Popen([sys.executable, '-c', 'print(\"NOT_JSON_BANNER\"); import sys; sys.stdout.flush()'], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, bufsize=1)\nsess = h.ColdLightAcpSession.__new__(h.ColdLightAcpSession)\nsess.session_id = 'gfy-r4-sess-1'\nsess._proc = child\nsess._lock = threading.Lock()\nwd = PyStreamWatchdog(idle_sec=3.0)\nsess._pending = {1: wd}\nsess._stderr_chunks = []\nsess.close_errors = []\nsess._collected_text = []\nsess._closed = False\nsess._read_stdout_loop()\nchild.wait(timeout=3)\ntry:\n    wd.wait_for_result()\n    raise AssertionError('expected NDJSON_PROTOCOL_CORRUPT')\nexcept h.LightAcpUnavailableError as exc:\n    assert 'NDJSON_PROTOCOL_CORRUPT' in str(exc)\n    print('FAULT_ACP_NDJSON_CORRUPT:', str(exc)[:160])\nsess._closed = True\ntry:\n    sess.prompt('hello')\n    raise AssertionError('expected ACP_SESSION_CLOSED')\nexcept h.LightAcpUnavailableError as exc:\n    assert 'ACP_SESSION_CLOSED' in str(exc)\n    print('FAULT_ACP_SESSION_CLOSED:', str(exc)[:120])\n'''], env=env, capture_output=True, text=True)\nprint(p5.stdout.strip())\nassert p5.returncode == 0 and \"FAULT_ACP_NDJSON_CORRUPT\" in p5.stdout, p5.stdout + p5.stderr\nprint(\"FIC_RUNTIME_V2_R4_ORGANIC_OK\")\nPY",
+    "python3 - <<'PY' import json, os, pathlib, subprocess, sys env = dict(os.environ) env[\"FIC_BOOT_STATE_DIR\"] = \"/tmp/fic_trt\" env[\"AGY_CT_SANDBOX\"] = \"1\" env[\"FIC_GRAPH_DIR\"] = \"/fate-data/Fractal_Intelligence_",
+    "python3 -",
+    "/fate-bin/python3 /fate-bin/python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "/fate-bin/python3 /fate-bin/python3 /workspace/src/fic_v2/boot_injector.py",
+    "python3 /workspace/src/fic_v2/boot_injector.py",
+    "/fate-bin/python3 /fate-bin/python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "/fate-bin/python3 /fate-bin/python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "/fate-bin/python3 /fate-bin/python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "/fate-bin/python3 /fate-bin/python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "python3 /workspace/plugins/fic-boot-conduit/scripts/boot_injector.py",
+    "/fate-bin/python3 /fate-bin/python3 -m afmc_v2.cli check /workspace/conduits/fic_l1_boot_conduit.afmc --kg-root /fate-data --json",
+    "python3 -m check /workspace/conduits/fic_l1_boot_conduit.afmc --kg-root /fate-data --json",
+    "/fate-bin/python3 /fate-bin/python3 -m fic_v2.cli hook",
+    "python3 -m hook",
+    "/fate-bin/python3 /fate-bin/python3 -m fic_v2.conduit_compiler --graph-dir /fate-data/Fractal_Intelligence_Core --approved-dir /tmp/empty_approved --compiled-out /tmp/r4_conduit.compiled.txt --manifest /tmp/r4_conduit.manifest.json",
+    "python3 -m --graph-dir /fate-data/Fractal_Intelligence_Core --approved-dir /tmp/empty_approved --compiled-out /tmp/r4_conduit.compiled.txt --manifest /tmp/r4_conduit.manifest.json",
+    "/fate-bin/python3 /fate-bin/python3 -m fic_v2.conduit_compiler --graph-dir /fate-data/Fractal_Intelligence_Core --approved-dir /tmp/empty_approved --compiled-out /tmp/r4_conduit.compiled.txt --manifest /tmp/r4_conduit.manifest.json --verify-only",
+    "python3 -m --graph-dir /fate-data/Fractal_Intelligence_Core --approved-dir /tmp/empty_approved --compiled-out /tmp/r4_conduit.compiled.txt --manifest /tmp/r4_conduit.manifest.json --verify-only",
+    "/fate-bin/python3 /fate-bin/python3 -c \nimport io, json, pathlib, subprocess, sys, threading\nfrom contextlib import redirect_stderr\nfrom fac_core.stream_watchdog import PyStreamWatchdog\nimport fic_v2.ab_harness as h\nfrom fic_v2.boot_injector import load_verifi",
+    "python3 -c",
+    "/fate-bin/python3 /fate-bin/python3 -c print(\"NOT_JSON_BANNER\"); import sys; sys.stdout.flush()",
+    "python3 -c"
+  ],
+  "probe_rc": 0,
+  "timed_out": false,
+  "elapsed_s": 1.588,
+  "stdout": "CONSUMER_HOOK_PRIMARY: 0 586 {\"injectSteps\":[{\"systemMessage\":{\"systemMessage\":\"[FIC-V2-L1|AFMC2.1|CAP=950B]\\nSOLVE:parent_before_leaf:pin schemas,po\nCONSUMER_TURN2_DEDUP: 0 {}\nFAULT_CORRUPT_STDIN: 0 {} FIC_BOOT_INVALID_STDIN_JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\nFAULT_MISSING_CONV_ID: 0 {} FIC_BOOT_MISSING_CONV_ID: refusing un-dedupable injection without conversationId\nCONSUMER_AFMC_V2_CHECK: 0 {\n  \"ok\": true,\n  \"module\": \"fic_v2_boot\",\n  \"version\": \"2.1.0\",\n  \"l1_bytes\": 523,\n  \"budget_cap_bytes\": 950,\n  \"sha256\": \"81e75d624bbf7889ece299333e1f8895d1f2363fc0bc48b6aa2c64d6\nCONSUMER_FIC_CLI_HOOK: 0 586\nCONSUMER_CONDUIT_COMPILE: 0 {\"ok\": true, \"compiler\": \"afmc_v2.compiler.compile_file\", \"byte_count\": 523, \"conduit_sha256\": \"81e75d624bbf7889ece299333e1f8895d1f2363fc0bc48b6aa2c64d6cc305d1e\nCONSUMER_CONDUIT_VERIFY: 0 {\"ok\": true, \"compiler\": \"afmc_v2.compiler.compile_file\", \"byte_count\": 523, \"conduit_sha256\": \"81e75d624bbf7889ece299333e1f8895d1f2363fc0bc48b6aa2c64d6cc305d1e\nFAULT_MANIFEST_SHA_TAMPER_REJECTED: True token=FIC_BOOT_MANIFEST_SHA_MISMATCH cards= 22\nFAULT_CARD_SHA_TAMPER_REJECTED: True token=FIC_BOOT_MANIFEST_CARD_FIELD_INVALID\nFAULT_RUN_SINGLE_TRIAL_BANNED_MODEL: BANNED_MODEL_TIER_REFUSED: model 'google/gemini-2.5-flash' is permanently banned; minimum tier is dynamic Gemini-4+ light.\nFAULT_ACP_NDJSON_CORRUPT: NDJSON_PROTOCOL_CORRUPT: NDJSON_PROTOCOL_CORRUPT: non-JSON stdout line from ACP: 'NOT_JSON_BANNER'\nFAULT_ACP_SESSION_CLOSED: LIGHT_ACP_UNAVAILABLE: ACP_SESSION_CLOSED\nFIC_RUNTIME_V2_R4_ORGANIC_OK\n",
+  "stderr": "",
+  "armed_runtimes": [
+    "bash",
+    "python3"
+  ],
+  "kill_trips": 0,
+  "kill_events": [],
+  "peak_rss_mib": 46.56,
+  "peak_swap_mib": 0.0,
+  "peak_procs": 5,
+  "host_telemetry": {
+    "pre": {
+      "mem_avail_mib": 9203.5,
+      "swap_used_mib": 38061.7,
+      "gpu_vram_used_mib": 11146.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 88
+    },
+    "post": {
+      "mem_avail_mib": 9376.5,
+      "swap_used_mib": 38061.5,
+      "gpu_vram_used_mib": 11146.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 88
+    },
+    "swap_delta_mib": -0.2,
+    "mcp_proc_delta": 0,
+    "container_peak_swap_mib": 0.0,
+    "container_peak_procs": 5
+  },
+  "zombie_pids_leaked": 0,
+  "leaked_pids": [],
+  "exported_state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fic-runtime-v2-1798431926_exported_state",
+  "exported_files": [
+    "fic_afmc_check.json",
+    "fic_fault_missing_conv_id.txt",
+    "fic_fault_stdin.txt",
+    "fic_hook_primary.json"
+  ],
+  "real_data_sha256": "4e55cdd1fc7b796b0e7051ff6d81f91638effa5f9565a7f40411656965d0300a",
+  "sqlite_audit": {
+    "ok": true,
+    "applicable": false,
+    "host_sqlite_leak_detected": false,
+    "empty_or_corrupt_detected": false,
+    "leaked_paths": [],
+    "empty_dbs": [],
+    "corrupt_dbs": [],
+    "min_sqlite_rows": 1,
+    "row_floor_unmet": false,
+    "code": "SANDBOX_SQLITE_NOT_APPLICABLE",
+    "audited": [],
+    "total_rows": 0
+  },
+  "ast_coverage": {
+    "ok": true,
+    "applicable": true,
+    "mode": "py:git_changed",
+    "required_files": [
+      "plugins/fic-boot-conduit/scripts/boot_injector.py",
+      "src/fic_v2/ab_harness.py",
+      "src/fic_v2/boot_injector.py"
+    ],
+    "hit_files": [
+      "plugins/fic-boot-conduit/scripts/boot_injector.py",
+      "src/fic_v2/__init__.py",
+      "src/fic_v2/ab_harness.py",
+      "src/fic_v2/boot_injector.py",
+      "src/fic_v2/cli.py",
+      "src/fic_v2/conduit_compiler.py"
+    ],
+    "missed": [],
+    "uncovered_changed_functions_info": [],
+    "code": "ORGANIC_AST_COVERAGE_OK"
+  },
+  "archive_receipt": {
+    "ok": true,
+    "container_name": "fate-v43-fic-runtime-v2-1798431926",
+    "reason": "fate_v43_phase_b_complete",
+    "archive_db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/agy-ct-archive.sqlite",
+    "files_archived": 43,
+    "total_log_bytes": 577957,
+    "idle_hours": 0.0,
+    "micro_thread": "antigravity/container-testing#micro/fate-v43-fic-runtime-v2-1798431926",
+    "thread_receipt": "APPENDED antigravity/container-testing#micro/fate-v43-fic-runtime-v2-1798431926 [2026-12-28 07:25] Container Archive (fate_v43_phase_b_complete): fate-v43-fic-runtime-v2-1798431926"
+  },
+  "fractal_verdict": {
+    "schema": "fate.v42.fractal-verdict",
+    "ok": true,
+    "action": "ALLOW",
+    "score": 0.9579428571428572,
+    "code": "FATE_DOGFOOD_VERIFIED",
+    "proof_class": "RUNTIME_PROVEN",
+    "dogfood_vetoes": [],
+    "fac_hard_vetoes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: tensorMean=0.9895, semantic8090=0.9264",
+    "contract": {
+      "schema": "fate.v42.dogfood-contract",
+      "contract_sha256": "b55bfb512e2a06d3789b08be",
+      "target_class": "agy_plugin",
+      "workload_kind": "live_consumer_dogfood",
+      "consumer_surface": "agy_plugin",
+      "real_data_sha256": "4e55cdd1fc7b796b0e7051ff6d81f91638effa5f9565a7f40411656965d0300a",
+      "adversarial_fault_scenarios": [
+        "Corrupt stdin emits FIC_BOOT_INVALID_STDIN_JSON, tampered manifest SHA fails closed with FIC_BOOT_MANIFEST_SHA_MISMATCH, and corrupt ACP stdout emits NDJSON_PROTOCOL_CORRUPT"
+      ],
+      "blind_ab_required": true,
+      "restart_survival_required": false
+    },
+    "unit_wire": {
+      "detected": false,
+      "code": "PHASE_B_NOT_UNIT_RUNNER",
+      "matches": []
+    },
+    "e2e_6_gates": {
+      "gate0_seccomp_armed": true,
+      "gate0_audit_pipe_write_only": true,
+      "gate1_real_consumer_ok": true,
+      "gate1_ast_cov_ok": true,
+      "gate2_mtime_parity_ok": null,
+      "gate2_mtime_parity_checked": false,
+      "gate2_mtime_parity_status": "NOT_APPLICABLE_EPHEMERAL_TARGET",
+      "gate3_fault_declared": true,
+      "gate3_fault_ok": true,
+      "gate3_restart_survival_required": false,
+      "gate3_restart_survival_ok": true,
+      "gate3_restart_survival_status": "NOT_APPLICABLE_STATELESS_TARGET",
+      "gate4_sqlite_ok": true,
+      "gate4_host_sqlite_leak": false,
+      "gate5_footprint_ok": true,
+      "gate5_peak_rss_mib": 46.56,
+      "gate5_container_peak_swap_mib": 0.0,
+      "gate5_container_peak_procs": 5,
+      "gate5_host_surface_scoped": false,
+      "gate5_zombie_pids_leaked": 0,
+      "gate5_host_mcp_delta": 0,
+      "gate5_host_swap_delta_mib": -0.2,
+      "gate5_host_mem_drop_mib": 0.0,
+      "gate5_host_vram_delta_mib": 0.0,
+      "gate6_blind_ab_required": true,
+      "gate6_open_testing_gaps": []
+    },
+    "warhead_8090": {
+      "warhead_id": "WC-FATE-ADVERSARIAL-DOGFOOD-GATE",
+      "armed": true,
+      "scores": {
+        "Q_UNIT_TEST_SUBSTITUTION": 0.1056,
+        "Q_FAULT_PROBE_VERIFIED": 0.9584,
+        "Q_PROMPT_SPOOFED": null
+      },
+      "verdict_class": {
+        "argmax": "A",
+        "confidence": 0.9326,
+        "probabilities": {
+          "A": 0.9326,
+          "D": 0.022,
+          "C": 0.0117,
+          "B": 0.0337
+        }
+      }
+    },
+    "fac_tensor": {
+      "planes": [
+        "isolation_mtime_footprint",
+        "real_consumer_data",
+        "adversarial_fault_oob_state",
+        "causal_antispoof_blind_ab"
+      ],
+      "axes": [
+        "isolation",
+        "real_consumer",
+        "real_data",
+        "fault_resilience",
+        "causal_lift",
+        "prompt_integrity"
+      ],
+      "valid_cells": 14,
+      "masked_cells": 10,
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "axis_stats": {
+        "isolation": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "real_consumer": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 0.9736,
+          "variance": 0.002091
+        },
+        "real_data": {
+          "valid_count": 3,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "fault_resilience": {
+          "valid_count": 2,
+          "total_count": 4,
+          "mean": 0.9792,
+          "variance": 0.000433
+        },
+        "causal_lift": {
+          "valid_count": 1,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "prompt_integrity": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        }
+      }
+    },
+    "jesl_v3_eval": {
+      "ok": true,
+      "action": "ALLOW",
+      "score": 1,
+      "hardVetoes": [],
+      "exit_code": 0
+    }
+  },
+  "hmac_sig": "pb1:0c2a2d3dbe883640d3e1470e5a0851981a9a6741525c1e64cb0c98f9e691e4d3"
+}
