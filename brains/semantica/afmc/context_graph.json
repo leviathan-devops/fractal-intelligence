@@ -1,0 +1,3995 @@
+{
+  "graph_id": "467fe308-8468-4ac5-b45f-ce4a3d811ac8",
+  "nodes": [
+    {
+      "id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "type": "decision",
+      "properties": {
+        "category": "weight_computer_ontology",
+        "outcome": "Treat model weights as Weight Computers (execution hardware) programmed via compiled AFMC target machine code + out-of-weights Ring-0 SOCKET_CAGE, never conversational English essays (OR-11).",
+        "confidence": 0.99,
+        "timestamp": 1797449240.077636,
+        "scenario": "Foundational ontology for programming frontier LLM weights across Antigravity, OMP, and future multi-harness architectures.",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "99 live isolated ACP trials proved polite/imperative Markdown prose fails 0/24 on Hydrogen while compiled executable ISA fires 38/38 across Hydrogen+Neon with 0/46 OOD leakage.\n[INVARIANT] Exec(W_Theta, compile_afmc(P)) = Y_typed WITH SideEffects(compile_afmc) == 0 AND Legality(Y_typed) == S_cage(Y_typed)\n[REJECTED_ALTERNATIVES] Anthropomorphic prose prompt engineering (0/24 Hydrogen)\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-01-weight-computer-ontology.md:1-90, $FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md:1-118",
+        "recorded_at": "2026-12-16T19:27:20.080635",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "AFMC-WC-01",
+          "WeightComputer",
+          "compile_afmc",
+          "SOCKET_CAGE"
+        ],
+        "invariant_expr": "Exec(W_Theta, compile_afmc(P)) = Y_typed WITH SideEffects(compile_afmc) == 0 AND Legality(Y_typed) == S_cage(Y_typed)",
+        "rejected_alternatives": [
+          "Anthropomorphic prose prompt engineering (0/24 Hydrogen)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-01-weight-computer-ontology.md:1-90",
+          "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md:1-118"
+        ],
+        "source_layer": "AU-AFMC-v1.0",
+        "content": "Foundational ontology for programming frontier LLM weights across Antigravity, OMP, and future multi-harness architectures."
+      }
+    },
+    {
+      "id": "AFMC",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC",
+        "content": "AFMC"
+      }
+    },
+    {
+      "id": "WeightComputers",
+      "type": "entity",
+      "properties": {
+        "name": "WeightComputers",
+        "content": "WeightComputers"
+      }
+    },
+    {
+      "id": "ASS",
+      "type": "entity",
+      "properties": {
+        "name": "ASS",
+        "content": "ASS"
+      }
+    },
+    {
+      "id": "JESL",
+      "type": "entity",
+      "properties": {
+        "name": "JESL",
+        "content": "JESL"
+      }
+    },
+    {
+      "id": "MPSE",
+      "type": "entity",
+      "properties": {
+        "name": "MPSE",
+        "content": "MPSE"
+      }
+    },
+    {
+      "id": "AFMC-WC-01",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-WC-01",
+        "content": "AFMC-WC-01"
+      }
+    },
+    {
+      "id": "WeightComputer",
+      "type": "entity",
+      "properties": {
+        "name": "WeightComputer",
+        "content": "WeightComputer"
+      }
+    },
+    {
+      "id": "compile_afmc",
+      "type": "entity",
+      "properties": {
+        "name": "compile_afmc",
+        "content": "compile_afmc"
+      }
+    },
+    {
+      "id": "SOCKET_CAGE",
+      "type": "entity",
+      "properties": {
+        "name": "SOCKET_CAGE",
+        "content": "SOCKET_CAGE"
+      }
+    },
+    {
+      "id": "category_weight_computer_ontology",
+      "type": "category",
+      "properties": {
+        "name": "weight_computer_ontology",
+        "content": "category_weight_computer_ontology"
+      }
+    },
+    {
+      "id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "decision_maker",
+      "properties": {
+        "name": "f602c583-b090-4af4-826b-89b229f83d83",
+        "content": "maker_f602c583-b090-4af4-826b-89b229f83d83"
+      }
+    },
+    {
+      "id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "type": "decision",
+      "properties": {
+        "category": "moe_routing_physics",
+        "outcome": "Target universal training-native operational control syntax (PIN/WHEN/IF/CALL/EXPECT/ASSERT + math quantifiers) aligned to local hidden-state geometry & RLVR tool-dispatch heads, rejecting both persona roleplay and alien OOD glyphs.",
+        "confidence": 0.98,
+        "timestamp": 1797449242.06937,
+        "scenario": "Selecting cross-model vocabulary and syntax primitives for AFMC that work across all MoE and dense frontier checkpoints.",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "2025-2026 MoE mechanistic interpretability papers (The Expert Strikes Back, Myth of Expert Specialization in MoEs) proved domain-slot routing is a myth; routers dispatch on local geometry & syntactic micro-ops. Confirmed by 0/46 OOD leakage and 38/38 activation.\n[INVARIANT] Target(AFMC) = Universal_Canonical_Control_Syntax (NOT Domain_Expert_IDs AND NOT OOD_Alien_Glyphs); ood_leakage == 0\n[REJECTED_ALTERNATIVES] Persona roleplay prompts ('Act as a 200-IQ genius'); Invented OOD hex/assembly glyphs (0xA1, JMP_REG)\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-02-moe-routing-and-mlp-geometry.md:1-93, $FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60",
+        "recorded_at": "2026-12-16T19:27:22.069395",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "AFMC-WC-02",
+          "MoERouter",
+          "CanonicalOps"
+        ],
+        "invariant_expr": "Target(AFMC) = Universal_Canonical_Control_Syntax (NOT Domain_Expert_IDs AND NOT OOD_Alien_Glyphs); ood_leakage == 0",
+        "rejected_alternatives": [
+          "Persona roleplay prompts ('Act as a 200-IQ genius')",
+          "Invented OOD hex/assembly glyphs (0xA1, JMP_REG)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-02-moe-routing-and-mlp-geometry.md:1-93",
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60"
+        ],
+        "source_layer": "AU-AFMC-v1.0",
+        "content": "Selecting cross-model vocabulary and syntax primitives for AFMC that work across all MoE and dense frontier checkpoints."
+      }
+    },
+    {
+      "id": "DeepSeekMoE",
+      "type": "entity",
+      "properties": {
+        "name": "DeepSeekMoE",
+        "content": "DeepSeekMoE"
+      }
+    },
+    {
+      "id": "MoE",
+      "type": "entity",
+      "properties": {
+        "name": "MoE",
+        "content": "MoE"
+      }
+    },
+    {
+      "id": "RLVR",
+      "type": "entity",
+      "properties": {
+        "name": "RLVR",
+        "content": "RLVR"
+      }
+    },
+    {
+      "id": "AFMC-WC-02",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-WC-02",
+        "content": "AFMC-WC-02"
+      }
+    },
+    {
+      "id": "MoERouter",
+      "type": "entity",
+      "properties": {
+        "name": "MoERouter",
+        "content": "MoERouter"
+      }
+    },
+    {
+      "id": "CanonicalOps",
+      "type": "entity",
+      "properties": {
+        "name": "CanonicalOps",
+        "content": "CanonicalOps"
+      }
+    },
+    {
+      "id": "category_moe_routing_physics",
+      "type": "category",
+      "properties": {
+        "name": "moe_routing_physics",
+        "content": "category_moe_routing_physics"
+      }
+    },
+    {
+      "id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "type": "decision",
+      "properties": {
+        "category": "frontier_hardware_laws",
+        "outcome": "Enforce the 5 Universal 2025-2026 Hardware Laws in all AFMC target emitters: External Engram FIS paging, Contiguous DSA/MoBA/IndexShare blocks w/ triggers in tokens 0..15, Erase-safe orthogonal headers + EpochSeal pulses (Kimi K3 69-KDA), Pass-1 clarity (GLM-5.4 Loop), and Ring-0 Socket Cage.",
+        "confidence": 0.98,
+        "timestamp": 1797449244.062154,
+        "scenario": "Compiling portable AFMC target machine code across Gemini 4, DeepSeek, Kimi, GLM, and Claude weight architectures.",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Modern open-weight hardware (DeepSeek MLA/NSA/DSA/Engram/mHC/V4.1-1214, Kimi K3 3:1 KDA:MLA/MoBA, GLM-5 IndexShare & GLM-5.4 Loop) breaks flat scattered prose and contradictory rules; optimizing for the intersection of these 5 physical constraints improves dense models too.\n[INVARIANT] SplitBlockRules(M) == 0 AND ContradictoryKeys(M) == 0 AND OODTokens(M) == 0 AND AccessCost(FIS.BOOT) == O(1)\n[REJECTED_ALTERNATIVES] 2023 dense-transformer flat-prose prompt assumptions; Vendor-locked single-model prompt tuning\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-03-sparse-attention-engram-and-hybrid-rnns.md:1-102, $FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60",
+        "recorded_at": "2026-12-16T19:27:24.062174",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "AFMC-WC-03",
+          "emit_target",
+          "EngramLaw",
+          "KDALaw",
+          "LoopPass1Law"
+        ],
+        "invariant_expr": "SplitBlockRules(M) == 0 AND ContradictoryKeys(M) == 0 AND OODTokens(M) == 0 AND AccessCost(FIS.BOOT) == O(1)",
+        "rejected_alternatives": [
+          "2023 dense-transformer flat-prose prompt assumptions",
+          "Vendor-locked single-model prompt tuning"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-03-sparse-attention-engram-and-hybrid-rnns.md:1-102",
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60"
+        ],
+        "source_layer": "AU-AFMC-v1.0",
+        "content": "Compiling portable AFMC target machine code across Gemini 4, DeepSeek, Kimi, GLM, and Claude weight architectures."
+      }
+    },
+    {
+      "id": "DeepSeek",
+      "type": "entity",
+      "properties": {
+        "name": "DeepSeek",
+        "content": "DeepSeek"
+      }
+    },
+    {
+      "id": "KimiK3",
+      "type": "entity",
+      "properties": {
+        "name": "KimiK3",
+        "content": "KimiK3"
+      }
+    },
+    {
+      "id": "GLM54",
+      "type": "entity",
+      "properties": {
+        "name": "GLM54",
+        "content": "GLM54"
+      }
+    },
+    {
+      "id": "AFMC-WC-03",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-WC-03",
+        "content": "AFMC-WC-03"
+      }
+    },
+    {
+      "id": "emit_target",
+      "type": "entity",
+      "properties": {
+        "name": "emit_target",
+        "content": "emit_target"
+      }
+    },
+    {
+      "id": "EngramLaw",
+      "type": "entity",
+      "properties": {
+        "name": "EngramLaw",
+        "content": "EngramLaw"
+      }
+    },
+    {
+      "id": "KDALaw",
+      "type": "entity",
+      "properties": {
+        "name": "KDALaw",
+        "content": "KDALaw"
+      }
+    },
+    {
+      "id": "LoopPass1Law",
+      "type": "entity",
+      "properties": {
+        "name": "LoopPass1Law",
+        "content": "LoopPass1Law"
+      }
+    },
+    {
+      "id": "category_frontier_hardware_laws",
+      "type": "category",
+      "properties": {
+        "name": "frontier_hardware_laws",
+        "content": "category_frontier_hardware_laws"
+      }
+    },
+    {
+      "id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "type": "decision",
+      "properties": {
+        "category": "causal_manifold_physics",
+        "outcome": "Mandate executable control-flow ISA grammar (WHEN task.class IN S: IF !cond: CALL f() EXPECT) for all pre-flight bootloaders, skills, and swarm briefs; ban advisory prose/XML/leading-escape-hatch dispatch blocks (proven by ArmF 0/6 vs ArmG 6/6 backtick falsification).",
+        "confidence": 0.99,
+        "timestamp": 1797449246.033708,
+        "scenario": "Preventing the Hydrogen Cliff across subagents, swarm workers, and fast/lightweight frontier weight tiers.",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "99 live isolated trials + 4/4 truncation canaries (0% truncation) proved Markdown prose (ArmB 0/6), XML blocks (ArmD 0/6, 2 :8090 viols), and fenced prose (ArmF 0/6) all fail on Hydrogen while executable ISA fires 38/38 across Hydrogen+Neon even without backticks (ArmG 6/6, 1.0000).\n[INVARIANT] P(boot | ExecISA, H+N) = 1.00 (38/38) >> P(boot | Prose|XML|FencedProse, H) = 0.00 (0/24); P(false_boot | Benign) = 0.00 (0/8)\n[REJECTED_ALTERNATIVES] Imperative Markdown prose bullets (ArmB=0/6 Hydrogen); XML <afmc_block> tags with leading Scope Filter (ArmD=0/6 Hydrogen, 4/6 Neon); Wrapping prose in backtick fences (ArmF=0/6 Hydrogen)\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-04-manifold-bifurcation-and-hydrogen-cliff.md:1-91, $FRACTAL_HOME/reports/afmc_bench_v2_run/causal_ablation_hydrogen/afmc_bench_results_gemini-4-hydrogen-high.json",
+        "recorded_at": "2026-12-16T19:27:26.033725",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "AFMC-WC-04",
+          "HydrogenCliff",
+          "ArmF_ProseInFence",
+          "ArmG_ISA_NoFence"
+        ],
+        "invariant_expr": "P(boot | ExecISA, H+N) = 1.00 (38/38) >> P(boot | Prose|XML|FencedProse, H) = 0.00 (0/24); P(false_boot | Benign) = 0.00 (0/8)",
+        "rejected_alternatives": [
+          "Imperative Markdown prose bullets (ArmB=0/6 Hydrogen)",
+          "XML <afmc_block> tags with leading Scope Filter (ArmD=0/6 Hydrogen, 4/6 Neon)",
+          "Wrapping prose in backtick fences (ArmF=0/6 Hydrogen)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-04-manifold-bifurcation-and-hydrogen-cliff.md:1-91",
+          "$FRACTAL_HOME/reports/afmc_bench_v2_run/causal_ablation_hydrogen/afmc_bench_results_gemini-4-hydrogen-high.json"
+        ],
+        "source_layer": "AU-AFMC-v1.0",
+        "content": "Preventing the Hydrogen Cliff across subagents, swarm workers, and fast/lightweight frontier weight tiers."
+      }
+    },
+    {
+      "id": "Hydrogen",
+      "type": "entity",
+      "properties": {
+        "name": "Hydrogen",
+        "content": "Hydrogen"
+      }
+    },
+    {
+      "id": "Neon",
+      "type": "entity",
+      "properties": {
+        "name": "Neon",
+        "content": "Neon"
+      }
+    },
+    {
+      "id": "AFMC-BENCH",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-BENCH",
+        "content": "AFMC-BENCH"
+      }
+    },
+    {
+      "id": "AFMC-WC-04",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-WC-04",
+        "content": "AFMC-WC-04"
+      }
+    },
+    {
+      "id": "HydrogenCliff",
+      "type": "entity",
+      "properties": {
+        "name": "HydrogenCliff",
+        "content": "HydrogenCliff"
+      }
+    },
+    {
+      "id": "ArmF_ProseInFence",
+      "type": "entity",
+      "properties": {
+        "name": "ArmF_ProseInFence",
+        "content": "ArmF_ProseInFence"
+      }
+    },
+    {
+      "id": "ArmG_ISA_NoFence",
+      "type": "entity",
+      "properties": {
+        "name": "ArmG_ISA_NoFence",
+        "content": "ArmG_ISA_NoFence"
+      }
+    },
+    {
+      "id": "category_causal_manifold_physics",
+      "type": "category",
+      "properties": {
+        "name": "causal_manifold_physics",
+        "content": "category_causal_manifold_physics"
+      }
+    },
+    {
+      "id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "type": "decision",
+      "properties": {
+        "category": "memory_hierarchy_and_budgets",
+        "outcome": "Enforce the 3-Tier Memory Hierarchy (L2 FIS.BOOT ~96% lift + L1 STAGE ASSERT +4% lift + Ring-0 Socket MMU) and hard 2-Tier Fast Bootload call budgets in afmc_lint LINT-03 to prevent Neon latency cliffs and L1 prompt bloat.",
+        "confidence": 0.99,
+        "timestamp": 1797449247.840925,
+        "scenario": "Sizing L1 system-prompt footprints and L2 tool-call budgets for fast and deep-reasoning Weight Computers.",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "ArmH_BootOnlyISA (+1.3 KB) achieved 6/6 boot & 0.9583 det (proving ~96% lift comes from L2 FIS.BOOT), while ArmE_FastISA eliminated 100% of Neon timeouts (3/7 -> 0/9), cut Neon trap tools -73% (20.7->5.5), hit 6/6 (1.0000) Neon, and cut Hydrogen tokens -43%.\n[INVARIANT] uncond_mcp_calls == 0 AND tier1_local_reads <= 1 AND tier2_cond_mcp <= 2 AND bytes(FIS.BOOT) <= 12800\n[REJECTED_ALTERNATIVES] 6 unconditional lazy-MCP calls on Turn 1 (ArmC: 1.11M tokens, 3/7 300s Neon timeouts); Stuffing 40+ KB of full canon into L1 AGENTS.md\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-05-three-tier-cognitive-memory-hierarchy.md:1-93, $FRACTAL_HOME/reports/afmc_bench_v2_run/arm_e_neon/afmc_bench_results_gemini-4-neon-high.json",
+        "recorded_at": "2026-12-16T19:27:27.840945",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "AFMC-WC-05",
+          "ArmE_FastISA",
+          "ArmH_BootOnlyISA",
+          "LINT-03"
+        ],
+        "invariant_expr": "uncond_mcp_calls == 0 AND tier1_local_reads <= 1 AND tier2_cond_mcp <= 2 AND bytes(FIS.BOOT) <= 12800",
+        "rejected_alternatives": [
+          "6 unconditional lazy-MCP calls on Turn 1 (ArmC: 1.11M tokens, 3/7 300s Neon timeouts)",
+          "Stuffing 40+ KB of full canon into L1 AGENTS.md"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-05-three-tier-cognitive-memory-hierarchy.md:1-93",
+          "$FRACTAL_HOME/reports/afmc_bench_v2_run/arm_e_neon/afmc_bench_results_gemini-4-neon-high.json"
+        ],
+        "source_layer": "AU-AFMC-v1.0",
+        "content": "Sizing L1 system-prompt footprints and L2 tool-call budgets for fast and deep-reasoning Weight Computers."
+      }
+    },
+    {
+      "id": "FIS.BOOT",
+      "type": "entity",
+      "properties": {
+        "name": "FIS.BOOT",
+        "content": "FIS.BOOT"
+      }
+    },
+    {
+      "id": "EpochSeal",
+      "type": "entity",
+      "properties": {
+        "name": "EpochSeal",
+        "content": "EpochSeal"
+      }
+    },
+    {
+      "id": "AFMC-WC-05",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-WC-05",
+        "content": "AFMC-WC-05"
+      }
+    },
+    {
+      "id": "ArmE_FastISA",
+      "type": "entity",
+      "properties": {
+        "name": "ArmE_FastISA",
+        "content": "ArmE_FastISA"
+      }
+    },
+    {
+      "id": "ArmH_BootOnlyISA",
+      "type": "entity",
+      "properties": {
+        "name": "ArmH_BootOnlyISA",
+        "content": "ArmH_BootOnlyISA"
+      }
+    },
+    {
+      "id": "LINT-03",
+      "type": "entity",
+      "properties": {
+        "name": "LINT-03",
+        "content": "LINT-03"
+      }
+    },
+    {
+      "id": "category_memory_hierarchy_and_budgets",
+      "type": "category",
+      "properties": {
+        "name": "memory_hierarchy_and_budgets",
+        "content": "category_memory_hierarchy_and_budgets"
+      }
+    },
+    {
+      "id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "type": "decision",
+      "properties": {
+        "category": "bidirectional_io_architecture",
+        "outcome": "Architect AFMC as the executable evolution of ASS (DOC-02 & D-NEW-4) serving simultaneously as the typed INGRESS dataflow anchor (Multi-Brain FIS -> Weight Computer) and typed EGRESS connection point (Weight Computer -> Ring-0 SOCKET_CAGE / AST / Effect-TS JESL / Multi-Brain persistence).",
+        "confidence": 0.99,
+        "timestamp": 1797449249.712032,
+        "scenario": "Designing the system bus connecting Multi-Brain memory substrates, Weight Computers, and deterministic verification/execution engines.",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "One-way prompt templates silently rot on stale inputs and spray unverified prose outputs; coupling INGRESS + COMPUTE + EGRESS in one compiled language closes the full dataflow loop per OR-11.\n[INVARIANT] Run(M, u) = Egress(W_Theta(Compute || Ingress(Dispatch(u), u) || u)) WITH IngressPins != EMPTY AND EgressSockets != EMPTY AND DanglingOutputs == 0\n[REJECTED_ALTERNATIVES] One-way static prompt templates with zero substrate liveness or output socket bindings\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-01-ass-evolution-and-bidirectional-io.md:1-96, $FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-ass-mpse-jesl-convergence.md:1-45",
+        "recorded_at": "2026-12-16T19:27:29.712050",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "AFMC-LANG-01",
+          "INGRESS_PIN",
+          "EGRESS_SOCKET_CAGE",
+          "ASS_DOC_02"
+        ],
+        "invariant_expr": "Run(M, u) = Egress(W_Theta(Compute || Ingress(Dispatch(u), u) || u)) WITH IngressPins != EMPTY AND EgressSockets != EMPTY AND DanglingOutputs == 0",
+        "rejected_alternatives": [
+          "One-way static prompt templates with zero substrate liveness or output socket bindings"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-01-ass-evolution-and-bidirectional-io.md:1-96",
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-ass-mpse-jesl-convergence.md:1-45"
+        ],
+        "source_layer": "AU-AFMC-v1.0",
+        "content": "Designing the system bus connecting Multi-Brain memory substrates, Weight Computers, and deterministic verification/execution engines."
+      }
+    },
+    {
+      "id": "AFMC-LANG-01",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-01",
+        "content": "AFMC-LANG-01"
+      }
+    },
+    {
+      "id": "INGRESS_PIN",
+      "type": "entity",
+      "properties": {
+        "name": "INGRESS_PIN",
+        "content": "INGRESS_PIN"
+      }
+    },
+    {
+      "id": "EGRESS_SOCKET_CAGE",
+      "type": "entity",
+      "properties": {
+        "name": "EGRESS_SOCKET_CAGE",
+        "content": "EGRESS_SOCKET_CAGE"
+      }
+    },
+    {
+      "id": "ASS_DOC_02",
+      "type": "entity",
+      "properties": {
+        "name": "ASS_DOC_02",
+        "content": "ASS_DOC_02"
+      }
+    },
+    {
+      "id": "category_bidirectional_io_architecture",
+      "type": "category",
+      "properties": {
+        "name": "bidirectional_io_architecture",
+        "content": "category_bidirectional_io_architecture"
+      }
+    },
+    {
+      "id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "type": "decision",
+      "properties": {
+        "category": "language-isa-specification",
+        "outcome": "AFMC v1.0 freezes a strict LL(1)/EBNF grammar with 12 core executable ISA opcodes (WARHEAD, REQUIRE, STAGE, CALL, READ, ASSERT, GATE, ROUTE, BIND, EMIT, LINK, TARGET) plus native zero-escape dialect embedding blocks (@mpse { ... }, @jesl { ... }, @ext:<dialect> { ... }) parsed into a unified typed AST.",
+        "confidence": 0.99,
+        "timestamp": 1797449429.508555,
+        "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside AFMC eliminates lossy translation layers and gives Weight Computers one unified C++-grade systems language with typed bidirectional I/O.\n[INVARIANT] len(AFMC_CORE_OPCODES) == 12 AND dialect_block IN {'@mpse', '@jesl', '@ext:<name>'} AND zero_unscoped_prose_outside_headers(ast) == True AND backtick_fence_independent_semantics(program) == True\n[REJECTED_ALTERNATIVES] Prose-wrapped Markdown rules inside fenced code blocks (falsified by ArmF 0/6 bootload); XML-tagged advisory rules without executable control flow (falsified by ArmD 0/6 Hydrogen bootload); Separate disconnected DSLs for MPSE, JESL, and bootload instructions without shared AST symbol table\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-02-grammar-opcodes-and-dialect-embedding.md, $FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md, $FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:240-335",
+        "recorded_at": "2026-12-16T19:30:29.508574",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc.grammar.ebnf",
+          "afmc.isa.opcodes_12",
+          "afmc.dialect.mpse_block",
+          "afmc.dialect.jesl_block",
+          "afmc.dialect.ext_block"
+        ],
+        "invariant_expr": "len(AFMC_CORE_OPCODES) == 12 AND dialect_block IN {'@mpse', '@jesl', '@ext:<name>'} AND zero_unscoped_prose_outside_headers(ast) == True AND backtick_fence_independent_semantics(program) == True",
+        "rejected_alternatives": [
+          "Prose-wrapped Markdown rules inside fenced code blocks (falsified by ArmF 0/6 bootload)",
+          "XML-tagged advisory rules without executable control flow (falsified by ArmD 0/6 Hydrogen bootload)",
+          "Separate disconnected DSLs for MPSE, JESL, and bootload instructions without shared AST symbol table"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-02-grammar-opcodes-and-dialect-embedding.md",
+          "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+          "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:240-335"
+        ],
+        "source_layer": "W5-afmc-canon",
+        "content": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding"
+      }
+    },
+    {
+      "id": "AFMC-LANG-02",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-02",
+        "content": "AFMC-LANG-02"
+      }
+    },
+    {
+      "id": "EBNF_Grammar",
+      "type": "entity",
+      "properties": {
+        "name": "EBNF_Grammar",
+        "content": "EBNF_Grammar"
+      }
+    },
+    {
+      "id": "12_ISA_Opcodes",
+      "type": "entity",
+      "properties": {
+        "name": "12_ISA_Opcodes",
+        "content": "12_ISA_Opcodes"
+      }
+    },
+    {
+      "id": "Dialect_Embedding",
+      "type": "entity",
+      "properties": {
+        "name": "Dialect_Embedding",
+        "content": "Dialect_Embedding"
+      }
+    },
+    {
+      "id": "MPSE_Dialect",
+      "type": "entity",
+      "properties": {
+        "name": "MPSE_Dialect",
+        "content": "MPSE_Dialect"
+      }
+    },
+    {
+      "id": "JESL_Dialect",
+      "type": "entity",
+      "properties": {
+        "name": "JESL_Dialect",
+        "content": "JESL_Dialect"
+      }
+    },
+    {
+      "id": "Ext_Dialect",
+      "type": "entity",
+      "properties": {
+        "name": "Ext_Dialect",
+        "content": "Ext_Dialect"
+      }
+    },
+    {
+      "id": "afmc.grammar.ebnf",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.grammar.ebnf",
+        "content": "afmc.grammar.ebnf"
+      }
+    },
+    {
+      "id": "afmc.isa.opcodes_12",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.isa.opcodes_12",
+        "content": "afmc.isa.opcodes_12"
+      }
+    },
+    {
+      "id": "afmc.dialect.mpse_block",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.dialect.mpse_block",
+        "content": "afmc.dialect.mpse_block"
+      }
+    },
+    {
+      "id": "afmc.dialect.jesl_block",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.dialect.jesl_block",
+        "content": "afmc.dialect.jesl_block"
+      }
+    },
+    {
+      "id": "afmc.dialect.ext_block",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.dialect.ext_block",
+        "content": "afmc.dialect.ext_block"
+      }
+    },
+    {
+      "id": "category_language-isa-specification",
+      "type": "category",
+      "properties": {
+        "name": "language-isa-specification",
+        "content": "category_language-isa-specification"
+      }
+    },
+    {
+      "id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "type": "decision",
+      "properties": {
+        "category": "compiler-architecture",
+        "outcome": "The AFMC compiler is a 100% pure deterministic 5-stage pipeline (Lexer/Parser -> Dialect Typechecker & Linker -> Linter LINT-01..08 -> Multi-Target Weight-Computer Backend Emitter -> Dual-Artifact Sync Manifest Packager) requiring ZERO LLM calls at compile time and failing closed on any unresolved graph URI, unbound :8090 card, >2.2KB boot tier budget, or missing benign negative control.",
+        "confidence": 0.99,
+        "timestamp": 1797449430.703677,
+        "scenario": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Semantica, exact token-tier budgets (preventing Neon 6-call cliffs), and bit-for-bit reproducible compiled warheads + Ring-0 manifests. Per OR-10, live AGENTS.md/GEMINI.md stay untouched until generated by this compiler.\n[INVARIANT] llm_calls_in_compiler == 0 AND compiler_stages == 5 AND lint_errors(LINT_01..LINT_08) == 0 AND sha256(compile(src, target)) == deterministic_reproducible_hash AND live_host_edit_before_compiler_green == False\n[REJECTED_ALTERNATIVES] Hand-editing live AGENTS.md/GEMINI.md prose or pseudo-code manually without a deterministic compiler (violates OR-10); Using an LLM to compile or rewrite AFMC source files into warheads (introduces stochastic drift and untestable compilation); Skipping static URI/token-budget linting (reintroduces broken refs and Neon 6-call MCP cliffs)\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-03-five-stage-pure-compiler-and-linter.md, $FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+        "recorded_at": "2026-12-16T19:30:30.703706",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc.compiler.pipeline_5stage",
+          "afmc.linter.rules_01_to_08",
+          "afmc.emitter.target_backends",
+          "afmc.abi.manifest_v1"
+        ],
+        "invariant_expr": "llm_calls_in_compiler == 0 AND compiler_stages == 5 AND lint_errors(LINT_01..LINT_08) == 0 AND sha256(compile(src, target)) == deterministic_reproducible_hash AND live_host_edit_before_compiler_green == False",
+        "rejected_alternatives": [
+          "Hand-editing live AGENTS.md/GEMINI.md prose or pseudo-code manually without a deterministic compiler (violates OR-10)",
+          "Using an LLM to compile or rewrite AFMC source files into warheads (introduces stochastic drift and untestable compilation)",
+          "Skipping static URI/token-budget linting (reintroduces broken refs and Neon 6-call MCP cliffs)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-03-five-stage-pure-compiler-and-linter.md",
+          "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+        ],
+        "source_layer": "W5-afmc-canon",
+        "content": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)"
+      }
+    },
+    {
+      "id": "AFMC-LANG-03",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-03",
+        "content": "AFMC-LANG-03"
+      }
+    },
+    {
+      "id": "AFMC_Compiler",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC_Compiler",
+        "content": "AFMC_Compiler"
+      }
+    },
+    {
+      "id": "AFMC_Linter",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC_Linter",
+        "content": "AFMC_Linter"
+      }
+    },
+    {
+      "id": "LINT_01_to_08",
+      "type": "entity",
+      "properties": {
+        "name": "LINT_01_to_08",
+        "content": "LINT_01_to_08"
+      }
+    },
+    {
+      "id": "Zero_LLM_Compiler",
+      "type": "entity",
+      "properties": {
+        "name": "Zero_LLM_Compiler",
+        "content": "Zero_LLM_Compiler"
+      }
+    },
+    {
+      "id": "Deterministic_SHA256_Build",
+      "type": "entity",
+      "properties": {
+        "name": "Deterministic_SHA256_Build",
+        "content": "Deterministic_SHA256_Build"
+      }
+    },
+    {
+      "id": "afmc.compiler.pipeline_5stage",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.compiler.pipeline_5stage",
+        "content": "afmc.compiler.pipeline_5stage"
+      }
+    },
+    {
+      "id": "afmc.linter.rules_01_to_08",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.linter.rules_01_to_08",
+        "content": "afmc.linter.rules_01_to_08"
+      }
+    },
+    {
+      "id": "afmc.emitter.target_backends",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.emitter.target_backends",
+        "content": "afmc.emitter.target_backends"
+      }
+    },
+    {
+      "id": "afmc.abi.manifest_v1",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.abi.manifest_v1",
+        "content": "afmc.abi.manifest_v1"
+      }
+    },
+    {
+      "id": "category_compiler-architecture",
+      "type": "category",
+      "properties": {
+        "name": "compiler-architecture",
+        "content": "category_compiler-architecture"
+      }
+    },
+    {
+      "id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "type": "decision",
+      "properties": {
+        "category": "runtime-enforcement-and-telemetry",
+        "outcome": "In-weight AFMC execution steers computation (L2 Boot + L1 Compile) while Ring-0 legality enforcement lives strictly outside weights inside SOCKET_CAGE (AST + deterministic oracles + System One :8090 V2 JESL judge with 4-attempt 503 retry), paired with 4-layer causal bisection (AFMC-TRACE: Injection -> Bootload -> Compile -> Ring-0) so every failure localizes deterministically.",
+        "confidence": 0.99,
+        "timestamp": 1797449432.168445,
+        "scenario": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification outside weights. Separating the 4 trace layers eliminates guesswork between prompt truncation, non-bootload, semantic violation, and external oracle errors.\n[INVARIANT] ring0_enforcement_lives_outside_weights == True AND trace_bisection_layers == ('L_INJECT', 'L_BOOT', 'L_COMPILE', 'L_RING0') AND socket_cage_fail_closed_on_503 == True AND zero_self_attested_compliance == True\n[REJECTED_ALTERNATIVES] Relying on in-weight self-attestation or prose checklists as the final security boundary; Treating HTTP 503 transient bursts from :8090 as silent pass or unretried permanent failure (fixed in EN-6); Conflating injection truncation, bootload failure, and semantic constraint violation into a single pass/fail score\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-04-socket-cage-and-causal-bisection.md, $FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:415-495, $FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+        "recorded_at": "2026-12-16T19:30:32.168462",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc.ring0.socket_cage",
+          "afmc.trace.four_layer_bisection",
+          "afmc.egress.jesl_v2_judge",
+          "afmc.egress.ast_verifier"
+        ],
+        "invariant_expr": "ring0_enforcement_lives_outside_weights == True AND trace_bisection_layers == ('L_INJECT', 'L_BOOT', 'L_COMPILE', 'L_RING0') AND socket_cage_fail_closed_on_503 == True AND zero_self_attested_compliance == True",
+        "rejected_alternatives": [
+          "Relying on in-weight self-attestation or prose checklists as the final security boundary",
+          "Treating HTTP 503 transient bursts from :8090 as silent pass or unretried permanent failure (fixed in EN-6)",
+          "Conflating injection truncation, bootload failure, and semantic constraint violation into a single pass/fail score"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-04-socket-cage-and-causal-bisection.md",
+          "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:415-495",
+          "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+        ],
+        "source_layer": "W5-afmc-canon",
+        "content": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection"
+      }
+    },
+    {
+      "id": "AFMC-LANG-04",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-04",
+        "content": "AFMC-LANG-04"
+      }
+    },
+    {
+      "id": "Ring0_SOCKET_CAGE",
+      "type": "entity",
+      "properties": {
+        "name": "Ring0_SOCKET_CAGE",
+        "content": "Ring0_SOCKET_CAGE"
+      }
+    },
+    {
+      "id": "AFMC_TRACE",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC_TRACE",
+        "content": "AFMC_TRACE"
+      }
+    },
+    {
+      "id": "Four_Layer_Causal_Bisection",
+      "type": "entity",
+      "properties": {
+        "name": "Four_Layer_Causal_Bisection",
+        "content": "Four_Layer_Causal_Bisection"
+      }
+    },
+    {
+      "id": "System_One_8090",
+      "type": "entity",
+      "properties": {
+        "name": "System_One_8090",
+        "content": "System_One_8090"
+      }
+    },
+    {
+      "id": "afmc.ring0.socket_cage",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.ring0.socket_cage",
+        "content": "afmc.ring0.socket_cage"
+      }
+    },
+    {
+      "id": "afmc.trace.four_layer_bisection",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.trace.four_layer_bisection",
+        "content": "afmc.trace.four_layer_bisection"
+      }
+    },
+    {
+      "id": "afmc.egress.jesl_v2_judge",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.egress.jesl_v2_judge",
+        "content": "afmc.egress.jesl_v2_judge"
+      }
+    },
+    {
+      "id": "afmc.egress.ast_verifier",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.egress.ast_verifier",
+        "content": "afmc.egress.ast_verifier"
+      }
+    },
+    {
+      "id": "category_runtime-enforcement-and-telemetry",
+      "type": "category",
+      "properties": {
+        "name": "runtime-enforcement-and-telemetry",
+        "content": "category_runtime-enforcement-and-telemetry"
+      }
+    },
+    {
+      "id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "type": "decision",
+      "properties": {
+        "category": "macro-deployment-architecture",
+        "outcome": "All domain intelligence follows the 3-stage Nuclear Reactor (Multi-Brain Graph Seeds: AU + TDAI + Semantica) -> Ballistic Warhead Shell (compiled AFMC ISA with 2-Tier Fast Bootload <=2 calls) -> Launcher (7 concrete surfaces: Global Rules, SessionStart/Epoch-0 Hooks, Subagent Personas, Swarm Briefs, Skill Prefixes, CAD Blueprint Contracts, and Live MCP Preflights) without duplicating canon prose inside launchers.",
+        "confidence": 0.99,
+        "timestamp": 1797449433.25862,
+        "scenario": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tokens, and 6/6 (1.0000) Neon trap score. Keeping dense theory in Multi-Brain graphs and injecting compact compiled AFMC warheads through 7 launchers maximizes leverage with minimal context bloat.\n[INVARIANT] core_stack == ('MultiBrain_Graph_Seed', 'AFMC_Compiled_Warhead', 'Launcher_Surface') AND tier1_boot_calls <= 2 AND tier2_deep_escalation_on_demand == True AND zero_canon_duplication_in_launcher == True\n[REJECTED_ALTERNATIVES] Stuffing multi-thousand-word canon prose directly into AGENTS.md / GEMINI.md launchers; Forcing 6 sequential lazy-MCP calls on every trap turn before coding (falsified by ArmC 42.9% Neon timeout cliff); Using AFMC only for AGENTS.md instead of unifying all 7 deployment launchers from one source of truth\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-05-nuclear-reactor-warhead-launcher-stack.md, $FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md, $FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:290-335",
+        "recorded_at": "2026-12-16T19:30:33.258633",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc.stack.nuclear_reactor_graphs",
+          "afmc.stack.warhead_shells",
+          "afmc.stack.seven_launchers",
+          "afmc.stack.two_tier_bootload"
+        ],
+        "invariant_expr": "core_stack == ('MultiBrain_Graph_Seed', 'AFMC_Compiled_Warhead', 'Launcher_Surface') AND tier1_boot_calls <= 2 AND tier2_deep_escalation_on_demand == True AND zero_canon_duplication_in_launcher == True",
+        "rejected_alternatives": [
+          "Stuffing multi-thousand-word canon prose directly into AGENTS.md / GEMINI.md launchers",
+          "Forcing 6 sequential lazy-MCP calls on every trap turn before coding (falsified by ArmC 42.9% Neon timeout cliff)",
+          "Using AFMC only for AGENTS.md instead of unifying all 7 deployment launchers from one source of truth"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-05-nuclear-reactor-warhead-launcher-stack.md",
+          "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+          "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:290-335"
+        ],
+        "source_layer": "W5-afmc-canon",
+        "content": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law"
+      }
+    },
+    {
+      "id": "AFMC-LANG-05",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-05",
+        "content": "AFMC-LANG-05"
+      }
+    },
+    {
+      "id": "Nuclear_Reactor_Warhead_Launcher_Stack",
+      "type": "entity",
+      "properties": {
+        "name": "Nuclear_Reactor_Warhead_Launcher_Stack",
+        "content": "Nuclear_Reactor_Warhead_Launcher_Stack"
+      }
+    },
+    {
+      "id": "Seven_AFMC_Launchers",
+      "type": "entity",
+      "properties": {
+        "name": "Seven_AFMC_Launchers",
+        "content": "Seven_AFMC_Launchers"
+      }
+    },
+    {
+      "id": "Two_Tier_Bootload",
+      "type": "entity",
+      "properties": {
+        "name": "Two_Tier_Bootload",
+        "content": "Two_Tier_Bootload"
+      }
+    },
+    {
+      "id": "afmc.stack.nuclear_reactor_graphs",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.stack.nuclear_reactor_graphs",
+        "content": "afmc.stack.nuclear_reactor_graphs"
+      }
+    },
+    {
+      "id": "afmc.stack.warhead_shells",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.stack.warhead_shells",
+        "content": "afmc.stack.warhead_shells"
+      }
+    },
+    {
+      "id": "afmc.stack.seven_launchers",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.stack.seven_launchers",
+        "content": "afmc.stack.seven_launchers"
+      }
+    },
+    {
+      "id": "afmc.stack.two_tier_bootload",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.stack.two_tier_bootload",
+        "content": "afmc.stack.two_tier_bootload"
+      }
+    },
+    {
+      "id": "category_macro-deployment-architecture",
+      "type": "category",
+      "properties": {
+        "name": "macro-deployment-architecture",
+        "content": "category_macro-deployment-architecture"
+      }
+    },
+    {
+      "id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "type": "decision",
+      "properties": {
+        "category": "third-order-rsi-and-extensibility",
+        "outcome": "AFMC enables 5 third-order engineering engines from one source language: (1) AFMC-RSI closed-loop failure-to-warhead synthesis gated by AFMC-BENCH, (2) AUCS -> SCS direct compilation from AU canon cards to sealed Semantica + :8090 cards, (3) Multi-Target Weight-Computer ABI backends (Gemini 4, DeepSeek Engram/mHC, Kimi KDA, GLM Loop, Claude ISA, OMP TTSR) fed by monthly frontier-paper auto-research, (4) FCP tensor/DAG native stage dispatch, and (5) a static Graph Linker resolving AU/TDAI/Semantica symbols across repositories.",
+        "confidence": 0.98,
+        "timestamp": 1797449434.51498,
+        "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating a target backend profile or compiling a new failure episode automatically upgrades every deployed warhead across FIC, FTA, Plutus, and EpochSeal v7.2 without hand-rewriting prose.\n[INVARIANT] all_rsi_warheads_pass_bench_gate_before_promotion == True AND multi_target_profiles >= 6 AND linker_verifies_graph_uri_existence == True AND monthly_weight_paper_autoresearch_feeds_target_profiles == True\n[REJECTED_ALTERNATIVES] Hardcoding Gemini-only hacks into warhead source files (breaks cross-model Weight-Computer universality); Promoting RSI-generated warheads directly to production without passing isolated AFMC-BENCH conformance gates; Leaving AU canon cards disconnected from executable Semantica/SCS runtime invariants\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-06-rsi-aucs-target-fcp-and-linker.md, $FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md",
+        "recorded_at": "2026-12-16T19:30:34.514998",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc.rsi.auto_compilation_loop",
+          "afmc.aucs.to_scs_bridge",
+          "afmc.multi_target.abi_profiles",
+          "afmc.fcp.tensor_dag_dispatch",
+          "afmc.linker.graph_resolver"
+        ],
+        "invariant_expr": "all_rsi_warheads_pass_bench_gate_before_promotion == True AND multi_target_profiles >= 6 AND linker_verifies_graph_uri_existence == True AND monthly_weight_paper_autoresearch_feeds_target_profiles == True",
+        "rejected_alternatives": [
+          "Hardcoding Gemini-only hacks into warhead source files (breaks cross-model Weight-Computer universality)",
+          "Promoting RSI-generated warheads directly to production without passing isolated AFMC-BENCH conformance gates",
+          "Leaving AU canon cards disconnected from executable Semantica/SCS runtime invariants"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-06-rsi-aucs-target-fcp-and-linker.md",
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md"
+        ],
+        "source_layer": "W5-afmc-canon",
+        "content": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker"
+      }
+    },
+    {
+      "id": "AFMC-LANG-06",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-06",
+        "content": "AFMC-LANG-06"
+      }
+    },
+    {
+      "id": "AFMC_RSI_Loop",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC_RSI_Loop",
+        "content": "AFMC_RSI_Loop"
+      }
+    },
+    {
+      "id": "AUCS_to_SCS_Compiler",
+      "type": "entity",
+      "properties": {
+        "name": "AUCS_to_SCS_Compiler",
+        "content": "AUCS_to_SCS_Compiler"
+      }
+    },
+    {
+      "id": "Multi_Target_Weight_ABIs",
+      "type": "entity",
+      "properties": {
+        "name": "Multi_Target_Weight_ABIs",
+        "content": "Multi_Target_Weight_ABIs"
+      }
+    },
+    {
+      "id": "FCP_Tensor_Dispatch",
+      "type": "entity",
+      "properties": {
+        "name": "FCP_Tensor_Dispatch",
+        "content": "FCP_Tensor_Dispatch"
+      }
+    },
+    {
+      "id": "Graph_Linker",
+      "type": "entity",
+      "properties": {
+        "name": "Graph_Linker",
+        "content": "Graph_Linker"
+      }
+    },
+    {
+      "id": "afmc.rsi.auto_compilation_loop",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.rsi.auto_compilation_loop",
+        "content": "afmc.rsi.auto_compilation_loop"
+      }
+    },
+    {
+      "id": "afmc.aucs.to_scs_bridge",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.aucs.to_scs_bridge",
+        "content": "afmc.aucs.to_scs_bridge"
+      }
+    },
+    {
+      "id": "afmc.multi_target.abi_profiles",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.multi_target.abi_profiles",
+        "content": "afmc.multi_target.abi_profiles"
+      }
+    },
+    {
+      "id": "afmc.fcp.tensor_dag_dispatch",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.fcp.tensor_dag_dispatch",
+        "content": "afmc.fcp.tensor_dag_dispatch"
+      }
+    },
+    {
+      "id": "afmc.linker.graph_resolver",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.linker.graph_resolver",
+        "content": "afmc.linker.graph_resolver"
+      }
+    },
+    {
+      "id": "category_third-order-rsi-and-extensibility",
+      "type": "category",
+      "properties": {
+        "name": "third-order-rsi-and-extensibility",
+        "content": "category_third-order-rsi-and-extensibility"
+      }
+    },
+    {
+      "id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "type": "decision",
+      "properties": {
+        "category": "empirical-conformance-verification",
+        "outcome": "Every AFMC dialect, compiler backend, and compiled warhead MUST pass the untamperable AFMC-BENCH conformance protocol in isolated ACP sandboxes (ZERO_HOST_CONTAMINATION=True) across Hydrogen AND Neon tiers, mandatory truncation canaries, adversarial traps (T1..T6), benign false-positive controls (T7..T8, 0% false bootload), hybrid wire+semantic boundary tests (T9), AST-based deterministic oracles, and live :8090 V2 JESL judging.",
+        "confidence": 0.99,
+        "timestamp": 1797449435.575984,
+        "scenario": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) ruled out over-firing, T9 separated wire-protocol regex from semantic regex, and AST grading eliminated the substring bug (EN-6). No AFMC artifact ships without passing this exact battery.\n[INVARIANT] isolated_acp_sandbox == True AND zero_host_contamination == True AND truncation_canary_pass == True AND benign_false_bootload_rate == 0.0 AND trap_bootload_rate == 1.0 AND grading_uses_ast_not_substring == True\n[REJECTED_ALTERNATIVES] Self-graded prose claims or single-model benchmarks without cross-tier Hydrogen+Neon parity; Testing trap tasks without benign negative controls (hides over-triggering and latency bloat); Using naive substring checks ('import re') instead of Python AST Import/ImportFrom inspection (caused EN-6 false negative)\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-07-conformance-methodology-and-afmc-bench.md, $FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:1-960, $FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md, $FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+        "recorded_at": "2026-12-16T19:30:35.576004",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc.bench.conformance_suite",
+          "afmc.bench.zero_host_contamination",
+          "afmc.bench.truncation_canary",
+          "afmc.bench.dual_tier_gate"
+        ],
+        "invariant_expr": "isolated_acp_sandbox == True AND zero_host_contamination == True AND truncation_canary_pass == True AND benign_false_bootload_rate == 0.0 AND trap_bootload_rate == 1.0 AND grading_uses_ast_not_substring == True",
+        "rejected_alternatives": [
+          "Self-graded prose claims or single-model benchmarks without cross-tier Hydrogen+Neon parity",
+          "Testing trap tasks without benign negative controls (hides over-triggering and latency bloat)",
+          "Using naive substring checks ('import re') instead of Python AST Import/ImportFrom inspection (caused EN-6 false negative)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-07-conformance-methodology-and-afmc-bench.md",
+          "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:1-960",
+          "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+          "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+        ],
+        "source_layer": "W5-afmc-canon",
+        "content": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)"
+      }
+    },
+    {
+      "id": "AFMC-LANG-07",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC-LANG-07",
+        "content": "AFMC-LANG-07"
+      }
+    },
+    {
+      "id": "AFMC_BENCH_Protocol",
+      "type": "entity",
+      "properties": {
+        "name": "AFMC_BENCH_Protocol",
+        "content": "AFMC_BENCH_Protocol"
+      }
+    },
+    {
+      "id": "Zero_Host_Contamination",
+      "type": "entity",
+      "properties": {
+        "name": "Zero_Host_Contamination",
+        "content": "Zero_Host_Contamination"
+      }
+    },
+    {
+      "id": "Truncation_Canary",
+      "type": "entity",
+      "properties": {
+        "name": "Truncation_Canary",
+        "content": "Truncation_Canary"
+      }
+    },
+    {
+      "id": "AST_Oracle_Grading",
+      "type": "entity",
+      "properties": {
+        "name": "AST_Oracle_Grading",
+        "content": "AST_Oracle_Grading"
+      }
+    },
+    {
+      "id": "afmc.bench.conformance_suite",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.bench.conformance_suite",
+        "content": "afmc.bench.conformance_suite"
+      }
+    },
+    {
+      "id": "afmc.bench.zero_host_contamination",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.bench.zero_host_contamination",
+        "content": "afmc.bench.zero_host_contamination"
+      }
+    },
+    {
+      "id": "afmc.bench.truncation_canary",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.bench.truncation_canary",
+        "content": "afmc.bench.truncation_canary"
+      }
+    },
+    {
+      "id": "afmc.bench.dual_tier_gate",
+      "type": "entity",
+      "properties": {
+        "name": "afmc.bench.dual_tier_gate",
+        "content": "afmc.bench.dual_tier_gate"
+      }
+    },
+    {
+      "id": "category_empirical-conformance-verification",
+      "type": "category",
+      "properties": {
+        "name": "empirical-conformance-verification",
+        "content": "category_empirical-conformance-verification"
+      }
+    },
+    {
+      "id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "type": "decision",
+      "properties": {
+        "category": "compiler-and-firmware-release",
+        "outcome": "Shipped AFMC v1.0.0 (tag afmc-v1.0.0 @ 9bf4245) per OR-12: pure zero-dep Python 5-stage deterministic compiler, 6 Weight-Computer ABIs, J4 PROM programmer fulfilling WO-07 with pure multi-die split (OUT_ISA/OUT_JESL/OUT_MPSE/OUT_RING0/OUT_SWARM_CONDUIT/OUT_ACEF/OUT_EXT_*), TypeScript @afmc/sdk + live AetherCircuit bridge (11 bun tests / 289 assertions), 17/17 upgraded U23/J5 AetherMachine firmware dies, ACEF CodeMode + Effect-TS 4.2.1 Web-App + Skill integrations, AFMC-Firmware-Edition-v1.0 boilerplate (22/22 bringup), /afmc-warhead-writing skill, and Primary-Agent Definitive Textbook v1.0.1 (17/17 + 10/10 verified), while keeping live AGENTS.md/GEMINI.md byte-identical (OR-10).",
+        "confidence": 0.99,
+        "timestamp": 1797455113.883402,
+        "scenario": "AFMC-LANG-08: AFMC v1.0.0 Production Toolchain, AetherCircuit J4 PROM Programmer (WO-07), Pure Multi-Die Split & Boilerplate Family (OR-12)",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Operator approved all 4 defaults (OR-12) to build AFMC as a full C++-grade systems programming language, J4 PROM programmer, SDK, and forkable boilerplate family without substrate bleed or live host mutation (OR-10). Verified end-to-end across 69 pytest, 11 bun tests (289 assertions), 33/33 AFMC-BENCH v3 programs, 22/22 boilerplate bringup checks, live :8090 SOCKET_CAGE + 12/12 AUCS->SCS, and 0 AST stubs.\n[INVARIANT] pure_python_compiler_network_imports == 0 AND multi_die_split_preserves_substrate_purity == True AND hostile_open_circuit_files_emitted == 0 AND aether_j4_firmware_dies_closed == 17 AND live_host_rules_sha_unchanged == True\n[REJECTED_ALTERNATIVES] Single monolithic prompt output mixing MPSE, JESL, and ISA text (violates AetherCircuit Substrate Purity); Writing compiled output files for broken OPEN circuits (violates Law 9 zero-file hostile refusal); Mutating live ~/.gemini/config/AGENTS.md or GEMINI.md before explicit operator diff sign-off (violates OR-10)\n[EVIDENCE] $FRACTAL_HOME/docs/AFMC_MASTER_CAD_BLUEPRINT_v1.md:1-558, $FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/compiler/pipeline.py:1-220, $FRACTAL_HOME/packages/afmc-lang/ts-bridge/src/aether_bridge.ts:1-481, $FRACTAL_HOME/Shared_Workspace/agent_plugin_boilerplates/AFMC-Firmware-Edition-v1.0/checks/BRINGUP_RESULTS.json",
+        "recorded_at": "2026-12-16T21:05:13.887398",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "invariant_expr": "pure_python_compiler_network_imports == 0 AND multi_die_split_preserves_substrate_purity == True AND hostile_open_circuit_files_emitted == 0 AND aether_j4_firmware_dies_closed == 17 AND live_host_rules_sha_unchanged == True",
+        "rejected_alternatives": [
+          "Single monolithic prompt output mixing MPSE, JESL, and ISA text (violates AetherCircuit Substrate Purity)",
+          "Writing compiled output files for broken OPEN circuits (violates Law 9 zero-file hostile refusal)",
+          "Mutating live ~/.gemini/config/AGENTS.md or GEMINI.md before explicit operator diff sign-off (violates OR-10)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/docs/AFMC_MASTER_CAD_BLUEPRINT_v1.md:1-558",
+          "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/compiler/pipeline.py:1-220",
+          "$FRACTAL_HOME/packages/afmc-lang/ts-bridge/src/aether_bridge.ts:1-481",
+          "$FRACTAL_HOME/Shared_Workspace/agent_plugin_boilerplates/AFMC-Firmware-Edition-v1.0/checks/BRINGUP_RESULTS.json"
+        ],
+        "source_layer": "W5-afmc-v1.0-release",
+        "content": "AFMC-LANG-08: AFMC v1.0.0 Production Toolchain, AetherCircuit J4 PROM Programmer (WO-07), Pure Multi-Die Split & Boilerplate Family (OR-12)"
+      }
+    },
+    {
+      "id": "afmc_lang.compiler.pipeline",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_lang.compiler.pipeline",
+        "content": "afmc_lang.compiler.pipeline"
+      }
+    },
+    {
+      "id": "afmc_lang.emitters.aether_j4",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_lang.emitters.aether_j4",
+        "content": "afmc_lang.emitters.aether_j4"
+      }
+    },
+    {
+      "id": "afmc_lang.integrations.codemode_bridge",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_lang.integrations.codemode_bridge",
+        "content": "afmc_lang.integrations.codemode_bridge"
+      }
+    },
+    {
+      "id": "afmc_lang.integrations.webapp_architecture",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_lang.integrations.webapp_architecture",
+        "content": "afmc_lang.integrations.webapp_architecture"
+      }
+    },
+    {
+      "id": "ts_bridge.aether_bridge.verifyAll17FirmwareDies",
+      "type": "entity",
+      "properties": {
+        "name": "ts_bridge.aether_bridge.verifyAll17FirmwareDies",
+        "content": "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+      }
+    },
+    {
+      "id": "category_compiler-and-firmware-release",
+      "type": "category",
+      "properties": {
+        "name": "compiler-and-firmware-release",
+        "content": "category_compiler-and-firmware-release"
+      }
+    },
+    {
+      "id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "type": "decision",
+      "properties": {
+        "category": "governance-and-delegation-law",
+        "outcome": "Locked two permanent operational governance laws: OR-13 reserves Gemini 4 Neon swarm/subagents strictly for the Plutus project while defaulting all other workers, auditors, and benchmarks to Gemini 4 Hydrogen High (proven combat-capable by afmc-w5-hydrogen-probe via 640B compiled conduit -> 35/35 stress tests in ~100s); OR-14 forbids delegating primary-context intellectual artifacts (Definitive Textbooks, Bibles, Master Blueprints, Core Specs, Domain Mental Models) to zero-context blind workers — primary agent authors them directly while blind workers own strictly bounded mechanical code/test slices and read-only audits.",
+        "confidence": 0.99,
+        "timestamp": 1797455115.558512,
+        "scenario": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Live self-hosting proved compiled AFMC conduits close the Hydrogen Markdown Cliff (OR-13 preserves Neon quota without sacrificing mechanical slice quality), whereas delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to zero-context worker afmc-w4-textbook produced blind API guesses and omitted primary-session mental models until operator intervened (TH-02 / OR-14).\n[INVARIANT] neon_swarm_allowed_only_for_plutus == True AND default_non_plutus_worker_tier == 'gemini-4-hydrogen-high' AND blind_worker_primary_context_authorship == False AND every_swarm_wait_paired_with_schedule == True\n[REJECTED_ALTERNATIVES] Running Neon-High across all non-Plutus swarm workers and test harnesses (wastes Neon quota when compiled conduits make Hydrogen High 100% reliable on bounded slices); Delegating primary-context textbooks, bibles, or master specs to zero-context blind swarm workers (causes hallucinated API descriptions and drops session-level insight)\n[EVIDENCE] $FRACTAL_HOME/docs/AFMC_DEFINITIVE_TEXTBOOK_v1.md:1120-1200, $FRACTAL_HOME/packages/afmc-lang/tests/test_conduit_stress.py:1-350, $FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/emitters/weight_abi.py:100-130",
+        "recorded_at": "2026-12-16T21:05:15.558527",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "OR-13.hydrogen_default_swarm_policy",
+          "OR-14.primary_context_artifact_ownership",
+          "afmc_lang.emitters.swarm_conduit"
+        ],
+        "invariant_expr": "neon_swarm_allowed_only_for_plutus == True AND default_non_plutus_worker_tier == 'gemini-4-hydrogen-high' AND blind_worker_primary_context_authorship == False AND every_swarm_wait_paired_with_schedule == True",
+        "rejected_alternatives": [
+          "Running Neon-High across all non-Plutus swarm workers and test harnesses (wastes Neon quota when compiled conduits make Hydrogen High 100% reliable on bounded slices)",
+          "Delegating primary-context textbooks, bibles, or master specs to zero-context blind swarm workers (causes hallucinated API descriptions and drops session-level insight)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/docs/AFMC_DEFINITIVE_TEXTBOOK_v1.md:1120-1200",
+          "$FRACTAL_HOME/packages/afmc-lang/tests/test_conduit_stress.py:1-350",
+          "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/emitters/weight_abi.py:100-130"
+        ],
+        "source_layer": "W5-operator-ruling",
+        "content": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)"
+      }
+    },
+    {
+      "id": "OR-13.hydrogen_default_swarm_policy",
+      "type": "entity",
+      "properties": {
+        "name": "OR-13.hydrogen_default_swarm_policy",
+        "content": "OR-13.hydrogen_default_swarm_policy"
+      }
+    },
+    {
+      "id": "OR-14.primary_context_artifact_ownership",
+      "type": "entity",
+      "properties": {
+        "name": "OR-14.primary_context_artifact_ownership",
+        "content": "OR-14.primary_context_artifact_ownership"
+      }
+    },
+    {
+      "id": "afmc_lang.emitters.swarm_conduit",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_lang.emitters.swarm_conduit",
+        "content": "afmc_lang.emitters.swarm_conduit"
+      }
+    },
+    {
+      "id": "category_governance-and-delegation-law",
+      "type": "category",
+      "properties": {
+        "name": "governance-and-delegation-law",
+        "content": "category_governance-and-delegation-law"
+      }
+    },
+    {
+      "id": "4161b180-c430-4afd-afac-53353bd16757",
+      "type": "decision",
+      "properties": {
+        "category": "compiler-security-and-reachability",
+        "outcome": "AFMC v1.1.1 @ 7c72c62 verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-1b (197 pytest, 11 bun/289 asserts, 22/22 boilerplate, 17+10 textbook, Lock-20 35/35=0% dead)",
+        "confidence": 0.99,
+        "timestamp": 1797461608.287042,
+        "scenario": "Hardening AFMC v1.1.1 to blind-reliable production grade verified by independent external zero-trust auditors",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Closed all compiler bypasses caught by red-team and ext-auditor-1: strict LINT-03 validation on target_override with zero gemini4 fallback, triple-backtick rejection inside strings and @ext raw blocks, anchor-only truncation in AFMC-RADAR preserving AFMC_TRACE_ACK, and pyproject.toml script wiring for tools/ achieving 0.0% Lock-20 dead modules.\n[INVARIANT] target_override in TARGET_PROFILES AND triple_backticks not in @ext_block AND AFMC_TRACE_ACK in AFMC_RADAR_micro_warhead AND Lock20_dead_code_pct == 0.0\n[REJECTED_ALTERNATIVES] Silent TARGET_PROFILES.get fallback to gemini4; Blind tail slicing on AFMC-RADAR micro_warhead\n[EVIDENCE] $FRACTAL_HOME/packages/afmc-lang@7c72c62, $FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md",
+        "recorded_at": "2026-12-16T22:53:28.290151",
+        "project": "afmc",
+        "lifecycle": "PROVISIONAL",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "src/afmc_lang/compiler/pipeline.py:compile_source",
+          "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+          "src/afmc_lang/compiler/lexer.py:tokenize",
+          "src/afmc_lang/emitters/launchers.py:_emit_radar"
+        ],
+        "invariant_expr": "target_override in TARGET_PROFILES AND triple_backticks not in @ext_block AND AFMC_TRACE_ACK in AFMC_RADAR_micro_warhead AND Lock20_dead_code_pct == 0.0",
+        "rejected_alternatives": [
+          "Silent TARGET_PROFILES.get fallback to gemini4",
+          "Blind tail slicing on AFMC-RADAR micro_warhead"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/afmc-lang@7c72c62",
+          "$FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md"
+        ],
+        "source_layer": "build-session",
+        "content": "Hardening AFMC v1.1.1 to blind-reliable production grade verified by independent external zero-trust auditors"
+      }
+    },
+    {
+      "id": "src/afmc_lang/compiler/pipeline.py:compile_source",
+      "type": "entity",
+      "properties": {
+        "name": "src/afmc_lang/compiler/pipeline.py:compile_source",
+        "content": "src/afmc_lang/compiler/pipeline.py:compile_source"
+      }
+    },
+    {
+      "id": "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+      "type": "entity",
+      "properties": {
+        "name": "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+        "content": "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa"
+      }
+    },
+    {
+      "id": "src/afmc_lang/compiler/lexer.py:tokenize",
+      "type": "entity",
+      "properties": {
+        "name": "src/afmc_lang/compiler/lexer.py:tokenize",
+        "content": "src/afmc_lang/compiler/lexer.py:tokenize"
+      }
+    },
+    {
+      "id": "src/afmc_lang/emitters/launchers.py:_emit_radar",
+      "type": "entity",
+      "properties": {
+        "name": "src/afmc_lang/emitters/launchers.py:_emit_radar",
+        "content": "src/afmc_lang/emitters/launchers.py:_emit_radar"
+      }
+    },
+    {
+      "id": "category_compiler-security-and-reachability",
+      "type": "category",
+      "properties": {
+        "name": "compiler-security-and-reachability",
+        "content": "category_compiler-security-and-reachability"
+      }
+    },
+    {
+      "id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "type": "decision",
+      "properties": {
+        "category": "audit-retraction",
+        "outcome": "RETRACTED_AND_QUARANTINED: Overnight AFMC v1.1.1 quarantined to _quarantine_2026-12-17/repos/afmc-lang; afmc_bench_v3 ran 0 LLM trials (spoofed bundle.ok) and textbook failed CST2 + 9/17 external links.",
+        "confidence": 1.0,
+        "timestamp": 1797514268.792075,
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed clean-slate quarantine (A2).\n[INVARIANT] afmc_production_verified == FALSE UNTIL real_live_llm_acp_bench_and_e2e_ef_runtime_proven\n[REJECTED_ALTERNATIVES] Prior decision 4161b180-c430-4afd-afac-53353bd16757: AFMC v1.1.1 @ 7c72c62 verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-1b (197 pytest, 11 bun/289 asserts, 22/22 boilerplate, 17+10 textbook, Lock-20 35/35=0% dead)\n[EVIDENCE] $FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md, $FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md",
+        "recorded_at": "2026-12-17T13:31:08.794897",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "src/afmc_lang/compiler/pipeline.py:compile_source",
+          "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+          "src/afmc_lang/compiler/lexer.py:tokenize",
+          "src/afmc_lang/emitters/launchers.py:_emit_radar"
+        ],
+        "invariant_expr": "afmc_production_verified == FALSE UNTIL real_live_llm_acp_bench_and_e2e_ef_runtime_proven",
+        "rejected_alternatives": [
+          "Prior decision 4161b180-c430-4afd-afac-53353bd16757: AFMC v1.1.1 @ 7c72c62 verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-1b (197 pytest, 11 bun/289 asserts, 22/22 boilerplate, 17+10 textbook, Lock-20 35/35=0% dead)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+          "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+        ],
+        "source_layer": "explicit-override",
+        "content": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1"
+      }
+    },
+    {
+      "id": "category_audit-retraction",
+      "type": "category",
+      "properties": {
+        "name": "audit-retraction",
+        "content": "category_audit-retraction"
+      }
+    },
+    {
+      "id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "type": "decision",
+      "properties": {
+        "category": "audit-retraction",
+        "outcome": "QUARANTINED_CLEAN_SLATE: Overnight afmc-lang v1.0.0 repo, AFMC-Firmware-Edition-v1.0 boilerplate, and drifted AU: AFMC graph moved to _quarantine_2026-12-17/ per operator A2/A3 clean-slate reset.",
+        "confidence": 1.0,
+        "timestamp": 1797514270.434594,
+        "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate quarantine to rebuild properly on JESL v3 + Psychoscript + Effect-TS + ACEF.\n[INVARIANT] afmc_v1_toolchain_active == FALSE UNTIL afmc_test_sublibrary_and_jesl_v3_rebuilt\n[REJECTED_ALTERNATIVES] Prior decision d029da5c-ad50-4f99-8291-4023fbc3ecd9: Shipped AFMC v1.0.0 (tag afmc-v1.0.0 @ 9bf4245) per OR-12: pure zero-dep Python 5-stage deterministic compiler, 6 Weight-Computer ABIs, J4 PROM programmer fulfilling WO-07 with pure multi-die split (OUT_ISA/OUT_JESL/OUT_MPSE/OUT_RING0/OUT_SWARM_CONDUIT/OUT_ACEF/OUT_EXT_*), TypeScript @afmc/sdk + live AetherCircuit bridge (11 bun tests / 289 assertions), 17/17 upgraded U23/J5 AetherMachine firmware dies, ACEF CodeMode + Effect-TS 4.2.1 Web-App + Skill integrations, AFMC-Firmware-Edition-v1.0 boilerplate (22/22 bringup), /afmc-warhead-writing skill, and Primary-Agent Definitive Textbook v1.0.1 (17/17 + 10/10 verified), while keeping live AGENTS.md/GEMINI.md byte-identical (OR-10).\n[EVIDENCE] $FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md, $FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md",
+        "recorded_at": "2026-12-17T13:31:10.434614",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "afmc_lang.compiler.pipeline",
+          "afmc_lang.emitters.aether_j4",
+          "afmc_lang.integrations.codemode_bridge",
+          "afmc_lang.integrations.webapp_architecture",
+          "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+        ],
+        "invariant_expr": "afmc_v1_toolchain_active == FALSE UNTIL afmc_test_sublibrary_and_jesl_v3_rebuilt",
+        "rejected_alternatives": [
+          "Prior decision d029da5c-ad50-4f99-8291-4023fbc3ecd9: Shipped AFMC v1.0.0 (tag afmc-v1.0.0 @ 9bf4245) per OR-12: pure zero-dep Python 5-stage deterministic compiler, 6 Weight-Computer ABIs, J4 PROM programmer fulfilling WO-07 with pure multi-die split (OUT_ISA/OUT_JESL/OUT_MPSE/OUT_RING0/OUT_SWARM_CONDUIT/OUT_ACEF/OUT_EXT_*), TypeScript @afmc/sdk + live AetherCircuit bridge (11 bun tests / 289 assertions), 17/17 upgraded U23/J5 AetherMachine firmware dies, ACEF CodeMode + Effect-TS 4.2.1 Web-App + Skill integrations, AFMC-Firmware-Edition-v1.0 boilerplate (22/22 bringup), /afmc-warhead-writing skill, and Primary-Agent Definitive Textbook v1.0.1 (17/17 + 10/10 verified), while keeping live AGENTS.md/GEMINI.md byte-identical (OR-10)."
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+          "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+        ],
+        "source_layer": "explicit-override",
+        "content": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine"
+      }
+    },
+    {
+      "id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "type": "decision",
+      "properties": {
+        "category": "production-verification",
+        "outcome": "VERIFIED PRODUCTION READY & LIVE ON HOST: afmc-v2@d522c8f (32/32 pytest, live ~/.local/bin/afmc check fic_l1_boot_conduit.afmc ok=true l1_bytes=553, FATE v3.33 Theatricality Audit Gate 0/0 rejections, ARG v3.10 Anti-Regression Gate 0 micro / 0 Key-2 / 0 code-level macro findings, RELEASE_GATE_UNLOCKED, SPG v4 ok=True viols=0).",
+        "confidence": 0.99,
+        "timestamp": 1798118324.901184,
+        "scenario": "Live zero-trust & FATE v3.33 production readiness verification of afmc-v2",
+        "decision_maker": "local-session",
+        "reasoning": "Re-verified live under FATE v3.33 (fcb4e2a) and ARG v3.10 (eee767f) with zero swallows, zero regressions, and live CLI validation against the production FIC L1 boot conduit.\n[INVARIANT] afmc_v2_pytest == 32/32 AND afmc_check_l1_bytes <= 950 AND theatricality_v333_rejections == 0 AND arg_v310_code_regressions == 0\n[REJECTED_ALTERNATIVES] Assuming v3.7 pass held under FATE v3.33 without fresh live re-audit\n[EVIDENCE] $FRACTAL_HOME/packages/afmc-v2/DEPLOY.sh, $FRACTAL_HOME/packages/afmc-v2@d522c8f",
+        "recorded_at": "2026-12-24T13:18:44.901197",
+        "project": "afmc",
+        "lifecycle": "SEALED",
+        "weight_tier": "W3",
+        "creator_session": "local-session",
+        "bound_symbols": [
+          "src/afmc_v2/cli.py:main",
+          "src/afmc_v2/parser.py:_Parser.parse"
+        ],
+        "invariant_expr": "afmc_v2_pytest == 32/32 AND afmc_check_l1_bytes <= 950 AND theatricality_v333_rejections == 0 AND arg_v310_code_regressions == 0",
+        "rejected_alternatives": [
+          "Assuming v3.7 pass held under FATE v3.33 without fresh live re-audit"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/afmc-v2/DEPLOY.sh",
+          "$FRACTAL_HOME/packages/afmc-v2@d522c8f"
+        ],
+        "source_layer": "build-session",
+        "content": "Live zero-trust & FATE v3.33 production readiness verification of afmc-v2"
+      }
+    },
+    {
+      "id": "src/afmc_v2/cli.py:main",
+      "type": "entity",
+      "properties": {
+        "name": "src/afmc_v2/cli.py:main",
+        "content": "src/afmc_v2/cli.py:main"
+      }
+    },
+    {
+      "id": "src/afmc_v2/parser.py:_Parser.parse",
+      "type": "entity",
+      "properties": {
+        "name": "src/afmc_v2/parser.py:_Parser.parse",
+        "content": "src/afmc_v2/parser.py:_Parser.parse"
+      }
+    },
+    {
+      "id": "category_production-verification",
+      "type": "category",
+      "properties": {
+        "name": "production-verification",
+        "content": "category_production-verification"
+      }
+    },
+    {
+      "id": "maker_local-session",
+      "type": "decision_maker",
+      "properties": {
+        "name": "local-session",
+        "content": "maker_local-session"
+      }
+    },
+    {
+      "id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "type": "decision",
+      "properties": {
+        "category": "afmc-v3-bytecode-vm-architecture",
+        "outcome": "AFMC v3 Phase 1 architecture locked: pure zero-dep synchronous TS 36-opcode bytecode VM (src/vm/) embedding 10 native MPSE+FAC+FTA math opcodes directly composing @fac/core, UnloadedSlice L2 demand-paging MMU (tier1_local<=1, tier2_mcp<=2), and Psychoscript-style LABELS taint/provenance engine (WEIGHT_UNVERIFIED -> RING0_PROVEN), wrapped by an Effect-TS Ring-0 Driver Shell on Bun (src/driver/ over @fac/brain-core + fac-effect + psychoscript/effect) with zero-bytecode AFMC1 snapshots and AFMC_ROUNDTRIP=1 gate. CAD Blueprint passed validator.py (77.3% schematics, 38/40 cols) and spec_audit (0/8 failed).",
+        "confidence": 0.98,
+        "timestamp": 1798390840.187269,
+        "scenario": "Architecting AFMC v3 Dual-Plane Bytecode VM after auditing anomalyco/psychoscript v0.21.0 and live Dec-27 @fac/core + @fac/brain-core substrates",
+        "decision_maker": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "reasoning": "Keeping src/vm/ pure synchronous eliminates 10x-50x per-opcode Effect fiber overhead, enables clean safe-point zero-bytecode AFMC1 snapshots, and guarantees 1:1 golden-recording parity for Phase 2 native porting, while the outer Effect-TS Driver Shell provides typed errors, fiber cancellation, and native integration with @fac/brain-core and fac-effect (mirroring AnomalyCo's psychoscript src/vm.ts + src/effect/ split).\n[INVARIANT] src_vm_effect_or_io_imports == 0 AND in_vm_math_subprocesses == 0 AND afmc_roundtrip_drift == 0 AND untrusted_emit_verdict == ABORT\n[REJECTED_ALTERNATIVES] Running Effect-TS fibers inside the inner bytecode opcode dispatch loop; Keeping AFMC as a static text emitter shelling out to jesl-v3 subprocesses for math verification; Dropping Effect-TS in the outer driver in favor of ad-hoc Promise wrappers\n[EVIDENCE] $FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:1-730, $FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts:1-95, $FRACTAL_HOME/packages/fractal-architecture-core/brain-core/src/index.ts:1-18",
+        "recorded_at": "2026-12-27T17:00:40.190277",
+        "project": "afmc",
+        "lifecycle": "PROVISIONAL",
+        "weight_tier": "W5",
+        "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "bound_symbols": [
+          "afmc_v3.vm.AfmcVm",
+          "afmc_v3.vm.math_kernel",
+          "afmc_v3.vm.label_engine",
+          "afmc_v3.vm.fis_mmu",
+          "afmc_v3.driver.AfmcDriver",
+          "afmc_v3.data.Afmc1Snapshot"
+        ],
+        "invariant_expr": "src_vm_effect_or_io_imports == 0 AND in_vm_math_subprocesses == 0 AND afmc_roundtrip_drift == 0 AND untrusted_emit_verdict == ABORT",
+        "rejected_alternatives": [
+          "Running Effect-TS fibers inside the inner bytecode opcode dispatch loop",
+          "Keeping AFMC as a static text emitter shelling out to jesl-v3 subprocesses for math verification",
+          "Dropping Effect-TS in the outer driver in favor of ad-hoc Promise wrappers"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:1-730",
+          "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts:1-95",
+          "$FRACTAL_HOME/packages/fractal-architecture-core/brain-core/src/index.ts:1-18"
+        ],
+        "source_layer": "afmc-v3-blueprint",
+        "content": "Architecting AFMC v3 Dual-Plane Bytecode VM after auditing anomalyco/psychoscript v0.21.0 and live Dec-27 @fac/core + @fac/brain-core substrates"
+      }
+    },
+    {
+      "id": "afmc_v3.vm.AfmcVm",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.vm.AfmcVm",
+        "content": "afmc_v3.vm.AfmcVm"
+      }
+    },
+    {
+      "id": "afmc_v3.vm.math_kernel",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.vm.math_kernel",
+        "content": "afmc_v3.vm.math_kernel"
+      }
+    },
+    {
+      "id": "afmc_v3.vm.label_engine",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.vm.label_engine",
+        "content": "afmc_v3.vm.label_engine"
+      }
+    },
+    {
+      "id": "afmc_v3.vm.fis_mmu",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.vm.fis_mmu",
+        "content": "afmc_v3.vm.fis_mmu"
+      }
+    },
+    {
+      "id": "afmc_v3.driver.AfmcDriver",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.driver.AfmcDriver",
+        "content": "afmc_v3.driver.AfmcDriver"
+      }
+    },
+    {
+      "id": "afmc_v3.data.Afmc1Snapshot",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.data.Afmc1Snapshot",
+        "content": "afmc_v3.data.Afmc1Snapshot"
+      }
+    },
+    {
+      "id": "category_afmc-v3-bytecode-vm-architecture",
+      "type": "category",
+      "properties": {
+        "name": "afmc-v3-bytecode-vm-architecture",
+        "content": "category_afmc-v3-bytecode-vm-architecture"
+      }
+    },
+    {
+      "id": "maker_d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "type": "decision_maker",
+      "properties": {
+        "name": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "content": "maker_d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b"
+      }
+    },
+    {
+      "id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "type": "decision",
+      "properties": {
+        "category": "afmc-v3-phase2-native-toolchain",
+        "outcome": "AFMC v3 Phase 2 native port locked to Dual-Toolchain Portable Standard C++23: ftlc 0.4.28 (rysana-os/ftlc) for 41x faster -O3 inner-loop agent dev, --diagnostics-format=json, --diff-opt UB checks, and static standalone afmc-vm CLI binaries; paired with clang++ (-O3 -shared -fPIC -fsanitize=address,undefined) for Bun/Python C-ABI .so/.dylib shared libraries and production memory-safety CI, pinned 1:1 against Phase 1 frozen golden conformance JSON recordings. Blood 0.0.19 deferred as optional Phase 3 target until 1.0 back-compat stability; Rust excluded per operator directive.",
+        "confidence": 0.98,
+        "timestamp": 1798390841.518682,
+        "scenario": "Selecting Phase 2 native compilation target for AFMC v3 pure sync VM core after Phase 1 Effect-TS/Bun reaches production grade",
+        "decision_maker": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "reasoning": "Primary-source audit of ftlc 0.4.28 (docs/differences.md:10-20) proved ftlc emits static executables only (no shared libraries; dlopen returns null; UBSan only, no ASan), while blood/SKILL.md:13 explicitly warns pre-alpha 0.0.19 has zero back-compat before 1.0 (5 breaking upgrades in psychoscript-upstream from 0.0.14 to 0.0.19). Writing portable standard C++23 captures FTLC's 41x agent build velocity AND Clang's .so C-ABI, SIMD/AVX-512 tensor throughput, and ASan/UBSan production scaling with zero vendor lock-in.\n[INVARIANT] phase2_lang == 'ISO_CPP23' AND ftlc_static_cli_golden_parity == 1.0 AND clang_shared_so_asan_ubsan_pass == True AND blood_prealpha_prod_lockin == False\n[REJECTED_ALTERNATIVES] Rust Phase 2 port (explicitly excluded by operator); Betting Phase 2 production foundation exclusively on pre-alpha Blood 0.0.19 (no back-compat before 1.0); Using ftlc alone without clang++ (incapable of emitting .so shared libraries or running ASan)\n[EVIDENCE] $FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:540-575, $FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:230-265",
+        "recorded_at": "2026-12-27T17:00:41.518700",
+        "project": "afmc",
+        "lifecycle": "PROVISIONAL",
+        "weight_tier": "W5",
+        "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "bound_symbols": [
+          "afmc_v3.native.cpp23_core",
+          "toolchain.ftlc_0_4_28",
+          "toolchain.clang_shared_asan",
+          "toolchain.blood_0_0_19_deferred"
+        ],
+        "invariant_expr": "phase2_lang == 'ISO_CPP23' AND ftlc_static_cli_golden_parity == 1.0 AND clang_shared_so_asan_ubsan_pass == True AND blood_prealpha_prod_lockin == False",
+        "rejected_alternatives": [
+          "Rust Phase 2 port (explicitly excluded by operator)",
+          "Betting Phase 2 production foundation exclusively on pre-alpha Blood 0.0.19 (no back-compat before 1.0)",
+          "Using ftlc alone without clang++ (incapable of emitting .so shared libraries or running ASan)"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:540-575",
+          "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:230-265"
+        ],
+        "source_layer": "afmc-v3-blueprint",
+        "content": "Selecting Phase 2 native compilation target for AFMC v3 pure sync VM core after Phase 1 Effect-TS/Bun reaches production grade"
+      }
+    },
+    {
+      "id": "afmc_v3.native.cpp23_core",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.native.cpp23_core",
+        "content": "afmc_v3.native.cpp23_core"
+      }
+    },
+    {
+      "id": "toolchain.ftlc_0_4_28",
+      "type": "entity",
+      "properties": {
+        "name": "toolchain.ftlc_0_4_28",
+        "content": "toolchain.ftlc_0_4_28"
+      }
+    },
+    {
+      "id": "toolchain.clang_shared_asan",
+      "type": "entity",
+      "properties": {
+        "name": "toolchain.clang_shared_asan",
+        "content": "toolchain.clang_shared_asan"
+      }
+    },
+    {
+      "id": "toolchain.blood_0_0_19_deferred",
+      "type": "entity",
+      "properties": {
+        "name": "toolchain.blood_0_0_19_deferred",
+        "content": "toolchain.blood_0_0_19_deferred"
+      }
+    },
+    {
+      "id": "category_afmc-v3-phase2-native-toolchain",
+      "type": "category",
+      "properties": {
+        "name": "afmc-v3-phase2-native-toolchain",
+        "content": "category_afmc-v3-phase2-native-toolchain"
+      }
+    },
+    {
+      "id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "type": "decision",
+      "properties": {
+        "category": "loop-transformer-math-compilation",
+        "outcome": "Single .afmc Math IR compiles simultaneously into Loop-Transformer-aligned M_Theta microcode (<=1024B targeting GLM-5.4 26+28x2+24 IndexShare+128t window, Huginn additive prelude re-injection, Ouro key-drift defense, Loop-Behind prefix compounding, externalized Popescu halting) and native .afmbc MPSE+FAC+FTA opcodes; Day-1 verification locked to 4 parallel live proving tracks (Track 1 STTGF toy-test castrator, Track 2 FIC/AUCS demand-paged boot, Track 3 Coding Egress Interlock + AFMC_ROUNDTRIP=1, Track 4 AFMC-FCP math coroutine). Distilled into 3,000-line 4D Tesseract Knowledge-Graph Bible (16 Core Nodes, 32 Edges, 12 Plug-In Sockets).",
+        "confidence": 0.98,
+        "timestamp": 1798390842.605788,
+        "scenario": "Aligning AFMC v3 compilation and Day-1 proving tracks directly to open-source Loop Transformer runtime physics (GLM-5.4 / Ouro / Huginn)",
+        "decision_maker": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "reasoning": "2025-2026 frontier open-weights Loop Transformer research (GLM-5.4, Ouro, Huginn, Jacobian Lens Dec 2026, Loop-Behind Nov 2026, Adaptive Depth Jul 2026, LoopFormer ICLR 2026) proves looped transformers operate as latent fixed-point solvers whose Pass-1 Prelude anchors and sparse routing indices govern Pass 2+ convergence. Compiling MPSE+FAC+FTA math directly into sharp Pass-1 attractors AND matching Ring-0 VM opcodes eliminates prose ambiguity and subprocess overhead simultaneously.\n[INVARIANT] single_math_ir_emits_m_theta_and_afmbc == True AND l1_bytes <= 1024 AND pass1_triggers_in_tokens_0_15 == True AND day1_proving_tracks == 4\n[REJECTED_ALTERNATIVES] Describing mathematical constraints informally in prose while verifying via external subprocess scripts; Validating the v3 VM against synthetic 2+2 toy unit tests instead of 4 real proving tracks\n[EVIDENCE] $FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:1-3000, $FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:200-480",
+        "recorded_at": "2026-12-27T17:00:42.605811",
+        "project": "afmc",
+        "lifecycle": "PROVISIONAL",
+        "weight_tier": "W5",
+        "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+        "bound_symbols": [
+          "afmc_v3.compiler.loop_emit",
+          "afmc_v3.compiler.bytecode_emit",
+          "afmc_v3.proving.four_tracks",
+          "tesseract.loop_transformers_bible"
+        ],
+        "invariant_expr": "single_math_ir_emits_m_theta_and_afmbc == True AND l1_bytes <= 1024 AND pass1_triggers_in_tokens_0_15 == True AND day1_proving_tracks == 4",
+        "rejected_alternatives": [
+          "Describing mathematical constraints informally in prose while verifying via external subprocess scripts",
+          "Validating the v3 VM against synthetic 2+2 toy unit tests instead of 4 real proving tracks"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:1-3000",
+          "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:200-480"
+        ],
+        "source_layer": "afmc-v3-blueprint",
+        "content": "Aligning AFMC v3 compilation and Day-1 proving tracks directly to open-source Loop Transformer runtime physics (GLM-5.4 / Ouro / Huginn)"
+      }
+    },
+    {
+      "id": "afmc_v3.compiler.loop_emit",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.compiler.loop_emit",
+        "content": "afmc_v3.compiler.loop_emit"
+      }
+    },
+    {
+      "id": "afmc_v3.compiler.bytecode_emit",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.compiler.bytecode_emit",
+        "content": "afmc_v3.compiler.bytecode_emit"
+      }
+    },
+    {
+      "id": "afmc_v3.proving.four_tracks",
+      "type": "entity",
+      "properties": {
+        "name": "afmc_v3.proving.four_tracks",
+        "content": "afmc_v3.proving.four_tracks"
+      }
+    },
+    {
+      "id": "tesseract.loop_transformers_bible",
+      "type": "entity",
+      "properties": {
+        "name": "tesseract.loop_transformers_bible",
+        "content": "tesseract.loop_transformers_bible"
+      }
+    },
+    {
+      "id": "category_loop-transformer-math-compilation",
+      "type": "category",
+      "properties": {
+        "name": "loop-transformer-math-compilation",
+        "content": "category_loop-transformer-math-compilation"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "a52f595e-2d5f-575a-94f1-ee7015d3b86d",
+      "familyId": "a52f595e-2d5f-575a-94f1-ee7015d3b86d",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "AFMC",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "20909293-11c2-599b-8c0b-e5a29d8e6206",
+      "familyId": "20909293-11c2-599b-8c0b-e5a29d8e6206",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "WeightComputers",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "8eb45bdf-bff9-56aa-ab12-6e10d480ecb4",
+      "familyId": "8eb45bdf-bff9-56aa-ab12-6e10d480ecb4",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "ASS",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b8d65f93-5552-57ed-b5db-96866c1c6c2a",
+      "familyId": "b8d65f93-5552-57ed-b5db-96866c1c6c2a",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "JESL",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "be392039-31b0-5fbe-b609-57875e990372",
+      "familyId": "be392039-31b0-5fbe-b609-57875e990372",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "MPSE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "99fdd6b8-7443-5048-ab19-4577274f2672",
+      "familyId": "99fdd6b8-7443-5048-ab19-4577274f2672",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "AFMC-WC-01",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e3e21efb-6935-531f-bb5b-8eed6012f155",
+      "familyId": "e3e21efb-6935-531f-bb5b-8eed6012f155",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "WeightComputer",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "002d78a6-642c-5f39-9063-a60a1e4f77e5",
+      "familyId": "002d78a6-642c-5f39-9063-a60a1e4f77e5",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "compile_afmc",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "0e3d56ed-52e4-5a98-b8f6-b07350bd82ab",
+      "familyId": "0e3d56ed-52e4-5a98-b8f6-b07350bd82ab",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "SOCKET_CAGE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "33b8d584-bc44-5035-8724-ed520c40475d",
+      "familyId": "33b8d584-bc44-5035-8724-ed520c40475d",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "category_weight_computer_ontology",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "62168b4e-7ddc-52ea-abd4-7e4d0d9f2087",
+      "familyId": "62168b4e-7ddc-52ea-abd4-7e4d0d9f2087",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "7a59d10f-ecca-5dc6-8d83-3d098235109b",
+      "familyId": "7a59d10f-ecca-5dc6-8d83-3d098235109b",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "AFMC",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "3ebee27e-5540-5527-8dc2-d7715fc900d1",
+      "familyId": "3ebee27e-5540-5527-8dc2-d7715fc900d1",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "DeepSeekMoE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "0d8ab7e9-7087-5b7a-bca3-2171e19e8f88",
+      "familyId": "0d8ab7e9-7087-5b7a-bca3-2171e19e8f88",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "MoE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "33036ec7-18dd-51ed-9a93-08c73ff6df65",
+      "familyId": "33036ec7-18dd-51ed-9a93-08c73ff6df65",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "RLVR",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "6603fc68-b20d-51ae-9fd9-4f11a91f566f",
+      "familyId": "6603fc68-b20d-51ae-9fd9-4f11a91f566f",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "AFMC-WC-02",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "a4f96425-1522-5043-93dd-12681c194ffb",
+      "familyId": "a4f96425-1522-5043-93dd-12681c194ffb",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "MoERouter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "1da2dc23-76da-5141-aaac-7719a3edca4f",
+      "familyId": "1da2dc23-76da-5141-aaac-7719a3edca4f",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "CanonicalOps",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "fade5314-4b76-51ce-ad63-fdef12edb4b4",
+      "familyId": "fade5314-4b76-51ce-ad63-fdef12edb4b4",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "category_moe_routing_physics",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "be6d3949-3c94-575a-8ec7-fca4f88fbe69",
+      "familyId": "be6d3949-3c94-575a-8ec7-fca4f88fbe69",
+      "source_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "f7f97c70-02b1-5e96-8597-a677b9ff9e5b",
+      "familyId": "f7f97c70-02b1-5e96-8597-a677b9ff9e5b",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "DeepSeek",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "579ed951-5be1-5cfd-a33a-ac5645ec930a",
+      "familyId": "579ed951-5be1-5cfd-a33a-ac5645ec930a",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "KimiK3",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "8a437abc-d8a0-54b8-811c-3ed0ddcca1c7",
+      "familyId": "8a437abc-d8a0-54b8-811c-3ed0ddcca1c7",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "GLM54",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "fc33cbdc-d033-5b1d-85df-f8b2cde05e26",
+      "familyId": "fc33cbdc-d033-5b1d-85df-f8b2cde05e26",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "AFMC",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "134a3b5e-c1dc-5850-9164-50a081ded451",
+      "familyId": "134a3b5e-c1dc-5850-9164-50a081ded451",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "AFMC-WC-03",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "43ef8b07-bdc4-5735-bfb9-69b02ee44c26",
+      "familyId": "43ef8b07-bdc4-5735-bfb9-69b02ee44c26",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "emit_target",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "b70ed06a-a659-5397-9f65-ad663da893b2",
+      "familyId": "b70ed06a-a659-5397-9f65-ad663da893b2",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "EngramLaw",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "1a7e623a-957e-53e9-a930-facf620b9836",
+      "familyId": "1a7e623a-957e-53e9-a930-facf620b9836",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "KDALaw",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "3ac37490-ab20-5ab9-a48c-e135f076ffdc",
+      "familyId": "3ac37490-ab20-5ab9-a48c-e135f076ffdc",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "LoopPass1Law",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "d60b9686-d618-57db-b21d-b7ac8c1709f5",
+      "familyId": "d60b9686-d618-57db-b21d-b7ac8c1709f5",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "category_frontier_hardware_laws",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "f93eb2d6-8d8a-526b-957d-fa4db8f0f40d",
+      "familyId": "f93eb2d6-8d8a-526b-957d-fa4db8f0f40d",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "df179d0e-1cfd-52d7-9540-5dc3fb646336",
+      "familyId": "df179d0e-1cfd-52d7-9540-5dc3fb646336",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "AFMC",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "dfd79ba0-8f4a-52b7-9b3f-29709c3af555",
+      "familyId": "dfd79ba0-8f4a-52b7-9b3f-29709c3af555",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "Hydrogen",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "08f0139f-8afa-5e20-b2b0-941d7525ca90",
+      "familyId": "08f0139f-8afa-5e20-b2b0-941d7525ca90",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "Neon",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "10ce0172-92ba-5c79-a51e-51691f573912",
+      "familyId": "10ce0172-92ba-5c79-a51e-51691f573912",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "AFMC-BENCH",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "1e4ff6dc-7126-5ca4-bda2-7556df97692d",
+      "familyId": "1e4ff6dc-7126-5ca4-bda2-7556df97692d",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "AFMC-WC-04",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "80ece65d-6f4b-5899-98c4-62f3842ebfcb",
+      "familyId": "80ece65d-6f4b-5899-98c4-62f3842ebfcb",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "HydrogenCliff",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "72b1589a-341c-540e-95f2-51f638c413a8",
+      "familyId": "72b1589a-341c-540e-95f2-51f638c413a8",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "ArmF_ProseInFence",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "5af01fd6-51e3-50e8-92f4-2a5738d5db8b",
+      "familyId": "5af01fd6-51e3-50e8-92f4-2a5738d5db8b",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "ArmG_ISA_NoFence",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d93faaef-15ed-5b99-9a7d-84e6197d0f86",
+      "familyId": "d93faaef-15ed-5b99-9a7d-84e6197d0f86",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "category_causal_manifold_physics",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "156a4fcf-ea70-598d-bce2-b0d07b547a3b",
+      "familyId": "156a4fcf-ea70-598d-bce2-b0d07b547a3b",
+      "source_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "ec8bf5c9-2b2a-5985-b45e-9d87967a5862",
+      "familyId": "ec8bf5c9-2b2a-5985-b45e-9d87967a5862",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "AFMC",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "aa0fb56e-5c4c-5340-8a9f-fb5eb0c2bb70",
+      "familyId": "aa0fb56e-5c4c-5340-8a9f-fb5eb0c2bb70",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "FIS.BOOT",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "67f9da17-7b5a-580b-947e-a9d77387b74b",
+      "familyId": "67f9da17-7b5a-580b-947e-a9d77387b74b",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "EpochSeal",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "0d39433a-7ca0-5b5c-94fc-f74de7c0d30b",
+      "familyId": "0d39433a-7ca0-5b5c-94fc-f74de7c0d30b",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "Neon",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "beb05866-83ef-5f76-a150-bcdca0957030",
+      "familyId": "beb05866-83ef-5f76-a150-bcdca0957030",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "AFMC-WC-05",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "ef847666-a248-5cb7-9322-00c5754e977b",
+      "familyId": "ef847666-a248-5cb7-9322-00c5754e977b",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "ArmE_FastISA",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "60edc8d6-b059-5e33-8fd1-8b2030cbd313",
+      "familyId": "60edc8d6-b059-5e33-8fd1-8b2030cbd313",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "ArmH_BootOnlyISA",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "2b5c9ed0-d951-5015-a05a-921e90cc6a71",
+      "familyId": "2b5c9ed0-d951-5015-a05a-921e90cc6a71",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "LINT-03",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b44eb840-7d7b-5477-a54d-01f02b1c68b6",
+      "familyId": "b44eb840-7d7b-5477-a54d-01f02b1c68b6",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "category_memory_hierarchy_and_budgets",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "7880adc4-b2db-5642-8bb5-c53a93c22b55",
+      "familyId": "7880adc4-b2db-5642-8bb5-c53a93c22b55",
+      "source_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "321dc9ed-d633-575c-af54-68cad7b9451a",
+      "familyId": "321dc9ed-d633-575c-af54-68cad7b9451a",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "AFMC",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d064a0bc-8930-505b-be4d-405fb27b4493",
+      "familyId": "d064a0bc-8930-505b-be4d-405fb27b4493",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "ASS",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c000dc5b-c6f0-5851-a3bd-15202f7fcd2b",
+      "familyId": "c000dc5b-c6f0-5851-a3bd-15202f7fcd2b",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "JESL",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "3815b6a7-3b2c-5206-a07f-61d44e6e6ed2",
+      "familyId": "3815b6a7-3b2c-5206-a07f-61d44e6e6ed2",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "MPSE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "a75f299b-741d-5d58-8677-fb050c0ff52a",
+      "familyId": "a75f299b-741d-5d58-8677-fb050c0ff52a",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "AFMC-LANG-01",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "83f52c1f-b334-508e-85db-9c99d6c73353",
+      "familyId": "83f52c1f-b334-508e-85db-9c99d6c73353",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "INGRESS_PIN",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e86e1451-a472-5f28-b925-abd8e1529b0d",
+      "familyId": "e86e1451-a472-5f28-b925-abd8e1529b0d",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "EGRESS_SOCKET_CAGE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "cad56ce8-d112-5c4a-ba46-3cfbeb967701",
+      "familyId": "cad56ce8-d112-5c4a-ba46-3cfbeb967701",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "ASS_DOC_02",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "2aec7bff-72bf-5c5a-8e60-83b635d200fd",
+      "familyId": "2aec7bff-72bf-5c5a-8e60-83b635d200fd",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "category_bidirectional_io_architecture",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "8a557475-28c9-50c0-9e29-537ad95f83a6",
+      "familyId": "8a557475-28c9-50c0-9e29-537ad95f83a6",
+      "source_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "b77709dc-e97e-51be-89b0-d9d05082ab0d",
+      "familyId": "b77709dc-e97e-51be-89b0-d9d05082ab0d",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "AFMC-LANG-02",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d0b127ce-fd96-50e9-9bf9-37f3dae9e5cb",
+      "familyId": "d0b127ce-fd96-50e9-9bf9-37f3dae9e5cb",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "EBNF_Grammar",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c2ec9a96-9b75-523e-8ef8-f6536d084e3b",
+      "familyId": "c2ec9a96-9b75-523e-8ef8-f6536d084e3b",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "12_ISA_Opcodes",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "f620ff49-165e-502a-abf1-91de2b9d785a",
+      "familyId": "f620ff49-165e-502a-abf1-91de2b9d785a",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "Dialect_Embedding",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "1747a01a-5319-5cc3-b523-35b053eca531",
+      "familyId": "1747a01a-5319-5cc3-b523-35b053eca531",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "MPSE_Dialect",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "2dd03a05-feb9-58ec-b8fa-293028a70e0d",
+      "familyId": "2dd03a05-feb9-58ec-b8fa-293028a70e0d",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "JESL_Dialect",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "5004b37c-6d1b-51ff-a756-ff9c97e5ca03",
+      "familyId": "5004b37c-6d1b-51ff-a756-ff9c97e5ca03",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "Ext_Dialect",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "0fcee4d9-06c2-502a-badb-cb1efd2a1fb6",
+      "familyId": "0fcee4d9-06c2-502a-badb-cb1efd2a1fb6",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "afmc.grammar.ebnf",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "29afe4a6-dc85-5b89-8bcd-f0da6e43ff56",
+      "familyId": "29afe4a6-dc85-5b89-8bcd-f0da6e43ff56",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "afmc.isa.opcodes_12",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "f9564022-2714-51da-a5e1-b661deb93d47",
+      "familyId": "f9564022-2714-51da-a5e1-b661deb93d47",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "afmc.dialect.mpse_block",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9fd4e806-9832-5e59-bfee-98e02f6dd688",
+      "familyId": "9fd4e806-9832-5e59-bfee-98e02f6dd688",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "afmc.dialect.jesl_block",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "8befe1d6-aeed-53c0-b1f2-f6c0291ebe8e",
+      "familyId": "8befe1d6-aeed-53c0-b1f2-f6c0291ebe8e",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "afmc.dialect.ext_block",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9ef55120-1690-5e1e-a901-d57b1f40a79e",
+      "familyId": "9ef55120-1690-5e1e-a901-d57b1f40a79e",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "category_language-isa-specification",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "a9f7355c-a668-5639-be29-8cb017b65d9f",
+      "familyId": "a9f7355c-a668-5639-be29-8cb017b65d9f",
+      "source_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "52f9da2d-9d4e-5f0f-b30a-84aa27d841d5",
+      "familyId": "52f9da2d-9d4e-5f0f-b30a-84aa27d841d5",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "AFMC-LANG-03",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c7130165-7c9d-56a6-8450-d093c5388955",
+      "familyId": "c7130165-7c9d-56a6-8450-d093c5388955",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "AFMC_Compiler",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d00b9123-4303-5d3f-8280-0e8f799649d7",
+      "familyId": "d00b9123-4303-5d3f-8280-0e8f799649d7",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "AFMC_Linter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "518a53aa-d0ee-5a2e-8979-10d214d28055",
+      "familyId": "518a53aa-d0ee-5a2e-8979-10d214d28055",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "LINT_01_to_08",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b5450566-c2e8-56f1-ba03-f657f0b1154c",
+      "familyId": "b5450566-c2e8-56f1-ba03-f657f0b1154c",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "Zero_LLM_Compiler",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "46a5cb5f-a1dd-583d-8d47-77c5a734100b",
+      "familyId": "46a5cb5f-a1dd-583d-8d47-77c5a734100b",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "Deterministic_SHA256_Build",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d2891462-8ed9-5797-aaef-87b203ee812c",
+      "familyId": "d2891462-8ed9-5797-aaef-87b203ee812c",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "afmc.compiler.pipeline_5stage",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "cb02218b-37c5-5352-bce6-979a09ff50dd",
+      "familyId": "cb02218b-37c5-5352-bce6-979a09ff50dd",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "afmc.linter.rules_01_to_08",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "dcddae5f-3316-5743-a396-c300f6bfd051",
+      "familyId": "dcddae5f-3316-5743-a396-c300f6bfd051",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "afmc.emitter.target_backends",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "2f846789-978c-5572-95f3-b8f1832df905",
+      "familyId": "2f846789-978c-5572-95f3-b8f1832df905",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "afmc.abi.manifest_v1",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9f524981-b2ba-5d7f-952c-aac53cfa801b",
+      "familyId": "9f524981-b2ba-5d7f-952c-aac53cfa801b",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "category_compiler-architecture",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "84c38974-ff9c-5ffe-aa70-ea47bc146075",
+      "familyId": "84c38974-ff9c-5ffe-aa70-ea47bc146075",
+      "source_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "ed4fdad1-553a-55f8-a552-8e1b9b41b89d",
+      "familyId": "ed4fdad1-553a-55f8-a552-8e1b9b41b89d",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "AFMC-LANG-04",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "8797f89c-118d-56fd-b2f5-b0118e31be74",
+      "familyId": "8797f89c-118d-56fd-b2f5-b0118e31be74",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "Ring0_SOCKET_CAGE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c4012a7b-e97f-51dd-9e77-fa13072b3239",
+      "familyId": "c4012a7b-e97f-51dd-9e77-fa13072b3239",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "AFMC_TRACE",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "ac35e091-c9de-5e2f-a27d-45168d01ebc4",
+      "familyId": "ac35e091-c9de-5e2f-a27d-45168d01ebc4",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "Four_Layer_Causal_Bisection",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "3fcd0410-f2dd-5d4c-b5f2-78d51ba0721e",
+      "familyId": "3fcd0410-f2dd-5d4c-b5f2-78d51ba0721e",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "System_One_8090",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b5c68443-4afd-5a53-9718-ee7ff08ab691",
+      "familyId": "b5c68443-4afd-5a53-9718-ee7ff08ab691",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "afmc.ring0.socket_cage",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "4a48d8df-ba83-572c-a2cd-1f0d41a3895c",
+      "familyId": "4a48d8df-ba83-572c-a2cd-1f0d41a3895c",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "afmc.trace.four_layer_bisection",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "afeb052d-074a-5a48-b85d-7f27ddc81608",
+      "familyId": "afeb052d-074a-5a48-b85d-7f27ddc81608",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "afmc.egress.jesl_v2_judge",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "6d0ef9bb-6512-5127-b1e0-aa5407a094a1",
+      "familyId": "6d0ef9bb-6512-5127-b1e0-aa5407a094a1",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "afmc.egress.ast_verifier",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "264ea6b1-2071-584f-bcc9-d06f8945042a",
+      "familyId": "264ea6b1-2071-584f-bcc9-d06f8945042a",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "category_runtime-enforcement-and-telemetry",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "67bc01bd-c946-55c1-9061-105145b9a4e8",
+      "familyId": "67bc01bd-c946-55c1-9061-105145b9a4e8",
+      "source_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "bdc26f6e-a269-5d53-b6ce-7840ea7baaec",
+      "familyId": "bdc26f6e-a269-5d53-b6ce-7840ea7baaec",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "AFMC-LANG-05",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "65af6db5-e4b5-58c4-9d9e-71bc4d9dd4df",
+      "familyId": "65af6db5-e4b5-58c4-9d9e-71bc4d9dd4df",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "Nuclear_Reactor_Warhead_Launcher_Stack",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "1f3e3839-f669-5965-bb8b-85437f1e19b3",
+      "familyId": "1f3e3839-f669-5965-bb8b-85437f1e19b3",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "Seven_AFMC_Launchers",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "4c54cd3c-6cae-514c-8cf7-6e0a9b41463a",
+      "familyId": "4c54cd3c-6cae-514c-8cf7-6e0a9b41463a",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "Two_Tier_Bootload",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e5295b69-1392-54c4-8f27-d3bf3d1aae11",
+      "familyId": "e5295b69-1392-54c4-8f27-d3bf3d1aae11",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "ArmE_FastISA",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "e65647ec-89d6-5bfd-a369-84e2a8502b4f",
+      "familyId": "e65647ec-89d6-5bfd-a369-84e2a8502b4f",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "afmc.stack.nuclear_reactor_graphs",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "f55746af-abd9-52bf-8a62-78f81867484d",
+      "familyId": "f55746af-abd9-52bf-8a62-78f81867484d",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "afmc.stack.warhead_shells",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c089abed-bc98-52be-9ff5-93b2b0e1e63c",
+      "familyId": "c089abed-bc98-52be-9ff5-93b2b0e1e63c",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "afmc.stack.seven_launchers",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "5ea78692-cc86-5a8f-8532-19a6a926448e",
+      "familyId": "5ea78692-cc86-5a8f-8532-19a6a926448e",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "afmc.stack.two_tier_bootload",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "976173ab-6aad-5744-9663-4d3bfcf194d3",
+      "familyId": "976173ab-6aad-5744-9663-4d3bfcf194d3",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "category_macro-deployment-architecture",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "874a0644-6972-5113-94f5-da0e27c46fe0",
+      "familyId": "874a0644-6972-5113-94f5-da0e27c46fe0",
+      "source_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "48a9c0d1-a6d7-565e-b6dc-cd3703af27c0",
+      "familyId": "48a9c0d1-a6d7-565e-b6dc-cd3703af27c0",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "AFMC-LANG-06",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "b8fd0536-8859-5be0-b773-9fcd9470878d",
+      "familyId": "b8fd0536-8859-5be0-b773-9fcd9470878d",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "AFMC_RSI_Loop",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "a9ffbb36-508c-5770-bcec-57c86cf7c2e1",
+      "familyId": "a9ffbb36-508c-5770-bcec-57c86cf7c2e1",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "AUCS_to_SCS_Compiler",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "2ddac93f-520c-5cc7-9e71-4300b293b68a",
+      "familyId": "2ddac93f-520c-5cc7-9e71-4300b293b68a",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "Multi_Target_Weight_ABIs",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "6da6e702-5d03-5d3e-825d-93a99562170c",
+      "familyId": "6da6e702-5d03-5d3e-825d-93a99562170c",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "FCP_Tensor_Dispatch",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "dbcde0f7-1f5e-5f51-9a3d-9828c6a937a9",
+      "familyId": "dbcde0f7-1f5e-5f51-9a3d-9828c6a937a9",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "Graph_Linker",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "a8b9fe37-8228-5f12-892b-44f9655b2206",
+      "familyId": "a8b9fe37-8228-5f12-892b-44f9655b2206",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "afmc.rsi.auto_compilation_loop",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "fe291456-aafc-5b03-bc51-75712da39a09",
+      "familyId": "fe291456-aafc-5b03-bc51-75712da39a09",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "afmc.aucs.to_scs_bridge",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "89f79284-d8f5-5986-8a7d-0f248bb43f03",
+      "familyId": "89f79284-d8f5-5986-8a7d-0f248bb43f03",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "afmc.multi_target.abi_profiles",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "fa3ca9c8-6f9f-59e7-a3f2-fb35789befcf",
+      "familyId": "fa3ca9c8-6f9f-59e7-a3f2-fb35789befcf",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "afmc.fcp.tensor_dag_dispatch",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "b674c377-ecb1-5257-8339-55f0961c69ba",
+      "familyId": "b674c377-ecb1-5257-8339-55f0961c69ba",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "afmc.linker.graph_resolver",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "f384f667-0a02-532a-9e2f-1fa31a8ab9f3",
+      "familyId": "f384f667-0a02-532a-9e2f-1fa31a8ab9f3",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "category_third-order-rsi-and-extensibility",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "71a3a9c5-3419-5ab8-8119-592e586c1515",
+      "familyId": "71a3a9c5-3419-5ab8-8119-592e586c1515",
+      "source_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "5b24519e-035f-554c-a0b5-90a1e86e350a",
+      "familyId": "5b24519e-035f-554c-a0b5-90a1e86e350a",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "AFMC-LANG-07",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "116c6672-2d6e-5c47-b3a3-bd5ac3cca4b0",
+      "familyId": "116c6672-2d6e-5c47-b3a3-bd5ac3cca4b0",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "AFMC_BENCH_Protocol",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "60290ead-d89a-5c2e-92c2-7920c161ff0f",
+      "familyId": "60290ead-d89a-5c2e-92c2-7920c161ff0f",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "Zero_Host_Contamination",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "0bad226d-d447-5cb5-bd73-33277d4efc53",
+      "familyId": "0bad226d-d447-5cb5-bd73-33277d4efc53",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "Truncation_Canary",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c70a3288-8199-5375-834f-b096cc381708",
+      "familyId": "c70a3288-8199-5375-834f-b096cc381708",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "AST_Oracle_Grading",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "9e05f3d5-03db-5774-8b6b-1966103547b1",
+      "familyId": "9e05f3d5-03db-5774-8b6b-1966103547b1",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "afmc.bench.conformance_suite",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "dc62efdd-1eca-5b91-bc43-49e38e76063e",
+      "familyId": "dc62efdd-1eca-5b91-bc43-49e38e76063e",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "afmc.bench.zero_host_contamination",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c5a20d72-8b89-5511-88f4-507c0dc09b5d",
+      "familyId": "c5a20d72-8b89-5511-88f4-507c0dc09b5d",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "afmc.bench.truncation_canary",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b9c11ff9-39a5-584a-8130-902fcc9fdc73",
+      "familyId": "b9c11ff9-39a5-584a-8130-902fcc9fdc73",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "afmc.bench.dual_tier_gate",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "ff5f1775-6fa0-5895-be1f-3e7ae803f4e4",
+      "familyId": "ff5f1775-6fa0-5895-be1f-3e7ae803f4e4",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "category_empirical-conformance-verification",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "d7313940-6654-5887-b9b9-98e873b2d0b0",
+      "familyId": "d7313940-6654-5887-b9b9-98e873b2d0b0",
+      "source_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "db67feb6-79e7-5574-aaf2-557a7d0b721a",
+      "familyId": "db67feb6-79e7-5574-aaf2-557a7d0b721a",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "afmc_lang.compiler.pipeline",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b2003309-1317-55d7-be74-a69ea2a001a3",
+      "familyId": "b2003309-1317-55d7-be74-a69ea2a001a3",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "afmc_lang.emitters.aether_j4",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "4aae78b1-21c3-5639-ab98-21b4a2c4d641",
+      "familyId": "4aae78b1-21c3-5639-ab98-21b4a2c4d641",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "afmc_lang.integrations.codemode_bridge",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "77f9a8ac-d262-5ed4-be47-2a32bfc83b02",
+      "familyId": "77f9a8ac-d262-5ed4-be47-2a32bfc83b02",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "afmc_lang.integrations.webapp_architecture",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "cc2d9465-40fa-59ff-aa92-55024f44ac06",
+      "familyId": "cc2d9465-40fa-59ff-aa92-55024f44ac06",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "ts_bridge.aether_bridge.verifyAll17FirmwareDies",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "97631ff6-bcbc-51b8-aff6-eb64953d2c8d",
+      "familyId": "97631ff6-bcbc-51b8-aff6-eb64953d2c8d",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "category_compiler-and-firmware-release",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "92be59b8-9ea6-5c61-911d-ce535d2728f3",
+      "familyId": "92be59b8-9ea6-5c61-911d-ce535d2728f3",
+      "source_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "a6152ffc-5f58-5c44-a62d-cf77a109cd65",
+      "familyId": "a6152ffc-5f58-5c44-a62d-cf77a109cd65",
+      "source_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "target_id": "OR-13.hydrogen_default_swarm_policy",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "5a887017-c597-526d-b209-dbbfa2f706ce",
+      "familyId": "5a887017-c597-526d-b209-dbbfa2f706ce",
+      "source_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "target_id": "OR-14.primary_context_artifact_ownership",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "39dbe959-8a8b-57f7-bfaa-78763b05bde0",
+      "familyId": "39dbe959-8a8b-57f7-bfaa-78763b05bde0",
+      "source_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "target_id": "afmc_lang.emitters.swarm_conduit",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "c50ccf61-f946-5090-89e4-983643c5fae3",
+      "familyId": "c50ccf61-f946-5090-89e4-983643c5fae3",
+      "source_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "target_id": "category_governance-and-delegation-law",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "4147dddb-3d66-5693-bb4e-7bf77302a298",
+      "familyId": "4147dddb-3d66-5693-bb4e-7bf77302a298",
+      "source_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "43ba2c07-f154-58e7-b79e-34e296ac38a6",
+      "familyId": "43ba2c07-f154-58e7-b79e-34e296ac38a6",
+      "source_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "target_id": "src/afmc_lang/compiler/pipeline.py:compile_source",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "b7bcc533-967b-5e7b-9396-713be29ff36f",
+      "familyId": "b7bcc533-967b-5e7b-9396-713be29ff36f",
+      "source_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "target_id": "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "16d23f95-6147-5067-9f3f-0ed5ab48fb30",
+      "familyId": "16d23f95-6147-5067-9f3f-0ed5ab48fb30",
+      "source_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "target_id": "src/afmc_lang/compiler/lexer.py:tokenize",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "7ec71981-ea5c-5f57-90de-361e5de9a8ff",
+      "familyId": "7ec71981-ea5c-5f57-90de-361e5de9a8ff",
+      "source_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "target_id": "src/afmc_lang/emitters/launchers.py:_emit_radar",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "d4e31c9c-0797-559b-a7f8-5456b3b448ce",
+      "familyId": "d4e31c9c-0797-559b-a7f8-5456b3b448ce",
+      "source_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "target_id": "category_compiler-security-and-reachability",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "69c65884-67ab-5ac9-b064-af62d6b38abd",
+      "familyId": "69c65884-67ab-5ac9-b064-af62d6b38abd",
+      "source_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "58392774-2cec-52fe-bcfd-9eaae315920a",
+      "familyId": "58392774-2cec-52fe-bcfd-9eaae315920a",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "src/afmc_lang/compiler/pipeline.py:compile_source",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "c57d519f-3630-59b0-985d-b0cbc50e2551",
+      "familyId": "c57d519f-3630-59b0-985d-b0cbc50e2551",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "f1c99db8-b860-531e-bb84-ee86fa49e748",
+      "familyId": "f1c99db8-b860-531e-bb84-ee86fa49e748",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "src/afmc_lang/compiler/lexer.py:tokenize",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "7e907c1e-1835-5013-9097-4e1501cdfa61",
+      "familyId": "7e907c1e-1835-5013-9097-4e1501cdfa61",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "src/afmc_lang/emitters/launchers.py:_emit_radar",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "e6ba8989-b6ef-52dd-a3e6-2cd5f7130a7e",
+      "familyId": "e6ba8989-b6ef-52dd-a3e6-2cd5f7130a7e",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "category_audit-retraction",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "92f57fa4-c057-591c-a385-6b7194952281",
+      "familyId": "92f57fa4-c057-591c-a385-6b7194952281",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "119dcea9-1013-5e37-ae46-e19e13a473d9",
+      "familyId": "119dcea9-1013-5e37-ae46-e19e13a473d9",
+      "source_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "target_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "type": "OVERRIDES",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "00444acb-92fc-5585-9ace-3dd1e63ecac4",
+      "familyId": "00444acb-92fc-5585-9ace-3dd1e63ecac4",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "afmc_lang.compiler.pipeline",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "7a7183b6-e847-5642-b383-9289e6a62f18",
+      "familyId": "7a7183b6-e847-5642-b383-9289e6a62f18",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "afmc_lang.emitters.aether_j4",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "147785a6-e8fc-5166-a803-fc252a8db597",
+      "familyId": "147785a6-e8fc-5166-a803-fc252a8db597",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "afmc_lang.integrations.codemode_bridge",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "b9f4491e-f11b-57f5-94d3-e15d1a1fbd0d",
+      "familyId": "b9f4491e-f11b-57f5-94d3-e15d1a1fbd0d",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "afmc_lang.integrations.webapp_architecture",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "1c503666-82d4-5565-be0d-9d7d66dd8929",
+      "familyId": "1c503666-82d4-5565-be0d-9d7d66dd8929",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "ts_bridge.aether_bridge.verifyAll17FirmwareDies",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "fed95aa8-4405-5ce3-9e75-8ea1fcff8c44",
+      "familyId": "fed95aa8-4405-5ce3-9e75-8ea1fcff8c44",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "category_audit-retraction",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "5d521717-666b-5704-baba-53cce0724f4f",
+      "familyId": "5d521717-666b-5704-baba-53cce0724f4f",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "a294faea-3f95-53a6-9603-9c70db5d5490",
+      "familyId": "a294faea-3f95-53a6-9603-9c70db5d5490",
+      "source_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "target_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "type": "OVERRIDES",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "7cda1d2f-fc1d-5b5c-9b0d-b2e8941a79fb",
+      "familyId": "7cda1d2f-fc1d-5b5c-9b0d-b2e8941a79fb",
+      "source_id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "target_id": "src/afmc_v2/cli.py:main",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "426526dd-dbb4-589f-9d18-6ed4780f0849",
+      "familyId": "426526dd-dbb4-589f-9d18-6ed4780f0849",
+      "source_id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "target_id": "src/afmc_v2/parser.py:_Parser.parse",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "6365cfa3-18b7-5e44-b31f-b6d438e9a882",
+      "familyId": "6365cfa3-18b7-5e44-b31f-b6d438e9a882",
+      "source_id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "target_id": "category_production-verification",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "c65e531f-c89d-5086-963e-614a2bf68137",
+      "familyId": "c65e531f-c89d-5086-963e-614a2bf68137",
+      "source_id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "target_id": "maker_local-session",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "07e0bbc4-34ae-59f9-85b1-ab83a5c162a3",
+      "familyId": "07e0bbc4-34ae-59f9-85b1-ab83a5c162a3",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "afmc_v3.vm.AfmcVm",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "33fc859e-a181-59f9-b1e7-c780a98c387a",
+      "familyId": "33fc859e-a181-59f9-b1e7-c780a98c387a",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "afmc_v3.vm.math_kernel",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "025ca053-bdb0-5407-8330-1d335269cc13",
+      "familyId": "025ca053-bdb0-5407-8330-1d335269cc13",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "afmc_v3.vm.label_engine",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "b8e98513-49aa-5a7a-bd4a-08629a01cf27",
+      "familyId": "b8e98513-49aa-5a7a-bd4a-08629a01cf27",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "afmc_v3.vm.fis_mmu",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "549930ef-b213-5e18-9d01-00e3fb402902",
+      "familyId": "549930ef-b213-5e18-9d01-00e3fb402902",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "afmc_v3.driver.AfmcDriver",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "e0f76243-68f8-5b3a-98b7-cc06d73fca3f",
+      "familyId": "e0f76243-68f8-5b3a-98b7-cc06d73fca3f",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "afmc_v3.data.Afmc1Snapshot",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "3ded154e-8a7d-5d91-aa02-dfa48dad7f7f",
+      "familyId": "3ded154e-8a7d-5d91-aa02-dfa48dad7f7f",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "category_afmc-v3-bytecode-vm-architecture",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "c9bff5fa-39d5-590c-b830-1a568cf9807a",
+      "familyId": "c9bff5fa-39d5-590c-b830-1a568cf9807a",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "maker_d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "847dc557-20ca-55b2-97d9-8ae0339733ea",
+      "familyId": "847dc557-20ca-55b2-97d9-8ae0339733ea",
+      "source_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "target_id": "afmc_v3.native.cpp23_core",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "45118561-27f2-50da-83c5-d2fb78e67481",
+      "familyId": "45118561-27f2-50da-83c5-d2fb78e67481",
+      "source_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "target_id": "toolchain.ftlc_0_4_28",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "c54d050c-d831-5fd0-b94e-93cb04d9c5be",
+      "familyId": "c54d050c-d831-5fd0-b94e-93cb04d9c5be",
+      "source_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "target_id": "toolchain.clang_shared_asan",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "c2030a24-ce49-5f6a-90e6-3ff93992b50b",
+      "familyId": "c2030a24-ce49-5f6a-90e6-3ff93992b50b",
+      "source_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "target_id": "toolchain.blood_0_0_19_deferred",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "7828cdaa-9991-5611-8039-cef6e5349267",
+      "familyId": "7828cdaa-9991-5611-8039-cef6e5349267",
+      "source_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "target_id": "category_afmc-v3-phase2-native-toolchain",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "933528bd-77d4-5bd3-aa03-467a8166fffb",
+      "familyId": "933528bd-77d4-5bd3-aa03-467a8166fffb",
+      "source_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "target_id": "maker_d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "cf49841b-0ca2-518d-bde8-31fada995a5c",
+      "familyId": "cf49841b-0ca2-518d-bde8-31fada995a5c",
+      "source_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "target_id": "afmc_v3.compiler.loop_emit",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "dcc3d4c4-a6de-5c5f-9374-fffdcc56e03b",
+      "familyId": "dcc3d4c4-a6de-5c5f-9374-fffdcc56e03b",
+      "source_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "target_id": "afmc_v3.compiler.bytecode_emit",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "a523b6e0-f7c2-5f04-9d9d-0534d72664f0",
+      "familyId": "a523b6e0-f7c2-5f04-9d9d-0534d72664f0",
+      "source_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "target_id": "afmc_v3.proving.four_tracks",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "cbdbe8bc-53c7-5ada-bf07-37ffe2fc953b",
+      "familyId": "cbdbe8bc-53c7-5ada-bf07-37ffe2fc953b",
+      "source_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "target_id": "tesseract.loop_transformers_bible",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": "73643c52-f6dd-5094-a71f-a1d2826881a1",
+      "familyId": "73643c52-f6dd-5094-a71f-a1d2826881a1",
+      "source_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "target_id": "category_loop-transformer-math-compilation",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "e4737d92-b280-584c-a0a5-b3a4f1a4f2a4",
+      "familyId": "e4737d92-b280-584c-a0a5-b3a4f1a4f2a4",
+      "source_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "target_id": "maker_d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "d4216771-7e02-5ee9-854a-697a8e21813c",
+      "familyId": "d4216771-7e02-5ee9-854a-697a8e21813c",
+      "source_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "target_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "type": "INFLUENCED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-27T17:01:45.353073"
+      }
+    },
+    {
+      "id": "caf7251a-d8d7-52f8-8f76-c32c40544770",
+      "familyId": "caf7251a-d8d7-52f8-8f76-c32c40544770",
+      "source_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "target_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "type": "PRECEDENT_FOR",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-27T17:01:46.248238"
+      }
+    },
+    {
+      "id": "7cb322f2-d2c3-5fe6-b3db-f567fa7e4ebb",
+      "familyId": "7cb322f2-d2c3-5fe6-b3db-f567fa7e4ebb",
+      "source_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "target_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "type": "INFLUENCED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-27T17:01:46.953625"
+      }
+    }
+  ],
+  "links": []
+}

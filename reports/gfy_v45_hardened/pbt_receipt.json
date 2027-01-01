@@ -1,0 +1,21 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-30T20:27:34Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/afmc-v2/testing/pbt/afmc_v2_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 3,
+  "total_trials": 132,
+  "mutants_tested": 4,
+  "mutants_caught": 4,
+  "journal_entries": 6,
+  "receipt_sha256": "a179d25f30c8702b4d20e01e16989bfe9036da3b2fc2756a538f267cba08a6b0",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798662454541-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 237.98863636363637,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 132,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"a179d25f30c8702b4d20e01e16989bfe9036da3b2fc2756a538f267cba08a6b0\"\n}\n",
+  "stderr_tail": "",
+  "repo_root_sha": "b280743c7b064e9a4bc7a5d1",
+  "tree_sha256": "26eed849b9d190805b331da116816c49e77019a30ac52c2febb00f4c587fe5ca",
+  "hmac_sig": "pbt1:2b9bccc0a009079c01f17c76098d03b9a6054caecd9396c2dd5be91ac287cf50"
+}

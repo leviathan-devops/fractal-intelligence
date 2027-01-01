@@ -1,0 +1,14 @@
+#: a dense domain-stripped failure-to-breakthrough episode anchoring why normie defaults break and how the AGI cure works (Subconscious SSD)
+fields:
+  id: String
+  name: String
+  weight_tier: [W5, W4, W3]
+  importance_weight: String
+  relevance_score: String
+  memory_layer: [subconscious_ssd]
+  tldr: String
+  normie_failure_mode: String
+  agi_architectural_cure: String
+  impulse_root: String
+  jesl_guard: String
+  anchor: String

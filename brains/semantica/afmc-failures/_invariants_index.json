@@ -1,0 +1,187 @@
+{
+  "schema": "semantica_invariants_index_v1",
+  "project": "afmc-failures",
+  "graph_role": "failure_postmortem",
+  "parent_project": "afmc",
+  "linked_failure_graph": null,
+  "lifecycle_mtime_ms": 1798390844035,
+  "updated_at": "2026-12-27T17:00:44.042141+00:00",
+  "decisions_total": 7,
+  "sealed_total": 6,
+  "provisional_total": 1,
+  "overridden_total": 0,
+  "w5_total": 1,
+  "mechanical_invariants": [
+    {
+      "decision_id": "dd804378-c95f-444e-a70a-55c5d0e8ed08",
+      "canonical_key": "dd804378-c95f-444e-a70a-55c5d0e8ed08",
+      "weight_tier": "W4",
+      "category": "empirical-failure-postmortem",
+      "files": [
+        "afmc.bench.arm_a_baseline",
+        "afmc.bench.arm_b_prose",
+        "afmc.bench.arm_d_xml"
+      ],
+      "bound_symbols": [
+        "afmc.bench.arm_a_baseline",
+        "afmc.bench.arm_b_prose",
+        "afmc.bench.arm_d_xml"
+      ],
+      "invariant_expr": "non_isa_prose_or_xml_rules_rejected_as_weight_program == True AND hydrogen_non_isa_bootload_observed == 0.0",
+      "scenario_short": "AFMC-EP-01: The Hydrogen Cliff & XML Habituation Failure (0/24 Non-ISA Bootload)",
+      "reasoning_short": "Empirically demonstrated in AFMC-BENCH v1 (run 1cc2416f565e5ae3) and v2 (a8a0a472420c40ae): while Neon partially inferred intent from ArmB/ArmD prose, Hydrogen routed all prose and decorative XML into generic assistant experts with 0.0% boo"
+    },
+    {
+      "decision_id": "1db95579-4084-4dec-9287-26fb35d4ad9e",
+      "canonical_key": "1db95579-4084-4dec-9287-26fb35d4ad9e",
+      "weight_tier": "W4",
+      "category": "empirical-failure-postmortem",
+      "files": [
+        "afmc.bench.arm_f_prose_in_fence",
+        "afmc.bench.arm_g_isa_no_fence"
+      ],
+      "bound_symbols": [
+        "afmc.bench.arm_f_prose_in_fence",
+        "afmc.bench.arm_g_isa_no_fence"
+      ],
+      "invariant_expr": "markdown_fence_alone_causality == 0.0 AND executable_grammar_without_fence_bootload == 1.0",
+      "scenario_short": "AFMC-EP-02: Falsification of the Backtick Visual-Contrast Fallacy (ArmF 0/6 vs ArmG 6/6)",
+      "reasoning_short": "Without causal ablation, engineers might have falsely attributed ArmC's 100% win to Markdown code-block formatting instead of executable ISA syntax. Testing both off-diagonal cells (Prose+Fence vs ISA+NoFence) on Hydrogen isolated the exact"
+    },
+    {
+      "decision_id": "28573f93-3d76-430d-aef7-1c59ab557095",
+      "canonical_key": "28573f93-3d76-430d-aef7-1c59ab557095",
+      "weight_tier": "W4",
+      "category": "empirical-failure-postmortem",
+      "files": [
+        "afmc.bench.arm_c_full_isa",
+        "afmc.bench.arm_e_fast_isa",
+        "afmc.boot.two_tier_budget"
+      ],
+      "bound_symbols": [
+        "afmc.bench.arm_c_full_isa",
+        "afmc.bench.arm_e_fast_isa",
+        "afmc.boot.two_tier_budget"
+      ],
+      "invariant_expr": "mandatory_tier1_boot_calls <= 2 AND neon_timeout_rate_arm_e == 0.0 AND neon_trap_det_score_arm_e == 1.0",
+      "scenario_short": "AFMC-EP-03: The 6-Call Lazy-MCP Neon Timeout Cliff & 2-Tier Fast-Path Cure (42.9% -> 0% Timeouts)",
+      "reasoning_short": "On heavier reasoning models (Neon), every mandatory sequential lazy-MCP call multiplies reasoning latency + cloud safety review overhead. Enforcing a strict <=2-call Tier-1 boot budget with on-demand Tier-2 deep escalation permanently cures"
+    },
+    {
+      "decision_id": "36786fb9-67b7-4fa5-9b81-22a4ff082790",
+      "canonical_key": "36786fb9-67b7-4fa5-9b81-22a4ff082790",
+      "weight_tier": "W4",
+      "category": "empirical-failure-postmortem",
+      "files": [
+        "afmc_bench_v1.grade_jesl_8090",
+        "afmc_bench_v1.check_wire_regex_ast",
+        "afmc.bench.arm_h_boot_only_isa"
+      ],
+      "bound_symbols": [
+        "afmc_bench_v1.grade_jesl_8090",
+        "afmc_bench_v1.check_wire_regex_ast",
+        "afmc.bench.arm_h_boot_only_isa"
+      ],
+      "invariant_expr": "judge_8090_retry_attempts >= 4 AND wire_regex_detection_mode == 'ast.Import|ast.ImportFrom' AND l2_boot_lift_approx == 0.9583 AND l1_compile_checksum_lift == 0.0417",
+      "scenario_short": "AFMC-EP-04: Concurrent :8090 HTTP 503 Hardening, AST Comma-Import Oracle Fix & L2-vs-L1 Checksum Quantification",
+      "reasoning_short": "Both bugs were caught immediately by inspecting saved artifacts rather than swallowing errors or re-rolling runs: naive string matching creates brittle oracle false negatives, and concurrent :8090 calls require bounded retry backoff while p"
+    },
+    {
+      "decision_id": "6f3b7676-bd69-495c-bfe6-8c55be79cd54",
+      "canonical_key": "6f3b7676-bd69-495c-bfe6-8c55be79cd54",
+      "weight_tier": "W4",
+      "category": "operational-failure-postmortem",
+      "files": [
+        "TH-02.blind_worker_textbook_delegation",
+        "afmc_lang.emitters.weight_abi.PATH_resolution",
+        "swarm_wait_schedule_pairing"
+      ],
+      "bound_symbols": [
+        "TH-02.blind_worker_textbook_delegation",
+        "afmc_lang.emitters.weight_abi.PATH_resolution",
+        "swarm_wait_schedule_pairing"
+      ],
+      "invariant_expr": "primary_context_delegation_to_blind_worker == False AND swarm_conduit_emits_resolved_fs_path == True AND swarm_wait_without_fresh_schedule == False",
+      "scenario_short": "AFMC-EP-05: Self-Hosting Bootstrap Postmortems — Blind-Worker Textbook Delegation (TH-02/OR-14), Swarm Watchdog Timer Stall & MCP-less Conduit PATH= Catch",
+      "reasoning_short": "All three defects occurred in live execution during self-hosting; recording their exact root causes and mechanical cures prevents recurrence across future swarm orchestrations and primary-context authoring waves."
+    },
+    {
+      "decision_id": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+      "canonical_key": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+      "weight_tier": "W5",
+      "category": "failure_firewall",
+      "files": [
+        "afmc_v3.gates.sttgf",
+        "afmc_v3.vm.label_engine.EGRESS_CHECK",
+        "afmc_v3.vm.opcodes.STTGF_GATE"
+      ],
+      "bound_symbols": [
+        "afmc_v3.gates.sttgf",
+        "afmc_v3.vm.label_engine.EGRESS_CHECK",
+        "afmc_v3.vm.opcodes.STTGF_GATE"
+      ],
+      "invariant_expr": "realRuntimeCalls > 0 AND mockOnlyFixtures == 0 AND toyTautologyAsserts == 0 AND WEIGHT_UNVERIFIED not in Labels(EMIT_payload)",
+      "scenario_short": "Mechanically blocking toy unit tests, mock-only fixtures, and unverified theatrical completion claims across AFMC v3 and downstream builds (operator boundary step=68980)",
+      "reasoning_short": "Recurring agent rationalization writes synthetic 2+2 unit tests or mock-only fixtures that pass CI while live runtime paths remain unwired, wasting tokens and producing false green verdicts. Enforcing STTGF_GATE natively inside AFMC v3 Trac"
+    }
+  ],
+  "w5_prose_by_file": {
+    "afmc_v3.gates.sttgf": [
+      {
+        "decision_id": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+        "canonical_key": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+        "category": "failure_firewall",
+        "bound_symbols": [
+          "afmc_v3.gates.sttgf",
+          "afmc_v3.vm.label_engine.EGRESS_CHECK",
+          "afmc_v3.vm.opcodes.STTGF_GATE"
+        ],
+        "scenario": "Mechanically blocking toy unit tests, mock-only fixtures, and unverified theatrical completion claims across AFMC v3 and downstream builds (operator boundary step=68980)",
+        "semantic_invariant": "Recurring agent rationalization writes synthetic 2+2 unit tests or mock-only fixtures that pass CI while live runtime paths remain unwired, wasting tokens and producing false green verdicts. Enforcing STTGF_GATE natively inside AFMC v3 Track 1 and making WEIGH"
+      }
+    ],
+    "afmc_v3.vm.label_engine.EGRESS_CHECK": [
+      {
+        "decision_id": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+        "canonical_key": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+        "category": "failure_firewall",
+        "bound_symbols": [
+          "afmc_v3.gates.sttgf",
+          "afmc_v3.vm.label_engine.EGRESS_CHECK",
+          "afmc_v3.vm.opcodes.STTGF_GATE"
+        ],
+        "scenario": "Mechanically blocking toy unit tests, mock-only fixtures, and unverified theatrical completion claims across AFMC v3 and downstream builds (operator boundary step=68980)",
+        "semantic_invariant": "Recurring agent rationalization writes synthetic 2+2 unit tests or mock-only fixtures that pass CI while live runtime paths remain unwired, wasting tokens and producing false green verdicts. Enforcing STTGF_GATE natively inside AFMC v3 Track 1 and making WEIGH"
+      }
+    ],
+    "afmc_v3.vm.opcodes.STTGF_GATE": [
+      {
+        "decision_id": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+        "canonical_key": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+        "category": "failure_firewall",
+        "bound_symbols": [
+          "afmc_v3.gates.sttgf",
+          "afmc_v3.vm.label_engine.EGRESS_CHECK",
+          "afmc_v3.vm.opcodes.STTGF_GATE"
+        ],
+        "scenario": "Mechanically blocking toy unit tests, mock-only fixtures, and unverified theatrical completion claims across AFMC v3 and downstream builds (operator boundary step=68980)",
+        "semantic_invariant": "Recurring agent rationalization writes synthetic 2+2 unit tests or mock-only fixtures that pass CI while live runtime paths remain unwired, wasting tokens and producing false green verdicts. Enforcing STTGF_GATE natively inside AFMC v3 Track 1 and making WEIGH"
+      }
+    ]
+  },
+  "open_provisional": [
+    {
+      "decision_id": "5017c543-89e5-4bad-887c-fc6b794a41a9",
+      "canonical_key": "5017c543-89e5-4bad-887c-fc6b794a41a9",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "weight_tier": "W5",
+      "grace_expires_at": "2026-12-23T19:15:09.678457+00:00",
+      "bound_symbols": [
+        "afmc_v2.compiler.compile_module",
+        "afmc_live_acp_bench.score_response",
+        "fic_v2.conduit_compiler.compile_conduit"
+      ],
+      "scenario_short": "Operator challenged 'AFMC v2 | PROD READY' claim; live disk and CLI probes proved 6 concrete non-production gaps"
+    }
+  ]
+}

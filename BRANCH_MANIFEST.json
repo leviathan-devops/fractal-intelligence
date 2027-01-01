@@ -1,0 +1,38 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "afmc-v2",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "53083604149cabaaa4c64ce1e47645719a5b63b2",
+  "role": "AFMC v2.1 (<1 KB Aether Fractal Machine Code) cognitive boot conduit compiler & verifier",
+  "language": "python",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "Fractal_Intelligence_Core"
+    ],
+    "semantica": [
+      "afmc",
+      "afmc-failures"
+    ],
+    "codebase_graphs": [
+      "afmc-v2"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "afmc-v2-compiler",
+    "fractal-consciousness"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

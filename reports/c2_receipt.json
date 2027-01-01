@@ -1,0 +1,92 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T02:37:23Z",
+  "repo_root_sha": "b280743c7b064e9a4bc7a5d1",
+  "tree_sha256": "fc13b1564929889d0f531899ae8083e49eac3112194b2cc3a9de5b6252eb5ba9",
+  "pb1_hmac": "pb1:f5f97bc12cc52580ee572654e88eda193a604fb9a5d82f41ba63cea8d5d918b8",
+  "evidence_manifest": {
+    "total_files": 19,
+    "inlined_files": 13,
+    "un_inlined_files": 6
+  },
+  "role": "C2",
+  "session_id": "ses_d4580eafdffe0TFzxcyeq3AjFB",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 14,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 49.51,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "area": "primary_evidence_read_floor",
+        "file": "src/afmc_v2/semantic_judge.py:422-471",
+        "observation": "Independently read evaluate_coding_fixture_repo: it runs the supplied verify_cmd via _run_idle_watched_cmd with cwd=repo_dir and computes score 0.60 on rc==0 when run_fasb=False (line 445, 463). No hardcoded pass score; result key is named 'pytest_ok' but executes the caller's real command."
+      },
+      {
+        "severity": "INFO",
+        "area": "live_consumer_real_data",
+        "file": "reports/gfy_fractal_stack_v44_r4/afmc-v2/exported_artifacts/fic_l1_boot_conduit.compiled.txt:1-6",
+        "observation": "Exported 523-byte compiled conduit exists on disk with real L1 content ([FIC-V2-L1|AFMC2.1|CAP=950B] ... DEEP_REF:Fractal_Intelligence_Core ... AX-01..15,EP-01..07), matching Phase-B stdout (l1_bytes=523, budget_cap=950, sha256 81e75d624bbf...). Real disk data: fic_l1_boot_conduit.afmc checked against /fate-data/KNOWLEDGE_GRAPHS (22 verified @DEEP_REF cards, 0 approved_mailbox)."
+      },
+      {
+        "severity": "INFO",
+        "area": "adversarial_fault_probes",
+        "file": "tools/afmc_live_acp_bench.py:543-581",
+        "observation": "Verified normalize_light_model (semantic_judge.py:104-113) and BANNED_MODEL_RE (semantic_judge.py:41-44) actually reject 'google/gemini-2.5-flash' with BANNED_MODEL_TIER_REFUSED, matching probe assertions FAULT_DRY_CHECK_GUARD_OK / FAULT_LIVE_BENCH_GUARD_OK. Fail-closed faults confirmed by code: AFMC_UNKNOWN_GATE (verify_compiler.py:520), JESL_V3_UNAVAILABLE (verify_compiler.py:837,874), verify_links_bypassed -> verified=False (compiler.py:297-298) feeding FAC HARD_DENY -Infinity."
+      },
+      {
+        "severity": "INFO",
+        "area": "real_fixture_bugfix_proof",
+        "file": "tests/fixtures/coding_ab/fix_cwd_hook_leak/src/policy_hook.py:11",
+        "observation": "Confirmed the fixture's planted defect is real: policy_path = Path('config/policy.json') (CWD-relative) at line 11, so the probe's real subprocess invocation from cwd=/tmp fails pre-fix (fail_score=0.0) and passes post-fix with __file__-relative path (pass_score=0.6). This is live behavioral execution, not pytest/unit-test theater (zero pytest invocations in Phase-B probe)."
+      },
+      {
+        "severity": "INFO",
+        "area": "pbt_genuine",
+        "file": "testing/pbt/afmc_pbt_oracle.py:14-22,25-67",
+        "observation": "PBT oracle imports real production symbols (compile_source, AfmcL1BudgetExceededError, _strict_non_bool_int, _strict_veto_list, _extract_fasb_result, evaluate_ab_regression_gate) with zero mocks. Suite testing/pbt/afmc_v2_invariants.pbt.ts defines 3 properties with boundary corpora, stratified arbitrarities, and 4 mutation probes; pbt_receipt.json on disk matches Phase-B (132 trials, 0 counterexamples, 4/4 mutantsCaught, receipt_sha256 f05fb34c...)."
+      },
+      {
+        "severity": "INFO",
+        "area": "sqlite_persistence_scope",
+        "file": "reports/gfy_fractal_stack_v44_r4/afmc-v2/phase_b_receipt.json",
+        "observation": "sqlite_audit reports SANDBOX_SQLITE_NOT_APPLICABLE (applicable=false, host_sqlite_leak_detected=false). The target is a stateless CLI compiler with no SQLite surface; durable file persistence is proven by the exported 523-byte conduit artifact. Not a failure, but noted per zero-N/A rigor."
+      },
+      {
+        "severity": "LOW",
+        "area": "naming",
+        "file": "src/afmc_v2/semantic_judge.py:445,465-466",
+        "observation": "Return field 'pytest_ok' is computed from an arbitrary verify_cmd (here a real policy_hook.py subprocess invoked from cwd=/tmp), not pytest. Harmless naming legacy; observed value matches actual exit-code behavior and no unit-test runner was executed."
+      },
+      {
+        "severity": "INFO",
+        "area": "isolation_and_footprint",
+        "file": "reports/gfy_fractal_stack_v44_r4/afmc-v2/phase_b_receipt.json",
+        "observation": "bwrap_isolated=true, net_unshared=true, seccomp_armed=true, partial_home_mount=false; zombie_pids_leaked=0; host mcp_proc_delta=0, vram_delta=0; peak_rss 74.48 MiB; audit_pipe_write_only=true; swallowed-exceptions scan 0 across 27 files; AST organic coverage OK (4/4 required files + 10 total, 0 missed)."
+      }
+    ],
+    "summary": "PASS \u2014 Primary evidence independently re-read from disk (semantic_judge.py, afmc_live_acp_bench.py, PBT suite+oracle, fixture source, exported 523B conduit, pbt_receipt.json, phase_b_receipt.json). Live consumer execution on real data is genuine (real fic_l1_boot_conduit.afmc with 22 disk-verified @DEEP_REF cards, 523B <= 950B export). Adversarial faults are real and fail closed (AFMC_BROKEN_REF exit 2, AFMC_L1_BUDGET_EXCEEDED exit 2, verify_links=False -> FAC HARD_DENY -Infinity, AFMC_UNKNOWN_GATE, JESL_V3_UNAVAILABLE, banned-model rejection verified in code, AFMC_IO_ERROR exit 2). Zero unit-test substitution detected: the Phase-B probe ran no pytest/unittest; the coding_ab proof genuinely fails from cwd=/tmp pre-fix (CWD-relative path at policy_hook.py:11) and passes with the real fix. PBT is real (properties import production modules, 132 trials, 4/4 mutation probes, signed receipt matches). Isolation, no host SQLite leak, 0 zombie PIDs, organic AST coverage OK. Only minor notes: sqlite N/A is legitimate for a stateless CLI (file persistence exported and verified) and the 'pytest_ok' key name is a cosmetic legacy label."
+  },
+  "raw_tail": "les + 10 total, 0 missed).\"\n    }\n  ],\n  \"summary\": \"PASS \u2014 Primary evidence independently re-read from disk (semantic_judge.py, afmc_live_acp_bench.py, PBT suite+oracle, fixture source, exported 523B conduit, pbt_receipt.json, phase_b_receipt.json). Live consumer execution on real data is genuine (real fic_l1_boot_conduit.afmc with 22 disk-verified @DEEP_REF cards, 523B <= 950B export). Adversarial faults are real and fail closed (AFMC_BROKEN_REF exit 2, AFMC_L1_BUDGET_EXCEEDED exit 2, verify_links=False -> FAC HARD_DENY -Infinity, AFMC_UNKNOWN_GATE, JESL_V3_UNAVAILABLE, banned-model rejection verified in code, AFMC_IO_ERROR exit 2). Zero unit-test substitution detected: the Phase-B probe ran no pytest/unittest; the coding_ab proof genuinely fails from cwd=/tmp pre-fix (CWD-relative path at policy_hook.py:11) and passes with the real fix. PBT is real (properties import production modules, 132 trials, 4/4 mutation probes, signed receipt matches). Isolation, no host SQLite leak, 0 zombie PIDs, organic AST coverage OK. Only minor notes: sqlite N/A is legitimate for a stateless CLI (file persistence exported and verified) and the 'pytest_ok' key name is a cosmetic legacy label.\"\n}\n```",
+  "hmac_sig": "c2:74f9f44fdc21325a0a1fc3d570e60cbdec6526430ce090b3f736c6765fabe2f6"
+}

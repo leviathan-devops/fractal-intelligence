@@ -1,0 +1,19 @@
+{
+  "0": "_Parser",
+  "1": "verify_compiler.py",
+  "2": "test_afmc_v2_1.py",
+  "3": "__init__.py",
+  "4": "run_dry_check",
+  "5": "AFMC v2.1 Specification — Aether Fractal Machine Code",
+  "6": "_FakeRunner",
+  "7": "verify_runs",
+  "8": "Force",
+  "9": "score_axis",
+  "10": "solve_chain",
+  "11": "policy_hook.py",
+  "12": "afmc-v2 — Checkpoint Manifest",
+  "13": "afmc_v2_invariants.pbt.ts",
+  "14": "test_policy_hook.py",
+  "15": "VISUAL_CHECKPOINTS_LOG.md",
+  "16": "afmc-v2"
+}

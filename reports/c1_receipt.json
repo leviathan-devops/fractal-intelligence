@@ -1,0 +1,79 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T02:37:23Z",
+  "repo_root_sha": "b280743c7b064e9a4bc7a5d1",
+  "tree_sha256": "fc13b1564929889d0f531899ae8083e49eac3112194b2cc3a9de5b6252eb5ba9",
+  "pb1_hmac": "pb1:f5f97bc12cc52580ee572654e88eda193a604fb9a5d82f41ba63cea8d5d918b8",
+  "evidence_manifest": {
+    "total_files": 19,
+    "inlined_files": 13,
+    "un_inlined_files": 6
+  },
+  "role": "C1",
+  "session_id": "ses_d4580eb4fffeqGZ2qgsbYwQLFo",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 31,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 222.96,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "id": "AFMC-L1",
+        "severity": "LOW",
+        "area": "CLI packaging",
+        "file": "~/.local/bin/afmc",
+        "issue": "Spec section header calls ~/.local/bin/afmc a 'symlink'; it is actually an independent bash wrapper (identical to ~/.local/bin/afmc-v2) exporting PYTHONPATH for src and fac_core. Functional behavior matches the claimed executable-from-any-cwd contract; no code defect."
+      },
+      {
+        "id": "AFMC-L2",
+        "severity": "LOW",
+        "area": "Provenance/graph freshness",
+        "file": "docs/git_worktree_graph.json",
+        "issue": "Graph snapshot is from 2026-12-22 (headSha 339e4cc, commitCount 2) while CHECKPOINT_MANIFEST.md records a later 2026-12-28 checkpoint token 'AFMC-v2.1-GFY-OrganicVerified' and VISUAL_CHECKPOINTS_LOG.md has no entry for it. Stale checkpoint metadata only; no runtime or spec-code impact."
+      },
+      {
+        "id": "AFMC-L3",
+        "severity": "LOW",
+        "area": "Supplementary tests (non-evidence)",
+        "file": "tests/test_afmc_v2_1.py:213-231",
+        "issue": "test_f01_fasb_unparseable_receipt_fails_closed monkeypatches sj.subprocess.run, but _run_fasb_check now executes via fac_core.stream_watchdog.run_watched_ndjson_subprocess, so the injected 'not-json-at-all' stdout is dead and the assertion holds only because the fake fasb emits no receipt. Spec section 7 marks this suite supplementary-only, not proof, so non-blocking."
+      },
+      {
+        "id": "AFMC-L4",
+        "severity": "LOW",
+        "area": "Fail-closed strictness",
+        "file": "src/afmc_v2/semantic_judge.py:274-280",
+        "issue": "_strict_veto_list returns [] when the hardVetoes key is absent instead of treating missing key as invalid schema; a receipt with atomicBugCount 0 and an approved status but no hardVetoes key would pass _run_fasb_check. K-01 PBT explicitly covers bools and non-list vetoes only; no live exploit path observed."
+      },
+      {
+        "id": "AFMC-L5",
+        "severity": "LOW",
+        "area": "Probe scope",
+        "file": "testing/bwrap_runtime_probe.py:170-202",
+        "issue": "PGID teardown probe instantiates LiveAcpSession via __new__ with manually seeded attributes and a sleep(60) child (valid live PGID test), and the probe itself does not emit the ORGANIC_AST_COVERAGE_OK token or perform an explicit zombie-count assertion claimed in spec \u00a77.3 (presumably emitted by the surrounding FATE bwrap harness). Real CLI subprocess checks and real fixture fail->pass evaluation are present, so this is an evidence-scope note, not a unit-test substitution."
+      }
+    ],
+    "summary": "Read primary sources natively (semantic_judge.py, verify_compiler.py, afmc_live_acp_bench.py, afmc_v2_invariants.pbt.ts, afmc_pbt_oracle.py, bwrap_runtime_probe.py, external fic_l1_boot_conduit.afmc, fac_core tensor.py/decision_matrix.py, CLI wrappers, replay and coding fixtures, pyproject.toml). All 14 directives, <=1024B deterministic L1 budget cap, disk SHA-256 @REF/@DEEP_REF verification with fail-closed approved-mailbox path, frozen fac_core import with zero shadow classes, -Infinity veto decision matrix, live JESL/Psychoscript lowerings, 6-verb CLI, dynamic model resolution with banned-codename guard, and exact regex inventory (only _LINE_ANCHOR_RE, _COMPACT_CARD_RE/_APPROVED_TAG_RE/date-prefix, BANNED_MODEL_RE; zero regex rubric scoring) are implemented as specified. Fail-closed paths raise typed errors with no silent except:pass swallows; PBT suite has 132 trials and 4 mutation probes matching spec; CLI wrapper and external consumer wiring verified. Unit tests exist only as spec-declared supplementary material and are not used as release proof; current checkpoint cites live bwrap + PBT. No CRITICAL/HIGH defects found; five LOW advisory findings listed."
+  },
+  "raw_tail": "\n  \"summary\": \"Read primary sources natively (semantic_judge.py, verify_compiler.py, afmc_live_acp_bench.py, afmc_v2_invariants.pbt.ts, afmc_pbt_oracle.py, bwrap_runtime_probe.py, external fic_l1_boot_conduit.afmc, fac_core tensor.py/decision_matrix.py, CLI wrappers, replay and coding fixtures, pyproject.toml). All 14 directives, <=1024B deterministic L1 budget cap, disk SHA-256 @REF/@DEEP_REF verification with fail-closed approved-mailbox path, frozen fac_core import with zero shadow classes, -Infinity veto decision matrix, live JESL/Psychoscript lowerings, 6-verb CLI, dynamic model resolution with banned-codename guard, and exact regex inventory (only _LINE_ANCHOR_RE, _COMPACT_CARD_RE/_APPROVED_TAG_RE/date-prefix, BANNED_MODEL_RE; zero regex rubric scoring) are implemented as specified. Fail-closed paths raise typed errors with no silent except:pass swallows; PBT suite has 132 trials and 4 mutation probes matching spec; CLI wrapper and external consumer wiring verified. Unit tests exist only as spec-declared supplementary material and are not used as release proof; current checkpoint cites live bwrap + PBT. No CRITICAL/HIGH defects found; five LOW advisory findings listed.\"\n}\n```",
+  "hmac_sig": "c1:64d57070477ac908bfa4350482b146d3ca1e4b9836c7b183c9f638ee943e0e59"
+}

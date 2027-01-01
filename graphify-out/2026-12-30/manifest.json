@@ -1,0 +1,248 @@
+{
+  "pyproject.toml": {
+    "mtime": 1798038845.2964404,
+    "seen": 1798376680.4359605,
+    "ast_hash": "a08d630cd943174c80e1987aab817ca6",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/__init__.py": {
+    "mtime": 1798063510.4792325,
+    "seen": 1798376680.4359643,
+    "ast_hash": "f04580200b934652a236759d6b6b199d",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/cli.py": {
+    "mtime": 1798042991.9235027,
+    "seen": 1798376680.435966,
+    "ast_hash": "89d14444cb9b193b4bf9a7a07f0dfcea",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/compiler.py": {
+    "mtime": 1798038675.168724,
+    "seen": 1798376680.4359682,
+    "ast_hash": "b75df089d5b48f0f75b171dc4681a0b8",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/grammar.py": {
+    "mtime": 1798038675.002101,
+    "seen": 1798376680.4359698,
+    "ast_hash": "6addd49240c1833ebfca586865ff623a",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/lexer.py": {
+    "mtime": 1797541026.5687292,
+    "seen": 1798376680.4359713,
+    "ast_hash": "138a4c8ec89eee37c3e10bd57f183651",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/link_verifier.py": {
+    "mtime": 1798041874.0336614,
+    "seen": 1798376680.4359736,
+    "ast_hash": "b86c1e49d45e75450db5ed91286eb303",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/parser.py": {
+    "mtime": 1798038717.759161,
+    "seen": 1798376680.4359844,
+    "ast_hash": "abf6872c645e6ec3556e8f4ca5ae1a5f",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/semantic_judge.py": {
+    "mtime": 1798321985.8121524,
+    "seen": 1798376680.4359872,
+    "ast_hash": "6dac11317ab5e08f29b4a4589e121520",
+    "semantic_hash": ""
+  },
+  "src/afmc_v2/verify_compiler.py": {
+    "mtime": 1798322075.8287075,
+    "seen": 1798376680.4359887,
+    "ast_hash": "4037eb1724b13db613eaa236b4bb3e72",
+    "semantic_hash": ""
+  },
+  "testing/bwrap_runtime_probe.py": {
+    "mtime": 1798067390.2391622,
+    "seen": 1798376680.43599,
+    "ast_hash": "d298bf1a4f5f9a94c6782cd7043201e3",
+    "semantic_hash": ""
+  },
+  "testing/pbt/afmc_pbt_oracle.py": {
+    "mtime": 1798060928.670145,
+    "seen": 1798376680.4359915,
+    "ast_hash": "e019962b34d849f6cfae05873c4119a8",
+    "semantic_hash": ""
+  },
+  "testing/pbt/afmc_v2_invariants.pbt.ts": {
+    "mtime": 1798060683.6602995,
+    "seen": 1798376680.4359932,
+    "ast_hash": "a67dfc8dd0063bd014c9f638c6b97721",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_cwd_hook_leak/config/policy.json": {
+    "mtime": 1798038830.0763166,
+    "seen": 1798376680.4359941,
+    "ast_hash": "8a71e4ec0bf973dea557b48715fbecd1",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_cwd_hook_leak/src/policy_hook.py": {
+    "mtime": 1798038830.1321945,
+    "seen": 1798376680.435995,
+    "ast_hash": "8075a60c1019cd1aea2eac7e180144fe",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_cwd_hook_leak/task.json": {
+    "mtime": 1798038829.9683816,
+    "seen": 1798376680.435996,
+    "ast_hash": "033f8ed2767c760deb5a39256fbad37c",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_cwd_hook_leak/tests/test_policy_hook.py": {
+    "mtime": 1798038830.1815112,
+    "seen": 1798376680.4359972,
+    "ast_hash": "0ae7a8081e5882972ada101d688bdef1",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_epoch_decay_anchor/src/polarity_field.py": {
+    "mtime": 1798038845.7579384,
+    "seen": 1798376680.4359984,
+    "ast_hash": "ae9673d2e3af207f19e0306bd3072370",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_epoch_decay_anchor/task.json": {
+    "mtime": 1798038845.6127238,
+    "seen": 1798376680.4359994,
+    "ast_hash": "4386444fb306cf5a4cb65915f11a1391",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_epoch_decay_anchor/tests/test_polarity_field.py": {
+    "mtime": 1798038845.8418665,
+    "seen": 1798376680.4360006,
+    "ast_hash": "c272cd5fe98ca9fede1c080bb4a4532d",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_row_as_proof_store/src/run_verifier.py": {
+    "mtime": 1798038845.4715474,
+    "seen": 1798376680.4360018,
+    "ast_hash": "8c378af6b6b13177421d31147cf65b3b",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_row_as_proof_store/task.json": {
+    "mtime": 1798038845.3500936,
+    "seen": 1798376680.4360027,
+    "ast_hash": "9138c75421653e9066175e753a894af5",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_row_as_proof_store/tests/test_run_verifier.py": {
+    "mtime": 1798038845.5432487,
+    "seen": 1798376680.4360049,
+    "ast_hash": "8299564391576982eaece76c80fceb9b",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_silent_swallow_gate/src/pipeline_gate.py": {
+    "mtime": 1798038830.3591366,
+    "seen": 1798376680.436006,
+    "ast_hash": "5697504f4b8d1a7fc82465b21af250bb",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_silent_swallow_gate/task.json": {
+    "mtime": 1798038830.2419698,
+    "seen": 1798376680.4360077,
+    "ast_hash": "8d0b72e636dd6eea70e00c255762cc68",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_silent_swallow_gate/tests/test_pipeline_gate.py": {
+    "mtime": 1798038830.4148278,
+    "seen": 1798376680.4360087,
+    "ast_hash": "6aa3a7bab5cc6753f60dfa6180905699",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_tensor_cosplay_1d/src/axis_scorer.py": {
+    "mtime": 1798038829.8585546,
+    "seen": 1798376680.4360096,
+    "ast_hash": "64f18f72895ef50c3972359571626b20",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_tensor_cosplay_1d/task.json": {
+    "mtime": 1798038829.74475,
+    "seen": 1798376680.4360108,
+    "ast_hash": "60d8d5facc7ee4fd6d10bc104db74b01",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_tensor_cosplay_1d/tests/test_axis_scorer.py": {
+    "mtime": 1798038829.9158716,
+    "seen": 1798376680.4360118,
+    "ast_hash": "849c8520bc378e599e1afe7af825f352",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_unanchored_solver/src/factor_solver.py": {
+    "mtime": 1798038846.1012754,
+    "seen": 1798376680.4360125,
+    "ast_hash": "12fc18405308e810a8e449bf8c75cb5e",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_unanchored_solver/task.json": {
+    "mtime": 1798038845.92894,
+    "seen": 1798376680.4360135,
+    "ast_hash": "9258d9a5f7b3804bbfbbbfa36f6a745e",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/coding_ab/fix_unanchored_solver/tests/test_factor_solver.py": {
+    "mtime": 1798038846.1822424,
+    "seen": 1798376680.4360147,
+    "ast_hash": "cfdc80a2acbc07ba2b1b449f443354e9",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/replay_afmc_trial0_vocab_bias.json": {
+    "mtime": 1798038814.98764,
+    "seen": 1798376680.4360156,
+    "ast_hash": "16290f0f66e6a07b50865f8ce367b8e4",
+    "semantic_hash": ""
+  },
+  "tests/test_afmc_v2.py": {
+    "mtime": 1798038968.967814,
+    "seen": 1798376680.4360166,
+    "ast_hash": "f74d9e03314a536bbb59656aa76e68da",
+    "semantic_hash": ""
+  },
+  "tests/test_afmc_v2_1.py": {
+    "mtime": 1798061053.3920987,
+    "seen": 1798376680.4360178,
+    "ast_hash": "19d3b0d4e6727bb3ea935c11d1d3c537",
+    "semantic_hash": ""
+  },
+  "tools/afmc_live_acp_bench.py": {
+    "mtime": 1798320641.4161673,
+    "seen": 1798376680.4360187,
+    "ast_hash": "8c336dc57ae682ea6843b945b42c5ce3",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1797977685.566072,
+    "seen": 1798376680.43602,
+    "ast_hash": "96205f9c165759ace21124204f9bce41",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1797977685.5649173,
+    "seen": 1798376680.4360216,
+    "ast_hash": "eaeb70034b520d02feaf5866ea90004b",
+    "semantic_hash": ""
+  },
+  "docs/AFMC_V2_SPEC.md": {
+    "mtime": 1798045932.5384388,
+    "seen": 1798376680.4360228,
+    "ast_hash": "1e3d309f709866e9ab092f2a10b39e59",
+    "semantic_hash": ""
+  },
+  "visual/AFMC-v2-Wave1B-ZeroSwallows-SpecAligned-Verified.png": {
+    "mtime": 1797977643.6194088,
+    "seen": 1798376680.436024,
+    "ast_hash": "7d3e36f40431fdbcc1526a57865d36f5",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1797977643.6194088,
+    "seen": 1798376680.436025,
+    "ast_hash": "7d3e36f40431fdbcc1526a57865d36f5",
+    "semantic_hash": ""
+  }
+}

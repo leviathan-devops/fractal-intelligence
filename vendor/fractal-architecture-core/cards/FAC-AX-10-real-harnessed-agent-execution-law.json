@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-10",
+  "name": "Real Harnessed Agent Execution Law (Zero --print Hacks)",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Persistent Multi-Turn Agent Runtime & Grounded Tool Verification",
+  "jesl_guard": "FASB_FABRICATED_CITATION",
+  "csa_ref": "aether_agent_backend_v3 | fasb-cli:stage2_thanatos_kernel",
+  "tldr": "Autonomous coding, auditing, and memory workers MUST run inside persistent multi-turn harnessed agent sessions (agy acp --stdio --agent or Effect-TS + PsychoScript aether_agent_backend_v3 with WAL state and real disk/graph tools) — single-shot agy --print or stateless opencode run CLI hacks in empty directories are permanently banned.",
+  "impulse_root_cured": "Shelling out single-line agy --print or blind opencode run subprocesses with zero tools, zero context, and zero disk verification, forcing models to hallucinate file:line claims.",
+  "anchor": "FASB_FRACTAL_ARCHITECTURE_SYSTEM_BRAIN_CAD_BLUEPRINT_v1.md §0, §1; FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md §0, §6",
+  "companion_md": "FAC-AX-10-real-harnessed-agent-execution-law.md"
+}

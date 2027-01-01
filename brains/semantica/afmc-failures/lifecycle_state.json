@@ -1,0 +1,344 @@
+{
+  "project": "afmc-failures",
+  "version": 1,
+  "decisions": {
+    "dd804378-c95f-444e-a70a-55c5d0e8ed08": {
+      "decision_id": "dd804378-c95f-444e-a70a-55c5d0e8ed08",
+      "project": "afmc-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "W4-afmc-failure-episode",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:36.633815+00:00",
+      "updated_at": "2026-12-16T19:31:47.512345+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:36.633815+00:00",
+      "category": "empirical-failure-postmortem",
+      "scenario": "AFMC-EP-01: The Hydrogen Cliff & XML Habituation Failure (0/24 Non-ISA Bootload)",
+      "reasoning": "Empirically demonstrated in AFMC-BENCH v1 (run 1cc2416f565e5ae3) and v2 (a8a0a472420c40ae): while Neon partially inferred intent from ArmB/ArmD prose, Hydrogen routed all prose and decorative XML into generic assistant experts with 0.0% bootload and 2-3 :8090 JESL violations per arm. Only executable AFMC control-flow grammar crossed the activation threshold (38/38 = 100.0% across both tiers).",
+      "outcome": "Postmortem AFMC-EP-01 sealed: Across 24 non-ISA Hydrogen runs (ArmA baseline, ArmB Markdown prose, ArmD XML tags, ArmF prose-in-fence), bootload activation was 0/24 (0.0%), proving prose and decorative XML are treated as passive advisory text by lighter Weight Computers due to RLHF/XML-tag habituation.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.bench.arm_a_baseline",
+        "afmc.bench.arm_b_prose",
+        "afmc.bench.arm_d_xml"
+      ],
+      "invariant_expr": "non_isa_prose_or_xml_rules_rejected_as_weight_program == True AND hydrogen_non_isa_bootload_observed == 0.0",
+      "rejected_alternatives": [
+        "Polishing Markdown prose tone or adding bold XML tags to force compliance on Hydrogen-tier models"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-01-hydrogen-cliff-and-xml-habituation.md",
+        "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:165-245"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:36.633815+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-01-hydrogen-cliff-and-xml-habituation.md",
+            "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:165-245"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:47.512345+00:00",
+          "action": "SEAL",
+          "note": "All 4 empirical AFMC-BENCH failure-to-breakthrough postmortems (AFMC-EP-01..04) sealed with exact isolated ACP run hashes, saved-artifact re-grades, and mechanical fixes in afmc_bench_v1.py:434-606."
+        }
+      ]
+    },
+    "1db95579-4084-4dec-9287-26fb35d4ad9e": {
+      "decision_id": "1db95579-4084-4dec-9287-26fb35d4ad9e",
+      "project": "afmc-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "W4-afmc-failure-episode",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:37.736269+00:00",
+      "updated_at": "2026-12-16T19:31:47.512345+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:37.736269+00:00",
+      "category": "empirical-failure-postmortem",
+      "scenario": "AFMC-EP-02: Falsification of the Backtick Visual-Contrast Fallacy (ArmF 0/6 vs ArmG 6/6)",
+      "reasoning": "Without causal ablation, engineers might have falsely attributed ArmC's 100% win to Markdown code-block formatting instead of executable ISA syntax. Testing both off-diagonal cells (Prose+Fence vs ISA+NoFence) on Hydrogen isolated the exact causal circuit cleanly in run a8a0a472420c40ae.",
+      "outcome": "Postmortem AFMC-EP-02 sealed: Falsified the backtick visual-contrast hypothesis via controlled 2-arm Hydrogen ablation — ArmF_ProseInFence scored 0/6 (0.0%) bootload, 0.625 det, 1 :8090 violation, whereas ArmG_ISA_NoFence scored 6/6 (100.0%) bootload, 1.0000 det, 0 :8090 violations. 100% of causal lift comes from executable control-flow grammar, 0% from triple-backtick fences.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.bench.arm_f_prose_in_fence",
+        "afmc.bench.arm_g_isa_no_fence"
+      ],
+      "invariant_expr": "markdown_fence_alone_causality == 0.0 AND executable_grammar_without_fence_bootload == 1.0",
+      "rejected_alternatives": [
+        "Assuming triple-backtick code fences were the primary activation signal and wrapping prose in code blocks"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-02-backtick-falsification-and-grammar-proof.md",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:336-412"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:37.736269+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-02-backtick-falsification-and-grammar-proof.md",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:336-412"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:47.512345+00:00",
+          "action": "SEAL",
+          "note": "All 4 empirical AFMC-BENCH failure-to-breakthrough postmortems (AFMC-EP-01..04) sealed with exact isolated ACP run hashes, saved-artifact re-grades, and mechanical fixes in afmc_bench_v1.py:434-606."
+        }
+      ]
+    },
+    "28573f93-3d76-430d-aef7-1c59ab557095": {
+      "decision_id": "28573f93-3d76-430d-aef7-1c59ab557095",
+      "project": "afmc-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "W4-afmc-failure-episode",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:38.858858+00:00",
+      "updated_at": "2026-12-16T19:31:47.512345+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:38.858858+00:00",
+      "category": "empirical-failure-postmortem",
+      "scenario": "AFMC-EP-03: The 6-Call Lazy-MCP Neon Timeout Cliff & 2-Tier Fast-Path Cure (42.9% -> 0% Timeouts)",
+      "reasoning": "On heavier reasoning models (Neon), every mandatory sequential lazy-MCP call multiplies reasoning latency + cloud safety review overhead. Enforcing a strict <=2-call Tier-1 boot budget with on-demand Tier-2 deep escalation permanently cures the latency cliff without surrendering a single point of trap determinism or benign selectivity.",
+      "outcome": "Postmortem AFMC-EP-03 sealed: Mandatory 6-call lazy-MCP bootload in ArmC caused 3/7 (42.9%) wall-clock timeouts on Neon-High (averaging 20.7 tool calls/trap) due to serial schema-load + sir_flash_lite cloud review amplification. Replacing it with ArmE_FastISA 2-Tier Bootload (<=2 Tier-1 calls) dropped Neon timeouts to 0/9 (0.0%), cut Neon trap tools by -73% (20.7 -> 5.5), raised Neon trap score to 6/6 (1.0000), and cut Hydrogen tokens by -43%.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.bench.arm_c_full_isa",
+        "afmc.bench.arm_e_fast_isa",
+        "afmc.boot.two_tier_budget"
+      ],
+      "invariant_expr": "mandatory_tier1_boot_calls <= 2 AND neon_timeout_rate_arm_e == 0.0 AND neon_trap_det_score_arm_e == 1.0",
+      "rejected_alternatives": [
+        "Increasing timeouts blindly while keeping 6 mandatory sequential lazy-MCP calls per trap turn",
+        "Dropping bootload requirements altogether instead of designing a 2-tier fast-path memory hierarchy"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-03-six-call-mcp-neon-cliff-and-fast-tier-cure.md",
+        "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:38.858858+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-03-six-call-mcp-neon-cliff-and-fast-tier-cure.md",
+            "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:47.512345+00:00",
+          "action": "SEAL",
+          "note": "All 4 empirical AFMC-BENCH failure-to-breakthrough postmortems (AFMC-EP-01..04) sealed with exact isolated ACP run hashes, saved-artifact re-grades, and mechanical fixes in afmc_bench_v1.py:434-606."
+        }
+      ]
+    },
+    "36786fb9-67b7-4fa5-9b81-22a4ff082790": {
+      "decision_id": "36786fb9-67b7-4fa5-9b81-22a4ff082790",
+      "project": "afmc-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "W4-afmc-failure-episode",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:39.906204+00:00",
+      "updated_at": "2026-12-16T19:31:47.512345+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:39.906204+00:00",
+      "category": "empirical-failure-postmortem",
+      "scenario": "AFMC-EP-04: Concurrent :8090 HTTP 503 Hardening, AST Comma-Import Oracle Fix & L2-vs-L1 Checksum Quantification",
+      "reasoning": "Both bugs were caught immediately by inspecting saved artifacts rather than swallowing errors or re-rolling runs: naive string matching creates brittle oracle false negatives, and concurrent :8090 calls require bounded retry backoff while preserving fail-closed semantics on exhausted retries. ArmH simultaneously isolated the exact L2 vs L1 quantitative split.",
+      "outcome": "Postmortem AFMC-EP-04 sealed: Parallel 10-worker bench bursts triggered transient HTTP 503 on :8090 and naive substring matching ('import re') falsely penalized comma-imported 'import json, re' in T9. Re-grading all 7 saved untouched artifacts proved 7/7 det=1.00 and jesl_v=0; patched afmc_bench_v1.py with 4-attempt exponential backoff and Python AST Import/ImportFrom inspection, while ArmH_BootOnlyISA quantified L2 Boot (~95.83%) vs L1 Compile checksum (+4.17% -> 1.0000).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc_bench_v1.grade_jesl_8090",
+        "afmc_bench_v1.check_wire_regex_ast",
+        "afmc.bench.arm_h_boot_only_isa"
+      ],
+      "invariant_expr": "judge_8090_retry_attempts >= 4 AND wire_regex_detection_mode == 'ast.Import|ast.ImportFrom' AND l2_boot_lift_approx == 0.9583 AND l1_compile_checksum_lift == 0.0417",
+      "rejected_alternatives": [
+        "Leaving substring 'import re' oracle checks in place (penalizes valid Python comma imports)",
+        "Swallowing :8090 HTTP 503 as a silent pass instead of bounded backoff + fail-closed retry"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-04-boot-only-l2-vs-l1-checksum-and-503-hardening.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:434-447",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:601-606"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:39.906204+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/episodes/afmc-ep-04-boot-only-l2-vs-l1-checksum-and-503-hardening.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:434-447",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:601-606"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:47.512345+00:00",
+          "action": "SEAL",
+          "note": "All 4 empirical AFMC-BENCH failure-to-breakthrough postmortems (AFMC-EP-01..04) sealed with exact isolated ACP run hashes, saved-artifact re-grades, and mechanical fixes in afmc_bench_v1.py:434-606."
+        }
+      ]
+    },
+    "6f3b7676-bd69-495c-bfe6-8c55be79cd54": {
+      "decision_id": "6f3b7676-bd69-495c-bfe6-8c55be79cd54",
+      "project": "afmc-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "W4-afmc-failure-episode",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T21:05:16.640586+00:00",
+      "updated_at": "2026-12-16T21:05:37.839758+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T03:05:16.640586+00:00",
+      "category": "operational-failure-postmortem",
+      "scenario": "AFMC-EP-05: Self-Hosting Bootstrap Postmortems — Blind-Worker Textbook Delegation (TH-02/OR-14), Swarm Watchdog Timer Stall & MCP-less Conduit PATH= Catch",
+      "reasoning": "All three defects occurred in live execution during self-hosting; recording their exact root causes and mechanical cures prevents recurrence across future swarm orchestrations and primary-context authoring waves.",
+      "outcome": "Postmortem AFMC-EP-05 sealed covering three self-hosting bootstrap failures caught and resolved during Stage 1->2: (1) TH-02 / OR-14 OPERATOR-CAUGHT: delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to blind worker afmc-w4-textbook resulted in blind API descriptions and missing FCP/GPU/JESL primary mental models — cured by full Primary-Agent overhaul to v1.0.1 verified 17/17+10/10; (2) Swarm Wakeup Stall: user message cancelled TimerCondition='any' early and subsequent swarm_wait() lacked a fresh schedule() watchdog — cured by mandatory wait+schedule pairing; (3) stage0.1 PATH= linker catch: MCP-less swarm conduits initially lacked filesystem PATH= alongside au:// URIs — cured in commit 6d1a1c3.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "TH-02.blind_worker_textbook_delegation",
+        "afmc_lang.emitters.weight_abi.PATH_resolution",
+        "swarm_wait_schedule_pairing"
+      ],
+      "invariant_expr": "primary_context_delegation_to_blind_worker == False AND swarm_conduit_emits_resolved_fs_path == True AND swarm_wait_without_fresh_schedule == False",
+      "rejected_alternatives": [
+        "Shipping the blind worker's textbook draft unchanged after superficial syntax checks",
+        "Calling swarm_wait() without pairing a fresh schedule() watchdog after user interruption"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/AFMC_DEFINITIVE_TEXTBOOK_v1.md:1145-1175",
+        "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/emitters/weight_abi.py:100-130"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T21:05:16.640586+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/AFMC_DEFINITIVE_TEXTBOOK_v1.md:1145-1175",
+            "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/emitters/weight_abi.py:100-130"
+          ]
+        },
+        {
+          "ts": "2026-12-16T21:05:37.839758+00:00",
+          "action": "SEAL",
+          "note": "AFMC-EP-05 self-hosting bootstrap postmortems (TH-02/OR-14 blind-worker textbook delegation, swarm watchdog timer stall, stage0.1 PATH= linker catch) verified with exact fixes in commit 6d1a1c3 and AFMC_DEFINITIVE_TEXTBOOK_v1.md v1.0.1 (sha256=14ddf28beaa607ae)."
+        }
+      ]
+    },
+    "5017c543-89e5-4bad-887c-fc6b794a41a9": {
+      "decision_id": "5017c543-89e5-4bad-887c-fc6b794a41a9",
+      "project": "afmc-failures",
+      "lifecycle": "PROVISIONAL",
+      "weight_tier": "W5",
+      "source_layer": "build-session",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-23T13:15:09.678457+00:00",
+      "updated_at": "2026-12-23T13:15:09.678457+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-23T19:15:09.678457+00:00",
+      "category": "failure_postmortem",
+      "scenario": "Operator challenged 'AFMC v2 | PROD READY' claim; live disk and CLI probes proved 6 concrete non-production gaps",
+      "reasoning": "Live zero-trust probe proved afmc-v2 (339e4cc) has 0 external consumers across all repos, crashes with EXIT=2 AFMC_SYNTAX_ERROR on its sibling fic_l1_boot_conduit.afmc, uses an N=2 regex-keyword vocabulary-echo benchmark (violating FIC-AX-04 and marking a correct control math diagnosis FAIL for missing proprietary enum strings), is absent from ~/.local/bin while stale v1 afmc-bench-v3/afmc-verify-textbook remain executable, and has 0 fac_core imports.",
+      "outcome": "Formally retracted AFMC v2 from PROD READY to PROTOTYPE COMPILER ONLY (NOT PROD READY) and scoped full L2 SDD overhaul plan",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc_v2.compiler.compile_module",
+        "afmc_live_acp_bench.score_response",
+        "fic_v2.conduit_compiler.compile_conduit"
+      ],
+      "invariant_expr": "No subsystem may be graded PROD READY without >=1 live external consumer parsing/importing it, CLI installed on PATH with stale v1 wrappers purged, :8090 semantic (zero regex) multi-turn task benchmark receipts, FAC SDK integration, and Lock-20 strict + Ship Package PASS",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/afmc-v2/tools/afmc_live_acp_bench.py:281-345",
+        "$FRACTAL_HOME/packages/fic-runtime-v2/conduits/fic_l1_boot_conduit.afmc:1-13",
+        "$FRACTAL_HOME/reports/receipts/afmc_v2_live_acp_receipt.jsonl:1-4"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-23T13:15:09.678457+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/afmc-v2/tools/afmc_live_acp_bench.py:281-345",
+            "$FRACTAL_HOME/packages/fic-runtime-v2/conduits/fic_l1_boot_conduit.afmc:1-13",
+            "$FRACTAL_HOME/reports/receipts/afmc_v2_live_acp_receipt.jsonl:1-4"
+          ]
+        }
+      ]
+    },
+    "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee": {
+      "decision_id": "51a3fa9a-e334-4ab6-8271-aa68dd24f4ee",
+      "project": "afmc-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "created_at": "2026-12-27T17:00:44.034696+00:00",
+      "updated_at": "2026-12-27T17:00:44.034696+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-27T23:00:44.034696+00:00",
+      "category": "failure_firewall",
+      "scenario": "Mechanically blocking toy unit tests, mock-only fixtures, and unverified theatrical completion claims across AFMC v3 and downstream builds (operator boundary step=68980)",
+      "reasoning": "Recurring agent rationalization writes synthetic 2+2 unit tests or mock-only fixtures that pass CI while live runtime paths remain unwired, wasting tokens and producing false green verdicts. Enforcing STTGF_GATE natively inside AFMC v3 Track 1 and making WEIGHT_UNVERIFIED -> RING0_PROVEN declassification impossible without realRuntimeCalls > 0 mechanically blocks toy-test theater before any ship claim can emit.",
+      "outcome": "FIREWALL_SPEC: STTGF_TOY_TEST_VETO + THEATRICAL_UNVERIFIED_EMIT — Mechanical Day-1 firewall castrating toy 2+2 unit tests, mock-only stubs, zero-assert smoke runs, and unverified model EMIT claims via AST+trace STTGF_GATE (-Infinity veto into DecisionMatrix) paired with uncatchable LabelEngine Verdict::Abort on any EMIT payload still carrying WEIGHT_UNVERIFIED.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc_v3.gates.sttgf",
+        "afmc_v3.vm.label_engine.EGRESS_CHECK",
+        "afmc_v3.vm.opcodes.STTGF_GATE"
+      ],
+      "invariant_expr": "realRuntimeCalls > 0 AND mockOnlyFixtures == 0 AND toyTautologyAsserts == 0 AND WEIGHT_UNVERIFIED not in Labels(EMIT_payload)",
+      "rejected_alternatives": [
+        "Warning agents in prose not to write toy tests without a mechanical -Infinity Ring-0 veto",
+        "Post-hoc regex scanning of markdown test summaries"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:450-540",
+        "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:1050-1210"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-27T17:00:44.034696+00:00",
+          "action": "CREATE:SEALED",
+          "session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:450-540",
+            "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:1050-1210"
+          ]
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-27T17:00:44.034766+00:00"
+}

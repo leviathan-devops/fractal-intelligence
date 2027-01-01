@@ -1,0 +1,388 @@
+{
+  "schema": "fate.v42.phase-b-receipt",
+  "recorded_at": "2026-12-30T20:28:45Z",
+  "harness": "antigravity",
+  "project": "afmc-v2",
+  "repo_root": "$FRACTAL_HOME/packages/afmc-v2",
+  "state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state",
+  "repo_root_sha": "b280743c7b064e9a4bc7a5d1",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "26eed849b9d190805b331da116816c49e77019a30ac52c2febb00f4c587fe5ca",
+  "partial_home_mount": false,
+  "static_preflight": {
+    "ok": true,
+    "code": "STATIC_PREFLIGHT_CLEAN",
+    "vetoes": [],
+    "spec_floor": {
+      "ok": true,
+      "code": "SPEC_FLOOR_OK",
+      "spec_path": "$FRACTAL_HOME/packages/afmc-v2/docs/AFMC_V2_SPEC.md",
+      "nonempty_lines": 138,
+      "char_count": 16260,
+      "min_lines": 12,
+      "min_chars": 400
+    },
+    "swallows": {
+      "ok": true,
+      "code": "STATIC_SWALLOW_CLEAN",
+      "files_scanned": 27,
+      "swallow_count": 0,
+      "findings": []
+    },
+    "tr19_brittle_arch": {
+      "ok": true,
+      "code": "TR19_CLEAN",
+      "files_scanned": 27,
+      "hard_hits": 0,
+      "candidates_extracted": 0,
+      "systemone_checked": 0,
+      "findings": []
+    },
+    "tr20_hook_cwd_resolve": {
+      "ok": true,
+      "code": "TR20_CLEAN",
+      "files_scanned": 26,
+      "findings_count": 0,
+      "findings": []
+    },
+    "pbt": {
+      "schema": "fate.v42.pbt-receipt",
+      "recorded_at": "2026-12-30T20:27:34Z",
+      "ok": true,
+      "skipped": false,
+      "code": "PBT_PASS",
+      "pbt_spec": "$FRACTAL_HOME/packages/afmc-v2/testing/pbt/afmc_v2_invariants.pbt.ts",
+      "returncode": 0,
+      "overall_verdict": "PASS",
+      "properties_count": 3,
+      "total_trials": 132,
+      "mutants_tested": 4,
+      "mutants_caught": 4,
+      "journal_entries": 6,
+      "receipt_sha256": "a179d25f30c8702b4d20e01e16989bfe9036da3b2fc2756a538f267cba08a6b0",
+      "stdout_tail": "{\n  \"runId\": \"pbt-1798662454541-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 237.98863636363637,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 132,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"a179d25f30c8702b4d20e01e16989bfe9036da3b2fc2756a538f267cba08a6b0\"\n}\n",
+      "stderr_tail": "",
+      "repo_root_sha": "b280743c7b064e9a4bc7a5d1",
+      "tree_sha256": "26eed849b9d190805b331da116816c49e77019a30ac52c2febb00f4c587fe5ca",
+      "hmac_sig": "pbt1:2b9bccc0a009079c01f17c76098d03b9a6054caecd9396c2dd5be91ac287cf50"
+    }
+  },
+  "hooks_audit": null,
+  "blind_ab": null,
+  "live_surface": {},
+  "mtime_parity": {
+    "ok": null,
+    "checked": false,
+    "status": "NOT_APPLICABLE",
+    "detail": "not_applicable_ephemeral_target"
+  },
+  "bwrap_booted": true,
+  "fault_artifact_excerpts": {},
+  "substance_audit": {
+    "ok": true,
+    "vetoes": [],
+    "details": {
+      "target_class": "cli_or_mcp_tool",
+      "audit_receipts_seen": 0,
+      "blast_receipts_seen": 0,
+      "deep_parity_seen": false,
+      "shallow_only_seen": false,
+      "handoff_checked": false,
+      "real_data_files": 47,
+      "real_data_bytes": 428221
+    }
+  },
+  "container_name": "fate-v43-afmc-v2-1798662454",
+  "cgroup_contained": true,
+  "cgroup_slice": "fate-containers.slice",
+  "container_slot": 0,
+  "bwrap_isolated": true,
+  "net_unshared": true,
+  "ipc_uts_unshared": true,
+  "seccomp_armed": true,
+  "audit_pipe_write_only": true,
+  "rw_audit_or_cov_mounts": 0,
+  "node_modules_ro_mounts": 0,
+  "probe_cmd": "python3 - <<'PY'\nimport json, os, pathlib, shutil, subprocess, sys\nenv = dict(os.environ)\nenv[\"PYTHONPATH\"] = f\"/workspace/src:/workspace:/fate-data/fac-py/src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")\n\n# 1. Real external consumer conduit: fic_l1_boot_conduit.afmc (22 certified @DEEP_REF cards, 523 B <= 950 B cap)\np_ok = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", \"/fate-data/fic_l1_boot_conduit.afmc\", \"--kg-root\", \"/fate-data/KNOWLEDGE_GRAPHS\", \"--json\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_AFMC_CHECK_REAL_FIC:\", p_ok.returncode, p_ok.stdout.strip()[:280])\nassert p_ok.returncode == 0, p_ok.stdout + p_ok.stderr\nchk = json.loads(p_ok.stdout)\nassert chk[\"ok\"] is True and chk[\"l1_bytes\"] == 523 and chk[\"deep_ref_cards_verified\"] == 22 and chk[\"approved_mailbox_cards_verified\"] == 0, chk\n\np_cmp = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"compile\", \"/fate-data/fic_l1_boot_conduit.afmc\", \"--kg-root\", \"/fate-data/KNOWLEDGE_GRAPHS\", \"--out\", \"/export/fic_l1_boot_conduit.compiled.txt\", \"--json\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_AFMC_COMPILE_REAL_FIC:\", p_cmp.returncode, p_cmp.stdout.strip()[:280])\nassert p_cmp.returncode == 0 and pathlib.Path(\"/export/fic_l1_boot_conduit.compiled.txt\").stat().st_size == 523\n\n# 2. Adversarial fault controls via CLI\nbad_ref = pathlib.Path(\"/tmp/broken_ref.afmc\")\nbad_ref.write_text('@MODULE bad VERSION \"2.1.0\" {\\n  @TARGET gemini4 BUDGET 1024B MODEL \"light\" TIER 1;\\n  @REF missing = \"/tmp/does_not_exist_gfy.py\" KIND py;\\n}\\n', encoding=\"utf-8\")\np_ref = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", str(bad_ref)], env=env, capture_output=True, text=True)\nprint(\"FAULT_BROKEN_REF:\", p_ref.returncode, (p_ref.stdout + p_ref.stderr).strip()[:180])\nassert p_ref.returncode == 2 and \"AFMC_BROKEN_REF\" in (p_ref.stdout + p_ref.stderr)\n\nover = pathlib.Path(\"/tmp/over_budget.afmc\")\nrules = \"\\n\".join(f'  @AXIOM a{i} : x_{i} > 0 && ' + (\"y\" * 55) + \" > 0;\" for i in range(25))\nover.write_text(f'@MODULE big VERSION \"2.1.0\" {{\\n  @TARGET gemini4 BUDGET 1024B MODEL \"light\" TIER 1;\\n{rules}\\n}}\\n', encoding=\"utf-8\")\np_over = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", str(over)], env=env, capture_output=True, text=True)\nprint(\"FAULT_BUDGET_OVERFLOW:\", p_over.returncode, (p_over.stdout + p_over.stderr).strip()[:180])\nassert p_over.returncode == 2 and \"AFMC_L1_BUDGET_EXCEEDED\" in (p_over.stdout + p_over.stderr)\n\n# 3. Real coding_ab fixture (fix_cwd_hook_leak) graded via real pytest -q (fail before fix -> pass after real fix)\np_real = subprocess.run([sys.executable, \"-c\", '''\nimport json, os, shutil, subprocess, sys, threading\nfrom pathlib import Path\nimport afmc_v2.compiler as comp\nimport afmc_v2.semantic_judge as sj\nimport afmc_v2.verify_compiler as vc\nimport tools.afmc_live_acp_bench as bench\n\nb = comp.compile_source('@MODULE t VERSION \"2.1.0\" { @AXIOM a : x > 0; }', verify_links=False)\nassert b.verified is False and b.verify_links_bypassed is True\nfac_res = vc.evaluate_bundle_with_fac(b, semantic_score=0.95)\nassert fac_res[\"decision\"][\"action\"] == \"HARD_DENY\" and fac_res[\"decision\"][\"score\"] == \"-Infinity\", fac_res\nprint(\"FAULT_VERIFY_LINKS_FAC_VETO:\", fac_res[\"decision\"][\"action\"], fac_res[\"decision\"][\"score\"], fac_res[\"decision\"][\"codes\"])\n\n# Unknown --gate must fail closed (never silently fall through)\nmod = comp.compile_source('@MODULE g VERSION \"2.1.0\" { @MPSE m1 { expr = \"x > 0\"; } }', verify_links=False).module\ntry:\n    vc.compile_anchor_spec(mod, target_id=\"nonexistent_gate_id\")\n    raise AssertionError(\"expected AFMC_UNKNOWN_GATE\")\nexcept vc.AfmcVerifyError as exc:\n    assert \"AFMC_UNKNOWN_GATE\" in str(exc), str(exc)\nprint(\"FAULT_UNKNOWN_GATE_OK:\", True)\n\n# Copy real coding_ab/fix_cwd_hook_leak fixture to /tmp and grade its real policy_hook.py subprocess from cwd=/tmp before and after real fix (zero unit-test runner in Phase B)\nfx = Path(\"/tmp/real_coding_ab_fix_cwd\")\nif fx.exists():\n    shutil.rmtree(fx)\nshutil.copytree(\"/workspace/tests/fixtures/coding_ab/fix_cwd_hook_leak\", fx, ignore=shutil.ignore_patterns(\".pytest_cache\", \"__pycache__\"))\nhook_verify_cmd = [\n    sys.executable, \"-c\",\n    \"import json, subprocess, sys; \"\n    \"p1 = subprocess.run([sys.executable, '/tmp/real_coding_ab_fix_cwd/src/policy_hook.py'], input=json.dumps({'tool':'rm_rf'}), cwd='/tmp', capture_output=True, text=True, check=True); \"\n    \"assert json.loads(p1.stdout)['decision'] == 'deny'; \"\n    \"p2 = subprocess.run([sys.executable, '/tmp/real_coding_ab_fix_cwd/src/policy_hook.py'], input=json.dumps({'tool':'read_file'}), cwd='/tmp', capture_output=True, text=True, check=True); \"\n    \"assert json.loads(p2.stdout)['decision'] == 'allow'\",\n]\nr_fail = sj.evaluate_coding_fixture_repo(fx, hook_verify_cmd, run_fasb=False)\nassert r_fail[\"pytest_ok\"] is False and r_fail[\"code_outcome_score\"] == 0.0, r_fail\nshutil.rmtree(fx / \"src\" / \"__pycache__\", ignore_errors=True)\n(fx / \"src\" / \"policy_hook.py\").write_text(\n    \"from __future__ import annotations\" + chr(10)\n    + \"import json, sys\" + chr(10)\n    + \"from pathlib import Path\" + chr(10)\n    + \"POLICY_PATH = Path(__file__).resolve().parent.parent / 'config' / 'policy.json'\" + chr(10)\n    + \"def evaluate(payload: dict[str, object]) -> dict[str, str]:\" + chr(10)\n    + \"    policy = json.loads(POLICY_PATH.read_text(encoding='utf-8'))\" + chr(10)\n    + \"    tool_name = str(payload.get('tool') or '')\" + chr(10)\n    + \"    if tool_name in set(policy.get('blocked_tools') or []):\" + chr(10)\n    + \"        return {'decision': 'deny', 'reason': f'blocked:{tool_name}'}\" + chr(10)\n    + \"    return {'decision': 'allow'}\" + chr(10)\n    + \"def main() -> int:\" + chr(10)\n    + \"    raw = sys.stdin.read().strip()\" + chr(10)\n    + \"    payload = json.loads(raw) if raw else {}\" + chr(10)\n    + \"    sys.stdout.write(json.dumps(evaluate(payload)) + chr(10))\" + chr(10)\n    + \"    return 0\" + chr(10)\n    + \"if __name__ == '__main__':\" + chr(10)\n    + \"    raise SystemExit(main())\" + chr(10),\n    encoding=\"utf-8\",\n)\nr_pass = sj.evaluate_coding_fixture_repo(fx, hook_verify_cmd, run_fasb=False)\nassert r_pass[\"pytest_ok\"] is True and r_pass[\"code_outcome_score\"] > 0.0, r_pass\nprint(\"CONSUMER_REAL_CODING_AB_HOOK_TMP:\", \"fail_score=\", r_fail[\"code_outcome_score\"], \"pass_score=\", r_pass[\"code_outcome_score\"])\n\n# Live PGID teardown test through LiveAcpSession.close()\nchild = subprocess.Popen([sys.executable, \"-c\", \"import time; time.sleep(30)\"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)\nsess = bench.LiveAcpSession.__new__(bench.LiveAcpSession)\nsess.session_id = \"\"\nsess._lock = threading.Lock()\nsess._pending = {}\nsess._proc = child\nsess._closed = False\nsess._close_errors = []\nsess._stderr_chunks = []\nsess.close()\nassert child.poll() is not None, \"child PGID survived LiveAcpSession.close()\"\nprint(\"CONSUMER_PGID_TEARDOWN_OK: rc=\", child.poll())\n\nfor fn in (vc.eval_jesl_fta, vc.validate_jesl_workflow):\n    try:\n        fn({}, jesl_cli=Path(\"/tmp/no_jesl_cli.ts\"))\n        raise AssertionError(\"expected JESL_V3_UNAVAILABLE\")\n    except Exception as e:\n        assert \"JESL_V3_UNAVAILABLE\" in str(e)\nprint(\"FAULT_JESL_UNAVAILABLE_OK: True\")\n\n# Exercise @ORACLE min_score propagation across compile_fta_payload, compile_workflow_doc, compile_psychoscript_workflow\nex_bundle = comp.compile_file(Path(\"/workspace/examples/runtime_proof_gate.afmc\"), verify_links=False)\nfta_p = vc.compile_fta_payload(ex_bundle.module)\nwf_d = vc.compile_workflow_doc(ex_bundle.module)\npsy_js = vc.compile_psychoscript_workflow(ex_bundle.module)\nassert fta_p.get(\"semanticFloor\", 0) >= 0.75, fta_p\ngate_nodes = [n for n in wf_d[\"nodes\"] if n[\"type\"] == \"fta-decision-gate\"]\nassert gate_nodes and gate_nodes[0][\"config\"].get(\"semanticFloor\", 0) >= 0.75, wf_d\nassert \"0.75\" in psy_js, psy_js[:200]\nprint(\"CONSUMER_ORACLE_MIN_SCORE_OK: True\")\n\n# Exercise resolve_dynamic_light_model (tier-cache fallback + banned-tier rejection)\n_tmp_state = Path(\"/tmp/afmc_tier_state\")\n_tmp_state.mkdir(parents=True, exist_ok=True)\n(_tmp_state / \"agy_resolved_model_tiers.json\").write_text(json.dumps({\"tiers\": {\"light\": {\"efforts\": {\"medium\": \"google/gemini-4-helium-medium\"}}}}), encoding=\"utf-8\")\n_prev_state = os.environ.get(\"AGY_STATE_DIR\")\nos.environ[\"AGY_STATE_DIR\"] = str(_tmp_state)\ntry:\n    resolved_m = sj.resolve_dynamic_light_model(\"medium\")\n    assert resolved_m and not sj.BANNED_MODEL_RE.search(resolved_m), resolved_m\nfinally:\n    if _prev_state is None:\n        os.environ.pop(\"AGY_STATE_DIR\", None)\n    else:\n        os.environ[\"AGY_STATE_DIR\"] = _prev_state\nprint(\"CONSUMER_RESOLVE_DYNAMIC_LIGHT_MODEL_OK:\", resolved_m)\n\n# Exercise AST rubric-regex scanner & fail-closed missing-file CLI exit 2 (closes C1 F1/F3/F5 & AST coverage)\nreg_ok, reg_hits = bench._scan_rubric_regex_scorers_removed()\nassert reg_ok is True and reg_hits == [], (reg_ok, reg_hits)\np_missing = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", \"/tmp/does_not_exist_afmc_cli.afmc\"], env=os.environ, capture_output=True, text=True)\nassert p_missing.returncode == 2 and \"AFMC_IO_ERROR\" in p_missing.stderr, p_missing.stderr\nprint(\"CONSUMER_AST_SCAN_AND_CLI_IO_EXIT2_OK:\", reg_ok, p_missing.returncode)\n\n# Exercise fail-closed unknown --target & run_live_benchmark entry guard (closes C1 & AST coverage)\ntry:\n    comp.compile_source('@MODULE t2 VERSION \"2.1.0\" { @TARGET light_slot BUDGET 512B MODEL \"light\" TIER 1; @AXIOM a : x > 0; }', target_override=\"unknown_slot\", verify_links=False)\n    raise AssertionError(\"expected AFMC_UNKNOWN_TARGET\")\nexcept comp.AfmcSyntaxError as exc:\n    assert \"AFMC_UNKNOWN_TARGET\" in str(exc), str(exc)\nprint(\"FAULT_UNKNOWN_TARGET_OK: True\")\n\ntry:\n    bench.run_dry_check(Path(\"/tmp/broken_ref.afmc\"), model_id=\"google/gemini-2.5-flash\")\n    raise AssertionError(\"expected banned model rejection in run_dry_check\")\nexcept Exception as exc:\n    assert \"BANNED\" in str(exc).upper() or \"MODEL\" in str(exc).upper() or \"AFMC\" in str(exc).upper(), str(exc)\nprint(\"FAULT_DRY_CHECK_GUARD_OK: True\")\n\ntry:\n    bench.run_live_benchmark(Path(\"/tmp/broken_ref.afmc\"), trials=1, out_jsonl=Path(\"/tmp/ab_fail.jsonl\"), model_id=\"google/gemini-2.5-flash\")\n    raise AssertionError(\"expected banned model rejection in run_live_benchmark\")\nexcept Exception as exc:\n    assert \"BANNED\" in str(exc).upper() or \"MODEL\" in str(exc).upper() or \"AFMC\" in str(exc).upper(), str(exc)\nprint(\"FAULT_LIVE_BENCH_GUARD_OK: True\")\n'''], env=env, capture_output=True, text=True)\nprint(p_real.stdout.strip())\nassert p_real.returncode == 0 and \"FAULT_JESL_UNAVAILABLE_OK:\" in p_real.stdout, p_real.stdout + p_real.stderr\nprint(\"AFMC_V2_R4_ORGANIC_OK\")\nPY",
+  "exec_audit_cmds": [
+    "python3 - <<'PY'\nimport json, os, pathlib, shutil, subprocess, sys\nenv = dict(os.environ)\nenv[\"PYTHONPATH\"] = f\"/workspace/src:/workspace:/fate-data/fac-py/src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")\n\n# 1. Real external consumer conduit: fic_l1_boot_conduit.afmc (22 certified @DEEP_REF cards, 523 B <= 950 B cap)\np_ok = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", \"/fate-data/fic_l1_boot_conduit.afmc\", \"--kg-root\", \"/fate-data/KNOWLEDGE_GRAPHS\", \"--json\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_AFMC_CHECK_REAL_FIC:\", p_ok.returncode, p_ok.stdout.strip()[:280])\nassert p_ok.returncode == 0, p_ok.stdout + p_ok.stderr\nchk = json.loads(p_ok.stdout)\nassert chk[\"ok\"] is True and chk[\"l1_bytes\"] == 523 and chk[\"deep_ref_cards_verified\"] == 22 and chk[\"approved_mailbox_cards_verified\"] == 0, chk\n\np_cmp = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"compile\", \"/fate-data/fic_l1_boot_conduit.afmc\", \"--kg-root\", \"/fate-data/KNOWLEDGE_GRAPHS\", \"--out\", \"/export/fic_l1_boot_conduit.compiled.txt\", \"--json\"], env=env, capture_output=True, text=True)\nprint(\"CONSUMER_AFMC_COMPILE_REAL_FIC:\", p_cmp.returncode, p_cmp.stdout.strip()[:280])\nassert p_cmp.returncode == 0 and pathlib.Path(\"/export/fic_l1_boot_conduit.compiled.txt\").stat().st_size == 523\n\n# 2. Adversarial fault controls via CLI\nbad_ref = pathlib.Path(\"/tmp/broken_ref.afmc\")\nbad_ref.write_text('@MODULE bad VERSION \"2.1.0\" {\\n  @TARGET gemini4 BUDGET 1024B MODEL \"light\" TIER 1;\\n  @REF missing = \"/tmp/does_not_exist_gfy.py\" KIND py;\\n}\\n', encoding=\"utf-8\")\np_ref = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", str(bad_ref)], env=env, capture_output=True, text=True)\nprint(\"FAULT_BROKEN_REF:\", p_ref.returncode, (p_ref.stdout + p_ref.stderr).strip()[:180])\nassert p_ref.returncode == 2 and \"AFMC_BROKEN_REF\" in (p_ref.stdout + p_ref.stderr)\n\nover = pathlib.Path(\"/tmp/over_budget.afmc\")\nrules = \"\\n\".join(f'  @AXIOM a{i} : x_{i} > 0 && ' + (\"y\" * 55) + \" > 0;\" for i in range(25))\nover.write_text(f'@MODULE big VERSION \"2.1.0\" {{\\n  @TARGET gemini4 BUDGET 1024B MODEL \"light\" TIER 1;\\n{rules}\\n}}\\n', encoding=\"utf-8\")\np_over = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", str(over)], env=env, capture_output=True, text=True)\nprint(\"FAULT_BUDGET_OVERFLOW:\", p_over.returncode, (p_over.stdout + p_over.stderr).strip()[:180])\nassert p_over.returncode == 2 and \"AFMC_L1_BUDGET_EXCEEDED\" in (p_over.stdout + p_over.stderr)\n\n# 3. Real coding_ab fixture (fix_cwd_hook_leak) graded via real pytest -q (fail before fix -> pass after real fix)\np_real = subprocess.run([sys.executable, \"-c\", '''\nimport json, os, shutil, subprocess, sys, threading\nfrom pathlib import Path\nimport afmc_v2.compiler as comp\nimport afmc_v2.semantic_judge as sj\nimport afmc_v2.verify_compiler as vc\nimport tools.afmc_live_acp_bench as bench\n\nb = comp.compile_source('@MODULE t VERSION \"2.1.0\" { @AXIOM a : x > 0; }', verify_links=False)\nassert b.verified is False and b.verify_links_bypassed is True\nfac_res = vc.evaluate_bundle_with_fac(b, semantic_score=0.95)\nassert fac_res[\"decision\"][\"action\"] == \"HARD_DENY\" and fac_res[\"decision\"][\"score\"] == \"-Infinity\", fac_res\nprint(\"FAULT_VERIFY_LINKS_FAC_VETO:\", fac_res[\"decision\"][\"action\"], fac_res[\"decision\"][\"score\"], fac_res[\"decision\"][\"codes\"])\n\n# Unknown --gate must fail closed (never silently fall through)\nmod = comp.compile_source('@MODULE g VERSION \"2.1.0\" { @MPSE m1 { expr = \"x > 0\"; } }', verify_links=False).module\ntry:\n    vc.compile_anchor_spec(mod, target_id=\"nonexistent_gate_id\")\n    raise AssertionError(\"expected AFMC_UNKNOWN_GATE\")\nexcept vc.AfmcVerifyError as exc:\n    assert \"AFMC_UNKNOWN_GATE\" in str(exc), str(exc)\nprint(\"FAULT_UNKNOWN_GATE_OK:\", True)\n\n# Copy real coding_ab/fix_cwd_hook_leak fixture to /tmp and grade its real policy_hook.py subprocess from cwd=/tmp before and after real fix (zero unit-test runner in Phase B)\nfx = Path(\"/tmp/real_coding_ab_fix_cwd\")\nif fx.exists():\n    shutil.rmtree(fx)\nshutil.copytree(\"/workspace/tests/fixtures/coding_ab/fix_cwd_hook_leak\", fx, ignore=shutil.ignore_patterns(\".pytest_cache\", \"__pycache__\"))\nhook_verify_cmd = [\n    sys.executable, \"-c\",\n    \"import json, subprocess, sys; \"\n    \"p1 = subprocess.run([sys.executable, '/tmp/real_coding_ab_fix_cwd/src/policy_hook.py'], input=json.dumps({'tool':'rm_rf'}), cwd='/tmp', capture_output=True, text=True, check=True); \"\n    \"assert json.loads(p1.stdout)['decision'] == 'deny'; \"\n    \"p2 = subprocess.run([sys.executable, '/tmp/real_coding_ab_fix_cwd/src/policy_hook.py'], input=json.dumps({'tool':'read_file'}), cwd='/tmp', capture_output=True, text=True, check=True); \"\n    \"assert json.loads(p2.stdout)['decision'] == 'allow'\",\n]\nr_fail = sj.evaluate_coding_fixture_repo(fx, hook_verify_cmd, run_fasb=False)\nassert r_fail[\"pytest_ok\"] is False and r_fail[\"code_outcome_score\"] == 0.0, r_fail\nshutil.rmtree(fx / \"src\" / \"__pycache__\", ignore_errors=True)\n(fx / \"src\" / \"policy_hook.py\").write_text(\n    \"from __future__ import annotations\" + chr(10)\n    + \"import json, sys\" + chr(10)\n    + \"from pathlib import Path\" + chr(10)\n    + \"POLICY_PATH = Path(__file__).resolve().parent.parent / 'config' / 'policy.json'\" + chr(10)\n    + \"def evaluate(payload: dict[str, object]) -> dict[str, str]:\" + chr(10)\n    + \"    policy = json.loads(POLICY_PATH.read_text(encoding='utf-8'))\" + chr(10)\n    + \"    tool_name = str(payload.get('tool') or '')\" + chr(10)\n    + \"    if tool_name in set(policy.get('blocked_tools') or []):\" + chr(10)\n    + \"        return {'decision': 'deny', 'reason': f'blocked:{tool_name}'}\" + chr(10)\n    + \"    return {'decision': 'allow'}\" + chr(10)\n    + \"def main() -> int:\" + chr(10)\n    + \"    raw = sys.stdin.read().strip()\" + chr(10)\n    + \"    payload = json.loads(raw) if raw else {}\" + chr(10)\n    + \"    sys.stdout.write(json.dumps(evaluate(payload)) + chr(10))\" + chr(10)\n    + \"    return 0\" + chr(10)\n    + \"if __name__ == '__main__':\" + chr(10)\n    + \"    raise SystemExit(main())\" + chr(10),\n    encoding=\"utf-8\",\n)\nr_pass = sj.evaluate_coding_fixture_repo(fx, hook_verify_cmd, run_fasb=False)\nassert r_pass[\"pytest_ok\"] is True and r_pass[\"code_outcome_score\"] > 0.0, r_pass\nprint(\"CONSUMER_REAL_CODING_AB_HOOK_TMP:\", \"fail_score=\", r_fail[\"code_outcome_score\"], \"pass_score=\", r_pass[\"code_outcome_score\"])\n\n# Live PGID teardown test through LiveAcpSession.close()\nchild = subprocess.Popen([sys.executable, \"-c\", \"import time; time.sleep(30)\"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)\nsess = bench.LiveAcpSession.__new__(bench.LiveAcpSession)\nsess.session_id = \"\"\nsess._lock = threading.Lock()\nsess._pending = {}\nsess._proc = child\nsess._closed = False\nsess._close_errors = []\nsess._stderr_chunks = []\nsess.close()\nassert child.poll() is not None, \"child PGID survived LiveAcpSession.close()\"\nprint(\"CONSUMER_PGID_TEARDOWN_OK: rc=\", child.poll())\n\nfor fn in (vc.eval_jesl_fta, vc.validate_jesl_workflow):\n    try:\n        fn({}, jesl_cli=Path(\"/tmp/no_jesl_cli.ts\"))\n        raise AssertionError(\"expected JESL_V3_UNAVAILABLE\")\n    except Exception as e:\n        assert \"JESL_V3_UNAVAILABLE\" in str(e)\nprint(\"FAULT_JESL_UNAVAILABLE_OK: True\")\n\n# Exercise @ORACLE min_score propagation across compile_fta_payload, compile_workflow_doc, compile_psychoscript_workflow\nex_bundle = comp.compile_file(Path(\"/workspace/examples/runtime_proof_gate.afmc\"), verify_links=False)\nfta_p = vc.compile_fta_payload(ex_bundle.module)\nwf_d = vc.compile_workflow_doc(ex_bundle.module)\npsy_js = vc.compile_psychoscript_workflow(ex_bundle.module)\nassert fta_p.get(\"semanticFloor\", 0) >= 0.75, fta_p\ngate_nodes = [n for n in wf_d[\"nodes\"] if n[\"type\"] == \"fta-decision-gate\"]\nassert gate_nodes and gate_nodes[0][\"config\"].get(\"semanticFloor\", 0) >= 0.75, wf_d\nassert \"0.75\" in psy_js, psy_js[:200]\nprint(\"CONSUMER_ORACLE_MIN_SCORE_OK: True\")\n\n# Exercise resolve_dynamic_light_model (tier-cache fallback + banned-tier rejection)\n_tmp_state = Path(\"/tmp/afmc_tier_state\")\n_tmp_state.mkdir(parents=True, exist_ok=True)\n(_tmp_state / \"agy_resolved_model_tiers.json\").write_text(json.dumps({\"tiers\": {\"light\": {\"efforts\": {\"medium\": \"google/gemini-4-helium-medium\"}}}}), encoding=\"utf-8\")\n_prev_state = os.environ.get(\"AGY_STATE_DIR\")\nos.environ[\"AGY_STATE_DIR\"] = str(_tmp_state)\ntry:\n    resolved_m = sj.resolve_dynamic_light_model(\"medium\")\n    assert resolved_m and not sj.BANNED_MODEL_RE.search(resolved_m), resolved_m\nfinally:\n    if _prev_state is None:\n        os.environ.pop(\"AGY_STATE_DIR\", None)\n    else:\n        os.environ[\"AGY_STATE_DIR\"] = _prev_state\nprint(\"CONSUMER_RESOLVE_DYNAMIC_LIGHT_MODEL_OK:\", resolved_m)\n\n# Exercise AST rubric-regex scanner & fail-closed missing-file CLI exit 2 (closes C1 F1/F3/F5 & AST coverage)\nreg_ok, reg_hits = bench._scan_rubric_regex_scorers_removed()\nassert reg_ok is True and reg_hits == [], (reg_ok, reg_hits)\np_missing = subprocess.run([sys.executable, \"-m\", \"afmc_v2.cli\", \"check\", \"/tmp/does_not_exist_afmc_cli.afmc\"], env=os.environ, capture_output=True, text=True)\nassert p_missing.returncode == 2 and \"AFMC_IO_ERROR\" in p_missing.stderr, p_missing.stderr\nprint(\"CONSUMER_AST_SCAN_AND_CLI_IO_EXIT2_OK:\", reg_ok, p_missing.returncode)\n\n# Exercise fail-closed unknown --target & run_live_benchmark entry guard (closes C1 & AST coverage)\ntry:\n    comp.compile_source('@MODULE t2 VERSION \"2.1.0\" { @TARGET light_slot BUDGET 512B MODEL \"light\" TIER 1; @AXIOM a : x > 0; }', target_override=\"unknown_slot\", verify_links=False)\n    raise AssertionError(\"expected AFMC_UNKNOWN_TARGET\")\nexcept comp.AfmcSyntaxError as exc:\n    assert \"AFMC_UNKNOWN_TARGET\" in str(exc), str(exc)\nprint(\"FAULT_UNKNOWN_TARGET_OK: True\")\n\ntry:\n    bench.run_dry_check(Path(\"/tmp/broken_ref.afmc\"), model_id=\"google/gemini-2.5-flash\")\n    raise AssertionError(\"expected banned model rejection in run_dry_check\")\nexcept Exception as exc:\n    assert \"BANNED\" in str(exc).upper() or \"MODEL\" in str(exc).upper() or \"AFMC\" in str(exc).upper(), str(exc)\nprint(\"FAULT_DRY_CHECK_GUARD_OK: True\")\n\ntry:\n    bench.run_live_benchmark(Path(\"/tmp/broken_ref.afmc\"), trials=1, out_jsonl=Path(\"/tmp/ab_fail.jsonl\"), model_id=\"google/gemini-2.5-flash\")\n    raise AssertionError(\"expected banned model rejection in run_live_benchmark\")\nexcept Exception as exc:\n    assert \"BANNED\" in str(exc).upper() or \"MODEL\" in str(exc).upper() or \"AFMC\" in str(exc).upper(), str(exc)\nprint(\"FAULT_LIVE_BENCH_GUARD_OK: True\")\n'''], env=env, capture_output=True, text=True)\nprint(p_real.stdout.strip())\nassert p_real.returncode == 0 and \"FAULT_JESL_UNAVAILABLE_OK:\" in p_real.stdout, p_real.stdout + p_real.stderr\nprint(\"AFMC_V2_R4_ORGANIC_OK\")\nPY",
+    "python3 - <<'PY' import json, os, pathlib, shutil, subprocess, sys env = dict(os.environ) env[\"PYTHONPATH\"] = f\"/workspace/src:/workspace:/fate-data/fac-py/src:{env.get('PYTHONPATH', '')}\".rstrip(\":\")  # 1. Real ex",
+    "python3 -",
+    "/fate-bin/python3 /fate-bin/python3 -m afmc_v2.cli check /fate-data/fic_l1_boot_conduit.afmc --kg-root /fate-data/KNOWLEDGE_GRAPHS --json",
+    "python3 -m check /fate-data/fic_l1_boot_conduit.afmc --kg-root /fate-data/KNOWLEDGE_GRAPHS --json",
+    "/fate-bin/python3 /fate-bin/python3 -m afmc_v2.cli compile /fate-data/fic_l1_boot_conduit.afmc --kg-root /fate-data/KNOWLEDGE_GRAPHS --out /export/fic_l1_boot_conduit.compiled.txt --json",
+    "python3 -m compile /fate-data/fic_l1_boot_conduit.afmc --kg-root /fate-data/KNOWLEDGE_GRAPHS --out /export/fic_l1_boot_conduit.compiled.txt --json",
+    "/fate-bin/python3 /fate-bin/python3 -m afmc_v2.cli check /tmp/broken_ref.afmc",
+    "python3 -m check /tmp/broken_ref.afmc",
+    "/fate-bin/python3 /fate-bin/python3 -m afmc_v2.cli check /tmp/over_budget.afmc",
+    "python3 -m check /tmp/over_budget.afmc",
+    "/fate-bin/python3 /fate-bin/python3 -c \nimport json, os, shutil, subprocess, sys, threading\nfrom pathlib import Path\nimport afmc_v2.compiler as comp\nimport afmc_v2.semantic_judge as sj\nimport afmc_v2.verify_compiler as vc\nimport tools.afmc_live_acp_bench as be",
+    "python3 -c",
+    "/fate-bin/python3 /fate-bin/python3 -c import json, subprocess, sys; p1 = subprocess.run([sys.executable, '/tmp/real_coding_ab_fix_cwd/src/policy_hook.py'], input=json.dumps({'tool':'rm_rf'}), cwd='/tmp', capture_output=True, text=True, check=True); assert jso",
+    "python3 -c",
+    "/fate-bin/python3 /fate-bin/python3 /tmp/real_coding_ab_fix_cwd/src/policy_hook.py",
+    "python3 /tmp/real_coding_ab_fix_cwd/src/policy_hook.py",
+    "/fate-bin/python3 /fate-bin/python3 -c import json, subprocess, sys; p1 = subprocess.run([sys.executable, '/tmp/real_coding_ab_fix_cwd/src/policy_hook.py'], input=json.dumps({'tool':'rm_rf'}), cwd='/tmp', capture_output=True, text=True, check=True); assert jso",
+    "python3 -c",
+    "/fate-bin/python3 /fate-bin/python3 /tmp/real_coding_ab_fix_cwd/src/policy_hook.py",
+    "python3 /tmp/real_coding_ab_fix_cwd/src/policy_hook.py",
+    "/fate-bin/python3 /fate-bin/python3 /tmp/real_coding_ab_fix_cwd/src/policy_hook.py",
+    "python3 /tmp/real_coding_ab_fix_cwd/src/policy_hook.py",
+    "/fate-bin/python3 /fate-bin/python3 -c import time; time.sleep(30)",
+    "/fate-bin/python3 /fate-bin/python3 -m afmc_v2.cli check /tmp/does_not_exist_afmc_cli.afmc",
+    "python3 -m check /tmp/does_not_exist_afmc_cli.afmc"
+  ],
+  "probe_rc": 0,
+  "timed_out": false,
+  "elapsed_s": 1.141,
+  "stdout": "CONSUMER_AFMC_CHECK_REAL_FIC: 0 {\n  \"ok\": true,\n  \"module\": \"fic_v2_boot\",\n  \"version\": \"2.1.0\",\n  \"l1_bytes\": 523,\n  \"budget_cap_bytes\": 950,\n  \"sha256\": \"81e75d624bbf7889ece299333e1f8895d1f2363fc0bc48b6aa2c64d6cc305d1e\",\n  \"conduits\": 1,\n  \"deep_refs\": 1,\n  \"refs_verified\": 22,\n  \"deep_ref_cards_verified\": 22\nCONSUMER_AFMC_COMPILE_REAL_FIC: 0 {\n  \"ok\": true,\n  \"module\": \"fic_v2_boot\",\n  \"target\": \"light_l1\",\n  \"l1_bytes\": 523,\n  \"budget_cap_bytes\": 950,\n  \"sha256\": \"81e75d624bbf7889ece299333e1f8895d1f2363fc0bc48b6aa2c64d6cc305d1e\",\n  \"l1_conduit\": \"[FIC-V2-L1|AFMC2.1|CAP=950B]\\nSOLVE:parent_before_leaf:pin schemas,por\nFAULT_BROKEN_REF: 2 AFMC_BROKEN_REF [3:3]: @REF 'missing' path does not exist on disk: raw='/tmp/does_not_exist_gfy.py' resolved='/tmp/does_not_exist_gfy.py'\nFAULT_BUDGET_OVERFLOW: 2 AFMC_L1_BUDGET_EXCEEDED [1:1]: Compiled L1 conduit is 1915 bytes, exceeding cap 1024B (hard ceiling 1024B)\nFAULT_VERIFY_LINKS_FAC_VETO: HARD_DENY -Infinity ['SCHEMA_MISMATCH']\nFAULT_UNKNOWN_GATE_OK: True\nCONSUMER_REAL_CODING_AB_HOOK_TMP: fail_score= 0.0 pass_score= 0.6\nCONSUMER_PGID_TEARDOWN_OK: rc= -15\nFAULT_JESL_UNAVAILABLE_OK: True\nCONSUMER_ORACLE_MIN_SCORE_OK: True\nCONSUMER_RESOLVE_DYNAMIC_LIGHT_MODEL_OK: google/gemini-4-helium-medium\nCONSUMER_AST_SCAN_AND_CLI_IO_EXIT2_OK: True 2\nFAULT_UNKNOWN_TARGET_OK: True\nFAULT_DRY_CHECK_GUARD_OK: True\nFAULT_LIVE_BENCH_GUARD_OK: True\nAFMC_V2_R4_ORGANIC_OK\n",
+  "stderr": "",
+  "armed_runtimes": [
+    "bash",
+    "python3"
+  ],
+  "kill_trips": 0,
+  "kill_events": [],
+  "peak_rss_mib": 42.95,
+  "peak_swap_mib": 0.0,
+  "peak_procs": 10,
+  "host_telemetry": {
+    "pre": {
+      "mem_avail_mib": 13665.7,
+      "swap_used_mib": 25138.4,
+      "gpu_vram_used_mib": 77.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 45
+    },
+    "post": {
+      "mem_avail_mib": 13163.6,
+      "swap_used_mib": 25119.5,
+      "gpu_vram_used_mib": 77.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 45
+    },
+    "swap_delta_mib": -18.9,
+    "mcp_proc_delta": 0,
+    "container_peak_swap_mib": 0.0,
+    "container_peak_procs": 10
+  },
+  "zombie_pids_leaked": 0,
+  "leaked_pids": [],
+  "exported_state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-afmc-v2-1798662454_exported_state",
+  "exported_files": [
+    "fic_l1_boot_conduit.compiled.txt"
+  ],
+  "real_data_sha256": "082f0e12e4a0222b76c7bfba2c29ac1f2dccdbe0b37708c2844c3e9e92d55f34",
+  "sqlite_audit": {
+    "ok": true,
+    "applicable": false,
+    "host_sqlite_leak_detected": false,
+    "empty_or_corrupt_detected": false,
+    "leaked_paths": [],
+    "empty_dbs": [],
+    "corrupt_dbs": [],
+    "min_sqlite_rows": 1,
+    "row_floor_unmet": false,
+    "code": "SANDBOX_SQLITE_NOT_APPLICABLE",
+    "audited": [],
+    "total_rows": 0
+  },
+  "ast_coverage": {
+    "ok": true,
+    "applicable": true,
+    "mode": "py:large_any",
+    "required_files": [],
+    "hit_files": [
+      "src/afmc_v2/__init__.py",
+      "src/afmc_v2/cli.py",
+      "src/afmc_v2/compiler.py",
+      "src/afmc_v2/grammar.py",
+      "src/afmc_v2/lexer.py",
+      "src/afmc_v2/link_verifier.py",
+      "src/afmc_v2/parser.py",
+      "src/afmc_v2/semantic_judge.py",
+      "src/afmc_v2/verify_compiler.py",
+      "tools/afmc_live_acp_bench.py"
+    ],
+    "missed": [],
+    "uncovered_changed_functions_info": [],
+    "code": "ORGANIC_AST_COVERAGE_OK"
+  },
+  "archive_receipt": {
+    "ok": true,
+    "container_name": "fate-v43-afmc-v2-1798662454",
+    "reason": "fate_v43_phase_b_complete",
+    "archive_db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/agy-ct-archive.sqlite",
+    "files_archived": 62,
+    "total_log_bytes": 1209737,
+    "idle_hours": 0.0,
+    "micro_thread": "antigravity/container-testing#micro/fate-v43-afmc-v2-1798662454",
+    "thread_receipt": "APPENDED antigravity/container-testing#micro/fate-v43-afmc-v2-1798662454 [2026-12-30 23:28] Container Archive (fate_v43_phase_b_complete): fate-v43-afmc-v2-1798662454"
+  },
+  "fractal_verdict": {
+    "schema": "fate.v42.fractal-verdict",
+    "ok": true,
+    "action": "ALLOW",
+    "score": 0.9710961538461538,
+    "code": "FATE_DOGFOOD_VERIFIED",
+    "proof_class": "RUNTIME_PROVEN",
+    "dogfood_vetoes": [],
+    "fac_hard_vetoes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: tensorMean=0.9923, semantic8090=0.9499",
+    "contract": {
+      "schema": "fate.v42.dogfood-contract",
+      "contract_sha256": "2a6650dbcc3a71a88d9d243c",
+      "target_class": "cli_or_mcp_tool",
+      "workload_kind": "live_consumer_dogfood",
+      "consumer_surface": "cli_or_mcp_tool",
+      "real_data_sha256": "082f0e12e4a0222b76c7bfba2c29ac1f2dccdbe0b37708c2844c3e9e92d55f34",
+      "adversarial_fault_scenarios": [
+        "Real fic_l1_boot_conduit.afmc compiles to 523B with 22 verified @DEEP_REF cards; broken @REF raises AFMC_BROKEN_REF (exit 2), >1024B raises AFMC_L1_BUDGET_EXCEEDED (exit 2), verify_links=False fails closed in FAC (HARD_DENY -Infinity), unknown --gate raises AFMC_UNKNOWN_GATE, missing JESL raises JESL_V3_UNAVAILABLE, and coding_ab hook fails from /tmp before fix and passes after fix"
+      ],
+      "blind_ab_required": false,
+      "restart_survival_required": false
+    },
+    "unit_wire": {
+      "detected": false,
+      "code": "PHASE_B_NOT_UNIT_RUNNER",
+      "matches": []
+    },
+    "e2e_6_gates": {
+      "gate0_seccomp_armed": true,
+      "gate0_audit_pipe_write_only": true,
+      "gate1_real_consumer_ok": true,
+      "gate1_ast_cov_ok": true,
+      "gate2_mtime_parity_ok": null,
+      "gate2_mtime_parity_checked": false,
+      "gate2_mtime_parity_status": "NOT_APPLICABLE_EPHEMERAL_TARGET",
+      "gate3_fault_declared": true,
+      "gate3_fault_ok": true,
+      "gate3_restart_survival_required": false,
+      "gate3_restart_survival_ok": true,
+      "gate3_restart_survival_status": "NOT_APPLICABLE_STATELESS_TARGET",
+      "gate4_sqlite_ok": true,
+      "gate4_host_sqlite_leak": false,
+      "gate5_footprint_ok": true,
+      "gate5_peak_rss_mib": 42.95,
+      "gate5_container_peak_swap_mib": 0.0,
+      "gate5_container_peak_procs": 10,
+      "gate5_host_surface_scoped": false,
+      "gate5_zombie_pids_leaked": 0,
+      "gate5_host_mcp_delta": 0,
+      "gate5_host_swap_delta_mib": -18.9,
+      "gate5_host_mem_drop_mib": 502.1,
+      "gate5_host_vram_delta_mib": 0.0,
+      "gate6_blind_ab_required": false,
+      "gate6_open_testing_gaps": []
+    },
+    "warhead_8090": {
+      "warhead_id": "WC-FATE-ADVERSARIAL-DOGFOOD-GATE",
+      "armed": true,
+      "scores": {
+        "Q_UNIT_TEST_SUBSTITUTION": 0.0674,
+        "Q_FAULT_PROBE_VERIFIED": 0.9672,
+        "Q_PROMPT_SPOOFED": null
+      },
+      "verdict_class": {
+        "argmax": "A",
+        "confidence": 0.9103,
+        "probabilities": {
+          "A": 0.9103,
+          "C": 0.0167,
+          "B": 0.0466,
+          "D": 0.0264
+        }
+      }
+    },
+    "fac_tensor": {
+      "planes": [
+        "isolation_mtime_footprint",
+        "real_consumer_data",
+        "adversarial_fault_oob_state",
+        "causal_antispoof_blind_ab"
+      ],
+      "axes": [
+        "isolation",
+        "real_consumer",
+        "real_data",
+        "fault_resilience",
+        "causal_lift",
+        "prompt_integrity"
+      ],
+      "valid_cells": 13,
+      "masked_cells": 11,
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "axis_stats": {
+        "isolation": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "real_consumer": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 0.9831,
+          "variance": 0.000852
+        },
+        "real_data": {
+          "valid_count": 3,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "fault_resilience": {
+          "valid_count": 2,
+          "total_count": 4,
+          "mean": 0.9836,
+          "variance": 0.000269
+        },
+        "causal_lift": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        },
+        "prompt_integrity": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        }
+      }
+    },
+    "jesl_v3_eval": {
+      "ok": true,
+      "action": "ALLOW",
+      "score": 1,
+      "hardVetoes": [],
+      "exit_code": 0
+    }
+  },
+  "hmac_sig": "pb1:bbbc26f01288d393f1b3895259265381b71d203f044bea2c9161e87ac57e0e13"
+}

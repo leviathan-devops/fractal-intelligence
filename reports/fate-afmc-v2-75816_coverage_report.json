@@ -1,0 +1,236 @@
+{
+  "schema": "fate.domain-polyglot-coverage.v2",
+  "at": "2026-12-24T01:30:35Z",
+  "container": "fate-afmc-v2-75816",
+  "target_class": "cli_or_mcp_tool",
+  "organic_cov_files": 8,
+  "changed_prod_files_checked": [
+    "src/afmc_v2/__init__.py"
+  ],
+  "modules": {
+    "src/afmc_v2/__init__.py": {
+      "lines_total": 87,
+      "lines_hit": 12,
+      "coverage_pct": 13.8,
+      "ast_function_count": 1,
+      "organic_hit_functions": [
+        "__getattr__"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/afmc_v2/compiler.py": {
+      "lines_total": 284,
+      "lines_hit": 155,
+      "coverage_pct": 54.6,
+      "ast_function_count": 8,
+      "organic_hit_functions": [
+        "CompiledBundle",
+        "_emit_l1_conduit",
+        "_pick_target",
+        "compile_file",
+        "compile_module",
+        "compile_source"
+      ],
+      "unhit_functions": [
+        "_compact_approved_label",
+        "_compact_card_index",
+        "_format_num_ranges"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/afmc_v2/grammar.py": {
+      "lines_total": 291,
+      "lines_hit": 227,
+      "coverage_pct": 78.0,
+      "ast_function_count": 6,
+      "organic_hit_functions": [
+        "AfmcBrokenRefError",
+        "AfmcBrokenRefError.__init__",
+        "AfmcError",
+        "AfmcError.__init__",
+        "AfmcL1BudgetExceededError",
+        "AfmcSyntaxError",
+        "AfmcVerifyError",
+        "AxiomNode",
+        "BinaryExpr",
+        "ConduitNode",
+        "DeepRefNode",
+        "DictExpr",
+        "ExecNode",
+        "ExprNode",
+        "GateNode",
+        "IsaNode",
+        "JeslCardNode",
+        "JeslQuestionNode",
+        "ListExpr",
+        "LiteralExpr",
+        "ModuleNode",
+        "MpseNode",
+        "OracleNode",
+        "ProofGateNode",
+        "RefNode",
+        "SourceSpan",
+        "TargetNode",
+        "UnaryExpr",
+        "VarExpr",
+        "VerifyNode",
+        "expr_to_compact_str",
+        "expr_to_mpse_ast",
+        "expr_to_python"
+      ],
+      "unhit_functions": [
+        "SourceSpan.format"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/afmc_v2/lexer.py": {
+      "lines_total": 180,
+      "lines_hit": 136,
+      "coverage_pct": 75.6,
+      "ast_function_count": 2,
+      "organic_hit_functions": [
+        "Token",
+        "advance",
+        "tokenize"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/afmc_v2/link_verifier.py": {
+      "lines_total": 316,
+      "lines_hit": 122,
+      "coverage_pct": 38.6,
+      "ast_function_count": 9,
+      "organic_hit_functions": [
+        "LinkVerificationResult",
+        "ResolvedRef",
+        "VerifiedDeepRefCard",
+        "resolve_ref_path",
+        "verify_deep_refs",
+        "verify_refs"
+      ],
+      "unhit_functions": [
+        "VerifiedDeepRefCard.to_dict",
+        "_resolve_approved_dir",
+        "_resolve_graph_dir",
+        "_sha256_file",
+        "_verify_approved_mailbox_card",
+        "_verify_deep_ref_card"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/afmc_v2/parser.py": {
+      "lines_total": 541,
+      "lines_hit": 352,
+      "coverage_pct": 65.1,
+      "ast_function_count": 35,
+      "organic_hit_functions": [
+        "_Parser",
+        "_Parser.__init__",
+        "_Parser._parse_add",
+        "_Parser._parse_and",
+        "_Parser._parse_axiom",
+        "_Parser._parse_dict_expr",
+        "_Parser._parse_eq",
+        "_Parser._parse_exec",
+        "_Parser._parse_gate",
+        "_Parser._parse_isa",
+        "_Parser._parse_jesl_card",
+        "_Parser._parse_kv_block",
+        "_Parser._parse_mpse",
+        "_Parser._parse_mul",
+        "_Parser._parse_or",
+        "_Parser._parse_oracle",
+        "_Parser._parse_primary",
+        "_Parser._parse_proof_gate",
+        "_Parser._parse_ref",
+        "_Parser._parse_rel",
+        "_Parser._parse_target",
+        "_Parser._parse_unary",
+        "_Parser._parse_verify",
+        "_Parser.advance",
+        "_Parser.cur",
+        "_Parser.dispatch_directive",
+        "_Parser.error",
+        "_Parser.expect",
+        "_Parser.expect_ident",
+        "_Parser.match",
+        "_Parser.parse_expr",
+        "_Parser.parse_module",
+        "parse_afmc"
+      ],
+      "unhit_functions": [
+        "_Parser._parse_conduit",
+        "_Parser._parse_deep_ref",
+        "_Parser.peek"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/afmc_v2/semantic_judge.py": {
+      "lines_total": 392,
+      "lines_hit": 61,
+      "coverage_pct": 15.6,
+      "ast_function_count": 10,
+      "organic_hit_functions": [
+        "CodingBenchmarkTask",
+        "SystemOneJudgeError",
+        "compute_combined_score"
+      ],
+      "unhit_functions": [
+        "_extract_fasb_result",
+        "_run_fasb_check",
+        "_strict_non_bool_int",
+        "_strict_veto_list",
+        "evaluate_coding_fixture_repo",
+        "load_coding_benchmark_tasks",
+        "normalize_light_model",
+        "resolve_dynamic_light_model",
+        "score_semantic_diagnosis"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "tools/afmc_live_acp_bench.py": {
+      "lines_total": 571,
+      "lines_hit": 89,
+      "coverage_pct": 15.6,
+      "ast_function_count": 19,
+      "organic_hit_functions": [
+        "AcpBenchmarkError",
+        "LiveAcpSession",
+        "evaluate_ab_regression_gate"
+      ],
+      "unhit_functions": [
+        "LiveAcpSession.__init__",
+        "LiveAcpSession._fail_all_pending",
+        "LiveAcpSession._read_stderr_loop",
+        "LiveAcpSession._read_stdout_loop",
+        "LiveAcpSession._send_rpc",
+        "LiveAcpSession.close",
+        "LiveAcpSession.close_errors",
+        "LiveAcpSession.prompt",
+        "LiveAcpSession.stderr_tail",
+        "__getattr__",
+        "_mean",
+        "_resolve_dynamic_light_model",
+        "_run_one_trial",
+        "main",
+        "normalize_hydrogen_model",
+        "resolve_agy_bin",
+        "run_dry_check",
+        "run_live_benchmark"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    }
+  },
+  "missed": [],
+  "ok": true
+}

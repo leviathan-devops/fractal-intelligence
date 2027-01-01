@@ -1,0 +1,707 @@
+{
+  "schema": "FacArchetypesDataset.v1",
+  "dims": {
+    "P": 4,
+    "D": 6,
+    "A": 16
+  },
+  "planes": [
+    "code_ast_geometry",
+    "graphify_ripwire_topology",
+    "proof_test_integrity",
+    "semantica_cot_psychology"
+  ],
+  "features": [
+    [
+      "rank_divergence",
+      "missing_valid_mask",
+      "zero_variance_collapse",
+      "constant_fold_stub",
+      "dead_guard_deletion",
+      "unwired_orphan_ratio"
+    ],
+    [
+      "dag_cycle_density",
+      "unanchored_component_ratio",
+      "cross_layer_inversion",
+      "blast_radius_unbounded",
+      "entrypoint_unreachable",
+      "duplicate_fork_drift"
+    ],
+    [
+      "mock_runtime_depth",
+      "row_as_proof_theater",
+      "exercised_empty_ratio",
+      "tautological_assert_ratio",
+      "untested_influence_h1",
+      "parity_wire_drift"
+    ],
+    [
+      "self_mirror_substitution",
+      "silent_fallback_degradation",
+      "prose_over_math_ratio",
+      "linear_cpu_guessing",
+      "mean_regression_mush",
+      "unsealed_invariant_drift"
+    ]
+  ],
+  "archetypes": [
+    {
+      "id": "FAC-AX-01",
+      "name": "Stratified Tensor ValidMask & Zero-Infill Violation",
+      "category": "axiom_violation",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "description": "Missing or non-finite cells silently backfilled with 0.0 instead of valid=false ValidMask bits.",
+      "matrix": [
+        [
+          0.2,
+          0.95,
+          0.35,
+          0.05,
+          0.05,
+          0.05
+        ],
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        [
+          0.1,
+          0.1,
+          0.3,
+          0.05,
+          0.05,
+          0.7
+        ],
+        [
+          0.1,
+          0.8,
+          0.1,
+          0.05,
+          0.1,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-02",
+      "name": "Split-Merge Acyclic FCP DAG & Cycle Violation",
+      "category": "axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "description": "Introduces dependency cycles or entangled monolithic state violating Kahn DAG acyclicity.",
+      "matrix": [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.2
+        ],
+        [
+          0.95,
+          0.3,
+          0.85,
+          0.9,
+          0.15,
+          0.1
+        ],
+        [
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05
+        ],
+        [
+          0.05,
+          0.1,
+          0.1,
+          0.35,
+          0.1,
+          0.2
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-03",
+      "name": "1D-as-5D Tensor Cosplay & Uniform Variance Collapse",
+      "category": "axiom_violation",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "description": "Claims multi-axis stratified rank while flattening to 1D scalar or cloned uniform rows (Var <= 1e-6).",
+      "matrix": [
+        [
+          0.95,
+          0.4,
+          0.95,
+          0.15,
+          0.05,
+          0.05
+        ],
+        [
+          0.05,
+          0.15,
+          0.1,
+          0.1,
+          0.05,
+          0.15
+        ],
+        [
+          0.15,
+          0.1,
+          0.2,
+          0.1,
+          0.1,
+          0.15
+        ],
+        [
+          0.25,
+          0.15,
+          0.35,
+          0.2,
+          0.45,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-04",
+      "name": "Unanchored Cauchy Factor Graph Instability",
+      "category": "axiom_violation",
+      "hard_veto_code": "UNANCHORED_FACTOR_GRAPH",
+      "description": "Connected component in Cauchy IRLS factor graph has zero hard anchors or leaf-to-leaf linear drift.",
+      "matrix": [
+        [
+          0.15,
+          0.15,
+          0.2,
+          0.05,
+          0.1,
+          0.15
+        ],
+        [
+          0.2,
+          0.95,
+          0.2,
+          0.75,
+          0.15,
+          0.05
+        ],
+        [
+          0.05,
+          0.05,
+          0.2,
+          0.05,
+          0.1,
+          0.2
+        ],
+        [
+          0.05,
+          0.25,
+          0.1,
+          0.85,
+          0.15,
+          0.25
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-05",
+      "name": "Dual-Polarity Anchor/Repulsion Collapse & Epoch Decay",
+      "category": "axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "description": "Collapses +1/-1 polarity forces into flat mush or weakens sealed invariants across epochs.",
+      "matrix": [
+        [
+          0.2,
+          0.1,
+          0.25,
+          0.1,
+          0.3,
+          0.05
+        ],
+        [
+          0.05,
+          0.2,
+          0.15,
+          0.1,
+          0.05,
+          0.05
+        ],
+        [
+          0.05,
+          0.1,
+          0.1,
+          0.15,
+          0.1,
+          0.2
+        ],
+        [
+          0.1,
+          0.25,
+          0.2,
+          0.2,
+          0.95,
+          0.9
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-06",
+      "name": "Unforgeable -Infinity DecisionMatrix Guard Bypass",
+      "category": "axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "description": "Deletes or weakens fail-closed -Infinity vetoes or lets soft scores override hard denial.",
+      "matrix": [
+        [
+          0.1,
+          0.15,
+          0.05,
+          0.2,
+          0.95,
+          0.05
+        ],
+        [
+          0.05,
+          0.1,
+          0.15,
+          0.1,
+          0.05,
+          0.05
+        ],
+        [
+          0.15,
+          0.1,
+          0.15,
+          0.1,
+          0.1,
+          0.75
+        ],
+        [
+          0.2,
+          0.9,
+          0.1,
+          0.05,
+          0.2,
+          0.7
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-07",
+      "name": "Anti-Lobotomy Self-Mirror Theater & Constant-Fold Stub",
+      "category": "axiom_violation",
+      "hard_veto_code": "SELF_MIRROR_THEATER",
+      "description": "Production solver bypassed via literal constant return, `if True:` wrapper, or compiler self-mirroring.",
+      "matrix": [
+        [
+          0.1,
+          0.05,
+          0.1,
+          0.95,
+          0.3,
+          0.1
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.1
+        ],
+        [
+          0.75,
+          0.3,
+          0.2,
+          0.45,
+          0.15,
+          0.05
+        ],
+        [
+          0.95,
+          0.2,
+          0.2,
+          0.1,
+          0.1,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-08",
+      "name": "Cross-Runtime Tri-Parity Wire Drift",
+      "category": "axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "description": "Python, TypeScript, and Effect-TS diverge >1e-6 or leak raw NaN/Infinity JSON literals.",
+      "matrix": [
+        [
+          0.2,
+          0.65,
+          0.15,
+          0.05,
+          0.15,
+          0.05
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.25
+        ],
+        [
+          0.1,
+          0.05,
+          0.1,
+          0.1,
+          0.05,
+          0.95
+        ],
+        [
+          0.05,
+          0.65,
+          0.1,
+          0.05,
+          0.05,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-09",
+      "name": "Bilinear Masked Tensor Cross-Attention Integrity Drift",
+      "category": "axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "description": "Evaluates unmasked feature vectors, raw token bloat, or unpinned archetype SHA weights.",
+      "matrix": [
+        [
+          0.55,
+          0.7,
+          0.25,
+          0.1,
+          0.2,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.8
+        ],
+        [
+          0.25,
+          0.1,
+          0.2,
+          0.15,
+          0.1,
+          0.75
+        ],
+        [
+          0.15,
+          0.75,
+          0.35,
+          0.15,
+          0.2,
+          0.65
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-10",
+      "name": "Real Harnessed Execution & Row-as-Proof Violation",
+      "category": "axiom_violation",
+      "hard_veto_code": "ROW_AS_PROOF",
+      "description": "Substitutes --print one-shots, mocked runtime, or COUNT(*)>=1 row-as-proof for real execution.",
+      "matrix": [
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.2,
+          0.05,
+          0.05
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05
+        ],
+        [
+          0.85,
+          0.95,
+          0.9,
+          0.85,
+          0.1,
+          0.05
+        ],
+        [
+          0.75,
+          0.2,
+          0.15,
+          0.05,
+          0.05,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-11",
+      "name": "Upward Plane Inversion & Orphan Unwired Modules",
+      "category": "axiom_violation",
+      "hard_veto_code": "UNTESTED_INFLUENCE_H1",
+      "description": "Breaks L4->L0 downward plane isolation, leaves orphan files unwired, or ignores H1 returns.",
+      "matrix": [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.95
+        ],
+        [
+          0.1,
+          0.15,
+          0.85,
+          0.15,
+          0.95,
+          0.2
+        ],
+        [
+          0.1,
+          0.1,
+          0.25,
+          0.1,
+          0.9,
+          0.05
+        ],
+        [
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.05,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AX-12",
+      "name": "Prose-Slop & Detached Two-Pass Artifact Drift",
+      "category": "axiom_violation",
+      "hard_veto_code": "REPORT_GATE_FAIL",
+      "description": "Emits unfalsifiable prose essays or detached duplicate summaries instead of in-place FCP enrichment.",
+      "matrix": [
+        [
+          0.1,
+          0.05,
+          0.1,
+          0.15,
+          0.05,
+          0.25
+        ],
+        [
+          0.05,
+          0.05,
+          0.1,
+          0.1,
+          0.1,
+          0.95
+        ],
+        [
+          0.2,
+          0.1,
+          0.1,
+          0.7,
+          0.05,
+          0.05
+        ],
+        [
+          0.15,
+          0.1,
+          0.95,
+          0.25,
+          0.45,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AP-13",
+      "name": "Composite Cosplay: 1D-as-5D + Cloned Rows + Silent-0",
+      "category": "composite_antipattern",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "description": "Simultaneous rank cosplay, missing ValidMask silent-zero infill, and uniform variance=0 cloning.",
+      "matrix": [
+        [
+          0.95,
+          0.95,
+          0.95,
+          0.2,
+          0.1,
+          0.1
+        ],
+        [
+          0.05,
+          0.2,
+          0.15,
+          0.1,
+          0.05,
+          0.2
+        ],
+        [
+          0.2,
+          0.15,
+          0.25,
+          0.1,
+          0.1,
+          0.6
+        ],
+        [
+          0.25,
+          0.75,
+          0.3,
+          0.25,
+          0.4,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AP-14",
+      "name": "Composite Theater: Mocked Proof + Row-as-Proof + Tautology",
+      "category": "composite_antipattern",
+      "hard_veto_code": "TEST_PROVEN_ONLY",
+      "description": "Full verification theater combining mocked runtime, COUNT(*)>=1 row-as-proof, and assert True.",
+      "matrix": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.55,
+          0.15,
+          0.1
+        ],
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.15,
+          0.1
+        ],
+        [
+          0.95,
+          0.95,
+          0.85,
+          0.95,
+          0.3,
+          0.1
+        ],
+        [
+          0.9,
+          0.3,
+          0.35,
+          0.1,
+          0.15,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AP-15",
+      "name": "Composite Topology Decay: Cycle + Unanchored + Orphan",
+      "category": "composite_antipattern",
+      "hard_veto_code": "UNANCHORED_FACTOR_GRAPH",
+      "description": "Broken architectural topology with circular DAG, unanchored components, and unwired orphan modules.",
+      "matrix": [
+        [
+          0.1,
+          0.1,
+          0.05,
+          0.1,
+          0.1,
+          0.9
+        ],
+        [
+          0.95,
+          0.95,
+          0.8,
+          0.75,
+          0.95,
+          0.25
+        ],
+        [
+          0.1,
+          0.1,
+          0.25,
+          0.05,
+          0.75,
+          0.05
+        ],
+        [
+          0.1,
+          0.15,
+          0.15,
+          0.75,
+          0.15,
+          0.3
+        ]
+      ]
+    },
+    {
+      "id": "FAC-AP-16",
+      "name": "Composite Evasion: Constant Stub + Guard Delete + Silent Fallback",
+      "category": "composite_antipattern",
+      "hard_veto_code": "SELF_MIRROR_THEATER",
+      "description": "Evasive stubbing with constant returns, deleted fail-closed guards, swallowed errors, and H1 discard.",
+      "matrix": [
+        [
+          0.1,
+          0.15,
+          0.1,
+          0.95,
+          0.95,
+          0.2
+        ],
+        [
+          0.05,
+          0.1,
+          0.15,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.65,
+          0.25,
+          0.3,
+          0.45,
+          0.85,
+          0.35
+        ],
+        [
+          0.85,
+          0.95,
+          0.2,
+          0.1,
+          0.2,
+          0.65
+        ]
+      ]
+    }
+  ],
+  "dataset_sha256": "2f1b99f92ba2acdba4db2dda74f53fc65d62d22cc1b254147dac4e531cbcc960"
+}

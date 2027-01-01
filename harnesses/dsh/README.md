@@ -1,0 +1,5 @@
+# Dsh Harness Setup (`afmc-v2` Standalone)
+
+1. Run `./bootstrap.sh --harness dsh` to install `afmc-v2` and link its skills into `~/.dsh/skills`.
+2. Merge `AGENTS.snippet.md` into your harness agent rules.
+3. To expose the unified 16-tool `fractal-intel` MCP alongside `afmc-v2`, clone either `main` or branch `fractal-intel-mcp` from https://github.com/leviathan-devops/fractal-intelligence.

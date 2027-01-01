@@ -1,0 +1,7 @@
+#: a primary empirical provenance hub anchoring Fractal_Intelligence_Core axioms and episodes
+fields:
+  id: String
+  title: String
+  kind: [bible, trajectory, audit, forensics]
+  status: [primary, reference]
+  tldr: String

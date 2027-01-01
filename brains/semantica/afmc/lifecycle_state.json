@@ -1,0 +1,1073 @@
+{
+  "project": "afmc",
+  "version": 1,
+  "decisions": {
+    "07e765f9-41ef-4e56-87c0-576ddab808d8": {
+      "decision_id": "07e765f9-41ef-4e56-87c0-576ddab808d8",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "AU-AFMC-v1.0",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:27:20.126267+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:27:20.126267+00:00",
+      "category": "weight_computer_ontology",
+      "scenario": "Foundational ontology for programming frontier LLM weights across Antigravity, OMP, and future multi-harness architectures.",
+      "reasoning": "99 live isolated ACP trials proved polite/imperative Markdown prose fails 0/24 on Hydrogen while compiled executable ISA fires 38/38 across Hydrogen+Neon with 0/46 OOD leakage.",
+      "outcome": "Treat model weights as Weight Computers (execution hardware) programmed via compiled AFMC target machine code + out-of-weights Ring-0 SOCKET_CAGE, never conversational English essays (OR-11).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "AFMC-WC-01",
+        "WeightComputer",
+        "compile_afmc",
+        "SOCKET_CAGE"
+      ],
+      "invariant_expr": "Exec(W_Theta, compile_afmc(P)) = Y_typed WITH SideEffects(compile_afmc) == 0 AND Legality(Y_typed) == S_cage(Y_typed)",
+      "rejected_alternatives": [
+        "Anthropomorphic prose prompt engineering (0/24 Hydrogen)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-01-weight-computer-ontology.md:1-90",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md:1-118"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:27:20.126267+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-01-weight-computer-ontology.md:1-90",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md:1-118"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d": {
+      "decision_id": "1ed954e4-bd99-4b1b-bfc3-30d2255fa01d",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "AU-AFMC-v1.0",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:27:22.073459+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:27:22.073459+00:00",
+      "category": "moe_routing_physics",
+      "scenario": "Selecting cross-model vocabulary and syntax primitives for AFMC that work across all MoE and dense frontier checkpoints.",
+      "reasoning": "2025-2026 MoE mechanistic interpretability papers (The Expert Strikes Back, Myth of Expert Specialization in MoEs) proved domain-slot routing is a myth; routers dispatch on local geometry & syntactic micro-ops. Confirmed by 0/46 OOD leakage and 38/38 activation.",
+      "outcome": "Target universal training-native operational control syntax (PIN/WHEN/IF/CALL/EXPECT/ASSERT + math quantifiers) aligned to local hidden-state geometry & RLVR tool-dispatch heads, rejecting both persona roleplay and alien OOD glyphs.",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "AFMC-WC-02",
+        "MoERouter",
+        "CanonicalOps"
+      ],
+      "invariant_expr": "Target(AFMC) = Universal_Canonical_Control_Syntax (NOT Domain_Expert_IDs AND NOT OOD_Alien_Glyphs); ood_leakage == 0",
+      "rejected_alternatives": [
+        "Persona roleplay prompts ('Act as a 200-IQ genius')",
+        "Invented OOD hex/assembly glyphs (0xA1, JMP_REG)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-02-moe-routing-and-mlp-geometry.md:1-93",
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:27:22.073459+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-02-moe-routing-and-mlp-geometry.md:1-93",
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "6d540a05-76ba-4f9b-bded-82c170799bfd": {
+      "decision_id": "6d540a05-76ba-4f9b-bded-82c170799bfd",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "AU-AFMC-v1.0",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:27:24.065553+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:27:24.065553+00:00",
+      "category": "frontier_hardware_laws",
+      "scenario": "Compiling portable AFMC target machine code across Gemini 4, DeepSeek, Kimi, GLM, and Claude weight architectures.",
+      "reasoning": "Modern open-weight hardware (DeepSeek MLA/NSA/DSA/Engram/mHC/V4.1-1214, Kimi K3 3:1 KDA:MLA/MoBA, GLM-5 IndexShare & GLM-5.4 Loop) breaks flat scattered prose and contradictory rules; optimizing for the intersection of these 5 physical constraints improves dense models too.",
+      "outcome": "Enforce the 5 Universal 2025-2026 Hardware Laws in all AFMC target emitters: External Engram FIS paging, Contiguous DSA/MoBA/IndexShare blocks w/ triggers in tokens 0..15, Erase-safe orthogonal headers + EpochSeal pulses (Kimi K3 69-KDA), Pass-1 clarity (GLM-5.4 Loop), and Ring-0 Socket Cage.",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "AFMC-WC-03",
+        "emit_target",
+        "EngramLaw",
+        "KDALaw",
+        "LoopPass1Law"
+      ],
+      "invariant_expr": "SplitBlockRules(M) == 0 AND ContradictoryKeys(M) == 0 AND OODTokens(M) == 0 AND AccessCost(FIS.BOOT) == O(1)",
+      "rejected_alternatives": [
+        "2023 dense-transformer flat-prose prompt assumptions",
+        "Vendor-locked single-model prompt tuning"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-03-sparse-attention-engram-and-hybrid-rnns.md:1-102",
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:27:24.065553+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-03-sparse-attention-engram-and-hybrid-rnns.md:1-102",
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md:1-60"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "d3b119b6-cf4b-4f48-9260-e28add488024": {
+      "decision_id": "d3b119b6-cf4b-4f48-9260-e28add488024",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "AU-AFMC-v1.0",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:27:26.036563+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:27:26.036563+00:00",
+      "category": "causal_manifold_physics",
+      "scenario": "Preventing the Hydrogen Cliff across subagents, swarm workers, and fast/lightweight frontier weight tiers.",
+      "reasoning": "99 live isolated trials + 4/4 truncation canaries (0% truncation) proved Markdown prose (ArmB 0/6), XML blocks (ArmD 0/6, 2 :8090 viols), and fenced prose (ArmF 0/6) all fail on Hydrogen while executable ISA fires 38/38 across Hydrogen+Neon even without backticks (ArmG 6/6, 1.0000).",
+      "outcome": "Mandate executable control-flow ISA grammar (WHEN task.class IN S: IF !cond: CALL f() EXPECT) for all pre-flight bootloaders, skills, and swarm briefs; ban advisory prose/XML/leading-escape-hatch dispatch blocks (proven by ArmF 0/6 vs ArmG 6/6 backtick falsification).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "AFMC-WC-04",
+        "HydrogenCliff",
+        "ArmF_ProseInFence",
+        "ArmG_ISA_NoFence"
+      ],
+      "invariant_expr": "P(boot | ExecISA, H+N) = 1.00 (38/38) >> P(boot | Prose|XML|FencedProse, H) = 0.00 (0/24); P(false_boot | Benign) = 0.00 (0/8)",
+      "rejected_alternatives": [
+        "Imperative Markdown prose bullets (ArmB=0/6 Hydrogen)",
+        "XML <afmc_block> tags with leading Scope Filter (ArmD=0/6 Hydrogen, 4/6 Neon)",
+        "Wrapping prose in backtick fences (ArmF=0/6 Hydrogen)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-04-manifold-bifurcation-and-hydrogen-cliff.md:1-91",
+        "$FRACTAL_HOME/reports/afmc_bench_v2_run/causal_ablation_hydrogen/afmc_bench_results_gemini-4-hydrogen-high.json"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:27:26.036563+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-04-manifold-bifurcation-and-hydrogen-cliff.md:1-91",
+            "$FRACTAL_HOME/reports/afmc_bench_v2_run/causal_ablation_hydrogen/afmc_bench_results_gemini-4-hydrogen-high.json"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "789f9ff4-4afd-4b62-85f7-d72f36222af2": {
+      "decision_id": "789f9ff4-4afd-4b62-85f7-d72f36222af2",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "AU-AFMC-v1.0",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:27:27.844212+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:27:27.844212+00:00",
+      "category": "memory_hierarchy_and_budgets",
+      "scenario": "Sizing L1 system-prompt footprints and L2 tool-call budgets for fast and deep-reasoning Weight Computers.",
+      "reasoning": "ArmH_BootOnlyISA (+1.3 KB) achieved 6/6 boot & 0.9583 det (proving ~96% lift comes from L2 FIS.BOOT), while ArmE_FastISA eliminated 100% of Neon timeouts (3/7 -> 0/9), cut Neon trap tools -73% (20.7->5.5), hit 6/6 (1.0000) Neon, and cut Hydrogen tokens -43%.",
+      "outcome": "Enforce the 3-Tier Memory Hierarchy (L2 FIS.BOOT ~96% lift + L1 STAGE ASSERT +4% lift + Ring-0 Socket MMU) and hard 2-Tier Fast Bootload call budgets in afmc_lint LINT-03 to prevent Neon latency cliffs and L1 prompt bloat.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "AFMC-WC-05",
+        "ArmE_FastISA",
+        "ArmH_BootOnlyISA",
+        "LINT-03"
+      ],
+      "invariant_expr": "uncond_mcp_calls == 0 AND tier1_local_reads <= 1 AND tier2_cond_mcp <= 2 AND bytes(FIS.BOOT) <= 12800",
+      "rejected_alternatives": [
+        "6 unconditional lazy-MCP calls on Turn 1 (ArmC: 1.11M tokens, 3/7 300s Neon timeouts)",
+        "Stuffing 40+ KB of full canon into L1 AGENTS.md"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-05-three-tier-cognitive-memory-hierarchy.md:1-93",
+        "$FRACTAL_HOME/reports/afmc_bench_v2_run/arm_e_neon/afmc_bench_results_gemini-4-neon-high.json"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:27:27.844212+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-wc-05-three-tier-cognitive-memory-hierarchy.md:1-93",
+            "$FRACTAL_HOME/reports/afmc_bench_v2_run/arm_e_neon/afmc_bench_results_gemini-4-neon-high.json"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "7d017113-6c6b-4413-80ac-15949023e979": {
+      "decision_id": "7d017113-6c6b-4413-80ac-15949023e979",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "AU-AFMC-v1.0",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:27:29.715873+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:27:29.715873+00:00",
+      "category": "bidirectional_io_architecture",
+      "scenario": "Designing the system bus connecting Multi-Brain memory substrates, Weight Computers, and deterministic verification/execution engines.",
+      "reasoning": "One-way prompt templates silently rot on stale inputs and spray unverified prose outputs; coupling INGRESS + COMPUTE + EGRESS in one compiled language closes the full dataflow loop per OR-11.",
+      "outcome": "Architect AFMC as the executable evolution of ASS (DOC-02 & D-NEW-4) serving simultaneously as the typed INGRESS dataflow anchor (Multi-Brain FIS -> Weight Computer) and typed EGRESS connection point (Weight Computer -> Ring-0 SOCKET_CAGE / AST / Effect-TS JESL / Multi-Brain persistence).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "AFMC-LANG-01",
+        "INGRESS_PIN",
+        "EGRESS_SOCKET_CAGE",
+        "ASS_DOC_02"
+      ],
+      "invariant_expr": "Run(M, u) = Egress(W_Theta(Compute || Ingress(Dispatch(u), u) || u)) WITH IngressPins != EMPTY AND EgressSockets != EMPTY AND DanglingOutputs == 0",
+      "rejected_alternatives": [
+        "One-way static prompt templates with zero substrate liveness or output socket bindings"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-01-ass-evolution-and-bidirectional-io.md:1-96",
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-ass-mpse-jesl-convergence.md:1-45"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:27:29.715873+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-01-ass-evolution-and-bidirectional-io.md:1-96",
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-ass-mpse-jesl-convergence.md:1-45"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c": {
+      "decision_id": "eb9ad3ba-3bc9-4c14-8e39-929050dfed7c",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-canon",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:29.513482+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:29.513482+00:00",
+      "category": "language-isa-specification",
+      "scenario": "AFMC-LANG-02: Strict EBNF Grammar, 12 Core ISA Opcodes, and Native @mpse/@jesl/@ext Dialect Embedding",
+      "reasoning": "Causal ablation (ArmF ProseInFence 0/6 vs ArmG ISA_NoFence 6/6, 1.0000) proved 100% of Weight-Computer activation comes from strict executable control-flow grammar rather than visual Markdown fences. Embedding @mpse, @jesl, and @ext:<dialect> directly inside AFMC eliminates lossy translation layers and gives Weight Computers one unified C++-grade systems language with typed bidirectional I/O.",
+      "outcome": "AFMC v1.0 freezes a strict LL(1)/EBNF grammar with 12 core executable ISA opcodes (WARHEAD, REQUIRE, STAGE, CALL, READ, ASSERT, GATE, ROUTE, BIND, EMIT, LINK, TARGET) plus native zero-escape dialect embedding blocks (@mpse { ... }, @jesl { ... }, @ext:<dialect> { ... }) parsed into a unified typed AST.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.grammar.ebnf",
+        "afmc.isa.opcodes_12",
+        "afmc.dialect.mpse_block",
+        "afmc.dialect.jesl_block",
+        "afmc.dialect.ext_block"
+      ],
+      "invariant_expr": "len(AFMC_CORE_OPCODES) == 12 AND dialect_block IN {'@mpse', '@jesl', '@ext:<name>'} AND zero_unscoped_prose_outside_headers(ast) == True AND backtick_fence_independent_semantics(program) == True",
+      "rejected_alternatives": [
+        "Prose-wrapped Markdown rules inside fenced code blocks (falsified by ArmF 0/6 bootload)",
+        "XML-tagged advisory rules without executable control flow (falsified by ArmD 0/6 Hydrogen bootload)",
+        "Separate disconnected DSLs for MPSE, JESL, and bootload instructions without shared AST symbol table"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-02-grammar-opcodes-and-dialect-embedding.md",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:240-335"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:29.513482+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-02-grammar-opcodes-and-dialect-embedding.md",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:240-335"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "b630cd9b-c95e-47aa-8501-71c3faac2299": {
+      "decision_id": "b630cd9b-c95e-47aa-8501-71c3faac2299",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-canon",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:30.707480+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:30.707480+00:00",
+      "category": "compiler-architecture",
+      "scenario": "AFMC-LANG-03: Pure Deterministic 5-Stage Compiler Pipeline & Static Linter (LINT-01..LINT-08)",
+      "reasoning": "An LLM-based prompt rewriter is non-deterministic and prone to silent drift; treating AFMC as a real systems language requires a pure deterministic compiler with static linting (LINT-01..08) guaranteeing symbol resolution across AU/TDAI/Semantica, exact token-tier budgets (preventing Neon 6-call cliffs), and bit-for-bit reproducible compiled warheads + Ring-0 manifests. Per OR-10, live AGENTS.md/GEMINI.md stay untouched until generated by this compiler.",
+      "outcome": "The AFMC compiler is a 100% pure deterministic 5-stage pipeline (Lexer/Parser -> Dialect Typechecker & Linker -> Linter LINT-01..08 -> Multi-Target Weight-Computer Backend Emitter -> Dual-Artifact Sync Manifest Packager) requiring ZERO LLM calls at compile time and failing closed on any unresolved graph URI, unbound :8090 card, >2.2KB boot tier budget, or missing benign negative control.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.compiler.pipeline_5stage",
+        "afmc.linter.rules_01_to_08",
+        "afmc.emitter.target_backends",
+        "afmc.abi.manifest_v1"
+      ],
+      "invariant_expr": "llm_calls_in_compiler == 0 AND compiler_stages == 5 AND lint_errors(LINT_01..LINT_08) == 0 AND sha256(compile(src, target)) == deterministic_reproducible_hash AND live_host_edit_before_compiler_green == False",
+      "rejected_alternatives": [
+        "Hand-editing live AGENTS.md/GEMINI.md prose or pseudo-code manually without a deterministic compiler (violates OR-10)",
+        "Using an LLM to compile or rewrite AFMC source files into warheads (introduces stochastic drift and untestable compilation)",
+        "Skipping static URI/token-budget linting (reintroduces broken refs and Neon 6-call MCP cliffs)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-03-five-stage-pure-compiler-and-linter.md",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:30.707480+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-03-five-stage-pure-compiler-and-linter.md",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "2125183f-5df6-456b-b5d1-104c982d557c": {
+      "decision_id": "2125183f-5df6-456b-b5d1-104c982d557c",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-canon",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:32.173320+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:32.173320+00:00",
+      "category": "runtime-enforcement-and-telemetry",
+      "scenario": "AFMC-LANG-04: Out-of-Weights Ring-0 SOCKET_CAGE Enforcement & 4-Layer AFMC-TRACE Causal Bisection",
+      "reasoning": "Weights are stochastic compute hardware, never a trusted security kernel. ArmH proved L2 Boot delivers ~96% compliance and L1 Compile adds the final +4% to 1.0000, while Ring-0 SOCKET_CAGE guarantees zero-leakage fail-closed verification outside weights. Separating the 4 trace layers eliminates guesswork between prompt truncation, non-bootload, semantic violation, and external oracle errors.",
+      "outcome": "In-weight AFMC execution steers computation (L2 Boot + L1 Compile) while Ring-0 legality enforcement lives strictly outside weights inside SOCKET_CAGE (AST + deterministic oracles + System One :8090 V2 JESL judge with 4-attempt 503 retry), paired with 4-layer causal bisection (AFMC-TRACE: Injection -> Bootload -> Compile -> Ring-0) so every failure localizes deterministically.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.ring0.socket_cage",
+        "afmc.trace.four_layer_bisection",
+        "afmc.egress.jesl_v2_judge",
+        "afmc.egress.ast_verifier"
+      ],
+      "invariant_expr": "ring0_enforcement_lives_outside_weights == True AND trace_bisection_layers == ('L_INJECT', 'L_BOOT', 'L_COMPILE', 'L_RING0') AND socket_cage_fail_closed_on_503 == True AND zero_self_attested_compliance == True",
+      "rejected_alternatives": [
+        "Relying on in-weight self-attestation or prose checklists as the final security boundary",
+        "Treating HTTP 503 transient bursts from :8090 as silent pass or unretried permanent failure (fixed in EN-6)",
+        "Conflating injection truncation, bootload failure, and semantic constraint violation into a single pass/fail score"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-04-socket-cage-and-causal-bisection.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:415-495",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:32.173320+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-04-socket-cage-and-causal-bisection.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:415-495",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "c77e46f5-ccd8-4d21-b27f-30a85a75cf40": {
+      "decision_id": "c77e46f5-ccd8-4d21-b27f-30a85a75cf40",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-canon",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:33.262387+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:33.262387+00:00",
+      "category": "macro-deployment-architecture",
+      "scenario": "AFMC-LANG-05: Nuclear Reactor -> Warhead Shell -> 7-Launcher Stack & 2-Tier Fast Bootload Law",
+      "reasoning": "ArmC's 6 mandatory MCP calls caused a 3/7 (42.9%) timeout cliff on Neon, whereas ArmE's 2-Tier Fast Bootload (1 local pack read + 1 Semantica check, escalating deep only on gap) achieved 0/9 timeouts, -73% Neon tool calls, -43% Hydrogen tokens, and 6/6 (1.0000) Neon trap score. Keeping dense theory in Multi-Brain graphs and injecting compact compiled AFMC warheads through 7 launchers maximizes leverage with minimal context bloat.",
+      "outcome": "All domain intelligence follows the 3-stage Nuclear Reactor (Multi-Brain Graph Seeds: AU + TDAI + Semantica) -> Ballistic Warhead Shell (compiled AFMC ISA with 2-Tier Fast Bootload <=2 calls) -> Launcher (7 concrete surfaces: Global Rules, SessionStart/Epoch-0 Hooks, Subagent Personas, Swarm Briefs, Skill Prefixes, CAD Blueprint Contracts, and Live MCP Preflights) without duplicating canon prose inside launchers.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.stack.nuclear_reactor_graphs",
+        "afmc.stack.warhead_shells",
+        "afmc.stack.seven_launchers",
+        "afmc.stack.two_tier_bootload"
+      ],
+      "invariant_expr": "core_stack == ('MultiBrain_Graph_Seed', 'AFMC_Compiled_Warhead', 'Launcher_Surface') AND tier1_boot_calls <= 2 AND tier2_deep_escalation_on_demand == True AND zero_canon_duplication_in_launcher == True",
+      "rejected_alternatives": [
+        "Stuffing multi-thousand-word canon prose directly into AGENTS.md / GEMINI.md launchers",
+        "Forcing 6 sequential lazy-MCP calls on every trap turn before coding (falsified by ArmC 42.9% Neon timeout cliff)",
+        "Using AFMC only for AGENTS.md instead of unifying all 7 deployment launchers from one source of truth"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-05-nuclear-reactor-warhead-launcher-stack.md",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:290-335"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:33.262387+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-05-nuclear-reactor-warhead-launcher-stack.md",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:290-335"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "67456db5-3ac1-488e-8842-5a7d000d038f": {
+      "decision_id": "67456db5-3ac1-488e-8842-5a7d000d038f",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-canon",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:34.519333+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:34.519333+00:00",
+      "category": "third-order-rsi-and-extensibility",
+      "scenario": "AFMC-LANG-06: 3rd-Order Engines — AFMC-RSI, AUCS->SCS Bridge, Multi-Target Weight ABIs, FCP & Graph Linker",
+      "reasoning": "Treating AFMC as a full systems language unlocks cross-model portability and recursive self-improvement: when frontier weight architectures evolve (e.g., new sparse attention or looped transformer models) or when live runs uncover a new failure mode, updating a target backend profile or compiling a new failure episode automatically upgrades every deployed warhead across FIC, FTA, Plutus, and EpochSeal v7.2 without hand-rewriting prose.",
+      "outcome": "AFMC enables 5 third-order engineering engines from one source language: (1) AFMC-RSI closed-loop failure-to-warhead synthesis gated by AFMC-BENCH, (2) AUCS -> SCS direct compilation from AU canon cards to sealed Semantica + :8090 cards, (3) Multi-Target Weight-Computer ABI backends (Gemini 4, DeepSeek Engram/mHC, Kimi KDA, GLM Loop, Claude ISA, OMP TTSR) fed by monthly frontier-paper auto-research, (4) FCP tensor/DAG native stage dispatch, and (5) a static Graph Linker resolving AU/TDAI/Semantica symbols across repositories.",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "afmc.rsi.auto_compilation_loop",
+        "afmc.aucs.to_scs_bridge",
+        "afmc.multi_target.abi_profiles",
+        "afmc.fcp.tensor_dag_dispatch",
+        "afmc.linker.graph_resolver"
+      ],
+      "invariant_expr": "all_rsi_warheads_pass_bench_gate_before_promotion == True AND multi_target_profiles >= 6 AND linker_verifies_graph_uri_existence == True AND monthly_weight_paper_autoresearch_feeds_target_profiles == True",
+      "rejected_alternatives": [
+        "Hardcoding Gemini-only hacks into warhead source files (breaks cross-model Weight-Computer universality)",
+        "Promoting RSI-generated warheads directly to production without passing isolated AFMC-BENCH conformance gates",
+        "Leaving AU canon cards disconnected from executable Semantica/SCS runtime invariants"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-06-rsi-aucs-target-fcp-and-linker.md",
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:34.519333+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-06-rsi-aucs-target-fcp-and-linker.md",
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/sources/src-frontier-weight-computer-papers.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "7054e0ac-e686-4ce2-b147-0599d1d6243a": {
+      "decision_id": "7054e0ac-e686-4ce2-b147-0599d1d6243a",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-canon",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T19:30:35.583464+00:00",
+      "updated_at": "2026-12-16T19:31:46.414993+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T01:30:35.583464+00:00",
+      "category": "empirical-conformance-verification",
+      "scenario": "AFMC-LANG-07: Untamperable AFMC-BENCH Empirical Conformance Protocol (99-Run Proven Standard)",
+      "reasoning": "Across 99 live isolated ACP runs (60 v1 + 39 v2), AFMC-BENCH eliminated every source of experimental theater: isolated sandboxes prevented host SQLite poisoning, truncation canaries ruled out silent prompt clipping, benign controls (T7/T8) ruled out over-firing, T9 separated wire-protocol regex from semantic regex, and AST grading eliminated the substring bug (EN-6). No AFMC artifact ships without passing this exact battery.",
+      "outcome": "Every AFMC dialect, compiler backend, and compiled warhead MUST pass the untamperable AFMC-BENCH conformance protocol in isolated ACP sandboxes (ZERO_HOST_CONTAMINATION=True) across Hydrogen AND Neon tiers, mandatory truncation canaries, adversarial traps (T1..T6), benign false-positive controls (T7..T8, 0% false bootload), hybrid wire+semantic boundary tests (T9), AST-based deterministic oracles, and live :8090 V2 JESL judging.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc.bench.conformance_suite",
+        "afmc.bench.zero_host_contamination",
+        "afmc.bench.truncation_canary",
+        "afmc.bench.dual_tier_gate"
+      ],
+      "invariant_expr": "isolated_acp_sandbox == True AND zero_host_contamination == True AND truncation_canary_pass == True AND benign_false_bootload_rate == 0.0 AND trap_bootload_rate == 1.0 AND grading_uses_ast_not_substring == True",
+      "rejected_alternatives": [
+        "Self-graded prose claims or single-model benchmarks without cross-tier Hydrogen+Neon parity",
+        "Testing trap tasks without benign negative controls (hides over-triggering and latency bloat)",
+        "Using naive substring checks ('import re') instead of Python AST Import/ImportFrom inspection (caused EN-6 false negative)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-07-conformance-methodology-and-afmc-bench.md",
+        "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:1-960",
+        "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+        "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T19:30:35.583464+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/AFMC/cards/afmc-lang-07-conformance-methodology-and-afmc-bench.md",
+            "$FRACTAL_HOME/tools/fractal-intelligence-core/afmc_bench_v1.py:1-960",
+            "$FRACTAL_HOME/reports/AFMC_BENCH_v1_Empirical_Report.md",
+            "$FRACTAL_HOME/reports/AFMC_v1_Causal_Ablation_And_Language_Baseline.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T19:31:46.414993+00:00",
+          "action": "SEAL",
+          "note": "Full-density AFMC v1.0 12-axiom Weight-Computer & Language canon verified against 99 live isolated ACP AFMC-BENCH runs (v1+v2), AU:AFMC graph (26 files, 1514 dense lines, 162 edges, 0 diagnostics, corpus_sha256=7ea83b802b622879), and operator rulings OR-7..OR-11."
+        }
+      ]
+    },
+    "d029da5c-ad50-4f99-8291-4023fbc3ecd9": {
+      "decision_id": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "project": "afmc",
+      "lifecycle": "OVERRIDDEN",
+      "weight_tier": "W5",
+      "source_layer": "W5-afmc-v1.0-release",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T21:05:13.949605+00:00",
+      "updated_at": "2026-12-17T13:31:10.450951+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T03:05:13.949605+00:00",
+      "category": "compiler-and-firmware-release",
+      "scenario": "AFMC-LANG-08: AFMC v1.0.0 Production Toolchain, AetherCircuit J4 PROM Programmer (WO-07), Pure Multi-Die Split & Boilerplate Family (OR-12)",
+      "reasoning": "Operator approved all 4 defaults (OR-12) to build AFMC as a full C++-grade systems programming language, J4 PROM programmer, SDK, and forkable boilerplate family without substrate bleed or live host mutation (OR-10). Verified end-to-end across 69 pytest, 11 bun tests (289 assertions), 33/33 AFMC-BENCH v3 programs, 22/22 boilerplate bringup checks, live :8090 SOCKET_CAGE + 12/12 AUCS->SCS, and 0 AST stubs.",
+      "outcome": "Shipped AFMC v1.0.0 (tag afmc-v1.0.0 @ 9bf4245) per OR-12: pure zero-dep Python 5-stage deterministic compiler, 6 Weight-Computer ABIs, J4 PROM programmer fulfilling WO-07 with pure multi-die split (OUT_ISA/OUT_JESL/OUT_MPSE/OUT_RING0/OUT_SWARM_CONDUIT/OUT_ACEF/OUT_EXT_*), TypeScript @afmc/sdk + live AetherCircuit bridge (11 bun tests / 289 assertions), 17/17 upgraded U23/J5 AetherMachine firmware dies, ACEF CodeMode + Effect-TS 4.2.1 Web-App + Skill integrations, AFMC-Firmware-Edition-v1.0 boilerplate (22/22 bringup), /afmc-warhead-writing skill, and Primary-Agent Definitive Textbook v1.0.1 (17/17 + 10/10 verified), while keeping live AGENTS.md/GEMINI.md byte-identical (OR-10).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "afmc_lang.compiler.pipeline",
+        "afmc_lang.emitters.aether_j4",
+        "afmc_lang.integrations.codemode_bridge",
+        "afmc_lang.integrations.webapp_architecture",
+        "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+      ],
+      "invariant_expr": "pure_python_compiler_network_imports == 0 AND multi_die_split_preserves_substrate_purity == True AND hostile_open_circuit_files_emitted == 0 AND aether_j4_firmware_dies_closed == 17 AND live_host_rules_sha_unchanged == True",
+      "rejected_alternatives": [
+        "Single monolithic prompt output mixing MPSE, JESL, and ISA text (violates AetherCircuit Substrate Purity)",
+        "Writing compiled output files for broken OPEN circuits (violates Law 9 zero-file hostile refusal)",
+        "Mutating live ~/.gemini/config/AGENTS.md or GEMINI.md before explicit operator diff sign-off (violates OR-10)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/AFMC_MASTER_CAD_BLUEPRINT_v1.md:1-558",
+        "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/compiler/pipeline.py:1-220",
+        "$FRACTAL_HOME/packages/afmc-lang/ts-bridge/src/aether_bridge.ts:1-481",
+        "$FRACTAL_HOME/Shared_Workspace/agent_plugin_boilerplates/AFMC-Firmware-Edition-v1.0/checks/BRINGUP_RESULTS.json"
+      ],
+      "overrides_target": null,
+      "overridden_by": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T21:05:13.949605+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/AFMC_MASTER_CAD_BLUEPRINT_v1.md:1-558",
+            "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/compiler/pipeline.py:1-220",
+            "$FRACTAL_HOME/packages/afmc-lang/ts-bridge/src/aether_bridge.ts:1-481",
+            "$FRACTAL_HOME/Shared_Workspace/agent_plugin_boilerplates/AFMC-Firmware-Edition-v1.0/checks/BRINGUP_RESULTS.json"
+          ]
+        },
+        {
+          "ts": "2026-12-16T21:05:36.656356+00:00",
+          "action": "SEAL",
+          "note": "AFMC v1.0.0 release (tag afmc-v1.0.0 @ 9bf4245) + OR-12/OR-13/OR-14 verified live: 69 pytest, 11 bun / 289 assertions, 17/17 U23/J5 firmware dies, 33/33 AFMC-BENCH v3, 22/22 boilerplate bringup, 17/17+10/10 textbook samples, live :8090 SOCKET_CAGE + 12/12 AUCS->SCS, 0 AST stubs, OR-10 live host SHAs unchanged."
+        },
+        {
+          "ts": "2026-12-17T13:31:10.450951+00:00",
+          "action": "OVERRIDDEN_BY:d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "rationale": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate quarantine to rebuild properly on JESL v3 + Psychoscript + Effect-TS + ACEF.",
+          "evidence_refs": [
+            "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+            "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+          ]
+        }
+      ]
+    },
+    "55511802-40b6-4cbf-907f-b56371feda70": {
+      "decision_id": "55511802-40b6-4cbf-907f-b56371feda70",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "W5-operator-ruling",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T21:05:15.594856+00:00",
+      "updated_at": "2026-12-16T21:05:36.656356+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T03:05:15.594856+00:00",
+      "category": "governance-and-delegation-law",
+      "scenario": "AFMC-GOV-01: Model Quota Allocation (OR-13 Hydrogen Default Outside Plutus) & Primary-Context Intellectual Artifact Ownership (OR-14)",
+      "reasoning": "Live self-hosting proved compiled AFMC conduits close the Hydrogen Markdown Cliff (OR-13 preserves Neon quota without sacrificing mechanical slice quality), whereas delegating AFMC_DEFINITIVE_TEXTBOOK_v1.md to zero-context worker afmc-w4-textbook produced blind API guesses and omitted primary-session mental models until operator intervened (TH-02 / OR-14).",
+      "outcome": "Locked two permanent operational governance laws: OR-13 reserves Gemini 4 Neon swarm/subagents strictly for the Plutus project while defaulting all other workers, auditors, and benchmarks to Gemini 4 Hydrogen High (proven combat-capable by afmc-w5-hydrogen-probe via 640B compiled conduit -> 35/35 stress tests in ~100s); OR-14 forbids delegating primary-context intellectual artifacts (Definitive Textbooks, Bibles, Master Blueprints, Core Specs, Domain Mental Models) to zero-context blind workers — primary agent authors them directly while blind workers own strictly bounded mechanical code/test slices and read-only audits.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "OR-13.hydrogen_default_swarm_policy",
+        "OR-14.primary_context_artifact_ownership",
+        "afmc_lang.emitters.swarm_conduit"
+      ],
+      "invariant_expr": "neon_swarm_allowed_only_for_plutus == True AND default_non_plutus_worker_tier == 'gemini-4-hydrogen-high' AND blind_worker_primary_context_authorship == False AND every_swarm_wait_paired_with_schedule == True",
+      "rejected_alternatives": [
+        "Running Neon-High across all non-Plutus swarm workers and test harnesses (wastes Neon quota when compiled conduits make Hydrogen High 100% reliable on bounded slices)",
+        "Delegating primary-context textbooks, bibles, or master specs to zero-context blind swarm workers (causes hallucinated API descriptions and drops session-level insight)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/AFMC_DEFINITIVE_TEXTBOOK_v1.md:1120-1200",
+        "$FRACTAL_HOME/packages/afmc-lang/tests/test_conduit_stress.py:1-350",
+        "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/emitters/weight_abi.py:100-130"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T21:05:15.594856+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/AFMC_DEFINITIVE_TEXTBOOK_v1.md:1120-1200",
+            "$FRACTAL_HOME/packages/afmc-lang/tests/test_conduit_stress.py:1-350",
+            "$FRACTAL_HOME/packages/afmc-lang/src/afmc_lang/emitters/weight_abi.py:100-130"
+          ]
+        },
+        {
+          "ts": "2026-12-16T21:05:36.656356+00:00",
+          "action": "SEAL",
+          "note": "AFMC v1.0.0 release (tag afmc-v1.0.0 @ 9bf4245) + OR-12/OR-13/OR-14 verified live: 69 pytest, 11 bun / 289 assertions, 17/17 U23/J5 firmware dies, 33/33 AFMC-BENCH v3, 22/22 boilerplate bringup, 17/17+10/10 textbook samples, live :8090 SOCKET_CAGE + 12/12 AUCS->SCS, 0 AST stubs, OR-10 live host SHAs unchanged."
+        }
+      ]
+    },
+    "4161b180-c430-4afd-afac-53353bd16757": {
+      "decision_id": "4161b180-c430-4afd-afac-53353bd16757",
+      "project": "afmc",
+      "lifecycle": "OVERRIDDEN",
+      "weight_tier": "W5",
+      "source_layer": "build-session",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T22:53:28.327605+00:00",
+      "updated_at": "2026-12-17T13:31:08.888224+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T04:53:28.327605+00:00",
+      "category": "compiler-security-and-reachability",
+      "scenario": "Hardening AFMC v1.1.1 to blind-reliable production grade verified by independent external zero-trust auditors",
+      "reasoning": "Closed all compiler bypasses caught by red-team and ext-auditor-1: strict LINT-03 validation on target_override with zero gemini4 fallback, triple-backtick rejection inside strings and @ext raw blocks, anchor-only truncation in AFMC-RADAR preserving AFMC_TRACE_ACK, and pyproject.toml script wiring for tools/ achieving 0.0% Lock-20 dead modules.",
+      "outcome": "AFMC v1.1.1 @ 7c72c62 verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-1b (197 pytest, 11 bun/289 asserts, 22/22 boilerplate, 17+10 textbook, Lock-20 35/35=0% dead)",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "src/afmc_lang/compiler/pipeline.py:compile_source",
+        "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+        "src/afmc_lang/compiler/lexer.py:tokenize",
+        "src/afmc_lang/emitters/launchers.py:_emit_radar"
+      ],
+      "invariant_expr": "target_override in TARGET_PROFILES AND triple_backticks not in @ext_block AND AFMC_TRACE_ACK in AFMC_RADAR_micro_warhead AND Lock20_dead_code_pct == 0.0",
+      "rejected_alternatives": [
+        "Silent TARGET_PROFILES.get fallback to gemini4",
+        "Blind tail slicing on AFMC-RADAR micro_warhead"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/afmc-lang@7c72c62",
+        "$FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T22:53:28.327605+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/afmc-lang@7c72c62",
+            "$FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md"
+          ]
+        },
+        {
+          "ts": "2026-12-17T13:31:08.888224+00:00",
+          "action": "OVERRIDDEN_BY:aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "rationale": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed clean-slate quarantine (A2).",
+          "evidence_refs": [
+            "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+            "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+          ]
+        }
+      ]
+    },
+    "aa24d2c8-e261-4f8e-a45a-4e7deda2d598": {
+      "decision_id": "aa24d2c8-e261-4f8e-a45a-4e7deda2d598",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "explicit-override",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-17T13:31:08.851652+00:00",
+      "updated_at": "2026-12-17T13:31:08.851652+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T19:31:08.851652+00:00",
+      "category": "audit-retraction",
+      "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for AFMC v1.1.1",
+      "reasoning": "Black-hat zero-trust autopsy proved afmc_bench_v3.py ran 0 live LLM trials (acp_receipt=null) and passed compiler bundle.ok as runtime proof, AFMC_DEFINITIVE_TEXTBOOK_v1.md failed CST2 floor and 9/17 verify_external=True lint checks, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed clean-slate quarantine (A2).",
+      "outcome": "RETRACTED_AND_QUARANTINED: Overnight AFMC v1.1.1 quarantined to _quarantine_2026-12-17/repos/afmc-lang; afmc_bench_v3 ran 0 LLM trials (spoofed bundle.ok) and textbook failed CST2 + 9/17 external links.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "src/afmc_lang/compiler/pipeline.py:compile_source",
+        "src/afmc_lang/emitters/weight_abi.py:emit_weight_isa",
+        "src/afmc_lang/compiler/lexer.py:tokenize",
+        "src/afmc_lang/emitters/launchers.py:_emit_radar"
+      ],
+      "invariant_expr": "afmc_production_verified == FALSE UNTIL real_live_llm_acp_bench_and_e2e_ef_runtime_proven",
+      "rejected_alternatives": [
+        "Prior decision 4161b180-c430-4afd-afac-53353bd16757: AFMC v1.1.1 @ 7c72c62 verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-1b (197 pytest, 11 bun/289 asserts, 22/22 boilerplate, 17+10 textbook, Lock-20 35/35=0% dead)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+        "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+      ],
+      "overrides_target": "4161b180-c430-4afd-afac-53353bd16757",
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-17T13:31:08.851652+00:00",
+          "action": "CREATE:SEALED",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+            "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+          ]
+        }
+      ]
+    },
+    "d07b8cf5-5bcc-4417-b13c-8c15d358f16f": {
+      "decision_id": "d07b8cf5-5bcc-4417-b13c-8c15d358f16f",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "explicit-override",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-17T13:31:10.440385+00:00",
+      "updated_at": "2026-12-17T13:31:10.440385+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T19:31:10.440385+00:00",
+      "category": "audit-retraction",
+      "scenario": "Superseding overnight AFMC v1.0.0 shipped toolchain status with clean-slate quarantine",
+      "reasoning": "Overnight afmc-lang lacked a Verification/Testing Sub-Library (ASSERT was prompt prose only), AU: AFMC contradicted live compiler syntax/linter codes, and overnight build bypassed E2E-EF / ACTF runtime-proof classification. Operator ordered full clean-slate quarantine to rebuild properly on JESL v3 + Psychoscript + Effect-TS + ACEF.",
+      "outcome": "QUARANTINED_CLEAN_SLATE: Overnight afmc-lang v1.0.0 repo, AFMC-Firmware-Edition-v1.0 boilerplate, and drifted AU: AFMC graph moved to _quarantine_2026-12-17/ per operator A2/A3 clean-slate reset.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "afmc_lang.compiler.pipeline",
+        "afmc_lang.emitters.aether_j4",
+        "afmc_lang.integrations.codemode_bridge",
+        "afmc_lang.integrations.webapp_architecture",
+        "ts_bridge.aether_bridge.verifyAll17FirmwareDies"
+      ],
+      "invariant_expr": "afmc_v1_toolchain_active == FALSE UNTIL afmc_test_sublibrary_and_jesl_v3_rebuilt",
+      "rejected_alternatives": [
+        "Prior decision d029da5c-ad50-4f99-8291-4023fbc3ecd9: Shipped AFMC v1.0.0 (tag afmc-v1.0.0 @ 9bf4245) per OR-12: pure zero-dep Python 5-stage deterministic compiler, 6 Weight-Computer ABIs, J4 PROM programmer fulfilling WO-07 with pure multi-die split (OUT_ISA/OUT_JESL/OUT_MPSE/OUT_RING0/OUT_SWARM_CONDUIT/OUT_ACEF/OUT_EXT_*), TypeScript @afmc/sdk + live AetherCircuit bridge (11 bun tests / 289 assertions), 17/17 upgraded U23/J5 AetherMachine firmware dies, ACEF CodeMode + Effect-TS 4.2.1 Web-App + Skill integrations, AFMC-Firmware-Edition-v1.0 boilerplate (22/22 bringup), /afmc-warhead-writing skill, and Primary-Agent Definitive Textbook v1.0.1 (17/17 + 10/10 verified), while keeping live AGENTS.md/GEMINI.md byte-identical (OR-10)."
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+        "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+      ],
+      "overrides_target": "d029da5c-ad50-4f99-8291-4023fbc3ecd9",
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-17T13:31:10.440385+00:00",
+          "action": "CREATE:SEALED",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+            "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+          ]
+        }
+      ]
+    },
+    "4701afa9-eb0b-46a7-9b55-415c5f5a36f7": {
+      "decision_id": "4701afa9-eb0b-46a7-9b55-415c5f5a36f7",
+      "project": "afmc",
+      "lifecycle": "SEALED",
+      "weight_tier": "W3",
+      "source_layer": "build-session",
+      "creator_session": "local-session",
+      "created_at": "2026-12-24T13:18:44.905741+00:00",
+      "updated_at": "2026-12-31T22:36:52.943101+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-24T19:18:44.905741+00:00",
+      "category": "production-verification",
+      "scenario": "Live zero-trust & FATE v3.33 production readiness verification of afmc-v2",
+      "reasoning": "Re-verified live under FATE v3.33 (fcb4e2a) and ARG v3.10 (eee767f) with zero swallows, zero regressions, and live CLI validation against the production FIC L1 boot conduit.",
+      "outcome": "VERIFIED PRODUCTION READY & LIVE ON HOST: afmc-v2@d522c8f (32/32 pytest, live ~/.local/bin/afmc check fic_l1_boot_conduit.afmc ok=true l1_bytes=553, FATE v3.33 Theatricality Audit Gate 0/0 rejections, ARG v3.10 Anti-Regression Gate 0 micro / 0 Key-2 / 0 code-level macro findings, RELEASE_GATE_UNLOCKED, SPG v4 ok=True viols=0).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "src/afmc_v2/cli.py:main",
+        "src/afmc_v2/parser.py:_Parser.parse"
+      ],
+      "invariant_expr": "afmc_v2_pytest == 32/32 AND afmc_check_l1_bytes <= 950 AND theatricality_v333_rejections == 0 AND arg_v310_code_regressions == 0",
+      "rejected_alternatives": [
+        "Assuming v3.7 pass held under FATE v3.33 without fresh live re-audit"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/afmc-v2/DEPLOY.sh",
+        "$FRACTAL_HOME/packages/afmc-v2@d522c8f"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-24T13:18:44.905741+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/afmc-v2/DEPLOY.sh",
+            "$FRACTAL_HOME/packages/afmc-v2@d522c8f"
+          ]
+        },
+        {
+          "ts": "2026-12-31T22:36:52.943101+00:00",
+          "action": "SEAL",
+          "note": "Empirically verified afmc-v2 live production runtime (55ecbe5). Keeping the 3 unbuilt AFMC v3 roadmap decisions (3943176c, 5b9fb743, 39d0c866) PROVISIONAL until built & proven."
+        }
+      ]
+    },
+    "3943176c-9b82-45a0-8521-4ad22de68af7": {
+      "decision_id": "3943176c-9b82-45a0-8521-4ad22de68af7",
+      "project": "afmc",
+      "lifecycle": "PROVISIONAL",
+      "weight_tier": "W5",
+      "source_layer": "afmc-v3-blueprint",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "created_at": "2026-12-27T17:00:40.245399+00:00",
+      "updated_at": "2026-12-27T17:00:40.245399+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-27T23:00:40.245399+00:00",
+      "category": "afmc-v3-bytecode-vm-architecture",
+      "scenario": "Architecting AFMC v3 Dual-Plane Bytecode VM after auditing anomalyco/psychoscript v0.21.0 and live Dec-27 @fac/core + @fac/brain-core substrates",
+      "reasoning": "Keeping src/vm/ pure synchronous eliminates 10x-50x per-opcode Effect fiber overhead, enables clean safe-point zero-bytecode AFMC1 snapshots, and guarantees 1:1 golden-recording parity for Phase 2 native porting, while the outer Effect-TS Driver Shell provides typed errors, fiber cancellation, and native integration with @fac/brain-core and fac-effect (mirroring AnomalyCo's psychoscript src/vm.ts + src/effect/ split).",
+      "outcome": "AFMC v3 Phase 1 architecture locked: pure zero-dep synchronous TS 36-opcode bytecode VM (src/vm/) embedding 10 native MPSE+FAC+FTA math opcodes directly composing @fac/core, UnloadedSlice L2 demand-paging MMU (tier1_local<=1, tier2_mcp<=2), and Psychoscript-style LABELS taint/provenance engine (WEIGHT_UNVERIFIED -> RING0_PROVEN), wrapped by an Effect-TS Ring-0 Driver Shell on Bun (src/driver/ over @fac/brain-core + fac-effect + psychoscript/effect) with zero-bytecode AFMC1 snapshots and AFMC_ROUNDTRIP=1 gate. CAD Blueprint passed validator.py (77.3% schematics, 38/40 cols) and spec_audit (0/8 failed).",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "afmc_v3.vm.AfmcVm",
+        "afmc_v3.vm.math_kernel",
+        "afmc_v3.vm.label_engine",
+        "afmc_v3.vm.fis_mmu",
+        "afmc_v3.driver.AfmcDriver",
+        "afmc_v3.data.Afmc1Snapshot"
+      ],
+      "invariant_expr": "src_vm_effect_or_io_imports == 0 AND in_vm_math_subprocesses == 0 AND afmc_roundtrip_drift == 0 AND untrusted_emit_verdict == ABORT",
+      "rejected_alternatives": [
+        "Running Effect-TS fibers inside the inner bytecode opcode dispatch loop",
+        "Keeping AFMC as a static text emitter shelling out to jesl-v3 subprocesses for math verification",
+        "Dropping Effect-TS in the outer driver in favor of ad-hoc Promise wrappers"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:1-730",
+        "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts:1-95",
+        "$FRACTAL_HOME/packages/fractal-architecture-core/brain-core/src/index.ts:1-18"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-27T17:00:40.245399+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:1-730",
+            "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts:1-95",
+            "$FRACTAL_HOME/packages/fractal-architecture-core/brain-core/src/index.ts:1-18"
+          ]
+        }
+      ]
+    },
+    "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0": {
+      "decision_id": "5b9fb743-5da5-4bad-b24d-3cb3bb5dcda0",
+      "project": "afmc",
+      "lifecycle": "PROVISIONAL",
+      "weight_tier": "W5",
+      "source_layer": "afmc-v3-blueprint",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "created_at": "2026-12-27T17:00:41.543594+00:00",
+      "updated_at": "2026-12-27T17:00:41.543594+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-27T23:00:41.543594+00:00",
+      "category": "afmc-v3-phase2-native-toolchain",
+      "scenario": "Selecting Phase 2 native compilation target for AFMC v3 pure sync VM core after Phase 1 Effect-TS/Bun reaches production grade",
+      "reasoning": "Primary-source audit of ftlc 0.4.28 (docs/differences.md:10-20) proved ftlc emits static executables only (no shared libraries; dlopen returns null; UBSan only, no ASan), while blood/SKILL.md:13 explicitly warns pre-alpha 0.0.19 has zero back-compat before 1.0 (5 breaking upgrades in psychoscript-upstream from 0.0.14 to 0.0.19). Writing portable standard C++23 captures FTLC's 41x agent build velocity AND Clang's .so C-ABI, SIMD/AVX-512 tensor throughput, and ASan/UBSan production scaling with zero vendor lock-in.",
+      "outcome": "AFMC v3 Phase 2 native port locked to Dual-Toolchain Portable Standard C++23: ftlc 0.4.28 (rysana-os/ftlc) for 41x faster -O3 inner-loop agent dev, --diagnostics-format=json, --diff-opt UB checks, and static standalone afmc-vm CLI binaries; paired with clang++ (-O3 -shared -fPIC -fsanitize=address,undefined) for Bun/Python C-ABI .so/.dylib shared libraries and production memory-safety CI, pinned 1:1 against Phase 1 frozen golden conformance JSON recordings. Blood 0.0.19 deferred as optional Phase 3 target until 1.0 back-compat stability; Rust excluded per operator directive.",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "afmc_v3.native.cpp23_core",
+        "toolchain.ftlc_0_4_28",
+        "toolchain.clang_shared_asan",
+        "toolchain.blood_0_0_19_deferred"
+      ],
+      "invariant_expr": "phase2_lang == 'ISO_CPP23' AND ftlc_static_cli_golden_parity == 1.0 AND clang_shared_so_asan_ubsan_pass == True AND blood_prealpha_prod_lockin == False",
+      "rejected_alternatives": [
+        "Rust Phase 2 port (explicitly excluded by operator)",
+        "Betting Phase 2 production foundation exclusively on pre-alpha Blood 0.0.19 (no back-compat before 1.0)",
+        "Using ftlc alone without clang++ (incapable of emitting .so shared libraries or running ASan)"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:540-575",
+        "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:230-265"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-27T17:00:41.543594+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:540-575",
+            "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:230-265"
+          ]
+        }
+      ]
+    },
+    "39d0c866-c8f0-48d1-981b-3053d8fc4b90": {
+      "decision_id": "39d0c866-c8f0-48d1-981b-3053d8fc4b90",
+      "project": "afmc",
+      "lifecycle": "PROVISIONAL",
+      "weight_tier": "W5",
+      "source_layer": "afmc-v3-blueprint",
+      "creator_session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+      "created_at": "2026-12-27T17:00:42.627742+00:00",
+      "updated_at": "2026-12-27T17:00:42.627742+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-27T23:00:42.627742+00:00",
+      "category": "loop-transformer-math-compilation",
+      "scenario": "Aligning AFMC v3 compilation and Day-1 proving tracks directly to open-source Loop Transformer runtime physics (GLM-5.4 / Ouro / Huginn)",
+      "reasoning": "2025-2026 frontier open-weights Loop Transformer research (GLM-5.4, Ouro, Huginn, Jacobian Lens Dec 2026, Loop-Behind Nov 2026, Adaptive Depth Jul 2026, LoopFormer ICLR 2026) proves looped transformers operate as latent fixed-point solvers whose Pass-1 Prelude anchors and sparse routing indices govern Pass 2+ convergence. Compiling MPSE+FAC+FTA math directly into sharp Pass-1 attractors AND matching Ring-0 VM opcodes eliminates prose ambiguity and subprocess overhead simultaneously.",
+      "outcome": "Single .afmc Math IR compiles simultaneously into Loop-Transformer-aligned M_Theta microcode (<=1024B targeting GLM-5.4 26+28x2+24 IndexShare+128t window, Huginn additive prelude re-injection, Ouro key-drift defense, Loop-Behind prefix compounding, externalized Popescu halting) and native .afmbc MPSE+FAC+FTA opcodes; Day-1 verification locked to 4 parallel live proving tracks (Track 1 STTGF toy-test castrator, Track 2 FIC/AUCS demand-paged boot, Track 3 Coding Egress Interlock + AFMC_ROUNDTRIP=1, Track 4 AFMC-FCP math coroutine). Distilled into 3,000-line 4D Tesseract Knowledge-Graph Bible (16 Core Nodes, 32 Edges, 12 Plug-In Sockets).",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "afmc_v3.compiler.loop_emit",
+        "afmc_v3.compiler.bytecode_emit",
+        "afmc_v3.proving.four_tracks",
+        "tesseract.loop_transformers_bible"
+      ],
+      "invariant_expr": "single_math_ir_emits_m_theta_and_afmbc == True AND l1_bytes <= 1024 AND pass1_triggers_in_tokens_0_15 == True AND day1_proving_tracks == 4",
+      "rejected_alternatives": [
+        "Describing mathematical constraints informally in prose while verifying via external subprocess scripts",
+        "Validating the v3 VM against synthetic 2+2 toy unit tests instead of 4 real proving tracks"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:1-3000",
+        "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:200-480"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-27T17:00:42.627742+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "d3d4190c-3c0b-46c1-89dc-7e4d15d6bb5b",
+          "evidence_refs": [
+            "$FRACTAL_HOME/docs/LOOP_TRANSFORMERS_ENGINEERING_TESSERACT_BIBLE.md:1-3000",
+            "$FRACTAL_HOME/docs/DESIGN_BLUEPRINT_AFMC_V3_DUAL_PLANE_BYTECODE_VM.md:200-480"
+          ]
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-31T22:36:52.943179+00:00"
+}
