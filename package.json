@@ -1,0 +1,29 @@
+{
+  "name": "fasb-cli",
+  "version": "2.2.0",
+  "type": "module",
+  "private": true,
+  "main": "./src/cli.ts",
+  "description": "FASB v2.2 \u2014 Event-Driven Ripgrep-Shaped Fractal Architecture System Brain CLI atop @fac/brain-core",
+  "bin": {
+    "fasb": "./bin/fasb"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@fac/brain-core": "link:./vendor/fractal-architecture-core/brain-core",
+    "@fac/core": "link:./vendor/fractal-architecture-core/fac-ts",
+    "@fac/effect": "link:./vendor/fractal-architecture-core/fac-effect",
+    "effect": "3.22.1",
+    "effect-v4": "link:./vendor/psychoscript-runtime/node_modules/effect",
+    "psychoscript": "link:./vendor/psychoscript-runtime/node_modules/psychoscript",
+    "psychoscript-runtime": "link:./vendor/psychoscript-runtime",
+    "@fac/dataset": "link:./vendor/fractal-architecture-core/dataset"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.9.3"
+  }
+}

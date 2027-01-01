@@ -1,0 +1,78 @@
+{
+  "schema": "agy.hotseat-manifest.v1",
+  "project": "fasb-cli",
+  "kind": "app",
+  "require_dual_actor": true,
+  "src_dirs": [
+    "src",
+    "bin"
+  ],
+  "deployed_pairs": [
+    {
+      "src": "skill",
+      "dst": "$HOME/.gemini/config/skills/fasb"
+    }
+  ],
+  "daemons": [],
+  "error_logs_zero_delta": [],
+  "probes": [
+    {
+      "id": "sopk-8090-health",
+      "type": "http",
+      "url": "http://127.0.0.1:8090/health",
+      "expect_status": 200
+    },
+    {
+      "id": "sopk-8090-model-check",
+      "type": "cmd",
+      "cmd": "curl -fsS http://127.0.0.1:8090/health",
+      "cwd": "/tmp",
+      "expect_exit": 0,
+      "expect_stdout_contains": ["gemini-decision-2", "\"ok\": true"]
+    },
+    {
+      "id": "fasb-pos-help",
+      "type": "cmd",
+      "cmd": "$HOME/.local/bin/fasb --help",
+      "cwd": "/tmp",
+      "expect_exit": 0,
+      "expect_stdout_contains": ["fasb audit", "fasb inspect"]
+    },
+    {
+      "id": "fasb-neg-inspect-missing",
+      "type": "cmd",
+      "cmd": "$HOME/.local/bin/fasb inspect /tmp/fasb_no_such_audit_dir_w4",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["FASB_INSPECT_FAILED"]
+    },
+    {
+      "id": "fasb-neg-blast-missing",
+      "type": "cmd",
+      "cmd": "$HOME/.local/bin/fasb blast /tmp/fasb_no_such_audit_dir_w4",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["FASB_BLAST_FAILED"]
+    },
+    {
+      "id": "fasb-neg-dangling-flag",
+      "type": "cmd",
+      "cmd": "$HOME/.local/bin/fasb audit src --spec --out /tmp/fasb_neg_probe",
+      "cwd": "/tmp",
+      "expect_exit": 2,
+      "expect_stdout_contains": ["FASB_INVALID_ARGS"]
+    },
+    {
+      "id": "fac-ctl-parity-24",
+      "type": "cmd",
+      "cmd": "$FRACTAL_HOME/packages/fractal-architecture-core/cli/fac-ctl parity --fixtures $FRACTAL_HOME/packages/fractal-architecture-core/fixtures/golden_24.json",
+      "cwd": "/tmp",
+      "expect_exit": 0,
+      "expect_stdout_contains": ["\"ok\": true", "\"fixture_count\": 24"]
+    }
+  ],
+  "visual_artifacts_fresh": [],
+  "git_repos": [
+    "$FRACTAL_HOME/packages/fasb-cli"
+  ]
+}

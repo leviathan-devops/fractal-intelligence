@@ -1,0 +1,43 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "fasb-cli",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "434a2af6ed70f85554377683c5e438574a9ff2fc",
+  "role": "Fractal Architecture System Brain v2.5 \u2014 persistent warm ACP shards (8..12 risk-tiered slots), anti-bypass Stage-0 Merkle cache, FTS5 sessions CLI, AST census, WAL swarm DB, and :8090 JESL judges",
+  "language": "ts",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core",
+    "psychoscript-runtime"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "JESL",
+      "MPSE"
+    ],
+    "semantica": [
+      "fasb-fisb-system-brains",
+      "fasb-fisb-system-brains-failures"
+    ],
+    "codebase_graphs": [
+      "fasb-cli"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fasb",
+    "mpse-card-writing",
+    "jesl-warhead-writing",
+    "e2e-dogfood-crash-test",
+    "mpse-pbt-kernel"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

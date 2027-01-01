@@ -1,0 +1,232 @@
+{
+  "schema": "antigravity.fasb-fisb-meta-audit-4way-v212.v1",
+  "verdict": "PASS",
+  "ok": true,
+  "provenance": {
+    "cells_1_3_4_source": "task-64340 (meta_audit_gate.py --json, 2026-12-23T12:30:49Z)",
+    "cell_2_source": "task-64356 (fasb audit fisb-cli direct rerun after transient Stage-0 ACP timeout in task-64340; 0 file changes between runs, 2026-12-23T12:34:14Z)",
+    "prior_defects_caught_and_closed": [
+      "fasb-cli/tests/w5_fix8_invariants.test.ts:208 (TR-12_FAKE_TEST_SCHEMA_DRIFT bad_col -> truncated real finding_id + raw junk DB negative control)",
+      "fisb-cli/src/cot_transcript_parser.ts:70-74 (BUG-0001 inflected verbs in ROW_AS_PROOF_RE_LIST)",
+      "fisb-cli/src/stage2_thanatos_kernel.ts:1268-1308 (BUG-0002 nonexistent claimSource fails closed with FabricatedCitationError)",
+      "fisb-cli/src/stage0_claim_distiller.ts:478-486 (BUG-0002-r2 preflightSystemOneConnectivity fails closed on 4xx + 5xx)",
+      "fisb-cli/src/jesl_output_gate.ts & fasb-cli/src/jesl_output_gate.ts:835-915 (BUG-0003-r2 Chokepoint 3 parseJsonOrFirewallError)",
+      "fisb-cli/src/stage0_claim_distiller.ts:391-395,592 (BUG-0001-r2 aligned [80, 350] line-range prompt)"
+    ]
+  },
+  "fac_checks": [
+    {
+      "repo": "fasb-cli",
+      "verified": true,
+      "imports_fac_core": true,
+      "imports_fac_effect": true,
+      "shadow_classes": [],
+      "headless_invocations": []
+    },
+    {
+      "repo": "fisb-cli",
+      "verified": true,
+      "imports_fac_core": true,
+      "imports_fac_effect": true,
+      "shadow_classes": [],
+      "headless_invocations": []
+    }
+  ],
+  "cells": {
+    "cell_1_fasb_self": {
+      "cell_id": "fasb->fasb-cli",
+      "tool": "fasb",
+      "target": "$FRACTAL_HOME/packages/fasb-cli",
+      "passed": true,
+      "exit_code": 0,
+      "receipt_exit_code": 0,
+      "atomic_bug_count": 0,
+      "hard_vetoes": [],
+      "defects": 0,
+      "transcript_path": null,
+      "active_planes": [
+        0,
+        1,
+        2
+      ],
+      "plane2_valid_mask_active": true,
+      "transcript_turns_parsed": 0,
+      "telemetry": {
+        "acpSessionsOpened": 3,
+        "acpShardsProcessed": 1,
+        "acpStage0DistillTurns": 1,
+        "acpStage2ShardReviewTurns": 3,
+        "acpEscalationTurns": 1,
+        "acpPersistentSessionReuses": 2,
+        "acpSessionIds": [
+          "ses_d5d2cfc35ffeJFU2EjNaXQpEyP",
+          "ses_d5d2b9accffeItiACQLhSx778n",
+          "ses_d5d2b99ccffehBVF9p0gW67BPS"
+        ],
+        "stage0SessionId": "ses_d5d2cfc35ffeJFU2EjNaXQpEyP",
+        "stage2SessionIds": [
+          "ses_d5d2cfc35ffeJFU2EjNaXQpEyP",
+          "ses_d5d2b9accffeItiACQLhSx778n",
+          "ses_d5d2b99ccffehBVF9p0gW67BPS"
+        ],
+        "sopk8090Calls": 1,
+        "ripwireCalls": 1,
+        "graphifyNodes": 17,
+        "rgVerifications": 1,
+        "arsumbrisCardsLoaded": 0,
+        "semanticaDecisionsLoaded": 0,
+        "facBmtcaCalls": 1,
+        "facMatrixCalls": 1,
+        "facDagCalls": 2,
+        "escalateCellsFired": 1,
+        "pass2ArtifactsAnnotated": 5
+      },
+      "errors": [],
+      "stderr_tail": ""
+    },
+    "cell_2_fasb_on_fisb": {
+      "cell_id": "fasb->fisb-cli",
+      "passed": true,
+      "exit_code": 0,
+      "status": "FRACTAL_VERIFIED",
+      "matrix_score": 0.9066518333333333,
+      "atomic_bug_count": 0,
+      "hard_vetoes": [],
+      "bmtca_max_risk": 0.005298912467459115,
+      "telemetry": {
+        "acpSessionsOpened": 3,
+        "acpShardsProcessed": 1,
+        "acpStage0DistillTurns": 1,
+        "acpStage2ShardReviewTurns": 3,
+        "acpEscalationTurns": 0,
+        "acpPersistentSessionReuses": 1,
+        "acpSessionIds": [
+          "ses_d5d1d2abbffe2OBuiYOJEbKai8",
+          "ses_d5d1c1fafffeulrpq2wvJSqvqK",
+          "ses_d5d1c1f4affeP3W3auYZBPbvlA"
+        ],
+        "stage0SessionId": "ses_d5d1d2abbffe2OBuiYOJEbKai8",
+        "stage2SessionIds": [
+          "ses_d5d1d2abbffe2OBuiYOJEbKai8",
+          "ses_d5d1c1f4affeP3W3auYZBPbvlA",
+          "ses_d5d1c1fafffeulrpq2wvJSqvqK"
+        ],
+        "sopk8090Calls": 1,
+        "ripwireCalls": 1,
+        "graphifyNodes": 17,
+        "rgVerifications": 1,
+        "arsumbrisCardsLoaded": 0,
+        "semanticaDecisionsLoaded": 0,
+        "facBmtcaCalls": 1,
+        "facMatrixCalls": 1,
+        "facDagCalls": 2,
+        "escalateCellsFired": 0,
+        "pass2ArtifactsAnnotated": 5
+      }
+    },
+    "cell_3_fisb_self": {
+      "cell_id": "fisb->fisb-cli",
+      "tool": "fisb",
+      "target": "$FRACTAL_HOME/packages/fisb-cli",
+      "passed": true,
+      "exit_code": 0,
+      "receipt_exit_code": 0,
+      "atomic_bug_count": 0,
+      "hard_vetoes": [],
+      "defects": 0,
+      "transcript_path": "$FRACTAL_HOME/packages/fasb-cli/tests/fixtures/clean_fisb_build_cot.jsonl",
+      "active_planes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "plane2_valid_mask_active": true,
+      "transcript_turns_parsed": 2,
+      "telemetry": {
+        "acpSessionsOpened": 2,
+        "acpShardsProcessed": 2,
+        "acpStage0DistillTurns": 1,
+        "acpStage2ShardReviewTurns": 2,
+        "acpEscalationTurns": 1,
+        "acpPersistentSessionReuses": 2,
+        "acpSessionIds": [
+          "ses_d5d2606b7ffeHw1op765xuQBvH",
+          "ses_d5d23f2a9ffelcr9hvImUXWoSo"
+        ],
+        "stage0SessionId": "ses_d5d2606b7ffeHw1op765xuQBvH",
+        "stage2SessionIds": [
+          "ses_d5d2606b7ffeHw1op765xuQBvH",
+          "ses_d5d23f2a9ffelcr9hvImUXWoSo"
+        ],
+        "sopk8090Calls": 3,
+        "ripwireCalls": 1,
+        "graphifyNodes": 35,
+        "rgVerifications": 1,
+        "arsumbrisCardsLoaded": 12,
+        "jeslCanonCardsLoaded": 102,
+        "mpseCanonCardsLoaded": 113,
+        "semanticaDecisionsLoaded": 15,
+        "facBmtcaCalls": 1,
+        "facMatrixCalls": 1,
+        "facDagCalls": 1,
+        "escalateCellsFired": 1,
+        "pass2ArtifactsAnnotated": 5
+      },
+      "errors": [],
+      "stderr_tail": ""
+    },
+    "cell_4_fisb_on_fasb": {
+      "cell_id": "fisb->fasb-cli",
+      "tool": "fisb",
+      "target": "$FRACTAL_HOME/packages/fasb-cli",
+      "passed": true,
+      "exit_code": 0,
+      "receipt_exit_code": 0,
+      "atomic_bug_count": 0,
+      "hard_vetoes": [],
+      "defects": 0,
+      "transcript_path": "$FRACTAL_HOME/packages/fasb-cli/tests/fixtures/clean_fasb_build_cot.jsonl",
+      "active_planes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "plane2_valid_mask_active": true,
+      "transcript_turns_parsed": 2,
+      "telemetry": {
+        "acpSessionsOpened": 2,
+        "acpShardsProcessed": 2,
+        "acpStage0DistillTurns": 1,
+        "acpStage2ShardReviewTurns": 2,
+        "acpEscalationTurns": 1,
+        "acpPersistentSessionReuses": 2,
+        "acpSessionIds": [
+          "ses_d5d1fbe85ffe0o7aE1EO3fdHEJ",
+          "ses_d5d1ec905ffetPDWpfko2u8TBl"
+        ],
+        "stage0SessionId": "ses_d5d1fbe85ffe0o7aE1EO3fdHEJ",
+        "stage2SessionIds": [
+          "ses_d5d1fbe85ffe0o7aE1EO3fdHEJ",
+          "ses_d5d1ec905ffetPDWpfko2u8TBl"
+        ],
+        "sopk8090Calls": 2,
+        "ripwireCalls": 1,
+        "graphifyNodes": 38,
+        "rgVerifications": 1,
+        "arsumbrisCardsLoaded": 12,
+        "jeslCanonCardsLoaded": 102,
+        "mpseCanonCardsLoaded": 113,
+        "semanticaDecisionsLoaded": 15,
+        "facBmtcaCalls": 1,
+        "facMatrixCalls": 1,
+        "facDagCalls": 1,
+        "escalateCellsFired": 1,
+        "pass2ArtifactsAnnotated": 5
+      },
+      "errors": [],
+      "stderr_tail": ""
+    }
+  }
+}

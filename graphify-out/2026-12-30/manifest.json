@@ -1,0 +1,302 @@
+{
+  ".githooks/pre-commit": {
+    "mtime": 1797553178.086439,
+    "seen": 1798376675.8861268,
+    "ast_hash": "2bf6c6fdfd00065cc645da77efb27663",
+    "semantic_hash": ""
+  },
+  "bin/fasb": {
+    "mtime": 1797553719.7986243,
+    "seen": 1798376675.88613,
+    "ast_hash": "aba7abe445664037dc54d92df9f8160d",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798316212.752032,
+    "seen": 1798376675.886132,
+    "ast_hash": "157ef5e0e6ca588ed6bcc29d26aaef8e",
+    "semantic_hash": ""
+  },
+  "src/adapters/graphify.ts": {
+    "mtime": 1797885574.3793194,
+    "seen": 1798376675.8861334,
+    "ast_hash": "aab1b25666d844f755b19bcd9980ad02",
+    "semantic_hash": ""
+  },
+  "src/adapters/jesl_mpse_canon.ts": {
+    "mtime": 1797941970.9661906,
+    "seen": 1798376675.8861349,
+    "ast_hash": "a01d195bd928127dcb7f837a1e421395",
+    "semantic_hash": ""
+  },
+  "src/adapters/rg.ts": {
+    "mtime": 1797965307.0072713,
+    "seen": 1798376675.8861358,
+    "ast_hash": "398cfdd9fed4432ef786bffbe888c1c6",
+    "semantic_hash": ""
+  },
+  "src/adapters/ripwire.ts": {
+    "mtime": 1798316270.3650556,
+    "seen": 1798376675.8861372,
+    "ast_hash": "059190a1189f1fe761ae11c21a75b6a2",
+    "semantic_hash": ""
+  },
+  "src/ast_repo_census.ts": {
+    "mtime": 1798321584.2364078,
+    "seen": 1798376675.8861456,
+    "ast_hash": "145ebed5c8504dc0baa2d4d76bb053b1",
+    "semantic_hash": ""
+  },
+  "src/atomic_bug_emitter.ts": {
+    "mtime": 1798316270.426055,
+    "seen": 1798376675.8861475,
+    "ast_hash": "a09d12548478a5dc6e701b9d75fa51c7",
+    "semantic_hash": ""
+  },
+  "src/cli.ts": {
+    "mtime": 1798316334.520595,
+    "seen": 1798376675.8861492,
+    "ast_hash": "d1ebc942ebcf77d5ad0996de5486fdf7",
+    "semantic_hash": ""
+  },
+  "src/contracts.ts": {
+    "mtime": 1798316212.8800352,
+    "seen": 1798376675.88615,
+    "ast_hash": "5e418af0cbffaed1b93bca5dd04fe450",
+    "semantic_hash": ""
+  },
+  "src/detectors/jesl_mpse_foundation_detectors.ts": {
+    "mtime": 1798321550.865867,
+    "seen": 1798376675.886151,
+    "ast_hash": "47adcef8f2cf6ad27e7bb933c789659b",
+    "semantic_hash": ""
+  },
+  "src/detectors/jesl_mpse_semantic_judge.ts": {
+    "mtime": 1798318604.3274295,
+    "seen": 1798376675.886152,
+    "ast_hash": "d1ef10a442004c2a9d7b5716cae23a2a",
+    "semantic_hash": ""
+  },
+  "src/disk_quote_bracket.ts": {
+    "mtime": 1798316270.4910543,
+    "seen": 1798376675.8861527,
+    "ast_hash": "25b94c36fd16058ea4f7fa59fa596292",
+    "semantic_hash": ""
+  },
+  "src/e2e_dogfood_proof_plane.ts": {
+    "mtime": 1798321552.789898,
+    "seen": 1798376675.8861535,
+    "ast_hash": "eed9ba7f4d2516a586a9d0ed158346de",
+    "semantic_hash": ""
+  },
+  "src/semantica_rca_builder.ts": {
+    "mtime": 1798316527.5403442,
+    "seen": 1798376675.8861542,
+    "ast_hash": "b3cc7c0c88da24caf66239893050033c",
+    "semantic_hash": ""
+  },
+  "src/stage0_distiller.ts": {
+    "mtime": 1798376617.0942414,
+    "seen": 1798376675.886155,
+    "ast_hash": "f2ce4ea7fbfb3956e38fcdf440a17f59",
+    "semantic_hash": ""
+  },
+  "src/stage2_thanatos_kernel.ts": {
+    "mtime": 1798318210.2950525,
+    "seen": 1798376675.8861558,
+    "ast_hash": "2ec8be10b570399c6d737ccf95040186",
+    "semantic_hash": ""
+  },
+  "src/stage3_fcp_engine.ts": {
+    "mtime": 1798317564.9331396,
+    "seen": 1798376675.8861566,
+    "ast_hash": "7734825da307539290cbb7e0ed5b946f",
+    "semantic_hash": ""
+  },
+  "templates/atomic_bug_card.schema.json": {
+    "mtime": 1797937148.506773,
+    "seen": 1798376675.8861573,
+    "ast_hash": "810755cf1f7321cb336f977aa9a8aec5",
+    "semantic_hash": ""
+  },
+  "templates/build_mpse_card.schema.json": {
+    "mtime": 1797937150.4168024,
+    "seen": 1798376675.886158,
+    "ast_hash": "db3dd8fcd13bc1e7e11111bdd1fe3eda",
+    "semantic_hash": ""
+  },
+  "templates/input_jesl_card.schema.json": {
+    "mtime": 1797937152.4538336,
+    "seen": 1798376675.8861587,
+    "ast_hash": "a046c4016e6a9e432f3b41d95ac75e54",
+    "semantic_hash": ""
+  },
+  "testing/deploy_hotreload_snippet.sh": {
+    "mtime": 1797735296.1285331,
+    "seen": 1798376675.8861597,
+    "ast_hash": "d3b5737c134761f2c14fab7384ed69ca",
+    "semantic_hash": ""
+  },
+  "testing/hotseat_manifest.json": {
+    "mtime": 1797736039.5101812,
+    "seen": 1798376675.8861604,
+    "ast_hash": "66474d9ea6b2aba91c8e75cce19926fa",
+    "semantic_hash": ""
+  },
+  "testing/run_all_layers.sh": {
+    "mtime": 1797735296.128612,
+    "seen": 1798376675.886161,
+    "ast_hash": "52ccb6f5d05fde33ded8e2edd8590075",
+    "semantic_hash": ""
+  },
+  "testing/st/st4_fasb_fisb_v22.ts": {
+    "mtime": 1798316864.6827254,
+    "seen": 1798376675.8861616,
+    "ast_hash": "5852381b7e43f3e6eb0a355741f8a778",
+    "semantic_hash": ""
+  },
+  "testing/v22_forward_iteration_contract.json": {
+    "mtime": 1798376622.1843317,
+    "seen": 1798376675.8861628,
+    "ast_hash": "406012454cb276bcccba6dd997b48f40",
+    "semantic_hash": ""
+  },
+  "tests/gates/ablation_canary_probe.py": {
+    "mtime": 1797937623.936482,
+    "seen": 1798376675.8861635,
+    "ast_hash": "ef8c2b61b5253ca81d4c4f964fc362c3",
+    "semantic_hash": ""
+  },
+  "tests/gates/meta_audit_gate.py": {
+    "mtime": 1797937625.703519,
+    "seen": 1798376675.886164,
+    "ast_hash": "6e803338b74e0beba2d2e934706b4b03",
+    "semantic_hash": ""
+  },
+  "tests/gates/semantic_acp_gate.py": {
+    "mtime": 1797734402.8499813,
+    "seen": 1798376675.8861647,
+    "ast_hash": "d0ac8d122fd57d8f8aa345dfe5c5b752",
+    "semantic_hash": ""
+  },
+  "tests/test_fac_py_cross_audit.py": {
+    "mtime": 1797691485.20756,
+    "seen": 1798376675.8861656,
+    "ast_hash": "7066fc22bec6e1b201a74b0f151a4dce",
+    "semantic_hash": ""
+  },
+  "tests/test_layer2b_verdict_and_retry.test.ts": {
+    "mtime": 1797954608.0920584,
+    "seen": 1798376675.8861663,
+    "ast_hash": "6d4056f5a5f468116e03224152fe2249",
+    "semantic_hash": ""
+  },
+  "tests/v204_jesl_output_gate_firewall.test.ts": {
+    "mtime": 1798316447.2881672,
+    "seen": 1798376675.886167,
+    "ast_hash": "fc533345048aeccc1cc89b44826d7ee9",
+    "semantic_hash": ""
+  },
+  "tests/v210_jesl_mpse_foundation.test.ts": {
+    "mtime": 1797957246.8443718,
+    "seen": 1798376675.8861675,
+    "ast_hash": "f20df4d0eef9a65f91e297ceff77848d",
+    "semantic_hash": ""
+  },
+  "tests/w0_fac_sdk_binding.test.ts": {
+    "mtime": 1797552920.010755,
+    "seen": 1798376675.8861682,
+    "ast_hash": "0eef4b2a3c9e44ec4d73c877d304c016",
+    "semantic_hash": ""
+  },
+  "tests/w2_fasb_adversarial_and_runtime.test.ts": {
+    "mtime": 1798316447.2886345,
+    "seen": 1798376675.8861687,
+    "ast_hash": "bd096f19ad99a645e81e904bfe268ac8",
+    "semantic_hash": ""
+  },
+  "tests/w5_fix8_invariants.test.ts": {
+    "mtime": 1798317632.0613222,
+    "seen": 1798376675.8861697,
+    "ast_hash": "96782b3c4bc4e7928afc914a4b9d4839",
+    "semantic_hash": ""
+  },
+  "tests/w6_async_parallel_stage2.test.ts": {
+    "mtime": 1798316447.2895303,
+    "seen": 1798376675.8861704,
+    "ast_hash": "1cfb3f59a90cad866b4fb8d6f56b6d6e",
+    "semantic_hash": ""
+  },
+  "tests/w6_leviathan_scale_hardening.test.ts": {
+    "mtime": 1798376619.6432865,
+    "seen": 1798376675.8861709,
+    "ast_hash": "0c95fac7bd1f247965bba526cd61f796",
+    "semantic_hash": ""
+  },
+  "tests/w7_redteam_hardening.test.ts": {
+    "mtime": 1798316447.2903426,
+    "seen": 1798376675.8861716,
+    "ast_hash": "fd0d8a506ddd169a1e6eca1a3f7a5f7c",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1797552998.6531775,
+    "seen": 1798376675.8861725,
+    "ast_hash": "e6aa09d1daf46d55ce6edc14c53f61fd",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1798029365.9592364,
+    "seen": 1798376675.8861732,
+    "ast_hash": "2b278bdc4b70da000632dea6dfdc4208",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1798029365.867177,
+    "seen": 1798376675.886174,
+    "ast_hash": "c6f54ba33b950080f6e90c438fb43e10",
+    "semantic_hash": ""
+  },
+  "skill/SKILL.md": {
+    "mtime": 1798314639.6844916,
+    "seen": 1798376675.8861756,
+    "ast_hash": "52839cf60722f8f42973fcf9a455820f",
+    "semantic_hash": ""
+  },
+  "testing/TESTING_MATRIX_TEMPLATE.md": {
+    "mtime": 1797735296.128651,
+    "seen": 1798376675.8861763,
+    "ast_hash": "b397ab9efa6cf4d72baf49082f90c1ec",
+    "semantic_hash": ""
+  },
+  "visual/FASB-v2.0.2-L5bLiveContainerHardened-42of42Verified.png": {
+    "mtime": 1797883929.2467487,
+    "seen": 1798376675.886177,
+    "ast_hash": "2afe21d0d15cd1254444c8c97dca8129",
+    "semantic_hash": ""
+  },
+  "visual/FASB-v2.0.3-LeviathanBattleHardened-244FilePolyglotSwarmVerified.png": {
+    "mtime": 1797887296.059413,
+    "seen": 1798376675.8861775,
+    "ast_hash": "9dbd24240d19e6143f2a4aef2809f9d3",
+    "semantic_hash": ""
+  },
+  "visual/FASB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified.png": {
+    "mtime": 1797975593.0558038,
+    "seen": 1798376675.8861783,
+    "ast_hash": "c5c849dbe7349223fddde9b7a59fddc0",
+    "semantic_hash": ""
+  },
+  "visual/FASB-v2.1.2-RedTeamConverged-ShipReady-Verified.png": {
+    "mtime": 1798029329.2265005,
+    "seen": 1798376675.886179,
+    "ast_hash": "b7902c3b01a3ed66687855e407a5c679",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1798029329.2265005,
+    "seen": 1798376675.88618,
+    "ast_hash": "b7902c3b01a3ed66687855e407a5c679",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "AtomicJeslBugCard.v2",
+  "title": "Atomic JESL Bug Card v2 (Lean Machine-Executable JSON + Companion Dense MD)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "bug_id",
+    "slug",
+    "brain",
+    "triage_lane",
+    "severity",
+    "category",
+    "hard_veto_code",
+    "file",
+    "line_start",
+    "line_end",
+    "symbol",
+    "quote_sha256",
+    "ripwire_callers",
+    "ripwire_blast_hops",
+    "graphify_node_id",
+    "graphify_community",
+    "cot_psychology_class",
+    "violated_mpse_ids",
+    "notes",
+    "notes_author",
+    "companion_md",
+    "jesl_verify_card",
+    "fta_eval_spec",
+    "pass2_fcp_enrichment"
+  ],
+  "properties": {
+    "$schema": { "const": "AtomicJeslBugCard.v2" },
+    "bug_id": { "type": "string", "pattern": "^BUG-[0-9]{4,}$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "brain": { "enum": ["FASB", "FISB"] },
+    "triage_lane": { "enum": ["CLEAN", "WARNING", "RED_FLAG", "UNTRIAGED"] },
+    "severity": { "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"] },
+    "category": { "type": "string", "minLength": 1 },
+    "hard_veto_code": { "type": "string", "minLength": 1 },
+    "file": { "type": "string", "minLength": 1 },
+    "line_start": { "type": "integer", "minimum": 1 },
+    "line_end": { "type": "integer", "minimum": 1 },
+    "symbol": { "type": "string", "minLength": 1 },
+    "quote_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "ripwire_callers": { "type": "array", "items": { "type": "string" } },
+    "ripwire_blast_hops": {
+      "type": "object",
+      "required": ["h1", "h2", "h3"],
+      "properties": {
+        "h1": { "type": "integer", "minimum": 0 },
+        "h2": { "type": "integer", "minimum": 0 },
+        "h3": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "graphify_node_id": { "type": "string", "minLength": 1 },
+    "graphify_community": { "type": "string", "minLength": 1 },
+    "cot_psychology_class": { "type": "string", "minLength": 1 },
+    "violated_mpse_ids": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "notes": { "type": "string", "minLength": 24, "maxLength": 1600 },
+    "notes_author": { "enum": ["aether_acp", "deterministic_analyzer"] },
+    "companion_md": { "type": "string", "pattern": "^BUG-[0-9]{4,}-[a-z0-9][a-z0-9-]*\\.md$" },
+    "jesl_verify_card": {
+      "type": "object",
+      "required": ["$schema", "meta", "nodes", "edges", "vars"],
+      "properties": {
+        "$schema": { "const": "trident-workflow-v1" },
+        "meta": {
+          "type": "object",
+          "required": ["name", "tier"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1 },
+            "tier": { "const": 1 },
+            "description": { "type": "string" }
+          }
+        },
+        "nodes": { "type": "array", "minItems": 1 },
+        "edges": { "type": "array" },
+        "vars": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "fta_eval_spec": {
+      "type": "object",
+      "required": ["anchor"],
+      "properties": {
+        "anchor": {
+          "type": "object",
+          "required": ["kind", "id"],
+          "properties": {
+            "kind": { "enum": ["mpse", "afmc", "stdout", "sqlite_outcome", "report_gate", "hook_cwd", "composite"] },
+            "id": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "pass2_fcp_enrichment": {
+      "type": ["object", "null"],
+      "required": ["status", "matrix_score", "matrix_action", "hard_vetoes", "matched_archetype", "risk_prob", "blast_hops"]
+    }
+  }
+}

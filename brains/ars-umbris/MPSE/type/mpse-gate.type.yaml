@@ -1,0 +1,5 @@
+fields:
+  name: 'String{/^[a-z0-9][a-z0-9-]*$/}'
+  command: String
+  pass: String
+  cadence: String

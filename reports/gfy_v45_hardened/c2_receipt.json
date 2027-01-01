@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-30T01:03:08Z",
+  "repo_root_sha": "ef6804905ae88e355b1f08aa",
+  "tree_sha256": "e9248686b2d857aa2892a9be647076474c04bd5d845968513fe02ce185fe5f75",
+  "pb1_hmac": "pb1:909a0c472f26a5de7dbcacbc57b5800b7e5344d378116d188f13cb3504fb3055",
+  "evidence_manifest": {
+    "total_files": 45,
+    "inlined_files": 13,
+    "un_inlined_files": 32
+  },
+  "role": "C2",
+  "session_id": "ses_d3b8a4d7bffe5QU7WUCoYSX6b5",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 53,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 211.01,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Primary-evidence audit of the Phase-B receipt and exported artifacts (fasb_live_audit, fasb_clean_verified_audit, fasb_cli_neg_missing_dogfood, fasb_cli_neg_unit_dogfood, fasb_blast_pos/neg, fasb_antibypass_probe, jesl_v3_kernel_census, aether_runs.sqlite, NDJSON/LOG files) plus direct reads of ast_repo_census.ts, e2e_dogfood_proof_plane.ts, stage3_fcp_engine.ts, cli.ts, contracts.ts, package.json and the PBT suite confirms genuine live execution: 19-file real target audited with 19/19 AST coverage emitting 6 paired BUG-*.jesl.json/.md cards and pure JSON/MD artifacts; live ACP sessions and :8090 SOPK calls recorded; 135/135 jesl-v3-kernel AST census; clean 16-file self-audit exited 0 FRACTAL_VERIFIED with 5/5 RUNTIME_PROVEN dogfood gates; missing and unit-runner dogfood proofs both exited 2 E2E_DOGFOOD_PROOF_MISSING; dead :8090 exited 2 FASB_SYSTEMONE_UNAVAILABLE in 0.6s; positive blast returned seedCount=4 and 8 impacted nodes while empty-seed fault returned exit 2 FASB_BLAST_EMPTY_SEEDS; SQLite WAL persisted 10 user-table rows across 3 DBs with quick_check ok and zero host leaks; PBT ran 7 properties / 258 trials catching 7/7 mutants; bwrap isolated, seccomp armed, 0 zombie PIDs, 0 host SQLite leakage. No unit-test substitution, toy target, empty-seed theater, self-minted pb1 receipt, or PASS-with-caveat bypass detected."
+  },
+  "raw_tail": "_neg_unit_dogfood, fasb_blast_pos/neg, fasb_antibypass_probe, jesl_v3_kernel_census, aether_runs.sqlite, NDJSON/LOG files) plus direct reads of ast_repo_census.ts, e2e_dogfood_proof_plane.ts, stage3_fcp_engine.ts, cli.ts, contracts.ts, package.json and the PBT suite confirms genuine live execution: 19-file real target audited with 19/19 AST coverage emitting 6 paired BUG-*.jesl.json/.md cards and pure JSON/MD artifacts; live ACP sessions and :8090 SOPK calls recorded; 135/135 jesl-v3-kernel AST census; clean 16-file self-audit exited 0 FRACTAL_VERIFIED with 5/5 RUNTIME_PROVEN dogfood gates; missing and unit-runner dogfood proofs both exited 2 E2E_DOGFOOD_PROOF_MISSING; dead :8090 exited 2 FASB_SYSTEMONE_UNAVAILABLE in 0.6s; positive blast returned seedCount=4 and 8 impacted nodes while empty-seed fault returned exit 2 FASB_BLAST_EMPTY_SEEDS; SQLite WAL persisted 10 user-table rows across 3 DBs with quick_check ok and zero host leaks; PBT ran 7 properties / 258 trials catching 7/7 mutants; bwrap isolated, seccomp armed, 0 zombie PIDs, 0 host SQLite leakage. No unit-test substitution, toy target, empty-seed theater, self-minted pb1 receipt, or PASS-with-caveat bypass detected.\"\n}\n```",
+  "hmac_sig": "c2:4e525c70a978f8541ed5e232046debe6fe06d771d495a1f8318afd5d6e16b1b9"
+}

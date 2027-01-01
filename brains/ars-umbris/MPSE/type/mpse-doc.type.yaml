@@ -1,0 +1,4 @@
+fields:
+  title: String
+  kind: [doctrine, implementation, spec, fixture, tooling]
+  status: [canon, carried, elided]

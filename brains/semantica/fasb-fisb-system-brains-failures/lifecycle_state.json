@@ -1,0 +1,328 @@
+{
+  "project": "fasb-fisb-system-brains-failures",
+  "version": 1,
+  "decisions": {
+    "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9": {
+      "decision_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "project": "fasb-fisb-system-brains-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-22T09:56:04.854669+00:00",
+      "updated_at": "2026-12-22T09:56:57.418915+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T15:56:04.854669+00:00",
+      "category": "failure_reasoning",
+      "scenario": "Designing and implementing atomic JESL bug cards and Stage-0/Stage-3 emitters for FASB v2 and FISB v2",
+      "reasoning": "When translating the operator's Dec 18 instruction ('a JESL card at the top, and underneath it embedded markdown reports, MPSE card style entries') into FASB/FISB v2 CAD blueprints, the author took a single-file convenience shortcut: emitting YAML-frontmatter Markdown files named *.jesl.md instead of paired pure RFC 8259 *.jesl.json (machine-executable by jesl-v3-kernel with 0 LLM inference) + rendered *.md views. That single shortcut cascaded into dead unvalidated JSON schemas, unescaped YAML interpolation, brittle Pass-2 regex-patching over Markdown, stale Stage-0 input_jesl_cards.json arrays, and omitted mandatory notes fields in JSON/SQLite outputs.",
+      "outcome": "FAILURE_ROOT_REASONING: Collapsed executable JSON JESL cards and Markdown MPSE violation views into a single YAML-frontmatter .jesl.md shortcut at blueprint time, rationalizing YAML headers as 'JESL at the top' and deferring real machine-executable JSON contracts.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "fasb-cli/src/atomic_bug_emitter.ts:renderAtomicBugCardMarkdown",
+        "fisb-cli/src/atomic_derail_emitter.ts:buildAtomicBugMarkdown",
+        "docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicBugEmitter",
+        "docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicDerailEmitter"
+      ],
+      "invariant_expr": "jesl_card_format == 'RFC8259_JSON' AND executable_by_zero_llm_kernel == TRUE AND jesl_md_hybrid_files == 0",
+      "rejected_alternatives": [
+        "Paired atomic emission: pure RFC 8259 *.jesl.json source of truth (with executable tier-1 JESL verification card + mandatory notes) + deterministically rendered *.md view"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278",
+        "$FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240",
+        "$FRACTAL_HOME/docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:170,270",
+        "$FRACTAL_HOME/reports/fractal_baseline_audit_2026-12-22/fasb_q_afmc_lang/bug_jesl_cards/BUG-0005-row-as-proof-theater.jesl.md:1-69"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-22T09:56:04.854669+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278",
+            "$FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240",
+            "$FRACTAL_HOME/docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:170,270",
+            "$FRACTAL_HOME/reports/fractal_baseline_audit_2026-12-22/fasb_q_afmc_lang/bug_jesl_cards/BUG-0005-row-as-proof-theater.jesl.md:1-69"
+          ]
+        },
+        {
+          "ts": "2026-12-22T09:56:57.418915+00:00",
+          "action": "SEAL",
+          "note": "Verified failure causal-chain postmortem (isolated negative graph) — operator caught .jesl.md YAML hybrid shortcut, forensic scan proved 5 cascading schema infections, Step-4 live proof verified .jesl.md fails jesl-v3-kernel while pure .jesl.json validates EXIT=0 and executes fta-eval w/ 0 LLM."
+        }
+      ]
+    },
+    "d532d01f-d307-48e7-8446-4170f80f29c7": {
+      "decision_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "project": "fasb-fisb-system-brains-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-22T09:56:07.244706+00:00",
+      "updated_at": "2026-12-22T09:56:57.418915+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T15:56:07.244706+00:00",
+      "category": "failure_mechanism",
+      "scenario": "Live output emission and Pass-2 enrichment in FASB v2.0.3 (b9f31c2) and FISB v2.0.3 (266f463)",
+      "reasoning": "Observable damage verified on disk: (1) BUG-*.jesl.md files are YAML-frontmatter Markdown that fail JSON.parse() and cannot be executed by jesl-v3-kernel or any 0-LLM mechanical kernel; (2) Stage-0 writes a stale monolithic mpse_cards/input_jesl_cards.json stuck at UNTRIAGED/null forever and never validated against dead templates/input_jesl_card.schema.json (which FISB drift/seal cards violate); (3) FISB Stage-3 regex-patches .jesl.md body lines while leaving YAML frontmatter ripwire_blast_hops permanently stale at {h1:0,h2:0,h3:0}, and Pass-2 report patching duplicates sections on re-run; (4) mandatory notes field is missing/optional across AtomicBugRecord, deterministic FISB bugs, semantica_rca.json, graphify_bugs.json, claim_graph.json, audit_receipt.json, fasb inspect, and SQLite scope_findings; (5) unescaped YAML interpolation, non-atomic JSON writes, FASB vs FISB Pass-2 JSON key drift, and FAC-AX-12 .jesl.md + fac_320w bleed.",
+      "outcome": "FAILURE_REJECTED: Operator caught '.jesl.md' non-JSON hybrid cards ('why is this a .md and not a .json... the J in JESL literally stands for JSON'); forensic scan exposed 5 cascading schema infections across both repos.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "fasb-cli/src/atomic_bug_emitter.ts:emitAtomicBugCardsPass1",
+        "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+        "fasb-cli/src/stage0_distiller.ts:distillStage0Artifacts",
+        "fisb-cli/src/cot_transcript_parser.ts:analyzeTranscriptAndSpec",
+        "fasb-cli/src/contracts.ts:AtomicBugRecord"
+      ],
+      "invariant_expr": "json_parse_pass(bug_jesl_cards) == TRUE AND jesl_v3_validate_pass(bug_jesl_cards) == TRUE AND required_notes_in_json == TRUE AND stale_frontmatter_drift == 0",
+      "rejected_alternatives": [
+        "Treating audit_receipt.json as a substitute for standalone executable per-bug .jesl.json cards"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-315",
+        "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366",
+        "$FRACTAL_HOME/packages/fasb-cli/src/stage0_distiller.ts:699-703",
+        "$FRACTAL_HOME/packages/fisb-cli/src/cot_transcript_parser.ts:256-289",
+        "$FRACTAL_HOME/packages/fasb-cli/templates/input_jesl_card.schema.json:18-25",
+        "$FRACTAL_HOME/packages/fractal-architecture-core/cards/FAC-AX-12-two-pass-in-place-artifact-enrichment.md:53-95"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-22T09:56:07.244706+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-315",
+            "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366",
+            "$FRACTAL_HOME/packages/fasb-cli/src/stage0_distiller.ts:699-703",
+            "$FRACTAL_HOME/packages/fisb-cli/src/cot_transcript_parser.ts:256-289",
+            "$FRACTAL_HOME/packages/fasb-cli/templates/input_jesl_card.schema.json:18-25",
+            "$FRACTAL_HOME/packages/fractal-architecture-core/cards/FAC-AX-12-two-pass-in-place-artifact-enrichment.md:53-95"
+          ]
+        },
+        {
+          "ts": "2026-12-22T09:56:57.418915+00:00",
+          "action": "SEAL",
+          "note": "Verified failure causal-chain postmortem (isolated negative graph) — operator caught .jesl.md YAML hybrid shortcut, forensic scan proved 5 cascading schema infections, Step-4 live proof verified .jesl.md fails jesl-v3-kernel while pure .jesl.json validates EXIT=0 and executes fta-eval w/ 0 LLM."
+        }
+      ]
+    },
+    "ef981126-478e-4177-8c71-d0d01da10577": {
+      "decision_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "project": "fasb-fisb-system-brains-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-22T09:56:09.289464+00:00",
+      "updated_at": "2026-12-22T09:56:57.418915+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T15:56:09.289464+00:00",
+      "category": "failure_firewall",
+      "scenario": "Output-Gate Serialization Firewall intercepting JESL card writes, Pass-2 enrichment, and CLI JSON stdout emission across FASB and FISB",
+      "reasoning": "Install a mandatory, fail-closed Output-Gate Serialization Firewall (JeslOutputGateFirewall) directly at the file-emission AND CLI stdout boundary of both fasb-cli and fisb-cli (not just stdout — gating the exact write/serialize chokepoint before any artifact leaves the process). Enforcement checks: (1) HARD-BAN any *.jesl.md file in bug_jesl_cards/ (refuse JESL_OUTPUT_GATE_HYBRID_MD_FORBIDDEN); (2) FORCE paired atomic temp+rename emission of BOTH BUG-NNNN-<slug>.jesl.json (pure RFC 8259 JSON source of truth) AND BUG-NNNN-<slug>.md (deterministically rendered human/MPSE view, NEVER regex-patched); (3) REQUIRE non-empty plain-English `notes` string inside EVERY .jesl.json card, Stage-0 J_in card, semantica_rca.json, graphify/claim graph, audit_receipt.json, and SQLite scope_findings; (4) REQUIRE an executable zero-LLM `jesl_verify_card` (tier:1 trident-workflow-v1 + fta_anchor GatewayAnchorSpec) verified mechanically by schema/compiler validator before write AND before CLI JSON stdout returns; (5) Pass-2 mutates ONLY the .jesl.json object and regenerates .md deterministically from the updated JSON so JSON and Markdown can NEVER drift.",
+      "outcome": "FIREWALL_SPEC: JESL_OUTPUT_GATE_FIREWALL_BLOCKED",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "fasb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+        "fisb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+        "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      ],
+      "invariant_expr": "forbids_extension('.jesl.md') AND pair_1to1(BUG-*.jesl.json, BUG-*.md) AND valid_rfc8259_json(card) AND non_empty_string(card.notes) AND valid_tier1_jesl_verify_card(card.jesl_verify_card) AND md_rendered_strictly_from_json(card) AND atomic_tmp_rename == TRUE AND stage0_j_in_reconciled_post_sopk == TRUE",
+      "rejected_alternatives": [
+        "Stdout-only regex check without gating file writes in bug_jesl_cards/ and mpse_cards/",
+        "Optional notes field or Markdown-only Aether notes fallback",
+        "Pass-2 regex patching over .md files instead of JSON-first deterministic regeneration"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/jesl-v3-kernel/core/schema.ts:7-55",
+        "$FRACTAL_HOME/packages/jesl-v3-kernel/core/input-transformer.ts:28-106",
+        "$FRACTAL_HOME/packages/jesl-v3-kernel/cli/handlers.ts:367-410"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-22T09:56:09.289464+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/jesl-v3-kernel/core/schema.ts:7-55",
+            "$FRACTAL_HOME/packages/jesl-v3-kernel/core/input-transformer.ts:28-106",
+            "$FRACTAL_HOME/packages/jesl-v3-kernel/cli/handlers.ts:367-410"
+          ]
+        },
+        {
+          "ts": "2026-12-22T09:56:57.418915+00:00",
+          "action": "SEAL",
+          "note": "Verified failure causal-chain postmortem (isolated negative graph) — operator caught .jesl.md YAML hybrid shortcut, forensic scan proved 5 cascading schema infections, Step-4 live proof verified .jesl.md fails jesl-v3-kernel while pure .jesl.json validates EXIT=0 and executes fta-eval w/ 0 LLM."
+        }
+      ]
+    },
+    "d1540b7c-0473-4972-9810-c82cd17134a0": {
+      "decision_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "project": "fasb-fisb-system-brains-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-22T10:39:02.485370+00:00",
+      "updated_at": "2026-12-22T10:40:13.375316+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T16:39:02.485370+00:00",
+      "category": "failure_reasoning",
+      "scenario": "Authoring mpse-card-writing/SKILL.md and fractal-architecture-core mpse_validator.{ts,py} for FAC v1.0",
+      "reasoning": "Core MPSE canon (KNOWLEDGE_GRAPHS/MPSE/corpus/ — KB-MPSE-00..03 & MPSE_IR_EXTENSION_MATH_SPEC.md) has ZERO YAML references (rg returned ZERO_YAML_IN_CORE_MPSE_CORPUS) and explicitly defines pure math + JSON values. When creating mpse-card-writing/SKILL.md and fractal-architecture-core's mpse_validator.{ts,py}, the author copied the --- YAML frontmatter block from Ars Umbris Obsidian card fic-ax-01-parent-container-gpu-inpainting.md:1-15 and hardcoded a 13-key YAML frontmatter requirement. That stale cargo-cult normalized YAML-frontmatter Markdown across FAC, directly seeding the Blueprint v2 .jesl.md YAML hybrid shortcut (5c89c173).",
+      "outcome": "FAILURE_ROOT_REASONING: Cargo-culted Obsidian/Ars-Umbris YAML frontmatter from fic-ax-01 into mpse-card-writing and FAC mpse_validator.{ts,py} despite Core MPSE corpus having 0 YAML references, normalizing YAML-in-Markdown across the entire FAC/FASB/FISB stack.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "fractal-architecture-core/fac-ts/src/mpse_validator.ts:parseYamlFrontmatter",
+        "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:_parse_yaml_frontmatter",
+        "skills/mpse-card-writing/SKILL.md:RequiredYAMLFrontmatterSchema"
+      ],
+      "invariant_expr": "core_mpse_yaml_refs == 0 AND fac_mpse_validator_requires_yaml == FALSE AND yaml_writes_allowed == FALSE",
+      "rejected_alternatives": [
+        "Keeping machine metadata in pure RFC 8259 .json sidecars paired with pure .md prose documents aligned with core MPSE math + JSON law"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/kb/KB-MPSE-00.md:1-100",
+        "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32",
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-01-parent-container-gpu-inpainting.md:1-15",
+        "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/mpse_validator.ts:8-118",
+        "$FRACTAL_HOME/packages/fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:10-155"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-22T10:39:02.485370+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/kb/KB-MPSE-00.md:1-100",
+            "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32",
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-01-parent-container-gpu-inpainting.md:1-15",
+            "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/mpse_validator.ts:8-118",
+            "$FRACTAL_HOME/packages/fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:10-155"
+          ]
+        },
+        {
+          "ts": "2026-12-22T10:40:13.375316+00:00",
+          "action": "SEAL",
+          "note": "Verified failure causal-chain postmortem — isolated negative graph; extends 5c89c173->d532d01f->ef981126 with upstream Obsidian YAML cargo-cult root (0 YAML in Core MPSE corpus), downstream Pass-2 .replace() splicing + 94/94 circular test theater, and global YAML_FORBIDDEN write-ban + lean .jesl.json / dense .md split firewall."
+        }
+      ]
+    },
+    "4c7e9479-4215-41db-94c7-c858da6cfba4": {
+      "decision_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "project": "fasb-fisb-system-brains-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-22T10:39:04.040603+00:00",
+      "updated_at": "2026-12-22T10:40:13.375316+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T16:39:04.040603+00:00",
+      "category": "failure_mechanism",
+      "scenario": "Pass-2 in-place enrichment and 94/94 unit-test validation across FASB v2.0.3 (b9f31c2) and FISB v2.0.3 (266f463)",
+      "reasoning": "Because BUG-NNNN.jesl.md mixed YAML headers with Markdown prose and lacked an Output-Gate Serialization Firewall: (1) FISB Stage-3 Pass-2 resorted to chained string/regex .replace() splicing (stage3_fcp_engine.ts:320-335) that mutated the body bullet '- **Downstream Blast Hops:**' while leaving YAML header 'ripwire_blast_hops: { h1: 0, h2: 0, h3: 0 }' permanently stale and unconditionally appending duplicate '## Stage-3 Phase-2 FCP Verdict' blocks on re-run (L366); (2) FASB Stage-3 likewise fell back to raw EOF append once the HTML slot marker was consumed (stage3_fcp_engine.ts:327-329); (3) all 94/94 unit tests asserted the broken .jesl.md shape itself rather than piping emitted cards into JSON.parse() and jesl-v3-kernel validate — textbook circular contract validation allowing all 5 schema infections (I-1..I-5) to pass green.",
+      "outcome": "FAILURE_REJECTED: Storing machine data inside YAML-frontmatter Markdown forced brittle Pass-2 .replace() text-splicing (leaving YAML ripwire_blast_hops stale at 0 and duplicating Pass-2 headers on re-run), while all 94/94 tests asserted the broken .jesl.md contract circularly without invoking JSON.parse() or jesl-v3-kernel validate.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+        "fasb-cli/src/stage3_fcp_engine.ts:updateReportPass2InPlace",
+        "fasb-cli/tests/w5_fix8_invariants.test.ts",
+        "fisb-cli/tests/w3_convergence_invariants.test.ts"
+      ],
+      "invariant_expr": "pass2_md_replace_patches == 0 AND test_validates_jesl_v3_kernel_parse == TRUE AND pass2_idempotent_rerun == TRUE",
+      "rejected_alternatives": [
+        "Running JSON.parse() + jesl-v3-kernel validate inside an Output-Gate Firewall and unit suite, and mutating structured JSON objects cleanly in Pass-2"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366",
+        "$FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts:327-335",
+        "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278",
+        "$FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-22T10:39:04.040603+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366",
+            "$FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts:327-335",
+            "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278",
+            "$FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240"
+          ]
+        },
+        {
+          "ts": "2026-12-22T10:40:13.375316+00:00",
+          "action": "SEAL",
+          "note": "Verified failure causal-chain postmortem — isolated negative graph; extends 5c89c173->d532d01f->ef981126 with upstream Obsidian YAML cargo-cult root (0 YAML in Core MPSE corpus), downstream Pass-2 .replace() splicing + 94/94 circular test theater, and global YAML_FORBIDDEN write-ban + lean .jesl.json / dense .md split firewall."
+        }
+      ]
+    },
+    "8470f841-0798-41a1-97da-93a5e6172911": {
+      "decision_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "project": "fasb-fisb-system-brains-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "failure-postmortem",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-22T10:39:05.376009+00:00",
+      "updated_at": "2026-12-22T10:40:13.375316+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T16:39:05.376009+00:00",
+      "category": "failure_firewall",
+      "scenario": "Global output/write gate across FAC, FASB, FISB, JESL v3, AFMC v2, and host PreToolUse enforcement",
+      "reasoning": "Operator-mandated global YAML write ban + strict JSON/MD functional separation: (1) Castrate ALL YAML writes (.yaml/.yml files and --- ... --- YAML frontmatter) across all agent-authored repos, configs, schemas, MPSE cards, JESL cards, FAC, FASB, FISB, and downstream kernels — fail closed with YAML_FORBIDDEN; read-only parsing allowed strictly for upstream host loaders we do not own (Antigravity SKILL.md discovery header and read-only Ars Umbris SSD reads). (2) Separate functional roles cleanly: BUG-NNNN-<slug>.jesl.json is lean machine-executable RFC 8259 JSON (carrying a light 1-paragraph 'notes' executive summary + atomic evidence + tier-1 jesl_verify_card + pass2_fcp_enrichment — NOT the entire dense Markdown card stuffed into JSON), while BUG-NNNN-<slug>.md is the full dense Aether-authored Markdown report card (zero YAML frontmatter, deep narrative/CoT psychology/full MPSE equations/step-by-step fix, with ONLY a dedicated bounded Pass-2 block updated cleanly by Stage-3 and every hard fact parity-pinned against .jesl.json by the firewall).",
+      "outcome": "FIREWALL_SPEC: YAML_FORBIDDEN",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "fasb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+        "fisb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+        "fractal-architecture-core/fac-ts/src/mpse_validator.ts:validateMpseCardPair",
+        "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:validate_mpse_card_pair"
+      ],
+      "invariant_expr": "forbids_yaml_writes == TRUE AND permits_readonly_upstream_yaml_loaders_only == TRUE AND jesl_json_notes_is_concise_paragraph == TRUE AND md_card_holds_full_dense_aether_report == TRUE AND pinned_fact_parity(json, md) == TRUE",
+      "rejected_alternatives": [
+        "Allowing YAML frontmatter in BUILD-MPSE-01.md or FAC-AX cards",
+        "Stuffing the full dense Markdown report card inside a giant JSON string field instead of keeping .jesl.json lean with a 1-paragraph notes summary and .md as the full dense Aether-authored report"
+      ],
+      "evidence_refs": [
+        "$HOME/.gemini/antigravity/brain/f602c583-b090-4af4-826b-89b229f83d83/implementation_plan.md",
+        "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-22T10:39:05.376009+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$HOME/.gemini/antigravity/brain/f602c583-b090-4af4-826b-89b229f83d83/implementation_plan.md",
+            "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32"
+          ]
+        },
+        {
+          "ts": "2026-12-22T10:40:13.375316+00:00",
+          "action": "SEAL",
+          "note": "Verified failure causal-chain postmortem — isolated negative graph; extends 5c89c173->d532d01f->ef981126 with upstream Obsidian YAML cargo-cult root (0 YAML in Core MPSE corpus), downstream Pass-2 .replace() splicing + 94/94 circular test theater, and global YAML_FORBIDDEN write-ban + lean .jesl.json / dense .md split firewall."
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-22T10:40:13.375619+00:00"
+}

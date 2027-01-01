@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+# >>> AGY-GOAL-COPILOT-GATE BEGIN >>>
+if [ -f "$FRACTAL_HOME/packages/fasb-cli/testing/.goal_contract.json" ]; then
+  python3 "$FRACTAL_HOME/tools/agy-container-test/goal_closure_ledger.py" check-commit --contract "$FRACTAL_HOME/packages/fasb-cli/testing/.goal_contract.json" --dry-run || exit 1
+fi
+# <<< AGY-GOAL-COPILOT-GATE END <<<

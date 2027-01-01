@@ -1,0 +1,12 @@
+#: A composite capsule — packets, fab, seal, proof, dispatch gate. Small set, high density.
+fields:
+  #: The stable id.
+  id: String
+  #: One-line summary.
+  tldr: String
+  #: The verbatim doctrine or mechanism statement.
+  statement: String
+  #: Member cards or files (filenames for links, never ids).
+  members: String
+  #: The file:line anchor, grep-verified.
+  anchor: String

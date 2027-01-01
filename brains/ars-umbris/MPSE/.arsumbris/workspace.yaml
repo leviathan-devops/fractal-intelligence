@@ -1,0 +1,5 @@
+type: au.engine.workspace::au-engine
+edit:
+  - MPSE
+discover:
+  - au-mcp-core

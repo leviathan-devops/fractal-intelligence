@@ -1,0 +1,157 @@
+{
+  "iteration_mode": "FORWARD_ITERATION",
+  "baseline_ref": "fa9d16e",
+  "immutable_zones": [
+    {
+      "path": "fractal-architecture-core/fac-ts/src/cauchy.ts",
+      "reason": "Spec §2 read-only FAC math kernel"
+    },
+    {
+      "path": "fractal-architecture-core/fac-ts/src/decision_matrix.ts",
+      "reason": "Spec §2 read-only FAC math kernel"
+    },
+    {
+      "path": "fractal-architecture-core/fac-ts/src/tensor.ts",
+      "reason": "Spec §2 read-only FAC math kernel"
+    },
+    {
+      "path": "templates/build_mpse_card.schema.json",
+      "reason": "Spec §2 protected canonical MPSE card schema (backward-compatible additive only; untouched in v2.2)"
+    },
+    {
+      "path": "templates/atomic_bug_card.schema.json",
+      "reason": "Spec §2 protected canonical atomic bug card schema (backward-compatible additive only; untouched in v2.2)"
+    },
+    {
+      "path": "templates/input_jesl_card.schema.json",
+      "reason": "Spec §2 protected canonical Stage-0 input JESL card schema (backward-compatible additive only; untouched in v2.2)"
+    }
+  ],
+  "allowed_edit_zones": [
+    {
+      "path": "package.json",
+      "reason": "FASB v2.2.0 version and @fac/brain-core workspace symlink"
+    },
+    {
+      "path": "src/ast_repo_census.ts",
+      "reason": "100% AST repository census covering all source files with zero skipped units"
+    },
+    {
+      "path": "src/atomic_bug_emitter.ts",
+      "reason": "Pure RFC 8259 .jesl.json + .md bug card emitter with zero YAML output"
+    },
+    {
+      "path": "src/cli.ts",
+      "reason": "FASB v2.2.0 CLI wiring --ndjson, --require-dogfood, and preflight fail-closed checks"
+    },
+    {
+      "path": "src/contracts.ts",
+      "reason": "FASB contracts delegating shared telemetry counters to @fac/brain-core"
+    },
+    {
+      "path": "src/e2e_dogfood_proof_plane.ts",
+      "reason": "Gate-5 live E2E dogfood proof verifier enforcing SQLite #rows>0 and HEAD parity"
+    },
+    {
+      "path": "src/stage0_distiller.ts",
+      "reason": "Stage-0 codebase distillation and MPSE grounding"
+    },
+    {
+      "path": "src/adapters/ripwire.ts",
+      "reason": "Fail-closed Ripwire JSON callers adapter"
+    },
+    {
+      "path": "src/adapters/jesl_mpse_canon.ts",
+      "reason": "Skip fused .jesl.md hybrids and raw NUL bytes in Brain-2 canon loader"
+    },
+    {
+      "path": "src/stage2_thanatos_kernel.ts",
+      "reason": "Stage-2 Thanatos kernel with 100% uncovered file queuing and :8090 semantic arch judge"
+    },
+    {
+      "path": "src/stage3_fcp_engine.ts",
+      "reason": "Honest 6-axis Stage-3 FCP tensor engine with zero synthetic jitter"
+    },
+    {
+      "path": "src/detectors/",
+      "reason": "JESL/MPSE foundation and :8090 semantic architecture detectors"
+    },
+    {
+      "path": "tests/",
+      "reason": "v2.2.0 live runtime test assertions and concurrent live CLI execution preserving test count"
+    },
+    {
+      "path": "testing/",
+      "reason": "Forward-iteration contract, PBT invariants, and verification receipts"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "reason": "Document FASB v2.2.0 --ndjson and --require-dogfood CLI flags"
+    },
+    {
+      "path": ".gitignore",
+      "reason": "Ignore local graphify-out/ artifact directory"
+    },
+    {
+      "path": "src/disk_quote_bracket.ts",
+      "reason": "Disk line quote verification bracket for atomic bug cards"
+    },
+    {
+      "path": "src/semantica_rca_builder.ts",
+      "reason": "Semantica RCA graph builder and pass-2 FCP annotation"
+    }
+  ],
+  "authorized_edge_replacements": [
+    {
+      "file": "src/aether_acp_harness.ts",
+      "removed_edge": "src/aether_acp_harness.ts",
+      "replaced_by": "@fac/brain-core/src/aether_acp_harness.ts",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/jesl_output_gate.ts",
+      "removed_edge": "src/jesl_output_gate.ts",
+      "replaced_by": "@fac/brain-core/src/jesl_output_gate.ts",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/scope_memory.ts",
+      "removed_edge": "src/scope_memory.ts",
+      "replaced_by": "@fac/brain-core/src/scope_memory.ts",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/stage1_sopk_filter.ts",
+      "removed_edge": "src/stage1_sopk_filter.ts",
+      "replaced_by": "@fac/brain-core/src/stage1_sopk_filter.ts",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/contracts.ts",
+      "removed_edge": "symbol:createEmptyTelemetryCounters",
+      "replaced_by": "createEmptyTelemetryCounters",
+      "reason": "Migrated telemetry counter factory to @fac/brain-core/src/contracts.ts"
+    },
+    {
+      "file": "src/semantica_rca_builder.ts",
+      "removed_edge": "graphify:calls:measureAxis()->hasProtectivePrefix()",
+      "replaced_by": "classifyCotBatchViaSystemOne",
+      "reason": "FIC-AX-04 zero-regex-as-intelligence: replaced regex prefix heuristic with batched live :8090 System One CoT classifier"
+    },
+    {
+      "file": "src/semantica_rca_builder.ts",
+      "removed_edge": "graphify:calls:measureAxis()->measureCotAxisScore()",
+      "replaced_by": "classifyCotBatchViaSystemOne",
+      "reason": "FIC-AX-04 zero-regex-as-intelligence: replaced regex axis scorer with batched live :8090 System One CoT classifier"
+    },
+    {
+      "file": "src/semantica_rca_builder.ts",
+      "removed_edge": "graphify:calls:analyzeTranscriptJsonl()->measureAxis()",
+      "replaced_by": "classifyCotBatchViaSystemOne",
+      "reason": "FIC-AX-04 zero-regex-as-intelligence: replaced per-axis regex loop with batched live :8090 System One CoT classifier"
+    }
+  ],
+  "schema": "agy.forward_iteration_contract.v1",
+  "project": "fasb-cli",
+  "governing_blueprint": "$FRACTAL_HOME/docs/FASB_FISB_V22_E2E_DOGFOOD_AND_SEMANTIC_OVERHAUL_CAD_BLUEPRINT_v1.md"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-01",
+  "name": "Stratified Tensor ValidMask & Non-Degenerate Axis Variance",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Tensor Observation Integrity & Zero-Infill Masking",
+  "jesl_guard": "DEGENERATE_AXIS_VARIANCE",
+  "csa_ref": "fac_core.tensor.StratifiedTensor | @fac/core:tensor",
+  "tldr": "Missing, unmeasured, or non-finite tensor cells are NEVER silently backfilled with 0.0; every cell carries an explicit binary ValidMask bit, statistics aggregate strictly over valid_mask == true, and every spread-checked axis must maintain Var(axis) > 1e-6 to kill uniform scalar cloning.",
+  "impulse_root_cured": "Coercing absent feeds or NaN telemetry to 0.0 (raw.get(k, 0.0)) and broadcasting one global scalar across every tensor slice.",
+  "anchor": "FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §5; fia-fta-core/tensor.py:43-230",
+  "companion_md": "FAC-AX-01-stratified-tensor-and-validmask.md"
+}
