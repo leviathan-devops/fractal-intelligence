@@ -1,0 +1,16 @@
+{
+  "0": "runtime_layers.ts",
+  "1": "JobStore",
+  "2": "contracts.ts",
+  "3": "package.json",
+  "4": "FiMcpError",
+  "5": "fac_sdk_bridge.ts",
+  "6": "compilerOptions",
+  "7": "l1_sandbox_runtime.test.ts",
+  "8": "LiveStdioMcpClient",
+  "9": "StdioMcpClient",
+  "10": "LiveStdioMcpClient",
+  "11": "Fractal Intelligence Unified MCP (`fractal-intel-mcp`)",
+  "12": "fractal-intel-mcp",
+  "13": "deploy_mcp.sh"
+}

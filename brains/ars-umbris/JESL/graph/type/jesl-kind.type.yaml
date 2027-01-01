@@ -1,0 +1,16 @@
+#: A registry gate — one of the 38 JESL node kinds. The gate library of the circuit board.
+fields:
+  #: The kind string (exactly as in ALL_KINDS).
+  id: String
+  #: deterministic, decision, evidence, execution, or generation.
+  family: [deterministic, decision, evidence, execution, generation]
+  #: The silicon footprint (EE package name).
+  footprint: String
+  #: The evidence pattern the kind stamps.
+  evidence: String
+  #: Required caps (may be empty).
+  caps: String
+  #: Implementation file path.
+  impl: String
+  #: The file:line anchor, grep-verified.
+  anchor: String

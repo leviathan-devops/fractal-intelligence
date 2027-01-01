@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:465-470 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "fi_fta_eval HARD_DENY (-Infinity) on C1 card, fi_fia_solve PASS EXIT: fi_rg_search SHA-256 verified, fi_ripwire_blast real callers > 0,",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "WARNING",
+  "sopkProbViolation": 0.3805,
+  "cardId": "C-0015"
+}

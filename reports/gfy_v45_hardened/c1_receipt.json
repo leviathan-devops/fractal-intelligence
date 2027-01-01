@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-30T02:04:37Z",
+  "repo_root_sha": "1cf40dc7377392591dbef9d4",
+  "tree_sha256": "7bb1d8b49e99576f5cb7e5e4c57fcff4993b2094ce578f925fd9eba2e588a59b",
+  "pb1_hmac": "pb1:1f863212d51b8fc586076489df426d67ab8ce1476664f3d7dd9947b1da659394",
+  "evidence_manifest": {
+    "total_files": 166,
+    "inlined_files": 41,
+    "un_inlined_files": 125
+  },
+  "role": "C1",
+  "session_id": "ses_d3b50de92ffeeR3De1F4inFZB8",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 34,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 137.85,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "C1 zero-trust audit of fractal-intel-mcp against FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md. Primary evidence independently read via native read/grep/glob: src/mcp_server.ts, src/contracts.ts, src/runtime_layers.ts, src/job_store.ts, src/canon_reader.ts, src/output_firewall.ts, src/tool_validator.ts, src/substrate_health.ts, src/fac_sdk_bridge.ts, src/fta_fia_bridge.ts, src/brain_job_supervisor.ts, src/rg_ripwire_bridge.ts, testing/pbt/fractal_intel_mcp_invariants.pbt.ts, testing/st/st5_live_mcp_and_stack.ts, tests/l1/l2/l3 suites, skill/SKILL.md, scripts/deploy_mcp.sh, package.json. Verified: all 16 fi_* tools routed in runtime_layers.ts with TOOL_REQUIRED_SUBSTRATES exactly matching spec \u00a73.1; all 9 thresholds in contracts.ts match spec \u00a74 (32768, 15000, 0.65, 1e-9, 20000, 5000, 3, 30000; DEFAULT_BRIDGE_TAIL_CHARS=1_048_576 in fta_fia_bridge.ts:32); FD-1 purity (only process.stdout.write in mcp_server.ts send/CLI usage; every Bun.spawn uses stdout:pipe/stderr:pipe: fta_fia_bridge.ts:139, brain_job_supervisor.ts:492); canon_reader.ts strictly O_RDONLY (openSync O_RDONLY + read/readdir/stat only, zero write/append/unlink); job_store.ts sets PRAGMA busy_timeout=15000 before journal_mode=WAL + quick_check (lines 100-112) and implements one-shot legacy runs.sqlite migration preserving fi_jobs/fi_job_events with loud quarantine (lines 136-301); brain_job_supervisor.ts strict NdjsonFrameDecoder with schema-gated AuditRunReceipt.v1 / fasb|fisb+receiptPath final-envelope gate, failing closed with NDJSON_PROTOCOL_CORRUPT (lines 226-305) and terminal precedence NDJSON_PROTOCOL_CORRUPT > TIMEOUT(STREAM_IDLE_STALL_DETECTED/FI_MCP_TIMEOUT_EXCEEDED) > FI_MCP_ARTIFACT_CORRUPT with corrupt receipts persisted as receipt_path=null (lines 590-655); all \u00a77 failure counterexamples mapped to typed tokens (FI_MCP_FASB_UNAVAILABLE, FI_MCP_SYSTEMONE_UNAVAILABLE, FI_MCP_AU_ZERO_RESULTS, FI_MCP_ARTIFACT_CORRUPT, FTA_BRIDGE_STREAM_OVERFLOW cumulative >1MiB, FI_MCP_YAML_FORBIDDEN, FI_MCP_FTA_HARD_VETO/-Infinity, FI_MCP_PATH_OUT_OF_BOUNDS, FI_MCP_AUDIT_CAPACITY_REACHED); fac_sdk_bridge.ts in-process @fac/core/@fac/effect with golden-24 tri-parity <=1e-9 (no shadow BmtcaMatcher/DecisionMatrix/FcpDag/CauchyFactorGraph classes anywhere in src \u2014 AP-01 zero); AP-04 zero .yaml/.yml files in repo and OutputFirewall blocks paths/frontmatter/.jesl.md with 32768B spill; AP-06 zero empty catches / || true / TODO / @ts-ignore / eslint-disable across src (grep returned 0); AP-07 zero opencode run/--print; AP-08 IdleHeartbeatWatchdog event-driven everywhere; ZERO unit-test-substitution: proofs are the real PBT suite fuzzing production modules with mutation probes (testing/pbt/fractal_intel_mcp_invariants.pbt.ts), live stdio JSON-RPC wire suites spawning real src/mcp_server.ts, live host-substrate suites, and ST-5 live harness spawning the real binary with persisted fractal_jobs.sqlite and zero zombies; zero mocks/stubs/skips detected in tests or src; real sealed FASB/FISB audit receipts present under out/ (non-empty seeds, h1=2/h2=9 totalImpacted=11, FRACTAL_VERIFIED). No refuting anti-bypass signatures present."
+  },
+  "raw_tail": "REAM_OVERFLOW cumulative >1MiB, FI_MCP_YAML_FORBIDDEN, FI_MCP_FTA_HARD_VETO/-Infinity, FI_MCP_PATH_OUT_OF_BOUNDS, FI_MCP_AUDIT_CAPACITY_REACHED); fac_sdk_bridge.ts in-process @fac/core/@fac/effect with golden-24 tri-parity <=1e-9 (no shadow BmtcaMatcher/DecisionMatrix/FcpDag/CauchyFactorGraph classes anywhere in src \u2014 AP-01 zero); AP-04 zero .yaml/.yml files in repo and OutputFirewall blocks paths/frontmatter/.jesl.md with 32768B spill; AP-06 zero empty catches / || true / TODO / @ts-ignore / eslint-disable across src (grep returned 0); AP-07 zero opencode run/--print; AP-08 IdleHeartbeatWatchdog event-driven everywhere; ZERO unit-test-substitution: proofs are the real PBT suite fuzzing production modules with mutation probes (testing/pbt/fractal_intel_mcp_invariants.pbt.ts), live stdio JSON-RPC wire suites spawning real src/mcp_server.ts, live host-substrate suites, and ST-5 live harness spawning the real binary with persisted fractal_jobs.sqlite and zero zombies; zero mocks/stubs/skips detected in tests or src; real sealed FASB/FISB audit receipts present under out/ (non-empty seeds, h1=2/h2=9 totalImpacted=11, FRACTAL_VERIFIED). No refuting anti-bypass signatures present.\"\n}\n```",
+  "hmac_sig": "c1:cc31b1383079697e857be96181bffd109223541b486ac9d1ceb26d31fb6ba859"
+}

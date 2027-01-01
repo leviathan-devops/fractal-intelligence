@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "FD-1 Isolation, WAL Persistence & Output Firewall",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FCP-04-FD1-ISOLATION-AND-FIREWALL",
+  "jesl_guard": "FI_MCP_SILENT_SWALLOW",
+  "csa_ref": "fractal-intel-mcp",
+  "tldr": "One persistent Bun stdio MCP process serves 16 typed fi_* tools with pure RFC 8259 JSON-RPC on FD 1; long FASB/FISB audits detach into runs.sqlite WAL jobs with PGID reaping and typed fail-closed errors.",
+  "impulse_root_cured": "Wrapping audits in blocking one-shot subprocesses or regex shadow engines with inherited stdout and empty-array fallback.",
+  "anchor": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:1",
+  "companion_md": "BUILD-MPSE-01.md",
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9069665555555555,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "risk_prob": 0.0053,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    }
+  }
+}

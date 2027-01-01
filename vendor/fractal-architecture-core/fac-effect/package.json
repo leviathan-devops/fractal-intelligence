@@ -1,0 +1,22 @@
+{
+  "name": "@fac/effect",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pure Effect-TS idiomatic runtime for Fractal Architecture Core (FAC v1.0)",
+  "main": "./src/index.ts",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "effect": "^3.22.1",
+    "@fac/core": "link:../fac-ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.9.3"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

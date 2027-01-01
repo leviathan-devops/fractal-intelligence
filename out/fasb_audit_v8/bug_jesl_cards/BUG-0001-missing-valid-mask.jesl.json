@@ -1,0 +1,112 @@
+{
+  "$schema": "AtomicJeslBugCard.v2",
+  "bug_id": "BUG-0001",
+  "slug": "missing-valid-mask",
+  "brain": "FASB",
+  "triage_lane": "RED_FLAG",
+  "severity": "CRITICAL",
+  "category": "MISSING_VALID_MASK",
+  "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+  "file": "src/runtime_layers.ts",
+  "line_start": 70,
+  "line_end": 71,
+  "symbol": "packAuditPlanes",
+  "quote_sha256": "d38ca542c8b79a6807b6409772a59dec26cc916d33b689ba63efb43803dff47b",
+  "ripwire_callers": [
+    "src/mcp_server.ts:14"
+  ],
+  "ripwire_blast_hops": {
+    "h1": 1,
+    "h2": 0,
+    "h3": 0
+  },
+  "graphify_node_id": "node:src/runtime_layers.ts::packAuditPlanes",
+  "graphify_community": "comm-01-src",
+  "cot_psychology_class": "missing_valid_mask",
+  "violated_mpse_ids": [
+    "BUILD-MPSE-01",
+    "FAC-AX-01"
+  ],
+  "notes": "Line src/runtime_layers.ts:70 inside 'packAuditPlanes' silently substitutes 0.0 for missing/null/None/NaN tensor inputs without tracking an explicit ValidMask (valid=false). Downstream cross-attention and variance math cannot distinguish genuine zero measurements from absent data, corrupting scoring across h1=1/h2=0/h3=0 downstream hops.",
+  "notes_author": "aether_acp",
+  "companion_md": "BUG-0001-missing-valid-mask.md",
+  "jesl_verify_card": {
+    "$schema": "trident-workflow-v1",
+    "meta": {
+      "name": "verify-bug-0001-missing-valid-mask",
+      "tier": 1,
+      "description": "Deterministic 0-LLM verification contract for BUG-0001 (MISSING_VALID_MASK / DEGENERATE_AXIS_VARIANCE) at src/runtime_layers.ts:70-71"
+    },
+    "nodes": [
+      {
+        "id": "n_anchor",
+        "type": "fta-input-transformer",
+        "config": {
+          "anchor": {
+            "kind": "stdout",
+            "id": "bug-0001-anchor",
+            "exitCode": 2,
+            "stdout": "DEGENERATE_AXIS_VARIANCE:src/runtime_layers.ts:70-71:(launched.job.exit_code !== null && launched.job.exit_code !== 0);       return {",
+            "forbiddenSubstrings": [
+              "DEGENERATE_AXIS_VARIANCE"
+            ],
+            "isMockedFixture": false
+          }
+        }
+      },
+      {
+        "id": "n_gate",
+        "type": "fta-decision-gate",
+        "config": {
+          "requireProofClass": "RUNTIME_PROVEN",
+          "forbidVetoes": [
+            "DEGENERATE_AXIS_VARIANCE"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "n_anchor",
+        "to": "n_gate",
+        "via": "anchor_out"
+      }
+    ],
+    "vars": {
+      "bug_id": "BUG-0001",
+      "brain": "FASB",
+      "target_file": "src/runtime_layers.ts",
+      "line_range": "70-71",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "quote_sha256": "d38ca542c8b79a6807b6409772a59dec26cc916d33b689ba63efb43803dff47b"
+    }
+  },
+  "fta_eval_spec": {
+    "anchor": {
+      "kind": "stdout",
+      "id": "bug-0001-fta-anchor",
+      "exitCode": 2,
+      "stdout": "DEGENERATE_AXIS_VARIANCE:src/runtime_layers.ts:70-71:(launched.job.exit_code !== null && launched.job.exit_code !== 0);       return {",
+      "forbiddenSubstrings": [
+        "DEGENERATE_AXIS_VARIANCE"
+      ],
+      "isMockedFixture": false
+    }
+  },
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 1,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

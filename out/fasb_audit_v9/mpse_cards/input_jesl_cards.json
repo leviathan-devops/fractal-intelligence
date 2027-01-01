@@ -1,0 +1,116 @@
+[
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0001",
+    "claimSource": "src/mcp_server.ts:3",
+    "targetFiles": [
+      "src/mcp_server.ts",
+      "src/runtime_layers.ts"
+    ],
+    "claimText": "Persistent Bun stdio loop serializes only RFC 8259 JSON-RPC 2.0 frames to FD-1 while runtime_layers.ts routes 16 fi_* tools without blocking on long audits.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-11"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1793
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0002",
+    "claimSource": "src/job_store.ts:3",
+    "targetFiles": [
+      "src/job_store.ts",
+      "src/brain_job_supervisor.ts"
+    ],
+    "claimText": "job_store.ts opens runs.sqlite with busy_timeout=15000 before WAL and quick_check; brain_job_supervisor.ts persists detached FASB/FISB jobs and reaps process groups on timeout.",
+    "boundAxioms": [
+      "FAC-AX-02",
+      "FAC-AX-11"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1254
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0003",
+    "claimSource": "src/fac_sdk_bridge.ts:2",
+    "targetFiles": [
+      "src/fac_sdk_bridge.ts",
+      "src/canon_reader.ts"
+    ],
+    "claimText": "fac_sdk_bridge.ts runs @fac/core and @fac/effect in-process with golden-24 parity <=1e-9 and no shadow classes; canon_reader.ts reads AU cards strictly O_RDONLY.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1723
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0004",
+    "claimSource": "src/fta_fia_bridge.ts:2",
+    "targetFiles": [
+      "src/fta_fia_bridge.ts",
+      "src/rg_ripwire_bridge.ts"
+    ],
+    "claimText": "fta_fia_bridge.ts runs jesl-v3-kernel and fia-fta-core with piped stdio for HARD_DENY/-Infinity; rg_ripwire_bridge.ts returns NUL-safe SHA-256 matches and ripwire H1/H2/H3 blast.",
+    "boundAxioms": [
+      "FAC-AX-04",
+      "FAC-AX-11"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1574
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0005",
+    "claimSource": "src/output_firewall.ts:1",
+    "targetFiles": [
+      "src/output_firewall.ts",
+      "src/tool_validator.ts"
+    ],
+    "claimText": "output_firewall.ts enforces YAML_FORBIDDEN and the 32 KB inline cap with file:// artifact pointers; tool_validator.ts rejects unsafe paths, YAML extensions, and invalid args.",
+    "boundAxioms": [
+      "FAC-AX-02",
+      "FAC-AX-11"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1394
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0006",
+    "claimSource": "src/substrate_health.ts:1",
+    "targetFiles": [
+      "src/substrate_health.ts",
+      "src/output_firewall.ts"
+    ],
+    "claimText": "substrate_health.ts requires >0 positive controls across sopk, acp, fac, fic, fasb, fisb, fta, fia, rg, and ripwire; any miss emits typed FI_MCP_*_UNAVAILABLE.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-11"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1751
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0007",
+    "claimSource": "src/contracts.ts:1",
+    "targetFiles": [
+      "src/contracts.ts"
+    ],
+    "claimText": "Module src/contracts.ts (typescript, 459 lines, community=comm-01-src) defines [cls:FiMcpError, fn:makeEnvelope, fn:resolveFiMcpPaths]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.308
+  }
+]

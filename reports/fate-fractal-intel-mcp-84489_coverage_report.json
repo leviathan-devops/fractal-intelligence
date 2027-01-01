@@ -1,0 +1,236 @@
+{
+  "schema": "fate.domain-polyglot-coverage.v2",
+  "at": "2026-12-24T03:57:52Z",
+  "container": "fate-fractal-intel-mcp-84489",
+  "target_class": "cli_or_mcp_tool",
+  "organic_cov_files": 12,
+  "changed_prod_files_checked": [
+    "src/mcp_server.ts"
+  ],
+  "modules": {
+    "src/brain_job_supervisor.ts": {
+      "lines_total": 432,
+      "lines_hit": 45,
+      "coverage_pct": 10.4,
+      "ast_function_count": 17,
+      "organic_hit_functions": [
+        "BrainJobSupervisor.constructor",
+        "BrainJobSupervisor.getJobStatus",
+        "BrainJobSupervisor.shutdownAll",
+        "isPidAlive",
+        "readTail"
+      ],
+      "unhit_functions": [
+        "BrainJobSupervisor.activeCount",
+        "BrainJobSupervisor.assertBinary",
+        "BrainJobSupervisor.launchAudit",
+        "BrainJobSupervisor.markTimedOut",
+        "BrainJobSupervisor.runFasbBlast",
+        "BrainJobSupervisor.runFasbTriage",
+        "BrainJobSupervisor.runFisbDrift",
+        "BrainJobSupervisor.runFisbSealCheck",
+        "BrainJobSupervisor.runFisbTriage",
+        "extractReceiptMeta",
+        "isPgidAlive",
+        "parseLooseJson"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/canon_reader.ts": {
+      "lines_total": 173,
+      "lines_hit": 130,
+      "coverage_pct": 75.1,
+      "ast_function_count": 6,
+      "organic_hit_functions": [
+        "extractTitleAndSnippet",
+        "getCanonCounts",
+        "loadCorpusFiles",
+        "queryCanonReadOnly",
+        "readTextReadOnly",
+        "walkMarkdownFilesReadOnly"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/contracts.ts": {
+      "lines_total": 361,
+      "lines_hit": 361,
+      "coverage_pct": 100.0,
+      "ast_function_count": 3,
+      "organic_hit_functions": [
+        "FiMcpError.constructor",
+        "makeEnvelope",
+        "resolveFiMcpPaths"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/fac_sdk_bridge.ts": {
+      "lines_total": 382,
+      "lines_hit": 151,
+      "coverage_pct": 39.5,
+      "ast_function_count": 8,
+      "organic_hit_functions": [
+        "listFacCards",
+        "readFacArchetypesManifest",
+        "readFacCard",
+        "runFacEval",
+        "runFacQuery"
+      ],
+      "unhit_functions": [
+        "cmpScore",
+        "runFacGolden24Parity",
+        "runFacPyGolden24"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/fta_fia_bridge.ts": {
+      "lines_total": 229,
+      "lines_hit": 44,
+      "coverage_pct": 19.2,
+      "ast_function_count": 6,
+      "organic_hit_functions": [
+        "runFiaSolve",
+        "runFtaEval",
+        "runPipedCommand"
+      ],
+      "unhit_functions": [
+        "cleanupTempDir",
+        "reapProcessGroup",
+        "writeTempJson"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/job_store.ts": {
+      "lines_total": 114,
+      "lines_hit": 92,
+      "coverage_pct": 80.7,
+      "ast_function_count": 11,
+      "organic_hit_functions": [
+        "JobStore.appendEvent",
+        "JobStore.close",
+        "JobStore.constructor",
+        "JobStore.createJob",
+        "JobStore.getBusyTimeoutMs",
+        "JobStore.getJob",
+        "JobStore.getJournalMode",
+        "JobStore.getRecentEvents",
+        "JobStore.listJobs",
+        "JobStore.updateJob",
+        "withBusyRetry"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/mcp_server.ts": {
+      "lines_total": 135,
+      "lines_hit": 56,
+      "coverage_pct": 41.5,
+      "ast_function_count": 7,
+      "organic_hit_functions": [
+        "handleCliFlags",
+        "handleRpcMessage",
+        "processJsonRpcLine"
+      ],
+      "unhit_functions": [
+        "cleanup",
+        "dispatchTool",
+        "main",
+        "send"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/output_firewall.ts": {
+      "lines_total": 135,
+      "lines_hit": 97,
+      "coverage_pct": 71.9,
+      "ast_function_count": 5,
+      "organic_hit_functions": [
+        "assertOutputClean",
+        "buildCompactSummary",
+        "finalizeEnvelope",
+        "scanForYamlViolations",
+        "toFileUri"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/rg_ripwire_bridge.ts": {
+      "lines_total": 252,
+      "lines_hit": 71,
+      "coverage_pct": 28.2,
+      "ast_function_count": 6,
+      "organic_hit_functions": [
+        "computeExactLineSha256",
+        "runRgSearch",
+        "runRipwireBlast"
+      ],
+      "unhit_functions": [
+        "buildGraphFromAroundXml",
+        "parseSymbolTags",
+        "parseXmlAttrs"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/runtime_layers.ts": {
+      "lines_total": 312,
+      "lines_hit": 119,
+      "coverage_pct": 38.1,
+      "ast_function_count": 6,
+      "organic_hit_functions": [
+        "dispatchTool",
+        "executeToolInner",
+        "makeFiRuntimeLayer",
+        "onFailure",
+        "shutdown"
+      ],
+      "unhit_functions": [
+        "onSuccess"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/substrate_health.ts": {
+      "lines_total": 152,
+      "lines_hit": 94,
+      "coverage_pct": 61.8,
+      "ast_function_count": 3,
+      "organic_hit_functions": [
+        "SubstrateHealthMonitor.check",
+        "timedProbe"
+      ],
+      "unhit_functions": [
+        "SubstrateHealthMonitor.constructor"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/tool_validator.ts": {
+      "lines_total": 116,
+      "lines_hit": 74,
+      "coverage_pct": 63.8,
+      "ast_function_count": 5,
+      "organic_hit_functions": [
+        "assertNoYamlPath",
+        "assertProjectSlug",
+        "assertSafePath",
+        "getAllowedRoots",
+        "validateToolArgs"
+      ],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": false
+    }
+  },
+  "missed": [],
+  "ok": true
+}

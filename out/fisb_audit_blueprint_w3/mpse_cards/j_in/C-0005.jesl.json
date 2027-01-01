@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:123",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "A substrate positive-control preflight, cached for 30s TTL or forced, fails closed when a target is dead or its count is zero, returning FI_MCP_*_UNAVAILABLE.",
+  "boundAxioms": [
+    "FIC-AX-05",
+    "FIC-AX-07"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0575,
+  "cardId": "C-0005"
+}

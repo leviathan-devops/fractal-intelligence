@@ -1,0 +1,55 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-30T02:22:38.884Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "base_sha": "c0d6e3bc1b0d71cfab5180df99b9d4420cea055a",
+  "head_sha": "7f1fc31d5b7701c371b9316c57325bd57d08375f",
+  "head_tree_sha256": "b0b9f87acf7fdf44852c141dc8248c806d1bdb593345da37eea91989365bf2f9",
+  "census_sha256": "3b85cadf5ebdcb18ca9c25c51c4e5dae27bd2ef2852dbef11f765c94167f9d3c",
+  "graphify_nodes": 165,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.2146,
+      "out_of_scope_core_edit": 0.0711,
+      "silently_weakened_guard_or_cap": 0.2019
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 1.118,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.7764
+  },
+  "macro_verified_findings": [
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "MEDIUM",
+      "token": "FI_RG_SEARCH_REGEX_CAPABILITY_SILENTLY_REMOVED",
+      "location": "src/rg_ripwire_bridge.ts:78",
+      "summary": "The diff hardcodes `--fixed-strings` into every `fi_rg_search` invocation, changing the prior contract ('literal/regex disk search') to literal-only. Callers that pass regex patterns (e.g. `foo.*bar`) now silently get zero/false matches rather than an error, with no authorized_edge_replacements entry covering this capability replacement. The tool description in contracts.ts was updated, but the runtime behavior change is a silent narrowing of an existing MCP tool contract.",
+      "probe_cmd": "grep -n \"fixed-strings\" src/rg_ripwire_bridge.ts",
+      "probe_stdout": "77:    \"--fixed-strings\",",
+      "verified": true
+    },
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "MEDIUM",
+      "token": "ACP_BIN_RESOLUTION_PREFERS_LOCAL_BRIDGE_NO_OPT_IN",
+      "location": "src/contracts.ts:143",
+      "summary": "`resolveFiMcpPaths` now silently prefers `~/.local/bin/opencode` over the previously canonical `~/.opencode/bin/opencode` whenever the env override is unset and the `.local` file exists. This changes which binary the ACP orchestrator bridge spawns without any config/opt-in gate, so any stray or stale `opencode` in `~/.local/bin` will be executed as the ACP bridge and can alter audit behavior (Stage-2 shards) with no diagnostic or warning.",
+      "probe_cmd": "grep -n \"localBridge\" src/contracts.ts",
+      "probe_stdout": "141:      const localBridge = resolveHomeBin(undefined, \".local\", \"bin\", \"opencode\");\n142:      if (Fs.existsSync(localBridge)) return localBridge;",
+      "verified": true
+    }
+  ],
+  "context_digest_sha256": "502925eab087409fb4f4ce55c3af289e39d89f82e54db683dd51d2cff38dd8ac",
+  "hmac_sig": "ar1:5231eecaa4783a0212c1f5b9c7a258b2ae6441cc795f10d4690df4b432fccfdf"
+}

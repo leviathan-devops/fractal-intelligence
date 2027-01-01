@@ -1,0 +1,18 @@
+{
+  "0": "JobStore",
+  "1": "l1_sandbox_runtime.test.ts",
+  "2": "contracts.ts",
+  "3": "FiMcpError",
+  "4": "package.json",
+  "5": "compilerOptions",
+  "6": "fractal-intel-mcp",
+  "7": "runtime_layers.ts",
+  "8": "mcp_server.ts",
+  "9": "LiveStdioMcpClient",
+  "10": "StdioMcpClient",
+  "11": "LiveStdioMcpClient",
+  "12": "Fractal Intelligence Unified MCP (`fractal-intel-mcp`)",
+  "13": "deploy_mcp.sh",
+  "14": "fractal-intel-mcp — Checkpoint Manifest",
+  "15": "VISUAL_CHECKPOINTS_LOG.md"
+}

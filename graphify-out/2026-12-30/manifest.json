@@ -1,0 +1,146 @@
+{
+  "bin/fractal-intel-mcp": {
+    "mtime": 1798038729.6153104,
+    "seen": 1798376677.4638758,
+    "ast_hash": "a84e77d05cd68e211897248b9d3052ea",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798316196.2716198,
+    "seen": 1798376677.4638782,
+    "ast_hash": "d3c790d5f3a459fd51281053eab2871e",
+    "semantic_hash": ""
+  },
+  "scripts/deploy_mcp.sh": {
+    "mtime": 1798038796.8465595,
+    "seen": 1798376677.463879,
+    "ast_hash": "b3323360f549744960d945f32359dd19",
+    "semantic_hash": ""
+  },
+  "src/brain_job_supervisor.ts": {
+    "mtime": 1798321554.711929,
+    "seen": 1798376677.4638798,
+    "ast_hash": "68361c27b5d27d632ea75de81b509470",
+    "semantic_hash": ""
+  },
+  "src/canon_reader.ts": {
+    "mtime": 1798040188.0754824,
+    "seen": 1798376677.4638808,
+    "ast_hash": "f5a5888fd89a19e01b191d4b8b6f6690",
+    "semantic_hash": ""
+  },
+  "src/contracts.ts": {
+    "mtime": 1798323124.545858,
+    "seen": 1798376677.4638813,
+    "ast_hash": "1f7c9640829d8b758451d0836d133e46",
+    "semantic_hash": ""
+  },
+  "src/fac_sdk_bridge.ts": {
+    "mtime": 1798043671.7929392,
+    "seen": 1798376677.4638822,
+    "ast_hash": "349db5ca3e1c7af40e0e3c6b51a09a97",
+    "semantic_hash": ""
+  },
+  "src/fta_fia_bridge.ts": {
+    "mtime": 1798321556.7909627,
+    "seen": 1798376677.4638896,
+    "ast_hash": "9e9bb7181300fa9b9295d720421d6795",
+    "semantic_hash": ""
+  },
+  "src/job_store.ts": {
+    "mtime": 1798316196.4656248,
+    "seen": 1798376677.463891,
+    "ast_hash": "3e77ec5188b01d1e82d2649a52301f49",
+    "semantic_hash": ""
+  },
+  "src/mcp_server.ts": {
+    "mtime": 1798060420.0021431,
+    "seen": 1798376677.4638917,
+    "ast_hash": "5eb1cfc5d7abd13264149a46ebe0262c",
+    "semantic_hash": ""
+  },
+  "src/output_firewall.ts": {
+    "mtime": 1798043639.211433,
+    "seen": 1798376677.4638922,
+    "ast_hash": "415f86ca993d4556b9a84b7fb27fc1b8",
+    "semantic_hash": ""
+  },
+  "src/rg_ripwire_bridge.ts": {
+    "mtime": 1798316246.3272858,
+    "seen": 1798376677.4638932,
+    "ast_hash": "f5aeca7567854045ecdf4c20a5253325",
+    "semantic_hash": ""
+  },
+  "src/runtime_layers.ts": {
+    "mtime": 1798042232.665746,
+    "seen": 1798376677.4638937,
+    "ast_hash": "52fa4889622db50abf432e5419fb4f86",
+    "semantic_hash": ""
+  },
+  "src/substrate_health.ts": {
+    "mtime": 1798322854.066888,
+    "seen": 1798376677.4638946,
+    "ast_hash": "ece7a97228e5064dfbdfd88e1b505c0f",
+    "semantic_hash": ""
+  },
+  "src/tool_validator.ts": {
+    "mtime": 1798038729.8088706,
+    "seen": 1798376677.463895,
+    "ast_hash": "9bd284a9f887544a3b54e27b23324a5f",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fractal_intel_mcp_invariants.pbt.ts": {
+    "mtime": 1798060636.199553,
+    "seen": 1798376677.4638956,
+    "ast_hash": "daf44504ac45de29f4744108ea32acf3",
+    "semantic_hash": ""
+  },
+  "testing/st/st5_live_mcp_and_stack.ts": {
+    "mtime": 1798316502.894295,
+    "seen": 1798376677.4638958,
+    "ast_hash": "cc082ce9b7029a66ad78b42027219ffc",
+    "semantic_hash": ""
+  },
+  "tests/l1_fac_firewall_wal.test.ts": {
+    "mtime": 1798298563.368694,
+    "seen": 1798376677.4638963,
+    "ast_hash": "09ad1f24dd6321c86c921d556aac0e20",
+    "semantic_hash": ""
+  },
+  "tests/l1_sandbox_runtime.test.ts": {
+    "mtime": 1798062481.4431045,
+    "seen": 1798376677.4638968,
+    "ast_hash": "10ac43e016a7b624296390720144df0c",
+    "semantic_hash": ""
+  },
+  "tests/l2_stdio_wire_16tools.test.ts": {
+    "mtime": 1798061133.0763457,
+    "seen": 1798376677.4638977,
+    "ast_hash": "4685eba2594a03d5842d48db5be75019",
+    "semantic_hash": ""
+  },
+  "tests/l3_live_audits.test.ts": {
+    "mtime": 1798056575.96663,
+    "seen": 1798376677.4638982,
+    "ast_hash": "79cc12790dbae8a926208fa644701474",
+    "semantic_hash": ""
+  },
+  "tests/l3_live_substrates.test.ts": {
+    "mtime": 1798056574.3055975,
+    "seen": 1798376677.4638987,
+    "ast_hash": "e18d1e3127a8357762fc9fc69d8cf0b2",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1798038729.5250137,
+    "seen": 1798376677.4638994,
+    "ast_hash": "532b648b8e00d2620963193ce4e0b00c",
+    "semantic_hash": ""
+  },
+  "skill/SKILL.md": {
+    "mtime": 1798038796.760693,
+    "seen": 1798376677.4638999,
+    "ast_hash": "48125740861e8f2230019962267f2bc3",
+    "semantic_hash": ""
+  }
+}

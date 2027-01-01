@@ -1,0 +1,312 @@
+{
+  "schema": "GraphifyBugs.v1",
+  "targetDir": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "filesScanned": 12,
+  "nodes": [
+    "src/brain_job_supervisor.ts",
+    "src/canon_reader.ts",
+    "src/contracts.ts",
+    "src/fac_sdk_bridge.ts",
+    "src/fta_fia_bridge.ts",
+    "src/job_store.ts",
+    "src/mcp_server.ts",
+    "src/output_firewall.ts",
+    "src/rg_ripwire_bridge.ts",
+    "src/runtime_layers.ts",
+    "src/substrate_health.ts",
+    "src/tool_validator.ts"
+  ],
+  "edges": [
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 17,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/job_store.ts",
+      "line": 18,
+      "importSpec": "./job_store",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/output_firewall.ts",
+      "line": 19,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/tool_validator.ts",
+      "line": 20,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/canon_reader.ts",
+      "target": "src/contracts.ts",
+      "line": 8,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/canon_reader.ts",
+      "target": "src/output_firewall.ts",
+      "line": 9,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fac_sdk_bridge.ts",
+      "target": "src/contracts.ts",
+      "line": 32,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fac_sdk_bridge.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 38,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fac_sdk_bridge.ts",
+      "target": "src/output_firewall.ts",
+      "line": 39,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fta_fia_bridge.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fta_fia_bridge.ts",
+      "target": "src/tool_validator.ts",
+      "line": 15,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/job_store.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/mcp_server.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/mcp_server.ts",
+      "target": "src/runtime_layers.ts",
+      "line": 14,
+      "importSpec": "./runtime_layers",
+      "kind": "imports"
+    },
+    {
+      "source": "src/output_firewall.ts",
+      "target": "src/contracts.ts",
+      "line": 13,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/rg_ripwire_bridge.ts",
+      "target": "src/contracts.ts",
+      "line": 11,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/rg_ripwire_bridge.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 12,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/rg_ripwire_bridge.ts",
+      "target": "src/tool_validator.ts",
+      "line": 13,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/brain_job_supervisor.ts",
+      "line": 7,
+      "importSpec": "./brain_job_supervisor",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/canon_reader.ts",
+      "line": 8,
+      "importSpec": "./canon_reader",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/fac_sdk_bridge.ts",
+      "line": 18,
+      "importSpec": "./fac_sdk_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 19,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/job_store.ts",
+      "line": 20,
+      "importSpec": "./job_store",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/output_firewall.ts",
+      "line": 21,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/rg_ripwire_bridge.ts",
+      "line": 22,
+      "importSpec": "./rg_ripwire_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/substrate_health.ts",
+      "line": 23,
+      "importSpec": "./substrate_health",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/tool_validator.ts",
+      "line": 24,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/canon_reader.ts",
+      "line": 9,
+      "importSpec": "./canon_reader",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/contracts.ts",
+      "line": 10,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/fac_sdk_bridge.ts",
+      "line": 11,
+      "importSpec": "./fac_sdk_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 12,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/tool_validator.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    }
+  ],
+  "entrypoints": [
+    "src/mcp_server.ts"
+  ],
+  "cycleDetected": false,
+  "cycleNodes": [],
+  "cycleEdges": [],
+  "communities": {
+    "comm-01-src": [
+      "src/brain_job_supervisor.ts",
+      "src/canon_reader.ts",
+      "src/contracts.ts",
+      "src/fac_sdk_bridge.ts",
+      "src/fta_fia_bridge.ts",
+      "src/job_store.ts",
+      "src/mcp_server.ts",
+      "src/output_firewall.ts",
+      "src/rg_ripwire_bridge.ts",
+      "src/runtime_layers.ts",
+      "src/substrate_health.ts",
+      "src/tool_validator.ts"
+    ]
+  },
+  "orphanNodes": [],
+  "blastSummary": {
+    "h1": 2,
+    "h2": 9,
+    "h3": 0,
+    "totalImpacted": 11
+  },
+  "bugAnnotations": [],
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9074238888888889,
+    "matrixScore": 0.9074238888888889,
+    "hard_vetoes": [],
+    "hardVetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "bmtcaTopArchetype": "FAC-AX-09",
+    "risk_prob": 0.0053,
+    "bmtcaMaxRisk": 0.005315724997147705,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    },
+    "blastSummary": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0,
+      "totalImpacted": 11,
+      "orphanNodes": []
+    }
+  }
+}

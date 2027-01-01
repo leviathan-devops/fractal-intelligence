@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:302",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "fi_fta_eval runs the 0-LLM jesl-v3-kernel CLI and maps a hard veto to FI_MCP_FTA_HARD_VETO with score -Infinity; fi_fia_solve runs deterministic fia-fta-core Python 3.12 solvers and rejects non-zero exits with FI_MCP_FIA_SOLVER_REJECT.",
+  "boundAxioms": [
+    "FIC-AX-09",
+    "FIC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0332,
+  "cardId": "C-0011"
+}

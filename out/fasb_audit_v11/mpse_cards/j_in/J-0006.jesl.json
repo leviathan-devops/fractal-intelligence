@@ -1,0 +1,18 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0006",
+  "claimSource": "src/rg_ripwire_bridge.ts:1",
+  "targetFiles": [
+    "src/rg_ripwire_bridge.ts"
+  ],
+  "claimText": "Module src/rg_ripwire_bridge.ts (typescript, 393 lines, community=comm-01-src) defines [fn:parseXmlAttrs, fn:computeExactLineSha256, fn:parseSymbolTags, fn:buildGraphFromAroundXml]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02",
+    "FAC-AX-03",
+    "FAC-AX-07",
+    "FAC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.3155
+}

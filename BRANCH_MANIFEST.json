@@ -1,0 +1,48 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "fractal-intel-mcp",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "fbdc5679b31bdd84a9b6b3c8a4c720fecbd8eeff",
+  "role": "Unified 16-tool fi_* stdio JSON-RPC 2.0 MCP server with coalesced event-driven context pushes (final|macro_phase), persistent FTS5 session queries, and full FASB/FISB/FAC/FIC/FTA/FIA/rg/ripwire bridging across 5 harnesses",
+  "language": "ts",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "Fractal_Intelligence_Core",
+      "JESL",
+      "MPSE"
+    ],
+    "semantica": [
+      "fractal-intelligence-core",
+      "fasb-fisb-system-brains",
+      "afmc",
+      "fractal-intelligence-architecture"
+    ],
+    "codebase_graphs": [
+      "fractal-intel-mcp"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fractal-intel-mcp",
+    "fasb",
+    "fisb",
+    "fia-tensor-kernel",
+    "afmc-v2-compiler",
+    "arsumbris",
+    "semantica-context",
+    "multibrain-memory-storage"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

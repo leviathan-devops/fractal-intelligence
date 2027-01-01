@@ -1,0 +1,18 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0007",
+  "claimSource": "src/contracts.ts:1",
+  "targetFiles": [
+    "src/contracts.ts"
+  ],
+  "claimText": "Module src/contracts.ts (typescript, 459 lines, community=comm-01-src) defines [cls:FiMcpError, fn:makeEnvelope, fn:resolveFiMcpPaths]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02",
+    "FAC-AX-03",
+    "FAC-AX-07",
+    "FAC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.2718
+}

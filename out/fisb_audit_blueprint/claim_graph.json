@@ -1,0 +1,475 @@
+{
+  "schema": "FisbClaimGraph.v1",
+  "nodes": [
+    {
+      "id": "canon:FIC-AX-01",
+      "kind": "ars_umbris_axiom",
+      "label": "Parent-Container Law & Asynchronous GPU Anchor-First Solving"
+    },
+    {
+      "id": "canon:FIC-AX-02",
+      "kind": "ars_umbris_axiom",
+      "label": "The Fractal Computation Pipeline (FCP) — Mandatory AGI Computation Floor"
+    },
+    {
+      "id": "canon:FIC-AX-03",
+      "kind": "ars_umbris_axiom",
+      "label": "Zero Tensor Cosplay, Scale-Stratified Horizons & Derived Coordinate Alignment"
+    },
+    {
+      "id": "canon:FIC-AX-04",
+      "kind": "ars_umbris_axiom",
+      "label": "Two-Speed Async Shadow-Buffer Pipelining — Killing Semantic Regex Forever"
+    },
+    {
+      "id": "canon:FIC-AX-05",
+      "kind": "ars_umbris_axiom",
+      "label": "Dual-Polarity Coupled Fields — Proactive +1 Anchors & -1 Repulsion Walls"
+    },
+    {
+      "id": "canon:FIC-AX-06",
+      "kind": "ars_umbris_axiom",
+      "label": "Bayesian Structural Invariance — Laws Never Rot on a Wall Clock"
+    },
+    {
+      "id": "canon:FIC-AX-07",
+      "kind": "ars_umbris_axiom",
+      "label": "Three-Signal Anti-Lobotomy Integrity & Unforgeable Score Producers"
+    },
+    {
+      "id": "canon:FIC-AX-08",
+      "kind": "ars_umbris_axiom",
+      "label": "Kraken N=8..12 Multi-Worker Scale-Invariance & Native Session-Fork Consciousness Cloning"
+    },
+    {
+      "id": "canon:FIC-AX-09",
+      "kind": "ars_umbris_axiom",
+      "label": "CH-LAW-01 — Deterministic Substrate Compilation Over LLM-Prose & Mock Theater"
+    },
+    {
+      "id": "canon:FIC-AX-10",
+      "kind": "ars_umbris_axiom",
+      "label": "Anti-Hedging Structural Commitment & Explicit Parent-Scale Invalidation"
+    },
+    {
+      "id": "canon:FIC-AX-11",
+      "kind": "ars_umbris_axiom",
+      "label": "Inverse Z->A Decompilation Before Forward Synthesis"
+    },
+    {
+      "id": "canon:FIC-AX-12",
+      "kind": "ars_umbris_axiom",
+      "label": "Cross-Domain Structural Isomorphism & 5-Plane Non-Cloning RSI Distillation"
+    },
+    {
+      "id": "claim:C-0001",
+      "kind": "stage0_claim",
+      "label": "MCP stdio runs on one persistent Bun process with line-delimited JSON-RPC 2.0 framing; zero raw stdout noise from child subprocesses may tou"
+    },
+    {
+      "id": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "disk_target",
+      "label": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+    },
+    {
+      "id": "claim:C-0002",
+      "kind": "stage0_claim",
+      "label": "FAC math executes on in-process `@fac/core` + `@fac/effect` directly; zero shadow classes or regex substitutes exist inside this server."
+    },
+    {
+      "id": "claim:C-0003",
+      "kind": "stage0_claim",
+      "label": "FIC/JESL/MPSE canon lives on read-only Ars Umbris disk cards (`AU_RO_MOUNT`); mutation is physically absent from every tool verb, `fi_fic_qu"
+    },
+    {
+      "id": "claim:C-0004",
+      "kind": "stage0_claim",
+      "label": "FASB/FISB executes only via sealed binaries (`fasb`/`fisb`) and persistent `opencode acp`; `opencode run` / `--print` are absent by code."
+    },
+    {
+      "id": "claim:C-0005",
+      "kind": "stage0_claim",
+      "label": "Every output carries pure RFC 8259 JSON or pure Markdown (`.md`): `YAML_FORBIDDEN` rejects any `.yaml`/`.yml` write or frontmatter emit."
+    },
+    {
+      "id": "claim:C-0006",
+      "kind": "stage0_claim",
+      "label": "FD-1 Isolation Law: child processes (`fasb`, `fisb`, `bun`, `python3`, `rg`, `ripwire`) pipe `stdout`/`stderr` into captured buffers or `run"
+    },
+    {
+      "id": "claim:C-0007",
+      "kind": "stage0_claim",
+      "label": "Zero Business Logic Duplication: `fractal-intel-mcp` delegates auditing to sealed `fasb`/`fisb`, math to `@fac/core`/`jesl-v3-kernel`/`fia-f"
+    },
+    {
+      "id": "claim:C-0008",
+      "kind": "stage0_claim",
+      "label": "Bounded Payload Return: every tool response returns compact JSON (`<= 32 KB`) plus `file://` pointers to full disk artifacts (`audit_receipt"
+    },
+    {
+      "id": "claim:C-0009",
+      "kind": "stage0_claim",
+      "label": "Zero Silent Degradation: every missing binary, offline `:8090`, empty AU graph, or `EXIT=2` verdict surfaces as a typed error token plus exa"
+    },
+    {
+      "id": "claim:C-0010",
+      "kind": "stage0_claim",
+      "label": "SQLite WAL Concurrency (`H2` Law): `PRAGMA busy_timeout = 15000` executes before `PRAGMA journal_mode = WAL` and `PRAGMA quick_check` on eve"
+    },
+    {
+      "id": "claim:C-0011",
+      "kind": "stage0_claim",
+      "label": "Bounded Worker Pools: concurrent subprocess spawns cap at `MAX_CONCURRENT_FAST = 8` and `MAX_CONCURRENT_AUDITS = 3` via `Effect.makeSemaphor"
+    },
+    {
+      "id": "claim:C-0012",
+      "kind": "stage0_claim",
+      "label": "Strict Engine Separation (`FIC-AX-04`): `fi_rg_search` handles literal disk truth and `quote_sha256` verification ONLY; `fi_ripwire_blast` h"
+    },
+    {
+      "id": "claim:C-0013",
+      "kind": "stage0_claim",
+      "label": "│ 4. FASB / FISB EXECUTES ONLY VIA SEALED BINARIES (fasb / fisb) AND     │ │ L4 VERIFICATION PYRAMID (ZERO MOCK-ONLY PROOFS · POSITIVE CONTR"
+    },
+    {
+      "id": "claim:C-0014",
+      "kind": "stage0_claim",
+      "label": "│   fractal-intel-mcp -> 16 typed fi_* tools -> wraps sealed repos +     │ └─► 18ms · Returns FIC-AX-04 card excerpt + AU card URI"
+    },
+    {
+      "id": "claim:C-0015",
+      "kind": "stage0_claim",
+      "label": "fi_fta_eval HARD_DENY (-Infinity) on C1 card, fi_fia_solve PASS EXIT: fi_rg_search SHA-256 verified, fi_ripwire_blast real callers > 0,"
+    },
+    {
+      "id": "claim:C-0016",
+      "kind": "stage0_claim",
+      "label": "EXIT: 16/16 stdio wire calls PASS, FASB self-audit = 0 bugs, | `fasb-cli` | `e843bef` (`FASB-v2.1.1`) | Sealed reactive codebase auditor (`a"
+    },
+    {
+      "id": "claim:C-0017",
+      "kind": "stage0_claim",
+      "label": "| `fisb-cli` | `b66c4f3` (`FISB-v2.1.1`) | Sealed proactive spec/CoT auditor (`audit`/`triage`/`drift`/`seal-check`), multi-canon `AU:FIC+JE"
+    },
+    {
+      "id": "claim:C-0018",
+      "kind": "stage0_claim",
+      "label": "| `AC-4` | **Async WAL & Zero-Slop Gate:** `fi_fasb_audit` and `fi_fisb_audit` persist live `fi_jobs` rows in `runs.sqlite` without blocking"
+    }
+  ],
+  "edges": [
+    {
+      "source": "claim:C-0001",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0001",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0001",
+      "target": "canon:FIC-AX-04",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0001",
+      "target": "canon:FIC-AX-08",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "canon:FIC-AX-03",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0002",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0003",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0003",
+      "target": "canon:FIC-AX-06",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0003",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0004",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0004",
+      "target": "canon:FIC-AX-04",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0004",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0005",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0005",
+      "target": "canon:FIC-AX-06",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0005",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "canon:FIC-AX-08",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0006",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "canon:FIC-AX-02",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0007",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0008",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0008",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0008",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0009",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0009",
+      "target": "canon:FIC-AX-05",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0009",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0009",
+      "target": "canon:FIC-AX-10",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0010",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0010",
+      "target": "canon:FIC-AX-08",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0010",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0011",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0011",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0011",
+      "target": "canon:FIC-AX-04",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0011",
+      "target": "canon:FIC-AX-08",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0012",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0012",
+      "target": "canon:FIC-AX-04",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0012",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0013",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0013",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0013",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0014",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0014",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0014",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0015",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0015",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0015",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0016",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0016",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0016",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0017",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0017",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0017",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0018",
+      "target": "disk:$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+      "kind": "cites_disk"
+    },
+    {
+      "source": "claim:C-0018",
+      "target": "canon:FIC-AX-01",
+      "kind": "bound_to_axiom"
+    },
+    {
+      "source": "claim:C-0018",
+      "target": "canon:FIC-AX-09",
+      "kind": "bound_to_axiom"
+    }
+  ],
+  "verifiedClaims": 3,
+  "violatedClaims": 0,
+  "pass2Annotated": true,
+  "pass2BlastSummary": {
+    "h1": 0,
+    "h2": 0,
+    "h3": 0,
+    "totalImpacted": 0,
+    "orphanNodes": []
+  },
+  "pass2_fcp_enrichment": {
+    "status": "FIC_ALIGNED",
+    "matrix_score": 0.8242941176470588,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "risk_prob": 0.0019,
+    "blast_hops": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

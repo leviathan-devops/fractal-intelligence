@@ -1,0 +1,694 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-30T02:26:54Z",
+  "project": "fractal-intel-mcp",
+  "repoPath": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "activeBranch": "main",
+  "headSha": "2249e4d1cfb69cb61959cfc5bd73efbf63401cad",
+  "headSha7": "2249e4d",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+      "head": "2249e4d1cfb6",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "2249e4d1cfb6",
+      "updatedAt": "2026-12-30T05:26:52+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "Fractal-Intel-MCP-v1.0-FATE-v2.2-PhaseZ-Unlocked",
+      "commitSha12": "7173e9107394",
+      "tagObjSha12": "c1a62c959eb4",
+      "subject": "FATE v2.2 RELEASE_GATE_UNLOCKED: 16 fi_* tools live, 14/14 bun test (292 asserts), Lock-20/21 0-defect, C1+C2 READY"
+    },
+    {
+      "tag": "Fractal-Intel-MCP-v1.0.1-FATE-v3.13-Verified",
+      "commitSha12": "e0fee8eec3c4",
+      "tagObjSha12": "58a40cefd857",
+      "subject": "Fractal-Intel-MCP v1.0.1 FATE v3.13 RELEASE_GATE_UNLOCKED (tree_sha256=0b600e7fd1a00b21a46b641e4892422c41a318c5766b22d80c52ac08689a6884, PBT=173/173 4/4 mutants, C1/C2 READY 0 defects, Stage 4.5 ZT PASS, live runs.sqlite verified)"
+    },
+    {
+      "tag": "FractalIntelMCP-v1.1.0-EventDriven-E2E-Verified",
+      "commitSha12": "4f4e34bc0deb",
+      "tagObjSha12": "2c89dfea66e2",
+      "subject": "fractal-intel-mcp: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "a6d6a9995295",
+      "tagObjSha12": "c0d6e3bc1b0d",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fractal-intel-mcp@da6aa44, tree=335b4783f38d, pb1/pbt1/tg1/ar1 PASS, C1=PASS(31) C2=PASS(10), 6db850af verified)"
+    },
+    {
+      "tag": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "commitSha12": "2249e4d1cfb6",
+      "tagObjSha12": "6bd7fa44c89b",
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (206t,5/5mut) + S1..S3 live dogfood + anti-bypass sealed (fractal-intel-mcp@7f1fc31, tree=7bb1d8b49e99, pb1/pbt1/tg1/ar1 PASS, C1=PASS(34) C2=PASS(9), ZT ca3e3f8f verified)"
+    }
+  ],
+  "commitCount": 55,
+  "commits": [
+    {
+      "sha": "2249e4d1cfb69cb61959cfc5bd73efbf63401cad",
+      "sha7": "2249e4d",
+      "parents": [
+        "7f1fc31"
+      ],
+      "date": "2026-12-30T05:26:52+03:00",
+      "token": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "tags": [
+        "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed"
+      ],
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (206t,5/5mut) + S1..S3 live dogfood + anti-bypass sealed (fractal-intel-mcp@7f1fc31, tree=7bb1d8b49e99, pb1/pbt1/tg1/ar1 PASS, C1=PASS(34) C2=PASS(9), ZT ca3e3f8f verified)"
+    },
+    {
+      "sha": "7f1fc31d5b7701c371b9316c57325bd57d08375f",
+      "sha7": "7f1fc31",
+      "parents": [
+        "53fe60b"
+      ],
+      "date": "2026-12-30T04:54:41+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): guard legacy quarantine to genuine corruption, normalize fiaCoreRoot file path, trim UTF-8 continuation bytes"
+    },
+    {
+      "sha": "53fe60b5e1ae66e0a3074585e1110633a8f96436",
+      "sha7": "53fe60b",
+      "parents": [
+        "88636e6"
+      ],
+      "date": "2026-12-30T04:36:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close C1-F2/F3/F5/F6/F7 and RG_SEARCH_OVERFLOW_FALSE_FAIL"
+    },
+    {
+      "sha": "88636e6f8b48bfafabde2770a1edd5253665e907",
+      "sha7": "88636e6",
+      "parents": [
+        "e27a94b"
+      ],
+      "date": "2026-12-30T04:19:26+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): latch NDJSON_PROTOCOL_CORRUPT precedence, fail QUEUED row on spawn error, guard jeslRoot depth"
+    },
+    {
+      "sha": "e27a94be29085e2734916ed3bb8b183446de1fef",
+      "sha7": "e27a94b",
+      "parents": [
+        "099c0ca"
+      ],
+      "date": "2026-12-30T04:01:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close C1-F1..F6 (live SOPK cards floor guard, full frozen write roots, post-spawn PGID cleanup, preserved overflow/stream/SOPK/AU tokens, FIA object root validation)"
+    },
+    {
+      "sha": "099c0ca121426bb601795937c87617ef09ae6372",
+      "sha7": "099c0ca",
+      "parents": [
+        "d679587"
+      ],
+      "date": "2026-12-30T03:41:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close C1-F1/F2 (fail-closed H2/H3 ripwire hop errors, bound supervisor lineBuffer at 1 MiB)"
+    },
+    {
+      "sha": "d679587e6066ee8b986ca5efe498b8d1832a63a0",
+      "sha7": "d679587",
+      "parents": [
+        "792de44"
+      ],
+      "date": "2026-12-30T03:19:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): restore unconditional YAML frontmatter check, sync flag_yaml doc, harden replay/SOPK/stream errors"
+    },
+    {
+      "sha": "792de44a818fcb05cbea59dcd6ba7276b3fd9d17",
+      "sha7": "792de44",
+      "parents": [
+        "dfd1ed5"
+      ],
+      "date": "2026-12-30T03:04:20+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): restore extractReceiptMeta->parseStrictJsonOrNdjson edge, fix flag_yaml self-block exemption, and guard H2/H3 ripwire stream error (ARG v3.13)"
+    },
+    {
+      "sha": "dfd1ed5f20daec1e055535c80fb0308a0e8fdc73",
+      "sha7": "dfd1ed5",
+      "parents": [
+        "35271b0"
+      ],
+      "date": "2026-12-29T23:02:27+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close final C1 findings (remove silent skip in L1 SHIP_BLOCKED inspect, restore AP-03 <500ms FI_MCP_LOOP_BLOCKED in L2/L3)"
+    },
+    {
+      "sha": "35271b0380852708d6f0800aceeb03f99b5a14ff",
+      "sha7": "35271b0",
+      "parents": [
+        "3f39d4c"
+      ],
+      "date": "2026-12-29T22:34:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close C1-01..C1-06 (strict AuditRunReceipt.v1, fail-closed empty-seed blast, cumulative 1MiB overflow, YAML text-only exemption, multi-hop ripwire FcpDag)"
+    },
+    {
+      "sha": "3f39d4c5125c27a742b095a8aa8e6ef0128a7bc5",
+      "sha7": "3f39d4c",
+      "parents": [
+        "0608273"
+      ],
+      "date": "2026-12-29T22:13:41+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): isolate legacy runs.sqlite quarantine from canonical write fail-closed FI_MCP_SQLITE_CORRUPT"
+    },
+    {
+      "sha": "06082738d97d9f9721d6cd06d51892748f6bcfb9",
+      "sha7": "0608273",
+      "parents": [
+        "a6d6a99"
+      ],
+      "date": "2026-12-29T21:30:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): quarantine corrupt legacy runs.sqlite, prefer opencode broker bridge, wire anti-bypass schema + FIMCP-PBT-05"
+    },
+    {
+      "sha": "a6d6a99952957334a22f54ff49fbf6df130fcb0a",
+      "sha7": "a6d6a99",
+      "parents": [
+        "da6aa44"
+      ],
+      "date": "2026-12-29T19:46:30+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fractal-intel-mcp@da6aa44, tree=335b4783f38d, pb1/pbt1/tg1/ar1 PASS, C1=PASS(31) C2=PASS(10), 6db850af verified)"
+    },
+    {
+      "sha": "da6aa44e4e1e5216cd87f83ae363f9c9a9e42e11",
+      "sha7": "da6aa44",
+      "parents": [
+        "a505cf5"
+      ],
+      "date": "2026-12-28T15:34:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): align TOOL_REQUIRED_SUBSTRATES with spec 3.1 and fail-closed cumulative >1MiB bridge stdout overflow"
+    },
+    {
+      "sha": "a505cf57a9d2e50f55fa2dc85dd0db95585da8f2",
+      "sha7": "a505cf5",
+      "parents": [
+        "98d28a3"
+      ],
+      "date": "2026-12-28T15:08:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): enforce uniform fac preflight, strict FASB/FISB NDJSON verdict envelope, and single-frame stream unwrap"
+    },
+    {
+      "sha": "98d28a345338a7c70c4548c432ff5115638d5530",
+      "sha7": "98d28a3",
+      "parents": [
+        "4d83dad"
+      ],
+      "date": "2026-12-28T14:53:32+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): prioritize TIMEOUT over partial corrupt receipt and align fractal_jobs.sqlite docs"
+    },
+    {
+      "sha": "4d83dad4b7aee0b25fe4fc95975eb69f0febbd38",
+      "sha7": "4d83dad",
+      "parents": [
+        "939bf6b"
+      ],
+      "date": "2026-12-28T14:28:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fractal-intel-mcp): auto-migrate legacy runs.sqlite fi_jobs and fi_job_events into fractal_jobs.sqlite on first boot"
+    },
+    {
+      "sha": "939bf6b33ac27ecfa6ed1a5eead053e38a1bc903",
+      "sha7": "939bf6b",
+      "parents": [
+        "994ea9c"
+      ],
+      "date": "2026-12-28T14:11:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): restore DEFAULT_BRIDGE_TAIL_CHARS to 1_048_576 to prevent head-truncation of 256KiB-1MiB JSON bridge responses"
+    },
+    {
+      "sha": "994ea9ceba1668159a3ded8d3c4648a773303a2c",
+      "sha7": "994ea9c",
+      "parents": [
+        "05a76c6"
+      ],
+      "date": "2026-12-28T13:35:19+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): fail closed on FTA_BRIDGE_STREAM_OVERFLOW across bridges and exempt rg match text on flag_yaml"
+    },
+    {
+      "sha": "05a76c6991cb42df140ebc3820d36a78691a0960",
+      "sha7": "05a76c6",
+      "parents": [
+        "9ff4b01"
+      ],
+      "date": "2026-12-28T12:47:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): default canonical jobs DB to fractal_jobs.sqlite (C1-01) and remove spool full-stdout buffer in fta_fia_bridge (C1-02)"
+    },
+    {
+      "sha": "9ff4b01cfa61ee9acd334bf78f9e9c0a79ef4f22",
+      "sha7": "9ff4b01",
+      "parents": [
+        "0181da5"
+      ],
+      "date": "2026-12-28T12:27:12+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): scope preflight to queried corpus/eval, bound single-line stream buffer, classify non-timeout signal deaths as FAILED"
+    },
+    {
+      "sha": "0181da5b9c8eba42e4be55a829c8ac58e11415c7",
+      "sha7": "0181da5",
+      "parents": [
+        "9e36e6b"
+      ],
+      "date": "2026-12-28T10:55:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): guard spool fd/tempdir cleanup, preserve COGNITIVE_WARNING token and FiMcpError in onStdoutLine"
+    },
+    {
+      "sha": "9e36e6b761d4a8c963966409c4868079eed41570",
+      "sha7": "9e36e6b",
+      "parents": [
+        "a8ba1cd"
+      ],
+      "date": "2026-12-28T10:28:06+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): strict sqlite filename regex and disk-spooled zero-RAM-buffer bridge"
+    },
+    {
+      "sha": "a8ba1cd2e0f59876554b3a9016f92953718bfd19",
+      "sha7": "a8ba1cd",
+      "parents": [
+        "49a134b"
+      ],
+      "date": "2026-12-28T10:06:35+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): support FI_MCP_JOBS_DB_NAME=fractal_jobs.sqlite, fail-closed stream errors, 64KiB line-streamed bridge"
+    },
+    {
+      "sha": "49a134b98874b52b285239dd941a2787f9f2be11",
+      "sha7": "49a134b",
+      "parents": [
+        "14c6fc2"
+      ],
+      "date": "2026-12-28T07:21:02+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(supervisor): prepend acpBin and ripwireBin dirs to child PATH"
+    },
+    {
+      "sha": "14c6fc255fa4ccd59fb8ecb56b997aa0e06f84d8",
+      "sha7": "14c6fc2",
+      "parents": [
+        "459f749"
+      ],
+      "date": "2026-12-28T07:14:50+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(supervisor): forward canonical FASB/FISB AU+Semantica env vars and preserve stallCode error token"
+    },
+    {
+      "sha": "459f7498909137f1fab909b42ddaf3e6b539140a",
+      "sha7": "459f749",
+      "parents": [
+        "051580d"
+      ],
+      "date": "2026-12-28T07:02:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): include canonical FISB verdict statuses FIC_ALIGNED and COGNITIVE_WARNING in KNOWN_VERDICT_STATUSES"
+    },
+    {
+      "sha": "051580de3b189f74e19522f4b587fc1a7abda8ee",
+      "sha7": "051580d",
+      "parents": [
+        "281585d"
+      ],
+      "date": "2026-12-28T06:44:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): close C1-F1..F4 (protected write roots, fail-closed quote_sha256, FI_MCP_ARTIFACT_CORRUPT, scoped flag_yaml firewall) and forward FASB_RIPWIRE_BIN"
+    },
+    {
+      "sha": "281585d54daafc8f4990e4997a97e1acd21518cf",
+      "sha7": "281585d",
+      "parents": [
+        "6e1402d"
+      ],
+      "date": "2026-12-28T06:22:02+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): scope YAML path firewall to explicit paths and accept scored CLI summary envelopes"
+    },
+    {
+      "sha": "6e1402d8fbe22e9273192d3fc989414c81a527ad",
+      "sha7": "6e1402d",
+      "parents": [
+        "89cd493"
+      ],
+      "date": "2026-12-28T05:49:41+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): enforce uniform !st.ok substrate preflight across all 12 substrates including fac/fic"
+    },
+    {
+      "sha": "89cd493fb1f4e073ef73013f0193a043414181ff",
+      "sha7": "89cd493",
+      "parents": [
+        "cd5e063"
+      ],
+      "date": "2026-12-28T05:33:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close ARG Macro findings (strict CLI summary envelope + 1x final verdict guard, preserve NDJSON_PROTOCOL_CORRUPT token, catch dotfile YAML paths, exact preflight error tokens)"
+    },
+    {
+      "sha": "cd5e06350348aa6005f277d88caf4150e74965fa",
+      "sha7": "cd5e063",
+      "parents": [
+        "7890bd5"
+      ],
+      "date": "2026-12-28T04:32:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): close all 8 C1 findings (30s cached health preflight in dispatchTool, FI_MCP_TIMEOUT_EXCEEDED signal/stall normalization, embedded YAML token scan, structured error tokens, SOPK floor, HARD_DENY -Infinity, zero bare catches, 12-substrate SKILL.md)"
+    },
+    {
+      "sha": "7890bd5d746f4ad2a165efafdc61ac117192113c",
+      "sha7": "7890bd5",
+      "parents": [
+        "b8e863d"
+      ],
+      "date": "2026-12-28T02:01:42+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): tighten isFinalVerdictJson schema allowlist to block arbitrary status/verdict NDJSON bypass"
+    },
+    {
+      "sha": "b8e863d3863642cd903d868c80edcee0a011ab58",
+      "sha7": "b8e863d",
+      "parents": [
+        "4e73b85"
+      ],
+      "date": "2026-12-28T01:01:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(supervisor): allow valid final JSON verdict line while failing closed on corrupt NDJSON"
+    },
+    {
+      "sha": "4e73b850678b8d798995756904379455f690c66f",
+      "sha7": "4e73b85",
+      "parents": [
+        "4e8c9b8"
+      ],
+      "date": "2026-12-28T00:48:06+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(tests): align runRipwireBlast and runFiaSolve call signatures in l1_sandbox_runtime"
+    },
+    {
+      "sha": "4e8c9b82effd8971687a044abc1debed2ea1dc46",
+      "sha7": "4e8c9b8",
+      "parents": [
+        "7cfbe31"
+      ],
+      "date": "2026-12-28T00:46:18+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(supervisor): reserve audit capacity slot before awaits and preserve REMEDIATION_REQUIRED token"
+    },
+    {
+      "sha": "7cfbe31181ff98950ea562f2d8463d90cd4d04bb",
+      "sha7": "7cfbe31",
+      "parents": [
+        "cbff366"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): guard JSON.parse in fta_fia_bridge fail-closed and align supervisor error token MCP_SUPERVISOR_STREAM_ERROR"
+    },
+    {
+      "sha": "cbff366463382ae3de1da3e173b39a735b14fd65",
+      "sha7": "cbff366",
+      "parents": [
+        "ed10017"
+      ],
+      "date": "2026-12-27T20:13:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r1): fail closed on corrupt NDJSON in supervisor, cap bridge stream + emit FTA_BRIDGE_IDLE_STALL, bump cold-start health margin, remove st5 mock doubles"
+    },
+    {
+      "sha": "ed100175d68334bace7ae5acd63aa3e9ff4025c4",
+      "sha7": "ed10017",
+      "parents": [
+        "4f4e34b"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy): log stream cleanup errors in st5 verifier instead of empty catches"
+    },
+    {
+      "sha": "4f4e34bc0deb9927e96906ee9ea579f52227b192",
+      "sha7": "4f4e34b",
+      "parents": [
+        "6047a37"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "FractalIntelMCP-v1.1.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(fractal-intel-mcp): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "6047a3704166c94ec10d3bd2ccd239b8bd205634",
+      "sha7": "6047a37",
+      "parents": [
+        "2e9661a"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fractal-intel-mcp): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "2e9661a464753edacc718b98e738c24d3097cb85",
+      "sha7": "2e9661a",
+      "parents": [
+        "50b2a9d"
+      ],
+      "date": "2026-12-27T01:12:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): resolve each home binary independently under partially-mounted isolated HOME"
+    },
+    {
+      "sha": "50b2a9d1437690dc40096f6343d512ddcff2b923",
+      "sha7": "50b2a9d",
+      "parents": [
+        "a0287f9"
+      ],
+      "date": "2026-12-27T01:08:20+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): pass sandboxed stateDir --db and FIA_FTA_CORE_BIN to fia-engine health probe"
+    },
+    {
+      "sha": "a0287f9af34cfde34a5f77e1bdc62ab1a04e5ab0",
+      "sha7": "a0287f9",
+      "parents": [
+        "f19eca0"
+      ],
+      "date": "2026-12-27T00:55:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): isolate-HOME workspace/state path resolution and explicit catch diagnostics"
+    },
+    {
+      "sha": "f19eca081c8b7f272225237123289b0d13fcf168",
+      "sha7": "f19eca0",
+      "parents": [
+        "8774011"
+      ],
+      "date": "2026-12-26T23:46:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): pass --ndjson to fasb/fisb audit and triage for live FractalStreamEvent.v1 heartbeats"
+    },
+    {
+      "sha": "87740118627e5a352893fa43b09f40366df8987a",
+      "sha7": "8774011",
+      "parents": [
+        "858510f"
+      ],
+      "date": "2026-12-26T23:24:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(mcp): migrate IPC to @fac/brain-core watchdogs, async WAL, ripwire --json, and symlink @fac/dataset"
+    },
+    {
+      "sha": "858510f700b8fc1f3bb3084f024f8172caf5c294",
+      "sha7": "858510f",
+      "parents": [
+        "e0fee8e"
+      ],
+      "date": "2026-12-26T18:26:13+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(mcp): align triage/seal default timeouts (180s/120s) with schema and return ok=true on SHIP_BLOCKED fasb inspect"
+    },
+    {
+      "sha": "e0fee8eec3c41809903b496e98f486731b56548f",
+      "sha7": "e0fee8e",
+      "parents": [
+        "8aa6fbc"
+      ],
+      "date": "2026-12-24T00:48:05+03:00",
+      "token": "",
+      "tags": [
+        "Fractal-Intel-MCP-v1.0.1-FATE-v3.13-Verified"
+      ],
+      "subject": "test(fractal-intel-mcp): execute all 12 src/*.ts modules and live tools/call RPC dispatch in bwrap with zero typeof placeholders"
+    },
+    {
+      "sha": "8aa6fbc67feeaa9a8f5c5536f5de35f55e593628",
+      "sha7": "8aa6fbc",
+      "parents": [
+        "7173e91"
+      ],
+      "date": "2026-12-24T00:32:51+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): add --help/--version CLI flags, ignore .codegraph, add unfiltered bwrap tests and Stage 1.5 PBT invariants"
+    },
+    {
+      "sha": "7173e91073943cfd682a3a81c5c4f302ffb772ca",
+      "sha7": "7173e91",
+      "parents": [
+        "7023b22"
+      ],
+      "date": "2026-12-23T23:11:28+03:00",
+      "token": "",
+      "tags": [
+        "Fractal-Intel-MCP-v1.0-FATE-v2.2-PhaseZ-Unlocked"
+      ],
+      "subject": "fix(fractal-intel-mcp): restore 360000ms outer bun test timeout on live L3 suites (Lock-21 macro regression fix)"
+    },
+    {
+      "sha": "7023b2235016a52445a931188efccbff0f0ebf4a",
+      "sha7": "7023b22",
+      "parents": [
+        "e28c21d"
+      ],
+      "date": "2026-12-23T20:44:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fractal-intel-mcp): split live sealed audits into l3_live_audits.test.ts (<165s/suite)"
+    },
+    {
+      "sha": "e28c21d7b4bc8689c6cac2606f79ac60ae893617",
+      "sha7": "e28c21d",
+      "parents": [
+        "b07177e"
+      ],
+      "date": "2026-12-23T20:40:57+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fractal-intel-mcp): close C1-01/C1-02/C1-03/C1-05 (real sealed audits, 12/12 bwrap cov, dead fixture)"
+    },
+    {
+      "sha": "b07177eda444fa2166c5dc576a7249b9a1890487",
+      "sha7": "b07177e",
+      "parents": [
+        "b12bc2b"
+      ],
+      "date": "2026-12-23T20:18:01+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fractal-intel-mcp): exercise live positive MCP stdio paths in L3 (closes D-03)"
+    },
+    {
+      "sha": "b12bc2bf1cfeec54975bd8e989fec4a0704a161e",
+      "sha7": "b12bc2b",
+      "parents": [
+        "e7bb846"
+      ],
+      "date": "2026-12-23T19:38:59+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fractal-intel-mcp): guard non-object JSON-RPC frames and multiline/URI YAML scans (MF-01, MF-02)"
+    },
+    {
+      "sha": "e7bb846ae7668ce34504446ceb5288c5fb269ef9",
+      "sha7": "e7bb846",
+      "parents": [],
+      "date": "2026-12-23T19:28:37+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fractal-intel-mcp): initial verified v1.0.0 release (16 fi_* tools, fasb v9 FRACTAL_VERIFIED, fisb FIC_ALIGNED)"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "956b97ff95e4c5fe",
+      "bytes": "164215"
+    },
+    {
+      "file": "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png",
+      "sha16": "f4cb849f8e9712b6",
+      "bytes": "65960"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "f4cb849f8e9712b6",
+      "bytes": "65960"
+    }
+  ],
+  "codegraphStats": null,
+  "mermaidDag": "flowchart TD\n  c_05a76c6[\"05a76c6 \u00b7 05a76c6\"]\n  c_994ea9c[\"994ea9c \u00b7 994ea9c\"]\n  c_939bf6b[\"939bf6b \u00b7 939bf6b\"]\n  c_4d83dad[\"4d83dad \u00b7 4d83dad\"]\n  c_98d28a3[\"98d28a3 \u00b7 98d28a3\"]\n  c_a505cf5[\"a505cf5 \u00b7 a505cf5\"]\n  c_da6aa44[\"da6aa44 \u00b7 da6aa44\"]\n  c_a6d6a99[\"a6d6a99 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_0608273[\"0608273 \u00b7 0608273\"]\n  c_3f39d4c[\"3f39d4c \u00b7 3f39d4c\"]\n  c_35271b0[\"35271b0 \u00b7 35271b0\"]\n  c_dfd1ed5[\"dfd1ed5 \u00b7 dfd1ed5\"]\n  c_792de44[\"792de44 \u00b7 792de44\"]\n  c_d679587[\"d679587 \u00b7 d679587\"]\n  c_099c0ca[\"099c0ca \u00b7 099c0ca\"]\n  c_e27a94b[\"e27a94b \u00b7 e27a94b\"]\n  c_88636e6[\"88636e6 \u00b7 88636e6\"]\n  c_53fe60b[\"53fe60b \u00b7 53fe60b\"]\n  c_7f1fc31[\"7f1fc31 \u00b7 7f1fc31\"]\n  c_2249e4d[\"2249e4d \u00b7 FractalStack-v2.4.0-RealWorldDogfood-PBT-Ant\"]\n  c_05a76c6 --> c_994ea9c\n  c_994ea9c --> c_939bf6b\n  c_939bf6b --> c_4d83dad\n  c_4d83dad --> c_98d28a3\n  c_98d28a3 --> c_a505cf5\n  c_a505cf5 --> c_da6aa44\n  c_da6aa44 --> c_a6d6a99\n  c_a6d6a99 --> c_0608273\n  c_0608273 --> c_3f39d4c\n  c_3f39d4c --> c_35271b0\n  c_35271b0 --> c_dfd1ed5\n  c_dfd1ed5 --> c_792de44\n  c_792de44 --> c_d679587\n  c_d679587 --> c_099c0ca\n  c_099c0ca --> c_e27a94b\n  c_e27a94b --> c_88636e6\n  c_88636e6 --> c_53fe60b\n  c_53fe60b --> c_7f1fc31\n  c_7f1fc31 --> c_2249e4d\n  br_main([\"branch: main\"]) -.-> c_2249e4d"
+}

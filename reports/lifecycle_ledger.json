@@ -1,0 +1,16 @@
+{
+  "project": "fractal-intel-mcp",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "335b4783f38ddea9dfd259e5615fb403837de67f538505c2a6a1da7472d9a8d4",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fractal-intel-mcp/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fractal-intel-mcp/fractal-intel-mcp_crash_test_dossier.md",
+  "pb1_hmac": "pb1:d8f00b57358dc53a8f4a5a56d3cf9437a23cc38426e4086179b626947e313c46",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-28T12:49:24Z",
+  "hmac_sig": "cf2:47f3bef44e9de4d48313fe6b7ffe8f02f0ae1a94617f191091263bfa92d353d2",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fractal-intel-mcp/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fractal-intel-mcp/c2_receipt.json"
+}

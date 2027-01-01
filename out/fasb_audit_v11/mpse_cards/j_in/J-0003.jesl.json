@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0003",
+  "claimSource": "src/job_store.ts:1",
+  "targetFiles": [
+    "src/job_store.ts",
+    "src/brain_job_supervisor.ts"
+  ],
+  "claimText": "job_store.ts runs PRAGMA busy_timeout=15000 before journal_mode=WAL and quick_check, and persists fi_jobs RUNNING rows for async fasb/fisb audits (H2 Law).",
+  "boundAxioms": [
+    "FAC-AX-11",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0959
+}

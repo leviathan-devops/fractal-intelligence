@@ -1,0 +1,383 @@
+{
+  "schema": "GraphifyBugs.v1",
+  "targetDir": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "filesScanned": 12,
+  "nodes": [
+    "src/brain_job_supervisor.ts",
+    "src/canon_reader.ts",
+    "src/contracts.ts",
+    "src/fac_sdk_bridge.ts",
+    "src/fta_fia_bridge.ts",
+    "src/job_store.ts",
+    "src/mcp_server.ts",
+    "src/output_firewall.ts",
+    "src/rg_ripwire_bridge.ts",
+    "src/runtime_layers.ts",
+    "src/substrate_health.ts",
+    "src/tool_validator.ts"
+  ],
+  "edges": [
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 17,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/job_store.ts",
+      "line": 18,
+      "importSpec": "./job_store",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/output_firewall.ts",
+      "line": 19,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/brain_job_supervisor.ts",
+      "target": "src/tool_validator.ts",
+      "line": 20,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/canon_reader.ts",
+      "target": "src/contracts.ts",
+      "line": 8,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/canon_reader.ts",
+      "target": "src/output_firewall.ts",
+      "line": 9,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fac_sdk_bridge.ts",
+      "target": "src/contracts.ts",
+      "line": 32,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fac_sdk_bridge.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 38,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fac_sdk_bridge.ts",
+      "target": "src/output_firewall.ts",
+      "line": 39,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fta_fia_bridge.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/fta_fia_bridge.ts",
+      "target": "src/tool_validator.ts",
+      "line": 15,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/job_store.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/mcp_server.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/mcp_server.ts",
+      "target": "src/runtime_layers.ts",
+      "line": 14,
+      "importSpec": "./runtime_layers",
+      "kind": "imports"
+    },
+    {
+      "source": "src/output_firewall.ts",
+      "target": "src/contracts.ts",
+      "line": 13,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/rg_ripwire_bridge.ts",
+      "target": "src/contracts.ts",
+      "line": 11,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/rg_ripwire_bridge.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 12,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/rg_ripwire_bridge.ts",
+      "target": "src/tool_validator.ts",
+      "line": 13,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/brain_job_supervisor.ts",
+      "line": 7,
+      "importSpec": "./brain_job_supervisor",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/canon_reader.ts",
+      "line": 8,
+      "importSpec": "./canon_reader",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/fac_sdk_bridge.ts",
+      "line": 18,
+      "importSpec": "./fac_sdk_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 19,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/job_store.ts",
+      "line": 20,
+      "importSpec": "./job_store",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/output_firewall.ts",
+      "line": 21,
+      "importSpec": "./output_firewall",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/rg_ripwire_bridge.ts",
+      "line": 22,
+      "importSpec": "./rg_ripwire_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/substrate_health.ts",
+      "line": 23,
+      "importSpec": "./substrate_health",
+      "kind": "imports"
+    },
+    {
+      "source": "src/runtime_layers.ts",
+      "target": "src/tool_validator.ts",
+      "line": 24,
+      "importSpec": "./tool_validator",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/canon_reader.ts",
+      "line": 9,
+      "importSpec": "./canon_reader",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/contracts.ts",
+      "line": 10,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/fac_sdk_bridge.ts",
+      "line": 11,
+      "importSpec": "./fac_sdk_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/substrate_health.ts",
+      "target": "src/fta_fia_bridge.ts",
+      "line": 12,
+      "importSpec": "./fta_fia_bridge",
+      "kind": "imports"
+    },
+    {
+      "source": "src/tool_validator.ts",
+      "target": "src/contracts.ts",
+      "line": 9,
+      "importSpec": "./contracts",
+      "kind": "imports"
+    }
+  ],
+  "entrypoints": [
+    "src/mcp_server.ts"
+  ],
+  "cycleDetected": false,
+  "cycleNodes": [],
+  "cycleEdges": [],
+  "communities": {
+    "comm-01-src": [
+      "src/brain_job_supervisor.ts",
+      "src/canon_reader.ts",
+      "src/contracts.ts",
+      "src/fac_sdk_bridge.ts",
+      "src/fta_fia_bridge.ts",
+      "src/job_store.ts",
+      "src/mcp_server.ts",
+      "src/output_firewall.ts",
+      "src/rg_ripwire_bridge.ts",
+      "src/runtime_layers.ts",
+      "src/substrate_health.ts",
+      "src/tool_validator.ts"
+    ]
+  },
+  "orphanNodes": [],
+  "blastSummary": {
+    "h1": 2,
+    "h2": 9,
+    "h3": 0,
+    "totalImpacted": 11
+  },
+  "bugAnnotations": [
+    {
+      "bugId": "BUG-0001",
+      "slug": "missing-valid-mask",
+      "category": "MISSING_VALID_MASK",
+      "hardVetoCode": "DEGENERATE_AXIS_VARIANCE",
+      "node": "src/runtime_layers.ts",
+      "lineStart": 70,
+      "lineEnd": 71,
+      "community": "comm-01-src",
+      "blastHops": {
+        "h1": 1,
+        "h2": 0,
+        "h3": 0
+      },
+      "notes": "Line src/runtime_layers.ts:70 inside 'packAuditPlanes' silently substitutes 0.0 for missing/null/None/NaN tensor inputs without tracking an explicit ValidMask (valid=false). Downstream cross-attention and variance math cannot distinguish genuine zero measurements from absent data, corrupting scoring across h1=1/h2=0/h3=0 downstream hops."
+    },
+    {
+      "bugId": "BUG-0002",
+      "slug": "semantic-spec-betrayal",
+      "category": "SEMANTIC_SPEC_BETRAYAL",
+      "hardVetoCode": "SCHEMA_MISMATCH",
+      "node": "src/fac_sdk_bridge.ts",
+      "lineStart": 287,
+      "lineEnd": 297,
+      "community": "comm-01-src",
+      "blastHops": {
+        "h1": 2,
+        "h2": 1,
+        "h3": 0
+      },
+      "notes": "The golden-24 tri-parity gate compares each non-reference runtime only against fac-ts and never compares fac-effect with fac-py. With fac-ts=0, fac-effect=+0.8e-9, and fac-py=-0.8e-9, the code records parity_max_diff=0.8e-9 and ok=true even though fac-effect and fac-py differ by 1.6e-9; the same omission exists for score and probability comparisons. Callers of fi_fac_query(mode='parity') therefore receive a false tri-parity assurance and FI_MCP_FAC_PARITY_DRIFT is not raised when true pairwise drift exceeds the 1e-9 tolerance."
+    },
+    {
+      "bugId": "BUG-0003",
+      "slug": "semantic-spec-betrayal",
+      "category": "SEMANTIC_SPEC_BETRAYAL",
+      "hardVetoCode": "SCHEMA_MISMATCH",
+      "node": "src/rg_ripwire_bridge.ts",
+      "lineStart": 92,
+      "lineEnd": 94,
+      "community": "comm-01-src",
+      "blastHops": {
+        "h1": 1,
+        "h2": 1,
+        "h3": 0
+      },
+      "notes": "BUILD-MPSE-01 requires rg_ripwire_bridge.ts to filter raw NUL bytes (\\x00) before JSON parsing, but runRgSearch feeds every raw rg output line straight into JSON.parse at line 94 and only checks for NUL after decoding lineText at line 109. If rg stdout contains a raw NUL byte, JSON.parse throws an uncaught SyntaxError that propagates out of runRgSearch and surfaces as FI_MCP_INTERNAL_ERROR instead of recording the file in binary_files_skipped and continuing. Every fi_rg_search call over binary/NUL-containing output is impacted."
+    },
+    {
+      "bugId": "BUG-0004",
+      "slug": "semantic-spec-betrayal",
+      "category": "SEMANTIC_SPEC_BETRAYAL",
+      "hardVetoCode": "SCHEMA_MISMATCH",
+      "node": "src/substrate_health.ts",
+      "lineStart": 171,
+      "lineEnd": 171,
+      "community": "comm-01-src",
+      "blastHops": {
+        "h1": 1,
+        "h2": 1,
+        "h3": 0
+      },
+      "notes": "BUILD-MPSE-01 and the spec's FAC_PARITY_TOLERANCE require parity drift <= 1e-9, but the fia_engine parity-check probe treats maxAbsDiff <= 1e-6 as healthy, loosening the bound by three orders of magnitude. A parity regression such as 5e-7 is 500x above the allowed tolerance yet fi_substrate_health reports the substrate healthy, producing a fail-open false green instead of FI_MCP_SUBSTRATE_DEGRADED. Callers relying on fi_substrate_health as the positive-control gate are impacted."
+    }
+  ],
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrixScore": "-Infinity",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "hardVetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "bmtcaTopArchetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "bmtcaMaxRisk": 0.999999950839215,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    },
+    "blastSummary": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0,
+      "totalImpacted": 11,
+      "orphanNodes": []
+    }
+  }
+}

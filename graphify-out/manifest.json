@@ -1,0 +1,176 @@
+{
+  "bin/fractal-intel-mcp": {
+    "mtime": 1798451092.5424523,
+    "seen": 1798663633.1961672,
+    "ast_hash": "272b9ab5c181a7aaaab419a4a71e4585",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798316196.2716198,
+    "seen": 1798376677.4638782,
+    "ast_hash": "d3c790d5f3a459fd51281053eab2871e",
+    "semantic_hash": ""
+  },
+  "scripts/deploy_mcp.sh": {
+    "mtime": 1798038796.8465595,
+    "seen": 1798376677.463879,
+    "ast_hash": "b3323360f549744960d945f32359dd19",
+    "semantic_hash": ""
+  },
+  "src/brain_job_supervisor.ts": {
+    "mtime": 1798594567.3983839,
+    "seen": 1798663633.196174,
+    "ast_hash": "2c10ed97772c09c9ee9258687e784676",
+    "semantic_hash": ""
+  },
+  "src/canon_reader.ts": {
+    "mtime": 1798040188.0754824,
+    "seen": 1798376677.4638808,
+    "ast_hash": "f5a5888fd89a19e01b191d4b8b6f6690",
+    "semantic_hash": ""
+  },
+  "src/contracts.ts": {
+    "mtime": 1798594572.538476,
+    "seen": 1798663633.1961763,
+    "ast_hash": "e059f2416271a7f016acdecb3b577c79",
+    "semantic_hash": ""
+  },
+  "src/fac_sdk_bridge.ts": {
+    "mtime": 1798594565.0913424,
+    "seen": 1798663633.1961775,
+    "ast_hash": "bd42383f5f34b9f4eca0dd0636e8014f",
+    "semantic_hash": ""
+  },
+  "src/fta_fia_bridge.ts": {
+    "mtime": 1798595664.288029,
+    "seen": 1798663633.1961784,
+    "ast_hash": "1f7a9eea76815a76dfc8be89031865b1",
+    "semantic_hash": ""
+  },
+  "src/job_store.ts": {
+    "mtime": 1798595674.7902305,
+    "seen": 1798663633.1961792,
+    "ast_hash": "b75cdc25a8a7e108e0685c2778bd4b13",
+    "semantic_hash": ""
+  },
+  "src/mcp_server.ts": {
+    "mtime": 1798451090.359407,
+    "seen": 1798663633.1961799,
+    "ast_hash": "92948cde6000ae819fca20618cb659cd",
+    "semantic_hash": ""
+  },
+  "src/output_firewall.ts": {
+    "mtime": 1798589950.9954484,
+    "seen": 1798663633.196181,
+    "ast_hash": "01c9e9511f71d61655238dbcba75a5da",
+    "semantic_hash": ""
+  },
+  "src/rg_ripwire_bridge.ts": {
+    "mtime": 1798594570.0454311,
+    "seen": 1798663633.1961818,
+    "ast_hash": "9c49ff092cdf58179a25cd6067abe5b3",
+    "semantic_hash": ""
+  },
+  "src/runtime_layers.ts": {
+    "mtime": 1798566083.0985844,
+    "seen": 1798663633.1961823,
+    "ast_hash": "1276adcfccb2402ecddcfa430a2185e9",
+    "semantic_hash": ""
+  },
+  "src/substrate_health.ts": {
+    "mtime": 1798589957.1155672,
+    "seen": 1798663633.1961832,
+    "ast_hash": "e30ff23897017ed163197f52a20d469c",
+    "semantic_hash": ""
+  },
+  "src/tool_validator.ts": {
+    "mtime": 1798595663.6400166,
+    "seen": 1798663633.196184,
+    "ast_hash": "4db2234a7e90742b94668208bc85f7de",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fractal_intel_mcp_invariants.pbt.ts": {
+    "mtime": 1798571609.0922258,
+    "seen": 1798663633.1961846,
+    "ast_hash": "4ddf349cdb8eebce4b5da2e4caa51f5e",
+    "semantic_hash": ""
+  },
+  "testing/st/st5_live_mcp_and_stack.ts": {
+    "mtime": 1798458519.2758136,
+    "seen": 1798663633.1961854,
+    "ast_hash": "c906892a23aa41ac42858b1bc814a83c",
+    "semantic_hash": ""
+  },
+  "tests/l1_fac_firewall_wal.test.ts": {
+    "mtime": 1798574528.8087971,
+    "seen": 1798663633.196186,
+    "ast_hash": "aa652e862b740a4d8c8eb39bb4fdf3db",
+    "semantic_hash": ""
+  },
+  "tests/l1_sandbox_runtime.test.ts": {
+    "mtime": 1798426171.482879,
+    "seen": 1798663633.1961868,
+    "ast_hash": "56ec6519c8dc62abcfbd6d7f25473897",
+    "semantic_hash": ""
+  },
+  "tests/l2_stdio_wire_16tools.test.ts": {
+    "mtime": 1798574529.9268253,
+    "seen": 1798663633.1961877,
+    "ast_hash": "478c4812f39634c8309f9bd648269422",
+    "semantic_hash": ""
+  },
+  "tests/l3_live_audits.test.ts": {
+    "mtime": 1798574531.134856,
+    "seen": 1798663633.1961882,
+    "ast_hash": "6ea31eeec6d1250bb43ff629572142f9",
+    "semantic_hash": ""
+  },
+  "tests/l3_live_substrates.test.ts": {
+    "mtime": 1798056574.3055975,
+    "seen": 1798376677.4638987,
+    "ast_hash": "e18d1e3127a8357762fc9fc69d8cf0b2",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1798038729.5250137,
+    "seen": 1798376677.4638994,
+    "ast_hash": "532b648b8e00d2620963193ce4e0b00c",
+    "semantic_hash": ""
+  },
+  "skill/SKILL.md": {
+    "mtime": 1798458516.0547578,
+    "seen": 1798663633.1961932,
+    "ast_hash": "aba91fc656770d544dad5ed0b4753ad7",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1798597612.7104518,
+    "seen": 1798663633.1961915,
+    "ast_hash": "a87017c30aeb0649246370730a344f4c",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1798597612.564176,
+    "seen": 1798663633.1961923,
+    "ast_hash": "cf83a790f2d111f7f51c67d0b58ab2ad",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png": {
+    "mtime": 1798483149.121278,
+    "seen": 1798663633.196194,
+    "ast_hash": "30b3bfcc468140cc1e1807e487513428",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png": {
+    "mtime": 1798597491.0401955,
+    "seen": 1798663633.1961946,
+    "ast_hash": "1b6b8c586f337635a42f89c27486389b",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1798597491.0401955,
+    "seen": 1798663633.1961954,
+    "ast_hash": "1b6b8c586f337635a42f89c27486389b",
+    "semantic_hash": ""
+  }
+}

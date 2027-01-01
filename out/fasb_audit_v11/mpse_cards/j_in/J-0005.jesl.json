@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0005",
+  "claimSource": "src/fac_sdk_bridge.ts:1",
+  "targetFiles": [
+    "src/fac_sdk_bridge.ts",
+    "src/fta_fia_bridge.ts"
+  ],
+  "claimText": "fi_fac_eval executes in-process @fac/core with FAC_PARITY_TOLERANCE=1e-9; fi_fta_eval maps vetoes to -Infinity and HARD_DENY, never shadow regex math (AP-01).",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-04"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1001
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "FD-1 Stdio Isolation, Zero-Shadow Execution & WAL-Bounded Audits",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FCP-01 · FD-1 Stdio Isolation & Zero-Shadow Execution",
+  "jesl_guard": "HARD_DENY",
+  "csa_ref": "fractal-intel-mcp",
+  "tldr": "One persistent Bun MCP process keeps FD 1 pure JSON-RPC 2.0 while children run piped, long audits detach into runs.sqlite WAL, and FAC math runs in-process with zero shadow classes.",
+  "impulse_root_cured": "CLI-wrapper theatre: inheriting child stdio, blocking the stdio loop on long audits, regex-reimplementing FAC/FTA math, or swallowing dead substrates into empty arrays.",
+  "anchor": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:1",
+  "companion_md": "BUILD-MPSE-01.md",
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9072751388888889,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "risk_prob": 0.0053,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    }
+  }
+}

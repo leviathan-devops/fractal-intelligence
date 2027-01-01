@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0005",
+  "claimSource": "src/output_firewall.ts:1",
+  "targetFiles": [
+    "src/output_firewall.ts",
+    "src/tool_validator.ts"
+  ],
+  "claimText": "output_firewall.ts enforces YAML_FORBIDDEN and the 32 KB inline cap with file:// artifact pointers; tool_validator.ts rejects unsafe paths, YAML extensions, and invalid args.",
+  "boundAxioms": [
+    "FAC-AX-02",
+    "FAC-AX-11"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1394
+}

@@ -1,0 +1,9 @@
+{
+  "sessionId": "ses_d5c07b06affeC12x4uDM5w66EO",
+  "turnIndex": 1,
+  "durationMs": 84751,
+  "model": "opencode-go/deepseek-v4.1-flash#high",
+  "mpseLines": 164,
+  "acpDistilledCardsCount": 12,
+  "repairAttempted": false
+}

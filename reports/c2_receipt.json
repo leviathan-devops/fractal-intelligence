@@ -1,0 +1,96 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T12:49:24Z",
+  "repo_root_sha": "1cf40dc7377392591dbef9d4",
+  "tree_sha256": "335b4783f38ddea9dfd259e5615fb403837de67f538505c2a6a1da7472d9a8d4",
+  "pb1_hmac": "pb1:d8f00b57358dc53a8f4a5a56d3cf9437a23cc38426e4086179b626947e313c46",
+  "evidence_manifest": {
+    "total_files": 163,
+    "inlined_files": 51,
+    "un_inlined_files": 112
+  },
+  "role": "C2",
+  "session_id": "ses_d434dfffaffeEMluirpYvnOH17",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 10,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 46.48,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "id": "C2-LIVE-CONSUMER-16OF16",
+        "evidence": "mcp_16tool_coverage.json lines 2-4, 5-86 (read directly): tools_listed=16, positive_tools_invoked=16, positive_tools_ok=16; every fi_* tool returned ok=true with null error_token via live JSON-RPC 2.0 stdio to bun run /workspace/src/mcp_server.ts.",
+        "detail": "Genuine live MCP consumer execution confirmed across all 16 tools; no short-circuit or mock path. fi_substrate_health returned healthy=true with failed_substrates=[] (12/12 probes per probe stdout T01)."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2-REAL-SUBSTRATES-AND-SEALED-BINARIES",
+        "evidence": "exported artifacts/fi-fasb-1798461516150-a5c07b/audit_receipt.json (ACP sessionId ses_d4356ffb0ffe2ynU3yjx9BqOfG, sopk8090Calls=2, ripwireCalls=1, verdict FRACTAL_VERIFIED matrixScore=0.9635, 5 stage0 cards) and artifacts/fi-fisb-1798461521164-fcc04c/audit_receipt.json (ACP sessionId ses_d4356ec65ffe7UxVb4S58CDa3f, arsumbrisCardsLoaded=15, jeslCanonCardsLoaded=102, mpseCanonCardsLoaded=113, verdict FIC_ALIGNED matrixScore=0.9271); claim_graph.json has 15 canon axiom nodes + 7 claim nodes with 23 edges and 0 violatedClaims.",
+        "detail": "Real sealed fasb/fisb binaries + live :8090 SOPK + live opencode acp sessions + real AU/JESL/MPSE corpus cards. Not fabricated summaries: receipts carry full stage0 cards, SOPK probabilities, INFERENCE/validMask, and on-disk session lineage."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2-ADVERSARIAL-FAULT-PROBES",
+        "evidence": "fault_fta_hard_veto.json lines 1-22 (ok=false, error_token FI_MCP_FTA_HARD_VETO, action HARD_DENY, score '-Infinity'); fault_mcp_transport_stall.json lines 1-39 (status TIMEOUT, error_token STREAM_IDLE_STALL_DETECTED, pid 1376, pid_alive false, exit_code 143, events session advancing 15001ms idle then reaping PGID); mcp_16tool_coverage.json lines 87-118 (6 negative calls: FI_MCP_FTA_HARD_VETO, FI_MCP_RUN_NOT_FOUND, FI_MCP_UNKNOWN_TOOL, FI_MCP_INVALID_INPUT, FI_MCP_PATH_OUT_OF_BOUNDS x2).",
+        "detail": "Fail-closed typed error tokens verified for hard veto, unknown tool, invalid args, missing run, path escape (/etc/shadow), protected canon write (/fate-data/KNOWLEDGE_GRAPHS/evil_out), and a real MCP-transport stall fixture where the detached PGID is reaped and persisted as TIMEOUT."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2-WAL-SQLITE-ORGANIC",
+        "evidence": "Phase-B receipt sqlite_audit: fractal_jobs.sqlite exists, quick_check='ok', fi_jobs=3, fi_job_events=38 (total_rows=43), plus two organically persisted artifacts/*/aether_runs.sqlite; exported manifest lists fractal_jobs.sqlite + -wal/-shm and fault_mcp_transport_stall.json.",
+        "detail": "Non-empty organic sandbox SQLite persistence confirmed: 2 DONE jobs with receipt_path plus 1 TIMEOUT/STREAM_IDLE_STALL_DETECTED row matching the stall fault, 38 append-only event rows. host_sqlite_leak_detected=false, leaked_paths=[], empty_or_corrupt_detected=false."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2-PBT-AND-NO-UNIT-THEATER",
+        "evidence": "pbt_receipt.json (read directly, lines 1-18): PBT_PASS, 4 properties, 173 trials, 4/4 mutants caught, chainValid=true, hmac_sig pbt1:7612..., skipped=false; testing/pbt/fractal_intel_mcp_invariants.pbt.ts (read lines 1-252) imports real production modules (fac_sdk_bridge, output_firewall, tool_validator, mcp_server, contracts) with FastCheck arbitraries and 4 mutation probes; grep of src/ found zero pytest/bun test/vitest/unittest/describe/it/test framework invocations; exec_audit_cmds contains no bun test.",
+        "detail": "No unit-test substitution detected. Proof surface is live MCP stdio probes + PBT with mutation probes + container receipts. tests/ files exist in repo but are not cited as proof in the receipt."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2-ISOLATION-AND-HOST-HYGIENE",
+        "evidence": "Receipt: bwrap_isolated=true, seccomp_armed=true, audit_pipe_write_only=true, partial_home_mount=false, zombie_pids_leaked=0, host_telemetry mcp_proc_delta=0, swap_delta_mib=-331.6, gpu_vram delta 0, kill_trips=0; static_preflight swallows=0, tr19 hard_hits=0, ast_coverage hit 12/12 required files, missed=[].",
+        "detail": "Zero host leakage and zero swallowed errors; contract/limits honored. net_unshared=false is disclosed and required for live :8090 + opencode acp reachability (credentials staged from /fate-data/opencode_config inside the sandbox, chmod 0600), not a host mount leak."
+      },
+      {
+        "severity": "LOW",
+        "id": "C2-L7-DEEP-PARITY-NOT-EXERCISED",
+        "evidence": "Phase-B probe_cmd: call_tool(3, 'fi_substrate_health', {'deep_parity': False}); blueprint section 8 L7 specifies fi_substrate_health(deep_parity=true) (12/12).",
+        "detail": "Deep parity path (FAC tri-parity <=1e-9 over the live MCP wire) was not exercised in this Phase-B run; the 12-probe substrate health still passed 12/12 with deep_parity=false. Non-blocking coverage note, not a failure of the 16-tool live verification."
+      },
+      {
+        "severity": "LOW",
+        "id": "C2-FASB-BLAST-EMPTY-SEED-BUNDLE",
+        "evidence": "Probe stdout T09: 'T09_FASB_BLAST: True 0' (seedCount=0) against staged /fate-data/wave0_truth_gate_fasb; brain_job_supervisor.ts lines 850-898 runFasbBlast is real (receipt + graphify_bugs.json existence and JSON validation, piped fasb blast/inspect, fail-closed tokens).",
+        "detail": "fi_fasb_blast executed the real fasb binary and validated a genuine receipt bundle, but the staged bundle had zero seeded bugs, so non-zero H1/H2/H3 blast propagation was not exercised through this path."
+      },
+      {
+        "severity": "LOW",
+        "id": "C2-MINIMAL-AUDIT-TARGET-FIXTURE",
+        "evidence": "artifacts/fi-fasb-1798461516150-a5c07b/audit_receipt.json: totalProdFiles=1, atomicBugs=[], blastSummary all zeros, dogfoodProof.status='UNMEASURED_STATIC_TRIAGE'; artifacts/fi-fisb-.../audit_receipt.json target=mini_spec.md, atomicBugs=[].",
+        "detail": "Sealed audit runs targeted a minimal 1-file sample_target fixture, so the pipeline path (ACP, SOPK, FMP/DecisionMatrix) is genuinely executed but defect-detection depth and non-zero blast propagation are not stressed; the audits are clean-path runs rather than defect-rich real-repo audits."
+      }
+    ],
+    "summary": "PASS. Independently read primary disk artifacts (mcp_16tool_coverage.json, fault_fta_hard_veto.json, fault_mcp_transport_stall.json, pbt_receipt.json, PBT spec source, both audit_receipts, claim_graph.json, runtime_layers.ts, brain_job_supervisor.ts, src grep) confirm: 16/16 fi_* tools executed live over JSON-RPC 2.0 stdio against real sealed binaries, live :8090 SOPK, and live opencode acp sessions (real session IDs, 15 AU + 102 JESL + 113 MPSE canon cards loaded); 7 adversarial fault controls returned typed fail-closed tokens including FTA HARD_DENY -Infinity, path escape, protected canon write, and a real MCP-transport stall persisting TIMEOUT/STREAM_IDLE_STALL_DETECTED with PGID reaped; exported WAL SQLite is non-empty (fi_jobs=3, fi_job_events=38, 2 DONE with receipt_path + 1 TIMEOUT); PBT 4 properties / 173 trials / 4-4 mutants / signed receipt with zero unit-test substitution; zero swallowed errors, zero host SQLite leak, zero leaked paths, zero zombie PIDs, AST coverage 12/12. Three low-severity coverage notes only (deep_parity=false vs blueprint L7, fasb blast seedCount=0 on staged bundle, minimal 1-file sample_target audit fixture) \u2014 none undermine the live dogfooding or fault-probe evidence."
+  },
+  "raw_tail": "mary disk artifacts (mcp_16tool_coverage.json, fault_fta_hard_veto.json, fault_mcp_transport_stall.json, pbt_receipt.json, PBT spec source, both audit_receipts, claim_graph.json, runtime_layers.ts, brain_job_supervisor.ts, src grep) confirm: 16/16 fi_* tools executed live over JSON-RPC 2.0 stdio against real sealed binaries, live :8090 SOPK, and live opencode acp sessions (real session IDs, 15 AU + 102 JESL + 113 MPSE canon cards loaded); 7 adversarial fault controls returned typed fail-closed tokens including FTA HARD_DENY -Infinity, path escape, protected canon write, and a real MCP-transport stall persisting TIMEOUT/STREAM_IDLE_STALL_DETECTED with PGID reaped; exported WAL SQLite is non-empty (fi_jobs=3, fi_job_events=38, 2 DONE with receipt_path + 1 TIMEOUT); PBT 4 properties / 173 trials / 4-4 mutants / signed receipt with zero unit-test substitution; zero swallowed errors, zero host SQLite leak, zero leaked paths, zero zombie PIDs, AST coverage 12/12. Three low-severity coverage notes only (deep_parity=false vs blueprint L7, fasb blast seedCount=0 on staged bundle, minimal 1-file sample_target audit fixture) \u2014 none undermine the live dogfooding or fault-probe evidence.\"\n}\n```",
+  "hmac_sig": "c2:6819725d073cbba6a287fc8b16c346ab0d14c955e29b47c5d886cb06a292f074"
+}

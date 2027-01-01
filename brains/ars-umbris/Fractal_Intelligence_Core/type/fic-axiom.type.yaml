@@ -1,0 +1,14 @@
+#: a dense first-principles W5/W4 AGI comprehension axiom card (Subconscious SSD — Chappie Consciousness Core)
+fields:
+  id: String
+  name: String
+  weight_tier: [W5, W4, W3]
+  importance_weight: String
+  relevance_score: String
+  memory_layer: [subconscious_ssd]
+  fcp_axis: String
+  jesl_guard: String
+  csa_ref: String
+  tldr: String
+  impulse_root_cured: String
+  anchor: String

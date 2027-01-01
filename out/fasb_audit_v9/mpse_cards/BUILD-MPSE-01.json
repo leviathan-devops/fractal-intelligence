@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "FD-1 Isolation, WAL Job Durability & Zero-Shadow Substrate Routing",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "FCP-AX-01",
+  "jesl_guard": "HARD_DENY",
+  "csa_ref": "fractal-intel-mcp",
+  "tldr": "One persistent Bun stdio MCP process keeps FD-1 pure JSON-RPC 2.0 while routing 16 fi_* tools to sealed FASB/FISB jobs, in-process @fac/core math, O_RDONLY canon, and deterministic FTA/FIA/rg/ripwire bridges.",
+  "impulse_root_cured": "Single-process shadow shortcut that inherits child stdout, reimplements FAC kernels or regex callers, shells opencode run/--print, emits YAML, or converts dead substrates into empty-array success.",
+  "anchor": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:1",
+  "companion_md": "BUILD-MPSE-01.md",
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9074238888888889,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "risk_prob": 0.0053,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    }
+  }
+}

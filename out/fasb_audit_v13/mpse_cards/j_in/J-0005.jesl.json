@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0005",
+  "claimSource": "src/output_firewall.ts:1",
+  "targetFiles": [
+    "src/output_firewall.ts",
+    "src/tool_validator.ts"
+  ],
+  "claimText": "output_firewall.ts (finalizeEnvelope) blocks .yaml/.yml/.jesl.md and frontmatter emission and spills payloads over 32768 bytes to file:// artifact URIs.",
+  "boundAxioms": [
+    "FAC-AX-07",
+    "FAC-AX-08"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0862
+}

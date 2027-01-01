@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:193",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "PRAGMA busy_timeout = 15000 executes before PRAGMA journal_mode = WAL and PRAGMA quick_check on every SQLite open, eliminating SQLITE_BUSY across parallel agent sessions.",
+  "boundAxioms": [
+    "FIC-AX-08"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.106,
+  "cardId": "C-0007"
+}

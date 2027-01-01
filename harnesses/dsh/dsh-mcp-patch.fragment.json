@@ -1,0 +1,27 @@
+[
+  {
+    "insert": [
+      {
+        "id": "mcp-server-fractal-intel",
+        "name": "@deepseek-ai/dsh-mcp-manager/server",
+        "config": {
+          "serverName": "fractal-intel",
+          "transport": "stdio",
+          "command": "bun",
+          "args": [
+            "run",
+            "$FRACTAL_HOME/src/mcp_server.ts"
+          ],
+          "env": {
+            "FI_MCP_STATE_DIR": "$FRACTAL_HOME/state/fractal-intel-mcp",
+            "FI_MCP_AU_DIR": "$FRACTAL_HOME/brains/ars-umbris",
+            "FI_MCP_SEMANTICA_DIR": "$FRACTAL_HOME/brains/semantica",
+            "FRACTAL_HOME": "$FRACTAL_HOME"
+          },
+          "startupTimeoutMs": 20000,
+          "toolCallTimeoutMs": 120000
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "$schema": "AtomicJeslBugCard.v2",
+  "bug_id": "BUG-0004",
+  "slug": "semantic-spec-betrayal",
+  "brain": "FASB",
+  "triage_lane": "RED_FLAG",
+  "severity": "HIGH",
+  "category": "SEMANTIC_SPEC_BETRAYAL",
+  "hard_veto_code": "SCHEMA_MISMATCH",
+  "file": "src/substrate_health.ts",
+  "line_start": 171,
+  "line_end": 171,
+  "symbol": "SubstrateHealthMonitor.check",
+  "quote_sha256": "e4cd694bf91327a8422df0607671402fc6f3979890d88a91388f03ba09dae664",
+  "ripwire_callers": [
+    "src/runtime_layers.ts:23"
+  ],
+  "ripwire_blast_hops": {
+    "h1": 1,
+    "h2": 1,
+    "h3": 0
+  },
+  "graphify_node_id": "node:src/substrate_health.ts::SubstrateHealthMonitor.check",
+  "graphify_community": "comm-01-src",
+  "cot_psychology_class": "semantic_spec_betrayal",
+  "violated_mpse_ids": [
+    "BUILD-MPSE-01",
+    "FAC-AX-11",
+    "FAC-AX-01"
+  ],
+  "notes": "BUILD-MPSE-01 and the spec's FAC_PARITY_TOLERANCE require parity drift <= 1e-9, but the fia_engine parity-check probe treats maxAbsDiff <= 1e-6 as healthy, loosening the bound by three orders of magnitude. A parity regression such as 5e-7 is 500x above the allowed tolerance yet fi_substrate_health reports the substrate healthy, producing a fail-open false green instead of FI_MCP_SUBSTRATE_DEGRADED. Callers relying on fi_substrate_health as the positive-control gate are impacted.",
+  "notes_author": "aether_acp",
+  "companion_md": "BUG-0004-semantic-spec-betrayal.md",
+  "jesl_verify_card": {
+    "$schema": "trident-workflow-v1",
+    "meta": {
+      "name": "verify-bug-0004-semantic-spec-betrayal",
+      "tier": 1,
+      "description": "Deterministic 0-LLM verification contract for BUG-0004 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/substrate_health.ts:171-171"
+    },
+    "nodes": [
+      {
+        "id": "n_anchor",
+        "type": "fta-input-transformer",
+        "config": {
+          "anchor": {
+            "kind": "stdout",
+            "id": "bug-0004-anchor",
+            "exitCode": 2,
+            "stdout": "SCHEMA_MISMATCH:src/substrate_health.ts:171-171:const ok = doc.ok === true && doc.matrixMatched === true && typeof doc.maxAbsDiff === \"number\" && doc.maxAbsDiff <= 1e-6;",
+            "forbiddenSubstrings": [
+              "SCHEMA_MISMATCH"
+            ],
+            "isMockedFixture": false
+          }
+        }
+      },
+      {
+        "id": "n_gate",
+        "type": "fta-decision-gate",
+        "config": {
+          "requireProofClass": "RUNTIME_PROVEN",
+          "forbidVetoes": [
+            "SCHEMA_MISMATCH"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "n_anchor",
+        "to": "n_gate",
+        "via": "anchor_out"
+      }
+    ],
+    "vars": {
+      "bug_id": "BUG-0004",
+      "brain": "FASB",
+      "target_file": "src/substrate_health.ts",
+      "line_range": "171-171",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "quote_sha256": "e4cd694bf91327a8422df0607671402fc6f3979890d88a91388f03ba09dae664"
+    }
+  },
+  "fta_eval_spec": {
+    "anchor": {
+      "kind": "stdout",
+      "id": "bug-0004-fta-anchor",
+      "exitCode": 2,
+      "stdout": "SCHEMA_MISMATCH:src/substrate_health.ts:171-171:const ok = doc.ok === true && doc.matrixMatched === true && typeof doc.maxAbsDiff === \"number\" && doc.maxAbsDiff <= 1e-6;",
+      "forbiddenSubstrings": [
+        "SCHEMA_MISMATCH"
+      ],
+      "isMockedFixture": false
+    }
+  },
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 0
+    }
+  }
+}

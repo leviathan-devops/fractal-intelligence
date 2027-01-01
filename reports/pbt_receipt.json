@@ -1,0 +1,18 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-28T12:34:50Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/fractal-intel-mcp/testing/pbt/fractal_intel_mcp_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 4,
+  "journal_entries": 7,
+  "receipt_sha256": "348be6ca2b27d66515c4a09d0190df9084f3289ce2255ef2808e3343cbb1f2e8",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798461289986-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 2276.1878612716764,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 173,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"4/4\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"348be6ca2b27d66515c4a09d0190df9084f3289ce2255ef2808e3343cbb1f2e8\"\n}\n",
+  "stderr_tail": "",
+  "repo_root_sha": "1cf40dc7377392591dbef9d4",
+  "tree_sha256": "335b4783f38ddea9dfd259e5615fb403837de67f538505c2a6a1da7472d9a8d4",
+  "hmac_sig": "pbt1:76124d60af5f20d039607056ec72bd701b436cf009227b910e029f4bce90a0c7"
+}
