@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-04",
+  "name": "Cauchy Factor Graph IRLS & Connected-Component Anchor Invariant",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Simultaneous Boundary-Value Factor Solver & Anchor Reachability",
+  "jesl_guard": "UNANCHORED_FACTOR_GRAPH",
+  "csa_ref": "fac_core.solvers.CauchyFactorGraph | @fac/core:cauchy",
+  "tldr": "Solve coupled spatial/structural variables jointly as a Cauchy IRLS factor graph instead of greedy step-by-step guessing, enforcing the hard topological invariant that every connected component reaches >= 1 positive-weight anchor before iteration begins.",
+  "impulse_root_cured": "Solving floating subgraphs with zero ground-truth anchors (silently drifting to 0.0) or using quadratic L2 averaging where one outlier pulls every variable off-axis.",
+  "anchor": "fia-fta-core/solvers.py:13-185; FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §5",
+  "companion_md": "FAC-AX-04-cauchy-factor-graph-anchor-connectivity.md"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:8",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "Zero shadow math classes and zero YAML files are permitted; all mathematical primitives are imported strictly from frozen @fac/core and @fac/effect, and out-of-scope repos (fractal-architecture-core, jesl-v3-kernel, plutus-vision-evolved, fasb-cli, fisb-cli) must not be mutated.",
+  "boundAxioms": [
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.198,
+  "cardId": "C-0009"
+}

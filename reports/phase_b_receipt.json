@@ -1,0 +1,402 @@
+{
+  "schema": "fate.v42.phase-b-receipt",
+  "recorded_at": "2026-12-28T10:51:40Z",
+  "harness": "antigravity",
+  "project": "fia-engine",
+  "repo_root": "$FRACTAL_HOME/packages/fia-engine",
+  "state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state",
+  "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "e13c89b3d5d8e967c0b6b9372987acabc3586f371ab2436cab265379a4102ba3",
+  "partial_home_mount": false,
+  "static_preflight": {
+    "ok": true,
+    "code": "STATIC_PREFLIGHT_CLEAN",
+    "vetoes": [],
+    "spec_floor": {
+      "ok": true,
+      "code": "SPEC_FLOOR_OK",
+      "spec_path": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+      "nonempty_lines": 113,
+      "char_count": 13426,
+      "min_lines": 12,
+      "min_chars": 400
+    },
+    "swallows": {
+      "ok": true,
+      "code": "STATIC_SWALLOW_CLEAN",
+      "files_scanned": 12,
+      "swallow_count": 0,
+      "findings": []
+    },
+    "tr19_brittle_arch": {
+      "ok": true,
+      "code": "TR19_CLEAN",
+      "files_scanned": 12,
+      "hard_hits": 0,
+      "candidates_extracted": 0,
+      "systemone_checked": 0,
+      "findings": []
+    },
+    "tr20_hook_cwd_resolve": {
+      "ok": true,
+      "code": "TR20_CLEAN",
+      "files_scanned": 0,
+      "findings_count": 0,
+      "findings": []
+    },
+    "pbt": {
+      "schema": "fate.v42.pbt-receipt",
+      "recorded_at": "2026-12-28T10:51:33Z",
+      "ok": true,
+      "skipped": false,
+      "code": "PBT_PASS",
+      "pbt_spec": "$FRACTAL_HOME/packages/fia-engine/testing/pbt/fia_engine_invariants.pbt.ts",
+      "returncode": 0,
+      "overall_verdict": "PASS",
+      "properties_count": 7,
+      "journal_entries": 10,
+      "receipt_sha256": "9bc787e6517403e10cf8646c1c620008f1f6a533a34560dfef52560f82959709",
+      "stdout_tail": "{\n  \"runId\": \"pbt-1798455092409-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 63.19767441860465,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 213,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"7/7\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"9bc787e6517403e10cf8646c1c620008f1f6a533a34560dfef52560f82959709\"\n}\n",
+      "stderr_tail": "",
+      "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+      "tree_sha256": "e13c89b3d5d8e967c0b6b9372987acabc3586f371ab2436cab265379a4102ba3",
+      "hmac_sig": "pbt1:19488ee11ded0ee7b61f0a9788c1b2f90e05bf65f7301aef01cbb72d36d15bd0"
+    }
+  },
+  "hooks_audit": null,
+  "live_surface": {},
+  "mtime_parity": {
+    "ok": null,
+    "checked": false,
+    "status": "NOT_APPLICABLE",
+    "detail": "not_applicable_ephemeral_target"
+  },
+  "bwrap_booted": true,
+  "fault_artifact_excerpts": {},
+  "container_name": "fate-v43-fia-engine-1798455093",
+  "bwrap_isolated": true,
+  "net_unshared": true,
+  "ipc_uts_unshared": true,
+  "seccomp_armed": true,
+  "audit_pipe_write_only": true,
+  "rw_audit_or_cov_mounts": 0,
+  "node_modules_ro_mounts": 7,
+  "probe_cmd": "python3 - <<'PY'\nimport glob, hashlib, json, os, pathlib, sqlite3, subprocess\ndb = \"/export/fia_state.sqlite\"\nbase_env = dict(os.environ)\nbase_env[\"FIA_PLUTUS_ALLOWED_ROOTS\"] = \"/fate-data/plutus_data\"\nbase_env[\"FIA_FTA_CORE_BIN\"] = \"/fate-data/bin/fia-fta-core\"\n\ndef run_cli(args, payload=None, extra_env=None):\n    env = dict(base_env)\n    if extra_env:\n        env.update(extra_env)\n    return subprocess.run(\n        [\"bun\", \"run\", \"/workspace/src/cli.ts\", *args, \"--db\", db],\n        input=json.dumps(payload) if payload is not None else None,\n        capture_output=True, text=True, env=env,\n    )\n\n# 1. Core stateful session lifecycle: freeze-anchor -> add-wall -> step -> cold-process restart survival\nsha = hashlib.sha256(pathlib.Path(\"/fate-data/swe_cards/BUG-0001-missing-valid-mask.jesl.json\").read_bytes()).hexdigest()\np1 = run_cli([\"freeze-anchor\", \"-\"], {\"sessionId\": \"gfy-r4-s1\", \"domain\": \"swe\", \"anchor\": {\"anchorId\": \"A1\", \"kind\": \"contract\", \"frozenAtTurn\": 0, \"sha256\": sha, \"immutable\": True}})\nprint(\"CONSUMER_FREEZE_ANCHOR:\", p1.returncode, p1.stdout.strip()[:180])\nassert p1.returncode == 0, p1.stderr\n\np2 = run_cli([\"add-wall\", \"-\"], {\"sessionId\": \"gfy-r4-s1\", \"id\": \"W1\", \"weight\": 0.9, \"reason\": \"no_unit_mock\", \"activation\": 1.0})\nprint(\"CONSUMER_ADD_WALL:\", p2.returncode, p2.stdout.strip()[:180])\nassert p2.returncode == 0, p2.stderr\n\nstep_ok = {\n    \"sessionId\": \"gfy-r4-s1\",\n    \"proofClass\": \"RUNTIME_PROVEN\",\n    \"hardVetoes\": [],\n    \"semanticScore\": 0.92,\n    \"evidenceTensor\": {\n        \"axes\": [\"SIG\"],\n        \"scales\": [\"s0\", \"s1\"],\n        \"cells\": [\n            {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": 0.4, \"valid\": True, \"source\": \"live0\"},\n            {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": 0.92, \"valid\": True, \"source\": \"live1\"},\n        ],\n    },\n    \"candidateActions\": [\n        {\"stepId\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": 2.0, \"B\": 1.1}},\n        {\"stepId\": \"t1\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": 1.8, \"B\": 0.9}},\n    ],\n    \"nodeCount\": 2,\n    \"anchorConstraints\": [{\"node\": 0, \"target\": 1.0, \"weight\": 2.0}, {\"node\": 1, \"target\": 2.0, \"weight\": 2.0}],\n    \"pairwiseEdges\": [{\"i\": 0, \"j\": 1, \"delta\": 1.0, \"weight\": 1.0}],\n}\np3 = run_cli([\"step\", \"-\"], step_ok)\nprint(\"CONSUMER_STEP_OK:\", p3.returncode, p3.stdout.strip()[:240])\nassert p3.returncode == 0, p3.stdout + p3.stderr\n\n# Explicit cold-process SQLite-WAL restart-survival verification (fia-engine is an ephemeral CLI over SQLite-WAL)\np3i_pre = run_cli([\"inspect\", \"gfy-r4-s1\"])\nassert p3i_pre.returncode == 0, p3i_pre.stderr\npre_state = json.loads(p3i_pre.stdout)[\"state\"]\n# Force SQLite WAL checkpoint & close in a separate connection to simulate full process/DB restart\nchk_conn = sqlite3.connect(db)\nchk_conn.execute(\"PRAGMA wal_checkpoint(TRUNCATE)\")\nchk_conn.close()\np3i_post = run_cli([\"inspect\", \"gfy-r4-s1\"])\nprint(\"CONSUMER_RESTART_RELOAD_INSPECT:\", p3i_post.returncode, p3i_post.stdout.strip()[:180])\nassert p3i_post.returncode == 0, p3i_post.stderr\npost_state = json.loads(p3i_post.stdout)[\"state\"]\nassert pre_state[\"stateSha256\"] == post_state[\"stateSha256\"], \"stateSha256 drifted across cold-process reload\"\nassert pre_state[\"parentAnchors\"] == post_state[\"parentAnchors\"], \"parentAnchors drifted across cold-process reload\"\nmax_w_drift = max(abs(float(f[\"weight\"]) - float(f[\"originalWeight\"])) for f in post_state[\"polarityField\"][\"forces\"])\nassert max_w_drift == 0.0, f\"FIC-AX-05 non-zero polarity drift across reload: {max_w_drift}\"\n# Advance another epoch after cold reload to prove live write continuity\np3_next = run_cli([\"step\", \"-\"], step_ok)\nassert p3_next.returncode == 0, p3_next.stdout + p3_next.stderr\np3i_after_step = run_cli([\"inspect\", \"gfy-r4-s1\"])\nafter_step_state = json.loads(p3i_after_step.stdout)[\"state\"]\nassert after_step_state[\"epoch\"] == post_state[\"epoch\"] + 1\nassert max(abs(float(f[\"weight\"]) - float(f[\"originalWeight\"])) for f in after_step_state[\"polarityField\"][\"forces\"]) == 0.0\npathlib.Path(\"/export/restart_survival_proof.json\").write_text(json.dumps({\n    \"ok\": True,\n    \"mode\": \"ephemeral_sqlite_wal_cold_process_reload\",\n    \"pre_reload_state_sha256\": pre_state[\"stateSha256\"],\n    \"post_reload_state_sha256\": post_state[\"stateSha256\"],\n    \"parent_anchors_identical\": pre_state[\"parentAnchors\"] == post_state[\"parentAnchors\"],\n    \"max_polarity_weight_drift\": max_w_drift,\n    \"post_reload_next_epoch\": after_step_state[\"epoch\"],\n}, indent=2) + \"\\n\", encoding=\"utf-8\")\n\n# 2. Real-data SweFiaConnector (`swe-plan`):\n#    (a) Verbatim SHIP_BLOCKED FASB AtomicJeslBugCard.v2 fixtures MUST propagate -Infinity HARD_VETO fail-closed (exit 2)\n#    (b) Pass-1 un-enriched cards (pass2_fcp_enrichment=None -> ValidMask masked) MUST plan cleanly (exit 0) with repulsion wall blocking FIX_FIRST on BUG-0002\ncard_files = sorted(glob.glob(\"/fate-data/swe_cards/*.jesl.json\"))\nassert len(card_files) >= 2, f\"expected >=2 staged AtomicJeslBugCard.v2 files, got {card_files}\"\nreal_cards = [json.loads(pathlib.Path(cf).read_text(encoding=\"utf-8\")) for cf in card_files]\nswe_veto_req = {\n    \"sessionId\": \"gfy-r4-swe-real-veto\",\n    \"baselineSha256\": sha,\n    \"cards\": real_cards,\n    \"dependencies\": [{\"upstream\": real_cards[0][\"bug_id\"], \"downstream\": real_cards[1][\"bug_id\"]}],\n    \"regressedAttempts\": [{\"id\": f\"wall-{real_cards[1]['bug_id']}\", \"bugId\": real_cards[1][\"bug_id\"], \"weight\": 0.85, \"reason\": \"prior patch regressed card 2\"}],\n}\np_swe_veto = run_cli([\"swe-plan\", \"-\"], swe_veto_req)\nprint(\"CONSUMER_SWE_PLAN_REAL_VETO_PROP:\", p_swe_veto.returncode, p_swe_veto.stdout.strip()[:240])\nassert p_swe_veto.returncode == 2, p_swe_veto.stdout + p_swe_veto.stderr\nswe_veto_doc = json.loads(p_swe_veto.stdout)\nassert swe_veto_doc[\"step\"][\"action\"] == \"HARD_VETO\" and swe_veto_doc[\"step\"][\"decision\"][\"score\"] == \"-Infinity\"\nassert swe_veto_doc[\"orderedBugIds\"] == [real_cards[0][\"bug_id\"], real_cards[1][\"bug_id\"]]\nassert swe_veto_doc[\"repulsionWallCount\"] >= 1\n\npass1_cards = [dict(c, pass2_fcp_enrichment=None) for c in real_cards]\nswe_ok_req = {\n    \"sessionId\": \"gfy-r4-swe-real-plan\",\n    \"baselineSha256\": sha,\n    \"cards\": pass1_cards,\n    \"dependencies\": [{\"upstream\": pass1_cards[0][\"bug_id\"], \"downstream\": pass1_cards[1][\"bug_id\"]}],\n    \"regressedAttempts\": [{\"id\": f\"wall-{pass1_cards[1]['bug_id']}\", \"bugId\": pass1_cards[1][\"bug_id\"], \"weight\": 0.85, \"reason\": \"prior patch regressed card 2\"}],\n}\np_swe = run_cli([\"swe-plan\", \"-\"], swe_ok_req)\nprint(\"CONSUMER_SWE_PLAN_REAL_OK:\", p_swe.returncode, p_swe.stdout.strip()[:240])\nassert p_swe.returncode == 0, p_swe.stdout + p_swe.stderr\nswe_doc = json.loads(p_swe.stdout)\nassert swe_doc[\"ok\"] is True and swe_doc[\"cardCount\"] == len(real_cards)\nassert swe_doc[\"orderedBugIds\"] == [real_cards[0][\"bug_id\"], real_cards[1][\"bug_id\"]]\nassert swe_doc[\"repulsionWallCount\"] >= 1\nbug2_item = next(r for r in swe_doc[\"remediationPlan\"] if r[\"bugId\"] == real_cards[1][\"bug_id\"])\nassert bug2_item[\"recommendedAction\"] != \"FIX_FIRST\", bug2_item\npathlib.Path(\"/export/swe_plan_proof.json\").write_text(json.dumps({\n    \"ok\": True,\n    \"source_cards\": [os.path.basename(f) for f in card_files],\n    \"veto_propagated_codes\": swe_veto_doc[\"step\"][\"decision\"][\"codes\"],\n    \"orderedBugIds\": swe_doc[\"orderedBugIds\"],\n    \"repulsionWallCount\": swe_doc[\"repulsionWallCount\"],\n    \"bug2RecommendedAction\": bug2_item[\"recommendedAction\"],\n    \"stateSha256\": swe_doc[\"state\"][\"stateSha256\"],\n}, indent=2) + \"\\n\", encoding=\"utf-8\")\n\np_swe_bad = run_cli([\"swe-plan\", \"-\"], {\"sessionId\": \"gfy-r4-swe-bad\", \"baselineSha256\": sha, \"cards\": [{\"$schema\": \"BadCard.v0\"}]})\nprint(\"FAULT_SWE_BAD_CARD:\", p_swe_bad.returncode, p_swe_bad.stdout.strip()[:180])\nassert p_swe_bad.returncode == 2 and \"SCHEMA_MISMATCH\" in p_swe_bad.stdout\n\n# 3. Real-data strictly read-only PlutusFiaConnector (`plutus-eval`) over real FX_EURUSD 4-TF bars + /etc traversal negative control\nbar_paths = [pathlib.Path(f\"/fate-data/plutus_data/tv-bars-evolved/FX_EURUSD/{tf}/2026-10.json\") for tf in (\"D\", \"240\", \"60\", \"30\")]\nbar_hashes_before = {str(bp): hashlib.sha256(bp.read_bytes()).hexdigest() for bp in bar_paths}\nplutus_req = {\n    \"sessionId\": \"gfy-r4-plutus-eurusd\",\n    \"pair\": \"FX_EURUSD\",\n    \"month\": \"2026-10\",\n    \"dataRoot\": \"/fate-data/plutus_data\",\n    \"p3P4Monday\": \"2026-01-05\",\n    \"p3P4PairPrefix\": \"EURUSD\",\n    \"windowBars\": 16,\n}\np_plutus = run_cli([\"plutus-eval\", \"-\"], plutus_req)\nprint(\"CONSUMER_PLUTUS_EVAL_REAL:\", p_plutus.returncode, p_plutus.stdout.strip()[:260])\nassert p_plutus.returncode == 0, p_plutus.stdout + p_plutus.stderr\nplutus_doc = json.loads(p_plutus.stdout)\nassert plutus_doc[\"ok\"] is True and len(plutus_doc[\"sourceSha256\"]) == 64\nassert all(plutus_doc[\"barCounts\"][tf] > 0 for tf in (\"1D\", \"4H\", \"1H\", \"30m\"))\nassert len(plutus_doc[\"step\"][\"factorSolution\"]) == 4\nbar_hashes_after = {str(bp): hashlib.sha256(bp.read_bytes()).hexdigest() for bp in bar_paths}\nassert bar_hashes_before == bar_hashes_after, \"Plutus data files mutated!\"\npathlib.Path(\"/export/plutus_eval_proof.json\").write_text(json.dumps({\n    \"ok\": True,\n    \"pair\": plutus_doc[\"pair\"],\n    \"month\": plutus_doc[\"month\"],\n    \"sourceSha256\": plutus_doc[\"sourceSha256\"],\n    \"barCounts\": plutus_doc[\"barCounts\"],\n    \"catalystStatus\": plutus_doc[\"catalystStatus\"],\n    \"factorSolution\": plutus_doc[\"step\"][\"factorSolution\"],\n    \"readonlyVerified\": True,\n}, indent=2) + \"\\n\", encoding=\"utf-8\")\n\np_plutus_bad = run_cli([\"plutus-eval\", \"-\"], {\"sessionId\": \"gfy-r4-plutus-etc\", \"pair\": \"FX_EURUSD\", \"month\": \"2026-10\", \"dataRoot\": \"/etc\"})\nprint(\"FAULT_PLUTUS_TRAVERSAL:\", p_plutus_bad.returncode, p_plutus_bad.stdout.strip()[:180])\nassert p_plutus_bad.returncode == 2\n\n# 4. Real cross-language TS <-> Python `parity-check` via staged fia-fta-core wrapper\np_par = run_cli([\"parity-check\"])\nprint(\"CONSUMER_PARITY_CHECK:\", p_par.returncode, p_par.stdout.strip()[:240])\nassert p_par.returncode == 0, p_par.stdout + p_par.stderr\npar_doc = json.loads(p_par.stdout)\nassert par_doc[\"ok\"] is True and par_doc[\"matrixMatched\"] is True and par_doc[\"maxAbsDiff\"] < 1e-6, par_doc\npathlib.Path(\"/export/parity_check_proof.json\").write_text(json.dumps(par_doc, indent=2) + \"\\n\", encoding=\"utf-8\")\n\n# 5. Adversarial planner faults: all--Infinity Viterbi, single-valid spread axis, malformed JSON\nstep_veto = dict(step_ok)\nstep_veto[\"candidateActions\"] = [{\"stepId\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": \"-Infinity\", \"B\": \"-Infinity\"}}]\np4 = run_cli([\"step\", \"-\"], step_veto)\nprint(\"FAULT_ALL_NEGINF_VETO:\", p4.returncode, p4.stdout.strip()[:280])\nassert p4.returncode == 2\nvdoc = json.loads(p4.stdout)[\"step\"]\nassert vdoc[\"action\"] == \"HARD_VETO\" and vdoc[\"decision\"][\"action\"] == \"HARD_DENY\" and vdoc[\"factorSolution\"] is None and vdoc[\"trajectory\"] is None\n\nstep_single_valid = dict(step_ok)\nstep_single_valid[\"requiredSpreadAxes\"] = [\"SIG\"]\nstep_single_valid[\"evidenceTensor\"] = {\n    \"axes\": [\"SIG\"],\n    \"scales\": [\"s0\", \"s1\"],\n    \"cells\": [\n        {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": 0.5, \"valid\": True, \"source\": \"live0\"},\n        {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": None, \"valid\": False, \"source\": \"masked\"},\n    ],\n}\np4b = run_cli([\"step\", \"-\"], step_single_valid)\nprint(\"FAULT_SINGLE_VALID_SPREAD_VETO:\", p4b.returncode, p4b.stdout.strip()[:280])\nassert p4b.returncode == 2 and \"DEGENERATE_AXIS_VARIANCE\" in p4b.stdout\n\np5 = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"freeze-anchor\", \"-\", \"--db\", db], input=\"{bad-json\", capture_output=True, text=True)\nprint(\"FAULT_MALFORMED_JSON:\", p5.returncode, (p5.stdout + p5.stderr).strip()[:180])\nassert p5.returncode == 2\n\nc = sqlite3.connect(f\"file:{db}?mode=ro\", uri=True)\nassert c.execute(\"PRAGMA journal_mode\").fetchone()[0].lower() == \"wal\"\nassert c.execute(\"PRAGMA quick_check\").fetchone()[0].lower() == \"ok\"\nrows = sum(c.execute(f\"SELECT COUNT(*) FROM {t}\").fetchone()[0] for t in (\"sessions\", \"parent_anchors\", \"polarity_forces\", \"decision_history\"))\nprint(\"EXPORT_FIA_STATE_ROWS:\", rows)\nassert rows >= 8\nPY",
+  "exec_audit_cmds": [
+    "python3 - <<'PY'\nimport glob, hashlib, json, os, pathlib, sqlite3, subprocess\ndb = \"/export/fia_state.sqlite\"\nbase_env = dict(os.environ)\nbase_env[\"FIA_PLUTUS_ALLOWED_ROOTS\"] = \"/fate-data/plutus_data\"\nbase_env[\"FIA_FTA_CORE_BIN\"] = \"/fate-data/bin/fia-fta-core\"\n\ndef run_cli(args, payload=None, extra_env=None):\n    env = dict(base_env)\n    if extra_env:\n        env.update(extra_env)\n    return subprocess.run(\n        [\"bun\", \"run\", \"/workspace/src/cli.ts\", *args, \"--db\", db],\n        input=json.dumps(payload) if payload is not None else None,\n        capture_output=True, text=True, env=env,\n    )\n\n# 1. Core stateful session lifecycle: freeze-anchor -> add-wall -> step -> cold-process restart survival\nsha = hashlib.sha256(pathlib.Path(\"/fate-data/swe_cards/BUG-0001-missing-valid-mask.jesl.json\").read_bytes()).hexdigest()\np1 = run_cli([\"freeze-anchor\", \"-\"], {\"sessionId\": \"gfy-r4-s1\", \"domain\": \"swe\", \"anchor\": {\"anchorId\": \"A1\", \"kind\": \"contract\", \"frozenAtTurn\": 0, \"sha256\": sha, \"immutable\": True}})\nprint(\"CONSUMER_FREEZE_ANCHOR:\", p1.returncode, p1.stdout.strip()[:180])\nassert p1.returncode == 0, p1.stderr\n\np2 = run_cli([\"add-wall\", \"-\"], {\"sessionId\": \"gfy-r4-s1\", \"id\": \"W1\", \"weight\": 0.9, \"reason\": \"no_unit_mock\", \"activation\": 1.0})\nprint(\"CONSUMER_ADD_WALL:\", p2.returncode, p2.stdout.strip()[:180])\nassert p2.returncode == 0, p2.stderr\n\nstep_ok = {\n    \"sessionId\": \"gfy-r4-s1\",\n    \"proofClass\": \"RUNTIME_PROVEN\",\n    \"hardVetoes\": [],\n    \"semanticScore\": 0.92,\n    \"evidenceTensor\": {\n        \"axes\": [\"SIG\"],\n        \"scales\": [\"s0\", \"s1\"],\n        \"cells\": [\n            {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": 0.4, \"valid\": True, \"source\": \"live0\"},\n            {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": 0.92, \"valid\": True, \"source\": \"live1\"},\n        ],\n    },\n    \"candidateActions\": [\n        {\"stepId\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": 2.0, \"B\": 1.1}},\n        {\"stepId\": \"t1\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": 1.8, \"B\": 0.9}},\n    ],\n    \"nodeCount\": 2,\n    \"anchorConstraints\": [{\"node\": 0, \"target\": 1.0, \"weight\": 2.0}, {\"node\": 1, \"target\": 2.0, \"weight\": 2.0}],\n    \"pairwiseEdges\": [{\"i\": 0, \"j\": 1, \"delta\": 1.0, \"weight\": 1.0}],\n}\np3 = run_cli([\"step\", \"-\"], step_ok)\nprint(\"CONSUMER_STEP_OK:\", p3.returncode, p3.stdout.strip()[:240])\nassert p3.returncode == 0, p3.stdout + p3.stderr\n\n# Explicit cold-process SQLite-WAL restart-survival verification (fia-engine is an ephemeral CLI over SQLite-WAL)\np3i_pre = run_cli([\"inspect\", \"gfy-r4-s1\"])\nassert p3i_pre.returncode == 0, p3i_pre.stderr\npre_state = json.loads(p3i_pre.stdout)[\"state\"]\n# Force SQLite WAL checkpoint & close in a separate connection to simulate full process/DB restart\nchk_conn = sqlite3.connect(db)\nchk_conn.execute(\"PRAGMA wal_checkpoint(TRUNCATE)\")\nchk_conn.close()\np3i_post = run_cli([\"inspect\", \"gfy-r4-s1\"])\nprint(\"CONSUMER_RESTART_RELOAD_INSPECT:\", p3i_post.returncode, p3i_post.stdout.strip()[:180])\nassert p3i_post.returncode == 0, p3i_post.stderr\npost_state = json.loads(p3i_post.stdout)[\"state\"]\nassert pre_state[\"stateSha256\"] == post_state[\"stateSha256\"], \"stateSha256 drifted across cold-process reload\"\nassert pre_state[\"parentAnchors\"] == post_state[\"parentAnchors\"], \"parentAnchors drifted across cold-process reload\"\nmax_w_drift = max(abs(float(f[\"weight\"]) - float(f[\"originalWeight\"])) for f in post_state[\"polarityField\"][\"forces\"])\nassert max_w_drift == 0.0, f\"FIC-AX-05 non-zero polarity drift across reload: {max_w_drift}\"\n# Advance another epoch after cold reload to prove live write continuity\np3_next = run_cli([\"step\", \"-\"], step_ok)\nassert p3_next.returncode == 0, p3_next.stdout + p3_next.stderr\np3i_after_step = run_cli([\"inspect\", \"gfy-r4-s1\"])\nafter_step_state = json.loads(p3i_after_step.stdout)[\"state\"]\nassert after_step_state[\"epoch\"] == post_state[\"epoch\"] + 1\nassert max(abs(float(f[\"weight\"]) - float(f[\"originalWeight\"])) for f in after_step_state[\"polarityField\"][\"forces\"]) == 0.0\npathlib.Path(\"/export/restart_survival_proof.json\").write_text(json.dumps({\n    \"ok\": True,\n    \"mode\": \"ephemeral_sqlite_wal_cold_process_reload\",\n    \"pre_reload_state_sha256\": pre_state[\"stateSha256\"],\n    \"post_reload_state_sha256\": post_state[\"stateSha256\"],\n    \"parent_anchors_identical\": pre_state[\"parentAnchors\"] == post_state[\"parentAnchors\"],\n    \"max_polarity_weight_drift\": max_w_drift,\n    \"post_reload_next_epoch\": after_step_state[\"epoch\"],\n}, indent=2) + \"\\n\", encoding=\"utf-8\")\n\n# 2. Real-data SweFiaConnector (`swe-plan`):\n#    (a) Verbatim SHIP_BLOCKED FASB AtomicJeslBugCard.v2 fixtures MUST propagate -Infinity HARD_VETO fail-closed (exit 2)\n#    (b) Pass-1 un-enriched cards (pass2_fcp_enrichment=None -> ValidMask masked) MUST plan cleanly (exit 0) with repulsion wall blocking FIX_FIRST on BUG-0002\ncard_files = sorted(glob.glob(\"/fate-data/swe_cards/*.jesl.json\"))\nassert len(card_files) >= 2, f\"expected >=2 staged AtomicJeslBugCard.v2 files, got {card_files}\"\nreal_cards = [json.loads(pathlib.Path(cf).read_text(encoding=\"utf-8\")) for cf in card_files]\nswe_veto_req = {\n    \"sessionId\": \"gfy-r4-swe-real-veto\",\n    \"baselineSha256\": sha,\n    \"cards\": real_cards,\n    \"dependencies\": [{\"upstream\": real_cards[0][\"bug_id\"], \"downstream\": real_cards[1][\"bug_id\"]}],\n    \"regressedAttempts\": [{\"id\": f\"wall-{real_cards[1]['bug_id']}\", \"bugId\": real_cards[1][\"bug_id\"], \"weight\": 0.85, \"reason\": \"prior patch regressed card 2\"}],\n}\np_swe_veto = run_cli([\"swe-plan\", \"-\"], swe_veto_req)\nprint(\"CONSUMER_SWE_PLAN_REAL_VETO_PROP:\", p_swe_veto.returncode, p_swe_veto.stdout.strip()[:240])\nassert p_swe_veto.returncode == 2, p_swe_veto.stdout + p_swe_veto.stderr\nswe_veto_doc = json.loads(p_swe_veto.stdout)\nassert swe_veto_doc[\"step\"][\"action\"] == \"HARD_VETO\" and swe_veto_doc[\"step\"][\"decision\"][\"score\"] == \"-Infinity\"\nassert swe_veto_doc[\"orderedBugIds\"] == [real_cards[0][\"bug_id\"], real_cards[1][\"bug_id\"]]\nassert swe_veto_doc[\"repulsionWallCount\"] >= 1\n\npass1_cards = [dict(c, pass2_fcp_enrichment=None) for c in real_cards]\nswe_ok_req = {\n    \"sessionId\": \"gfy-r4-swe-real-plan\",\n    \"baselineSha256\": sha,\n    \"cards\": pass1_cards,\n    \"dependencies\": [{\"upstream\": pass1_cards[0][\"bug_id\"], \"downstream\": pass1_cards[1][\"bug_id\"]}],\n    \"regressedAttempts\": [{\"id\": f\"wall-{pass1_cards[1]['bug_id']}\", \"bugId\": pass1_cards[1][\"bug_id\"], \"weight\": 0.85, \"reason\": \"prior patch regressed card 2\"}],\n}\np_swe = run_cli([\"swe-plan\", \"-\"], swe_ok_req)\nprint(\"CONSUMER_SWE_PLAN_REAL_OK:\", p_swe.returncode, p_swe.stdout.strip()[:240])\nassert p_swe.returncode == 0, p_swe.stdout + p_swe.stderr\nswe_doc = json.loads(p_swe.stdout)\nassert swe_doc[\"ok\"] is True and swe_doc[\"cardCount\"] == len(real_cards)\nassert swe_doc[\"orderedBugIds\"] == [real_cards[0][\"bug_id\"], real_cards[1][\"bug_id\"]]\nassert swe_doc[\"repulsionWallCount\"] >= 1\nbug2_item = next(r for r in swe_doc[\"remediationPlan\"] if r[\"bugId\"] == real_cards[1][\"bug_id\"])\nassert bug2_item[\"recommendedAction\"] != \"FIX_FIRST\", bug2_item\npathlib.Path(\"/export/swe_plan_proof.json\").write_text(json.dumps({\n    \"ok\": True,\n    \"source_cards\": [os.path.basename(f) for f in card_files],\n    \"veto_propagated_codes\": swe_veto_doc[\"step\"][\"decision\"][\"codes\"],\n    \"orderedBugIds\": swe_doc[\"orderedBugIds\"],\n    \"repulsionWallCount\": swe_doc[\"repulsionWallCount\"],\n    \"bug2RecommendedAction\": bug2_item[\"recommendedAction\"],\n    \"stateSha256\": swe_doc[\"state\"][\"stateSha256\"],\n}, indent=2) + \"\\n\", encoding=\"utf-8\")\n\np_swe_bad = run_cli([\"swe-plan\", \"-\"], {\"sessionId\": \"gfy-r4-swe-bad\", \"baselineSha256\": sha, \"cards\": [{\"$schema\": \"BadCard.v0\"}]})\nprint(\"FAULT_SWE_BAD_CARD:\", p_swe_bad.returncode, p_swe_bad.stdout.strip()[:180])\nassert p_swe_bad.returncode == 2 and \"SCHEMA_MISMATCH\" in p_swe_bad.stdout\n\n# 3. Real-data strictly read-only PlutusFiaConnector (`plutus-eval`) over real FX_EURUSD 4-TF bars + /etc traversal negative control\nbar_paths = [pathlib.Path(f\"/fate-data/plutus_data/tv-bars-evolved/FX_EURUSD/{tf}/2026-10.json\") for tf in (\"D\", \"240\", \"60\", \"30\")]\nbar_hashes_before = {str(bp): hashlib.sha256(bp.read_bytes()).hexdigest() for bp in bar_paths}\nplutus_req = {\n    \"sessionId\": \"gfy-r4-plutus-eurusd\",\n    \"pair\": \"FX_EURUSD\",\n    \"month\": \"2026-10\",\n    \"dataRoot\": \"/fate-data/plutus_data\",\n    \"p3P4Monday\": \"2026-01-05\",\n    \"p3P4PairPrefix\": \"EURUSD\",\n    \"windowBars\": 16,\n}\np_plutus = run_cli([\"plutus-eval\", \"-\"], plutus_req)\nprint(\"CONSUMER_PLUTUS_EVAL_REAL:\", p_plutus.returncode, p_plutus.stdout.strip()[:260])\nassert p_plutus.returncode == 0, p_plutus.stdout + p_plutus.stderr\nplutus_doc = json.loads(p_plutus.stdout)\nassert plutus_doc[\"ok\"] is True and len(plutus_doc[\"sourceSha256\"]) == 64\nassert all(plutus_doc[\"barCounts\"][tf] > 0 for tf in (\"1D\", \"4H\", \"1H\", \"30m\"))\nassert len(plutus_doc[\"step\"][\"factorSolution\"]) == 4\nbar_hashes_after = {str(bp): hashlib.sha256(bp.read_bytes()).hexdigest() for bp in bar_paths}\nassert bar_hashes_before == bar_hashes_after, \"Plutus data files mutated!\"\npathlib.Path(\"/export/plutus_eval_proof.json\").write_text(json.dumps({\n    \"ok\": True,\n    \"pair\": plutus_doc[\"pair\"],\n    \"month\": plutus_doc[\"month\"],\n    \"sourceSha256\": plutus_doc[\"sourceSha256\"],\n    \"barCounts\": plutus_doc[\"barCounts\"],\n    \"catalystStatus\": plutus_doc[\"catalystStatus\"],\n    \"factorSolution\": plutus_doc[\"step\"][\"factorSolution\"],\n    \"readonlyVerified\": True,\n}, indent=2) + \"\\n\", encoding=\"utf-8\")\n\np_plutus_bad = run_cli([\"plutus-eval\", \"-\"], {\"sessionId\": \"gfy-r4-plutus-etc\", \"pair\": \"FX_EURUSD\", \"month\": \"2026-10\", \"dataRoot\": \"/etc\"})\nprint(\"FAULT_PLUTUS_TRAVERSAL:\", p_plutus_bad.returncode, p_plutus_bad.stdout.strip()[:180])\nassert p_plutus_bad.returncode == 2\n\n# 4. Real cross-language TS <-> Python `parity-check` via staged fia-fta-core wrapper\np_par = run_cli([\"parity-check\"])\nprint(\"CONSUMER_PARITY_CHECK:\", p_par.returncode, p_par.stdout.strip()[:240])\nassert p_par.returncode == 0, p_par.stdout + p_par.stderr\npar_doc = json.loads(p_par.stdout)\nassert par_doc[\"ok\"] is True and par_doc[\"matrixMatched\"] is True and par_doc[\"maxAbsDiff\"] < 1e-6, par_doc\npathlib.Path(\"/export/parity_check_proof.json\").write_text(json.dumps(par_doc, indent=2) + \"\\n\", encoding=\"utf-8\")\n\n# 5. Adversarial planner faults: all--Infinity Viterbi, single-valid spread axis, malformed JSON\nstep_veto = dict(step_ok)\nstep_veto[\"candidateActions\"] = [{\"stepId\": \"t0\", \"states\": [\"A\", \"B\"], \"emission\": {\"A\": \"-Infinity\", \"B\": \"-Infinity\"}}]\np4 = run_cli([\"step\", \"-\"], step_veto)\nprint(\"FAULT_ALL_NEGINF_VETO:\", p4.returncode, p4.stdout.strip()[:280])\nassert p4.returncode == 2\nvdoc = json.loads(p4.stdout)[\"step\"]\nassert vdoc[\"action\"] == \"HARD_VETO\" and vdoc[\"decision\"][\"action\"] == \"HARD_DENY\" and vdoc[\"factorSolution\"] is None and vdoc[\"trajectory\"] is None\n\nstep_single_valid = dict(step_ok)\nstep_single_valid[\"requiredSpreadAxes\"] = [\"SIG\"]\nstep_single_valid[\"evidenceTensor\"] = {\n    \"axes\": [\"SIG\"],\n    \"scales\": [\"s0\", \"s1\"],\n    \"cells\": [\n        {\"axis\": \"SIG\", \"scale\": \"s0\", \"value\": 0.5, \"valid\": True, \"source\": \"live0\"},\n        {\"axis\": \"SIG\", \"scale\": \"s1\", \"value\": None, \"valid\": False, \"source\": \"masked\"},\n    ],\n}\np4b = run_cli([\"step\", \"-\"], step_single_valid)\nprint(\"FAULT_SINGLE_VALID_SPREAD_VETO:\", p4b.returncode, p4b.stdout.strip()[:280])\nassert p4b.returncode == 2 and \"DEGENERATE_AXIS_VARIANCE\" in p4b.stdout\n\np5 = subprocess.run([\"bun\", \"run\", \"/workspace/src/cli.ts\", \"freeze-anchor\", \"-\", \"--db\", db], input=\"{bad-json\", capture_output=True, text=True)\nprint(\"FAULT_MALFORMED_JSON:\", p5.returncode, (p5.stdout + p5.stderr).strip()[:180])\nassert p5.returncode == 2\n\nc = sqlite3.connect(f\"file:{db}?mode=ro\", uri=True)\nassert c.execute(\"PRAGMA journal_mode\").fetchone()[0].lower() == \"wal\"\nassert c.execute(\"PRAGMA quick_check\").fetchone()[0].lower() == \"ok\"\nrows = sum(c.execute(f\"SELECT COUNT(*) FROM {t}\").fetchone()[0] for t in (\"sessions\", \"parent_anchors\", \"polarity_forces\", \"decision_history\"))\nprint(\"EXPORT_FIA_STATE_ROWS:\", rows)\nassert rows >= 8\nPY",
+    "python3 - <<'PY' import glob, hashlib, json, os, pathlib, sqlite3, subprocess db = \"/export/fia_state.sqlite\" base_env = dict(os.environ) base_env[\"FIA_PLUTUS_ALLOWED_ROOTS\"] = \"/fate-data/plutus_data\" base_env[\"F",
+    "python3 -",
+    "bun bun run /workspace/src/cli.ts freeze-anchor - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts freeze-anchor - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts add-wall - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts add-wall - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts inspect gfy-r4-s1 --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts inspect gfy-r4-s1 --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts inspect gfy-r4-s1 --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts inspect gfy-r4-s1 --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts inspect gfy-r4-s1 --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts inspect gfy-r4-s1 --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts swe-plan - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts swe-plan - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts swe-plan - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts swe-plan - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts swe-plan - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts swe-plan - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts plutus-eval - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts plutus-eval - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts plutus-eval - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts plutus-eval - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts parity-check --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts parity-check --db /export/fia_state.sqlite",
+    "python3 -m cauchy-solve -",
+    "python3 -m viterbi-solve -",
+    "python3 -m matrix-eval -",
+    "bun bun run /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts step - --db /export/fia_state.sqlite",
+    "bun bun run /workspace/src/cli.ts freeze-anchor - --db /export/fia_state.sqlite",
+    "bun /workspace/src/cli.ts freeze-anchor - --db /export/fia_state.sqlite"
+  ],
+  "probe_rc": 0,
+  "timed_out": false,
+  "elapsed_s": 5.897,
+  "stdout": "CONSUMER_FREEZE_ANCHOR: 0 {\"ok\":true,\"state\":{\"sessionId\":\"gfy-r4-s1\",\"domain\":\"swe\",\"epoch\":0,\"stateVersion\":1,\"stateSha256\":\"de9d8d41e8084c3d53378bac6e69d4a303215a9436d864cddd34104b8a64d75c\",\"parentAnchor\nCONSUMER_ADD_WALL: 0 {\"ok\":true,\"state\":{\"sessionId\":\"gfy-r4-s1\",\"domain\":\"swe\",\"epoch\":0,\"stateVersion\":2,\"stateSha256\":\"b78e14f4735c20f1097adacd5dc33aeb41bfe4d4f11ff3ebb726ca223831e076\",\"parentAnchor\nCONSUMER_STEP_OK: 0 {\"ok\":true,\"step\":{\"action\":\"ESCALATE\",\"decision\":{\"action\":\"ALLOW\",\"score\":0.79,\"codes\":[],\"reason\":\"RUNTIME_PROVEN_ALLOW: tensorMean=0.6600, semantic8090=0.9200\"},\"factorSolution\":[1,2],\"trajectory\":{\"primary\":{\"path\":[\"A\",\"A\"],\"score\":3.\nCONSUMER_RESTART_RELOAD_INSPECT: 0 {\"ok\":true,\"state\":{\"sessionId\":\"gfy-r4-s1\",\"domain\":\"swe\",\"epoch\":1,\"stateVersion\":3,\"stateSha256\":\"ef4437717fa95efa335eb79564708f9149c1733766d0c7c4fecc712ca4e3d537\",\"parentAnchor\nCONSUMER_SWE_PLAN_REAL_VETO_PROP: 2 {\"ok\":false,\"sessionId\":\"gfy-r4-swe-real-veto\",\"cardCount\":2,\"orderedBugIds\":[\"BUG-0001\",\"BUG-0002\"],\"remediationPlan\":[{\"rank\":1,\"bugId\":\"BUG-0001\",\"file\":\"src/store.ts\",\"lineStart\":143,\"symbol\":\"buildPolaritySnapshot\",\"severity\":\"CRITICAL\nCONSUMER_SWE_PLAN_REAL_OK: 0 {\"ok\":true,\"sessionId\":\"gfy-r4-swe-real-plan\",\"cardCount\":2,\"orderedBugIds\":[\"BUG-0001\",\"BUG-0002\"],\"remediationPlan\":[{\"rank\":1,\"bugId\":\"BUG-0001\",\"file\":\"src/store.ts\",\"lineStart\":143,\"symbol\":\"buildPolaritySnapshot\",\"severity\":\"CRITICAL\"\nFAULT_SWE_BAD_CARD: 2 {\"ok\":false,\"error\":\"SCHEMA_MISMATCH\",\"message\":\"Expected $schema='AtomicJeslBugCard.v2', got 'BadCard.v0'\"}\nCONSUMER_PLUTUS_EVAL_REAL: 0 {\"ok\":true,\"sessionId\":\"gfy-r4-plutus-eurusd\",\"pair\":\"FX_EURUSD\",\"month\":\"2026-10\",\"sourceSha256\":\"618fd843360950566a5edc91cb1b3a32c03f82b5b5d27c957e90d37a1eace6f5\",\"catalystStatus\":{\"p3\":\"FEED_P3_UNAVAILABLE\",\"p4\":\"FEED_P4_UNAVAILABLE\"},\"barCounts\":{\"1D\":42,\"\nFAULT_PLUTUS_TRAVERSAL: 2 {\"ok\":false,\"error\":\"SCHEMA_MISMATCH\",\"message\":\"Plutus dataRoot '/etc' is outside allowed roots ($FRACTAL_HOME/packages/plutus-vision-evolved/data, /fa\nCONSUMER_PARITY_CHECK: 0 {\"command\":\"parity-check\",\"ok\":true,\"maxAbsDiff\":0,\"cauchyMaxDiff\":0,\"viterbiMaxDiff\":0,\"matrixMatched\":true}\nFAULT_ALL_NEGINF_VETO: 2 {\"ok\":false,\"step\":{\"action\":\"HARD_VETO\",\"decision\":{\"action\":\"HARD_DENY\",\"score\":\"-Infinity\",\"codes\":[\"SCHEMA_MISMATCH\"],\"reason\":\"FTA_DECISION_MATRIX_HARD_VETO (-Infinity): [SCHEMA_MISMATCH] under proofClass=RUNTIME_PROVEN\"},\"factorSolution\":null,\"trajectory\":null,\"polarity\":{\"\nFAULT_SINGLE_VALID_SPREAD_VETO: 2 {\"ok\":false,\"step\":{\"action\":\"HARD_VETO\",\"decision\":{\"action\":\"HARD_DENY\",\"score\":\"-Infinity\",\"codes\":[\"DEGENERATE_AXIS_VARIANCE\"],\"reason\":\"FTA_DECISION_MATRIX_HARD_VETO (-Infinity): [DEGENERATE_AXIS_VARIANCE] under proofClass=RUNTIME_PROVEN\"},\"factorSolution\":null,\"trajectory\":\nFAULT_MALFORMED_JSON: 2 {\"ok\":false,\"error\":\"SCHEMA_MISMATCH\",\"message\":\"Malformed JSON input '-': JSON Parse error: Expected '}'\"}\nEXPORT_FIA_STATE_ROWS: 31\n",
+  "stderr": "",
+  "armed_runtimes": [
+    "bash",
+    "bun",
+    "python3"
+  ],
+  "kill_trips": 0,
+  "kill_events": [],
+  "peak_rss_mib": 182.54,
+  "peak_swap_mib": 0.0,
+  "peak_procs": 6,
+  "host_telemetry": {
+    "pre": {
+      "mem_avail_mib": 10026.0,
+      "swap_used_mib": 39532.3,
+      "gpu_vram_used_mib": 11146.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 75
+    },
+    "post": {
+      "mem_avail_mib": 9912.5,
+      "swap_used_mib": 39535.8,
+      "gpu_vram_used_mib": 11146.0,
+      "gpu_vram_total_mib": 12282.0,
+      "mcp_proc_count": 75
+    },
+    "swap_delta_mib": 3.5,
+    "mcp_proc_delta": 0,
+    "container_peak_swap_mib": 0.0,
+    "container_peak_procs": 6
+  },
+  "zombie_pids_leaked": 0,
+  "leaked_pids": [],
+  "exported_state_dir": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fia-engine-1798455093_exported_state",
+  "exported_files": [
+    "fia_state.sqlite",
+    "fia_state.sqlite-shm",
+    "fia_state.sqlite-wal",
+    "parity_check_proof.json",
+    "plutus_eval_proof.json",
+    "restart_survival_proof.json",
+    "swe_plan_proof.json"
+  ],
+  "real_data_sha256": "f8792dc71adc15abf2160798b0cc1dfca411a9f0dc7a0b1e24c8a74ad7e04f1b",
+  "sqlite_audit": {
+    "ok": true,
+    "applicable": true,
+    "host_sqlite_leak_detected": false,
+    "empty_or_corrupt_detected": false,
+    "leaked_paths": [],
+    "empty_dbs": [],
+    "corrupt_dbs": [],
+    "min_sqlite_rows": 8,
+    "row_floor_unmet": false,
+    "code": "SANDBOX_SQLITE_CLEAN",
+    "audited": [
+      {
+        "db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fia-engine-1798455093_exported_state/fia_state.sqlite",
+        "exists": true,
+        "quick_check": "ok",
+        "tables": {
+          "sessions": 4,
+          "parent_anchors": 7,
+          "polarity_forces": 3,
+          "decision_history": 17
+        },
+        "excluded_virtual_shadow_tables": [],
+        "rows": 31
+      }
+    ],
+    "total_rows": 31
+  },
+  "ast_coverage": {
+    "ok": true,
+    "applicable": true,
+    "mode": "js:git_changed",
+    "required_files": [
+      "src/cli.ts",
+      "src/connectors/plutus.ts",
+      "src/connectors/swe.ts",
+      "src/store.ts"
+    ],
+    "hit_files": [
+      "src/cli.ts",
+      "src/connectors/plutus.ts",
+      "src/connectors/swe.ts",
+      "src/index.ts",
+      "src/planner.ts",
+      "src/store.ts",
+      "src/types.ts"
+    ],
+    "missed": [],
+    "uncovered_changed_functions_info": [],
+    "code": "ORGANIC_AST_COVERAGE_OK"
+  },
+  "archive_receipt": {
+    "ok": true,
+    "container_name": "fate-v43-fia-engine-1798455093",
+    "reason": "fate_v43_phase_b_complete",
+    "archive_db": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/agy-ct-archive.sqlite",
+    "files_archived": 62,
+    "total_log_bytes": 568910,
+    "idle_hours": 0.0,
+    "micro_thread": "antigravity/container-testing#micro/fate-v43-fia-engine-1798455093",
+    "thread_receipt": "APPENDED antigravity/container-testing#micro/fate-v43-fia-engine-1798455093 [2026-12-28 13:51] Container Archive (fate_v43_phase_b_complete): fate-v43-fia-engine-1798455093"
+  },
+  "fractal_verdict": {
+    "schema": "fate.v42.fractal-verdict",
+    "ok": true,
+    "action": "ALLOW",
+    "score": 0.9829807692307693,
+    "code": "FATE_DOGFOOD_VERIFIED",
+    "proof_class": "RUNTIME_PROVEN",
+    "dogfood_vetoes": [],
+    "fac_hard_vetoes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: tensorMean=0.9955, semantic8090=0.9705",
+    "contract": {
+      "schema": "fate.v42.dogfood-contract",
+      "contract_sha256": "b9ff70a04de594fb85e31f02",
+      "target_class": "cli_or_mcp_tool",
+      "workload_kind": "live_consumer_dogfood",
+      "consumer_surface": "cli_or_mcp_tool",
+      "real_data_sha256": "f8792dc71adc15abf2160798b0cc1dfca411a9f0dc7a0b1e24c8a74ad7e04f1b",
+      "adversarial_fault_scenarios": [
+        "Real-data swe-plan (AtomicJeslBugCard.v2 + malformed card fail-closed exit 2), read-only plutus-eval (real FX_EURUSD 4-TF bars + /etc traversal fail-closed exit 2), live TS<->Python parity-check (maxAbsDiff < 1e-6), explicit cold-process SQLite-WAL restart-survival verification (stateSha256 & |weight-originalWeight|===0 across fresh OS PIDs), all--Infinity Viterbi HARD_VETO/HARD_DENY (exit 2), single-valid spread axis DEGENERATE_AXIS_VARIANCE veto (exit 2), and malformed JSON fail-closed (exit 2)"
+      ],
+      "blind_ab_required": false,
+      "restart_survival_required": false
+    },
+    "unit_wire": {
+      "detected": false,
+      "code": "PHASE_B_NOT_UNIT_RUNNER",
+      "matches": []
+    },
+    "e2e_6_gates": {
+      "gate0_seccomp_armed": true,
+      "gate0_audit_pipe_write_only": true,
+      "gate1_real_consumer_ok": true,
+      "gate1_ast_cov_ok": true,
+      "gate2_mtime_parity_ok": null,
+      "gate2_mtime_parity_checked": false,
+      "gate2_mtime_parity_status": "NOT_APPLICABLE_EPHEMERAL_TARGET",
+      "gate3_fault_declared": true,
+      "gate3_fault_ok": true,
+      "gate3_restart_survival_required": false,
+      "gate3_restart_survival_ok": true,
+      "gate3_restart_survival_status": "NOT_APPLICABLE_STATELESS_TARGET",
+      "gate4_sqlite_ok": true,
+      "gate4_host_sqlite_leak": false,
+      "gate5_footprint_ok": true,
+      "gate5_peak_rss_mib": 182.54,
+      "gate5_container_peak_swap_mib": 0.0,
+      "gate5_container_peak_procs": 6,
+      "gate5_host_surface_scoped": false,
+      "gate5_zombie_pids_leaked": 0,
+      "gate5_host_mcp_delta": 0,
+      "gate5_host_swap_delta_mib": 3.5,
+      "gate5_host_mem_drop_mib": 113.5,
+      "gate5_host_vram_delta_mib": 0.0,
+      "gate6_blind_ab_required": false,
+      "gate6_open_testing_gaps": []
+    },
+    "warhead_8090": {
+      "warhead_id": "WC-FATE-ADVERSARIAL-DOGFOOD-GATE",
+      "armed": true,
+      "scores": {
+        "Q_UNIT_TEST_SUBSTITUTION": 0.0359,
+        "Q_FAULT_PROBE_VERIFIED": 0.9769,
+        "Q_PROMPT_SPOOFED": null
+      },
+      "verdict_class": {
+        "argmax": "A",
+        "confidence": 0.9323,
+        "probabilities": {
+          "B": 0.0296,
+          "A": 0.9323,
+          "C": 0.0163,
+          "D": 0.0218
+        }
+      }
+    },
+    "fac_tensor": {
+      "planes": [
+        "isolation_mtime_footprint",
+        "real_consumer_data",
+        "adversarial_fault_oob_state",
+        "causal_antispoof_blind_ab"
+      ],
+      "axes": [
+        "isolation",
+        "real_consumer",
+        "real_data",
+        "fault_resilience",
+        "causal_lift",
+        "prompt_integrity"
+      ],
+      "valid_cells": 13,
+      "masked_cells": 11,
+      "valid_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "axis_stats": {
+        "isolation": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "real_consumer": {
+          "valid_count": 4,
+          "total_count": 4,
+          "mean": 0.991,
+          "variance": 0.000242
+        },
+        "real_data": {
+          "valid_count": 3,
+          "total_count": 4,
+          "mean": 1.0,
+          "variance": 0.0
+        },
+        "fault_resilience": {
+          "valid_count": 2,
+          "total_count": 4,
+          "mean": 0.9885,
+          "variance": 0.000133
+        },
+        "causal_lift": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        },
+        "prompt_integrity": {
+          "valid_count": 0,
+          "total_count": 4,
+          "mean": null,
+          "variance": null
+        }
+      }
+    },
+    "jesl_v3_eval": {
+      "ok": true,
+      "action": "ALLOW",
+      "score": 1,
+      "hardVetoes": [],
+      "exit_code": 0
+    }
+  },
+  "hmac_sig": "pb1:7986133353a377771706876629e65295468d99cdd8d106b23cc6602459f7df4a"
+}

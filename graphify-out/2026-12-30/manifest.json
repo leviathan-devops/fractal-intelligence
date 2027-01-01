@@ -1,0 +1,110 @@
+{
+  "bin/fia-engine": {
+    "mtime": 1798038659.1733527,
+    "seen": 1798376678.217371,
+    "ast_hash": "6cb2bc6f343d8abc5219d29c50695ddc",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798316196.3336215,
+    "seen": 1798376678.217375,
+    "ast_hash": "ab7556bb7cee2c0eca01aad643d230b6",
+    "semantic_hash": ""
+  },
+  "src/cli.ts": {
+    "mtime": 1798322897.993698,
+    "seen": 1798376678.217377,
+    "ast_hash": "76bd54a4061289f93b92eb076d07d981",
+    "semantic_hash": ""
+  },
+  "src/connectors/plutus.ts": {
+    "mtime": 1798044120.4154735,
+    "seen": 1798376678.2173786,
+    "ast_hash": "9ccf50d00ab9bd40f53788c3f4620346",
+    "semantic_hash": ""
+  },
+  "src/connectors/swe.ts": {
+    "mtime": 1798316196.599628,
+    "seen": 1798376678.2173798,
+    "ast_hash": "d29b31e0b85136c6c5d10cf0ccad5704",
+    "semantic_hash": ""
+  },
+  "src/index.ts": {
+    "mtime": 1798038776.1756165,
+    "seen": 1798376678.2173812,
+    "ast_hash": "87819dfffe4c1c52f7e49dedec9069b9",
+    "semantic_hash": ""
+  },
+  "src/planner.ts": {
+    "mtime": 1798041620.7743008,
+    "seen": 1798376678.217383,
+    "ast_hash": "76801d1761260856bce4cd15f778b63d",
+    "semantic_hash": ""
+  },
+  "src/store.ts": {
+    "mtime": 1798044120.3684716,
+    "seen": 1798376678.217394,
+    "ast_hash": "f2dc35c39d3d713a7555025c234bff4f",
+    "semantic_hash": ""
+  },
+  "src/types.ts": {
+    "mtime": 1798041620.5922978,
+    "seen": 1798376678.2173967,
+    "ast_hash": "08383becb6c5b0a813c58f4785dcb1ce",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fia_engine_invariants.pbt.ts": {
+    "mtime": 1798062654.421663,
+    "seen": 1798376678.217398,
+    "ast_hash": "fc4effd1781efc3adcea81d7c34ed82f",
+    "semantic_hash": ""
+  },
+  "tests/bwrap_connectors.test.ts": {
+    "mtime": 1798061982.0976048,
+    "seen": 1798376678.217399,
+    "ast_hash": "a62e9a860d3b6ac72b75de832b1a091f",
+    "semantic_hash": ""
+  },
+  "tests/connectors.test.ts": {
+    "mtime": 1798044593.5752501,
+    "seen": 1798376678.2174006,
+    "ast_hash": "d70f868a67b3e4fd6cf464c76b1fb257",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/BUG-0001-missing-valid-mask.jesl.json": {
+    "mtime": 1798039238.5539544,
+    "seen": 1798376678.2174015,
+    "ast_hash": "83bbd88adb1a3eeae1041f18e65d744c",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/BUG-0002-semantic-spec-betrayal.jesl.json": {
+    "mtime": 1798039238.553984,
+    "seen": 1798376678.2174025,
+    "ast_hash": "afed81ec78e690c6fe2a67e528d5d21a",
+    "semantic_hash": ""
+  },
+  "tests/parity.test.ts": {
+    "mtime": 1798038816.8520803,
+    "seen": 1798376678.2174034,
+    "ast_hash": "4616f93b33815663359d6b9f43d04e37",
+    "semantic_hash": ""
+  },
+  "tests/planner.test.ts": {
+    "mtime": 1798044120.458475,
+    "seen": 1798376678.2174046,
+    "ast_hash": "be9d8587a987f37a4329b5df091c8842",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1798038659.0753143,
+    "seen": 1798376678.2174058,
+    "ast_hash": "532b648b8e00d2620963193ce4e0b00c",
+    "semantic_hash": ""
+  },
+  "docs/FIA_ENGINE_SPEC.md": {
+    "mtime": 1798041638.9386127,
+    "seen": 1798376678.2174067,
+    "ast_hash": "6269b019df10c2aa12a986c4915f02d5",
+    "semantic_hash": ""
+  }
+}

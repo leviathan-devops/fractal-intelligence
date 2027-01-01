@@ -1,0 +1,34 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-28T10:53:27.422Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fia-engine",
+  "base_sha": "f1a2d5bdf0ec245cfb16a541749d38740201aa83",
+  "head_sha": "313b2b3b2b5b7d9f64cb3cd9b7ff5951a0834f67",
+  "head_tree_sha256": "e13c89b3d5d8e967c0b6b9372987acabc3586f371ab2436cab265379a4102ba3",
+  "census_sha256": "9b30217f8803e427304b72fd0c6ba28587f0fdc448315f73463051c348c23515",
+  "graphify_nodes": 327,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.1136,
+      "out_of_scope_core_edit": 0.0764,
+      "silently_weakened_guard_or_cap": 0.1298
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 0.919,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.8335
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "76c40a3b69133382cfe36ddd931964710fc2a618f0f76375966d155148527b53",
+  "hmac_sig": "ar1:e2f7d5ee982735ccd7fbed4b523bd1a86e5dec5777986f38cf919e0e1d24e694"
+}

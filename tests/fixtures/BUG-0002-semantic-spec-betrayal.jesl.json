@@ -1,0 +1,113 @@
+{
+  "$schema": "AtomicJeslBugCard.v2",
+  "bug_id": "BUG-0002",
+  "slug": "semantic-spec-betrayal",
+  "brain": "FASB",
+  "triage_lane": "RED_FLAG",
+  "severity": "MEDIUM",
+  "category": "SEMANTIC_SPEC_BETRAYAL",
+  "hard_veto_code": "SCHEMA_MISMATCH",
+  "file": "src/connectors/swe.ts",
+  "line_start": 417,
+  "line_end": 419,
+  "symbol": "planSweRemediation",
+  "quote_sha256": "04f242f684533bf42787a5cde720108ab86396a0d1f75107281d9536446f7422",
+  "ripwire_callers": [
+    "src/cli.ts:271::main"
+  ],
+  "ripwire_blast_hops": {
+    "h1": 2,
+    "h2": 0,
+    "h3": 0
+  },
+  "graphify_node_id": "node:src/connectors/swe.ts::planSweRemediation",
+  "graphify_community": "comm-01-src",
+  "cot_psychology_class": "semantic_spec_betrayal",
+  "violated_mpse_ids": [
+    "BUILD-MPSE-01",
+    "FIC-AX-01",
+    "FAC-AX-02"
+  ],
+  "notes": "The spec requires SweFiaConnector to build a 4-axis stratified evidence tensor, masking absent optional pass-2 data with valid: false. When every card has pass2_fcp_enrichment null, hasAnyPass2 is false and axes becomes only [severity, blast_radius, caller_fanout], so the triage_confidence axis and its masked cells never exist. A normal sweep-plan request using AtomicJeslBugCard.v2 cards without optional pass-2 enrichment therefore runs FiaSessionPlanner.step() on a 3-axis tensor, contradicting the 4-axis contract and depriving downstream consumers of the masked triage_confidence dimension.",
+  "notes_author": "aether_acp",
+  "companion_md": "BUG-0002-semantic-spec-betrayal.md",
+  "jesl_verify_card": {
+    "$schema": "trident-workflow-v1",
+    "meta": {
+      "name": "verify-bug-0002-semantic-spec-betrayal",
+      "tier": 1,
+      "description": "Deterministic 0-LLM verification contract for BUG-0002 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/connectors/swe.ts:417-419"
+    },
+    "nodes": [
+      {
+        "id": "n_anchor",
+        "type": "fta-input-transformer",
+        "config": {
+          "anchor": {
+            "kind": "stdout",
+            "id": "bug-0002-anchor",
+            "exitCode": 2,
+            "stdout": "SCHEMA_MISMATCH:src/connectors/swe.ts:417-419:const axes = hasAnyPass2       ? [\"severity\", \"blast_radius\", \"caller_fanout\", \"triage_confidence\"]       : [\"severity\", \"blast_radius\", \"caller_fanout\"];",
+            "forbiddenSubstrings": [
+              "SCHEMA_MISMATCH"
+            ],
+            "isMockedFixture": false
+          }
+        }
+      },
+      {
+        "id": "n_gate",
+        "type": "fta-decision-gate",
+        "config": {
+          "requireProofClass": "RUNTIME_PROVEN",
+          "forbidVetoes": [
+            "SCHEMA_MISMATCH"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "n_anchor",
+        "to": "n_gate",
+        "via": "anchor_out"
+      }
+    ],
+    "vars": {
+      "bug_id": "BUG-0002",
+      "brain": "FASB",
+      "target_file": "src/connectors/swe.ts",
+      "line_range": "417-419",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "quote_sha256": "04f242f684533bf42787a5cde720108ab86396a0d1f75107281d9536446f7422"
+    }
+  },
+  "fta_eval_spec": {
+    "anchor": {
+      "kind": "stdout",
+      "id": "bug-0002-fta-anchor",
+      "exitCode": 2,
+      "stdout": "SCHEMA_MISMATCH:src/connectors/swe.ts:417-419:const axes = hasAnyPass2       ? [\"severity\", \"blast_radius\", \"caller_fanout\", \"triage_confidence\"]       : [\"severity\", \"blast_radius\", \"caller_fanout\"];",
+      "forbiddenSubstrings": [
+        "SCHEMA_MISMATCH"
+      ],
+      "isMockedFixture": false
+    }
+  },
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

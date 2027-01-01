@@ -1,0 +1,18 @@
+{
+  "0": "FiaStateStore",
+  "1": "types.ts",
+  "2": "cli.ts",
+  "3": "package.json",
+  "4": "BUG-0001-missing-valid-mask.jesl.json",
+  "5": "FiaSchemaError",
+  "6": "BUG-0002-semantic-spec-betrayal.jesl.json",
+  "7": "pass2_fcp_enrichment",
+  "8": "pass2_fcp_enrichment",
+  "9": "compilerOptions",
+  "10": "vars",
+  "11": "vars",
+  "12": "FIA Engine (`@fia/engine` v1.0.0) — Stateful Effect-TS Fractal Planner Spec",
+  "13": "fia-engine — Checkpoint Manifest",
+  "14": "fia-engine",
+  "15": "VISUAL_CHECKPOINTS_LOG.md"
+}

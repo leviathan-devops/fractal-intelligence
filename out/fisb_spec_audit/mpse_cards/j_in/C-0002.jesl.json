@@ -1,0 +1,16 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:74",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "DecisionMatrix runs on the normalized StratifiedTensor before variance scoring and Cauchy solving; any hard veto, non-RUNTIME_PROVEN proof class, or zero valid cells yields action HARD_VETO, decision.score === -Infinity, factorSolution: null, trajectory: null, persisted to WAL.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09",
+    "FIC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0609,
+  "cardId": "C-0002"
+}

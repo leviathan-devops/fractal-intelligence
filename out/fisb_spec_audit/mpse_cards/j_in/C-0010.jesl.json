@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:67",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "FiaParityError (code SCHEMA_MISMATCH, metric, delta) triggers when |weight - original_weight| !== 0 or when Python-to-TypeScript drift is >= 1e-6.",
+  "boundAxioms": [
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1251,
+  "cardId": "C-0010"
+}

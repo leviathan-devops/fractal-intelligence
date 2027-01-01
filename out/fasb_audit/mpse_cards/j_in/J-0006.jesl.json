@@ -1,0 +1,17 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0006",
+  "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+  "targetFiles": [
+    "src/types.ts",
+    "src/planner.ts",
+    "src/index.ts"
+  ],
+  "claimText": "All math primitives are imported from frozen @fac/core and @fac/effect; no YAML, .jesl.md hybrid, or local shadow math class is permitted.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1945
+}

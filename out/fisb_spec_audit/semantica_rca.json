@@ -1,0 +1,43 @@
+{
+  "schema": "FisbSemanticaRca.v1",
+  "projectSlug": null,
+  "hasTranscript": false,
+  "cotPlaneValid": false,
+  "cotPlaneValidMask": 0,
+  "transcriptTurnsParsed": 0,
+  "sealedDecisionsCount": 0,
+  "provisionalDecisionsCount": 0,
+  "chains": [],
+  "nodes": [
+    "axiom:FIC-AX-01",
+    "axiom:FIC-AX-02",
+    "axiom:FIC-AX-03",
+    "axiom:FIC-AX-04",
+    "axiom:FIC-AX-05",
+    "axiom:FIC-AX-06",
+    "axiom:FIC-AX-07",
+    "axiom:FIC-AX-08",
+    "axiom:FIC-AX-09",
+    "axiom:FIC-AX-10",
+    "axiom:FIC-AX-11",
+    "axiom:FIC-AX-12"
+  ],
+  "edges": [],
+  "pass2Annotated": true,
+  "pass2TopArchetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+  "pass2MaxRisk": 0.0012,
+  "pass2HardVetoes": [],
+  "pass2_fcp_enrichment": {
+    "status": "FIC_ALIGNED",
+    "matrix_score": 0.9367405882352942,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "risk_prob": 0.0012,
+    "blast_hops": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

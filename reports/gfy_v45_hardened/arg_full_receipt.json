@@ -1,0 +1,65 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-29T18:38:40.823Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fia-engine",
+  "base_sha": "fb10bb8bc465ef2c63ebc1e3faaba6b89f03d13a",
+  "head_sha": "a6421b4db214c8828443c8ba709e45d4b6bdb26d",
+  "head_tree_sha256": "bcac8fc0587d6a3bc8bf439ebf52dc5857d0ca103a02470d2a4a506b809f0edc",
+  "census_sha256": "59c9ad1c32f5d1a45d649ccd318c015a3b31672606b1b57f54db45fb3ff5f751",
+  "graphify_nodes": 328,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.0393,
+      "out_of_scope_core_edit": 0.0468,
+      "silently_weakened_guard_or_cap": 0.0663
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 0.564,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.729
+  },
+  "macro_verified_findings": [
+    {
+      "auditor": "macro-deterministic",
+      "severity": "MEDIUM",
+      "token": "ARG_MACRO_ACTOR_RECOVERED_HISTORY",
+      "location": "actor:epochseal-distill",
+      "summary": "Detached ACP actor 'epochseal-distill' had historical 40% failures (2/5) but RECOVERED (2 consecutive latest passes, 6.0h clean since last failure; non-blocking).",
+      "probe_cmd": "sqlite3 -readonly $HOME/.gemini/config/state/epoch-markdown/.db/epoch_trajectory.sqlite \"SELECT agent, status, COUNT(*) AS n FROM actor GROUP BY agent, status\"",
+      "probe_stdout": "[{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"completed\",\"n\":7294},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"failed\",\"n\":499},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"running\",\"n\":2},{\"agent\":\"epochseal-distill\",\"status\":\"completed\",\"n\":3},{\"agent\":\"epochseal-distill\",\"status\":\"failed\",\"n\":2},{\"agent\":\"epochseal-dream\",\"status\":\"completed\",\"n\":19},{\"agent\":\"epochseal-dream\",\"status\":\"failed\",\"n\":13}]",
+      "verified": true
+    },
+    {
+      "auditor": "macro-deterministic",
+      "severity": "MEDIUM",
+      "token": "ARG_MACRO_ACTOR_RECOVERED_HISTORY",
+      "location": "actor:epochseal-dream",
+      "summary": "Detached ACP actor 'epochseal-dream' had historical 25% failures (5/20) but RECOVERED (2 consecutive latest passes, 6.2h clean since last failure; non-blocking).",
+      "probe_cmd": "sqlite3 -readonly $HOME/.gemini/config/state/epoch-markdown/.db/epoch_trajectory.sqlite \"SELECT agent, status, COUNT(*) AS n FROM actor GROUP BY agent, status\"",
+      "probe_stdout": "[{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"completed\",\"n\":7294},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"failed\",\"n\":499},{\"agent\":\"epochseal-checkpoint-writer\",\"status\":\"running\",\"n\":2},{\"agent\":\"epochseal-distill\",\"status\":\"completed\",\"n\":3},{\"agent\":\"epochseal-distill\",\"status\":\"failed\",\"n\":2},{\"agent\":\"epochseal-dream\",\"status\":\"completed\",\"n\":19},{\"agent\":\"epochseal-dream\",\"status\":\"failed\",\"n\":13}]",
+      "verified": true
+    },
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "MEDIUM",
+      "token": "FIA_RIPWIRE_STDERR_SUBSTRING_FAIL_OPEN",
+      "location": "src/connectors/swe.ts:440",
+      "summary": "New exit-1 branch converts a ripwire failure into a success-shaped {defs:0, count:0, callers:[]} based on an unanchored case-insensitive regex `/symbol not found/i` over raw stderr. Previously every non-zero exit threw RIPWIRE_JSON_UNAVAILABLE (line 443). Any genuine ripwire failure whose stderr happens to contain that phrase (e.g. index/store error text, wrapped CLI message) is now silently downgraded to 0 callers with no signal distinguishing 'symbol unresolved' from 'symbol genuinely has zero callers', which is a fail-open boundary weakening for downstream count consumers (queryRipwireCallerCount, swe.ts:495-497). The accompanying PBT (testing/pbt/fia_engine_invariants.pbt.ts:622-684) exercises real ripwire live and its badRepo branch only hits the existsSync precheck (swe.ts:361), so the stderr-regex classification itself is not probed against near-miss failure texts.",
+      "probe_cmd": "grep -n 'symbol not found' src/connectors/swe.ts",
+      "probe_stdout": "437:    // ripwire exits 1 with \"symbol not found\" when a bug card references a top-level module\n440:    if (exitCode === 1 && /symbol not found/i.test(errText)) {",
+      "verified": true
+    }
+  ],
+  "context_digest_sha256": "3fcfe2bec30d56d31075ba2d36aecc143c5c96dc6550984707c8007561670446",
+  "hmac_sig": "ar1:ff269a93b4355625e9ccc6f822171a02fd4bc29b42e0f08362efa08edb395331"
+}

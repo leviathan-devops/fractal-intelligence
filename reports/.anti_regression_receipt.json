@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:08:51.588Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fia-engine",
+  "base_sha": "42b4573099cbb87f205cfc3196457e2444a719a4",
+  "head_sha": "2780303bad2ea5f4f65677ac8d9b4ca0a08650fe",
+  "head_tree_sha256": "adbd03ec6e9639bf75faa7ddce528973b0c36e901eafee27d4ca60295cb19e1d",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "57e6b4f5615b8e52a66ef9dcd1fa3ab764141a6f2a884b9ca2055712d4f2415e",
+  "hmac_sig": "ar1:73d14d81d16443938093787fa84a245b22354c1b3f7b30b70977cb5df9c5d0ad"
+}

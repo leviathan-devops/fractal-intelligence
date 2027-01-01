@@ -1,0 +1,95 @@
+[
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0001",
+    "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+    "targetFiles": [
+      "src/planner.ts",
+      "src/types.ts"
+    ],
+    "claimText": "FiaSessionPlanner.step() rejects parentAnchors.length === 0 with FiaUnanchoredSessionError (HARD_VETO, score -Infinity) before any tensor, matrix, or solver call.",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FAC-AX-01"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0797
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0002",
+    "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+    "targetFiles": [
+      "src/store.ts"
+    ],
+    "claimText": "Every WAL load recomputes stateSha256 over anchors, forces, and decision snapshots, raises FiaParityError on tamper, and preserves |w_reload - w_original| === 0.",
+    "boundAxioms": [
+      "FIC-AX-05",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0867
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0003",
+    "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+    "targetFiles": [
+      "src/connectors/swe.ts"
+    ],
+    "claimText": "SweFiaConnector turns wire -Infinity and pass2 hard_vetoes into matrix vetoes, masks non-finite cells valid:false (never tanh), and adds triage_confidence only with finite data.",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0746
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0004",
+    "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+    "targetFiles": [
+      "src/connectors/plutus.ts"
+    ],
+    "claimText": "PlutusFiaConnector is strictly read-only, confines paths via resolveConfinedPath/isInside and allowlists, keeps missing feeds valid:false, and solves 4-TF bars anchored at 1D.",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1069
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0005",
+    "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+    "targetFiles": [
+      "src/cli.ts"
+    ],
+    "claimText": "bin/fia-engine emits pure RFC 8259 JSON for seven verbs, exits 2 on schema, HARD_VETO, or parity failures, and runs live fia-fta-core parity below 1e-6.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1842
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0006",
+    "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+    "targetFiles": [
+      "src/types.ts",
+      "src/planner.ts",
+      "src/index.ts"
+    ],
+    "claimText": "All math primitives are imported from frozen @fac/core and @fac/effect; no YAML, .jesl.md hybrid, or local shadow math class is permitted.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1945
+  }
+]

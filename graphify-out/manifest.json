@@ -1,0 +1,140 @@
+{
+  "bin/fia-engine": {
+    "mtime": 1798038659.1733527,
+    "seen": 1798376678.217371,
+    "ast_hash": "6cb2bc6f343d8abc5219d29c50695ddc",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798407965.2351935,
+    "seen": 1798663632.5533738,
+    "ast_hash": "5865e8ce8b1f2d3a2bec8cc0fae44db6",
+    "semantic_hash": ""
+  },
+  "src/cli.ts": {
+    "mtime": 1798455021.9199016,
+    "seen": 1798663632.5533745,
+    "ast_hash": "e1c0f3df2b4bcb3d2bab63925892ab7b",
+    "semantic_hash": ""
+  },
+  "src/connectors/plutus.ts": {
+    "mtime": 1798455025.9659667,
+    "seen": 1798663632.5533752,
+    "ast_hash": "e881637fc4f5de5b362b70f858e185a7",
+    "semantic_hash": ""
+  },
+  "src/connectors/swe.ts": {
+    "mtime": 1798567313.8185432,
+    "seen": 1798663632.5533757,
+    "ast_hash": "eb1b5273f9dcd49dc89f0d57f90f8c10",
+    "semantic_hash": ""
+  },
+  "src/index.ts": {
+    "mtime": 1798038776.1756165,
+    "seen": 1798376678.2173812,
+    "ast_hash": "87819dfffe4c1c52f7e49dedec9069b9",
+    "semantic_hash": ""
+  },
+  "src/planner.ts": {
+    "mtime": 1798451867.6482966,
+    "seen": 1798663632.5533774,
+    "ast_hash": "a9e99d9827c4ef5bb4fc10eff8c94214",
+    "semantic_hash": ""
+  },
+  "src/store.ts": {
+    "mtime": 1798455027.8029962,
+    "seen": 1798663632.5533776,
+    "ast_hash": "5674ca16b2cea47bca680eb045beeb29",
+    "semantic_hash": ""
+  },
+  "src/types.ts": {
+    "mtime": 1798452646.8360372,
+    "seen": 1798663632.553378,
+    "ast_hash": "8e7885dc3d0f4cd900ca2949b46de3cb",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fia_engine_invariants.pbt.ts": {
+    "mtime": 1798568662.1758146,
+    "seen": 1798663632.5533786,
+    "ast_hash": "1f40880d9ae54493d30b76b6140424b8",
+    "semantic_hash": ""
+  },
+  "tests/bwrap_connectors.test.ts": {
+    "mtime": 1798061982.0976048,
+    "seen": 1798376678.217399,
+    "ast_hash": "a62e9a860d3b6ac72b75de832b1a091f",
+    "semantic_hash": ""
+  },
+  "tests/connectors.test.ts": {
+    "mtime": 1798451103.8866878,
+    "seen": 1798663632.55338,
+    "ast_hash": "02a45d3289f4359de1197ca7f6b92c74",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/BUG-0001-missing-valid-mask.jesl.json": {
+    "mtime": 1798039238.5539544,
+    "seen": 1798376678.2174015,
+    "ast_hash": "83bbd88adb1a3eeae1041f18e65d744c",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/BUG-0002-semantic-spec-betrayal.jesl.json": {
+    "mtime": 1798039238.553984,
+    "seen": 1798376678.2174025,
+    "ast_hash": "afed81ec78e690c6fe2a67e528d5d21a",
+    "semantic_hash": ""
+  },
+  "tests/parity.test.ts": {
+    "mtime": 1798038816.8520803,
+    "seen": 1798376678.2174034,
+    "ast_hash": "4616f93b33815663359d6b9f43d04e37",
+    "semantic_hash": ""
+  },
+  "tests/planner.test.ts": {
+    "mtime": 1798412824.6496282,
+    "seen": 1798663632.5533826,
+    "ast_hash": "c110002a6b38ffedd7a5b31862ed8947",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1798407966.6462197,
+    "seen": 1798663632.5533834,
+    "ast_hash": "8c0c894d4a09ea8f144bd86aa6a5ed4d",
+    "semantic_hash": ""
+  },
+  "docs/FIA_ENGINE_SPEC.md": {
+    "mtime": 1798455029.605025,
+    "seen": 1798663632.5533857,
+    "ast_hash": "e5452557727971b726e09772259f58b7",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1798597624.0576622,
+    "seen": 1798663632.5533843,
+    "ast_hash": "5938b61b75911745d849217d5ec91d73",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1798597623.893659,
+    "seen": 1798663632.553385,
+    "ast_hash": "f3472246411d63d4e66fcca617086935",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png": {
+    "mtime": 1798483149.0272765,
+    "seen": 1798663632.5533862,
+    "ast_hash": "acedefd9ad3fcb9d3cac4de671eeac02",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png": {
+    "mtime": 1798597491.1361973,
+    "seen": 1798663632.5533867,
+    "ast_hash": "7a461720d1ccd19590ccb75f5128ea09",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1798597491.1361973,
+    "seen": 1798663632.5533874,
+    "ast_hash": "7a461720d1ccd19590ccb75f5128ea09",
+    "semantic_hash": ""
+  }
+}

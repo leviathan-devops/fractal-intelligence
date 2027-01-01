@@ -1,0 +1,160 @@
+{
+  "project": "fractal-intelligence-architecture",
+  "version": 1,
+  "decisions": {
+    "f5e4c9cb-5110-4f64-a979-69c16aa50712": {
+      "decision_id": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "project": "fractal-intelligence-architecture",
+      "lifecycle": "OVERRIDDEN",
+      "weight_tier": "W5",
+      "source_layer": "build-session",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-16T22:53:30.273496+00:00",
+      "updated_at": "2026-12-17T13:31:11.809777+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T04:53:30.273496+00:00",
+      "category": "fcp-kernel-and-global-machinery",
+      "scenario": "Overnight build and double-auditor production verification of Universal FIA v1.0.1 and FIC v1.1.1",
+      "reasoning": "Materialized universal FCP computation floor (StratifiedTensor w/ ValidMask & Var>0, IntervalTree, MonotonicFSM, SplitMergeDAG, -inf DecisionMatrix, DualPolarityField, 2-Best Viterbi, CauchyFactorGraph with unanchored component rejection) plus sibling global machinery (zero-age-decay 5D FIE, context-aware 3-signal anti-lobotomy, RLock-safe N=12 WAL 140:60 RPM shield with rolling 60s prune, CH-LAW-01 deterministic substrate compiler) wired 100% into fia-ctl and Tensor-Kernel-FCP-Edition-v1.0 boilerplate.",
+      "outcome": "FIC v1.1.1 @ 0d9f11c (84 pytest, live :8090 8/8 pos+neg) + Universal FIA v1.0.1 @ 754df36 (71 pytest, 14/14 Tensor-Kernel boilerplate) verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-2b with 0.0% Lock-20 dead modules",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "src/fia_core/tensor_kernel.py:StratifiedTensor",
+        "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+        "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+        "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+      ],
+      "invariant_expr": "Var(axis)>0 AND K_way_ablation>eps AND every_FG_component_anchored AND d_w/d_epoch==0 AND Lock20_dead_code_pct==0.0",
+      "rejected_alternatives": [
+        "1D if/else proxy without Var>0 or K-way ablation",
+        "Unconditional LM damping masking singular unanchored factor graphs",
+        "Non-reentrant threading.Lock causing WAL init self-deadlock"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/fractal-intelligence-architecture@754df36",
+        "$FRACTAL_HOME/packages/fractal-intelligence-core@0d9f11c",
+        "$FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T22:53:30.273496+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/fractal-intelligence-architecture@754df36",
+            "$FRACTAL_HOME/packages/fractal-intelligence-core@0d9f11c",
+            "$FRACTAL_HOME/reports/OVERNIGHT_AFMC_FIC_FIA_PRODUCTION_REPORT.md"
+          ]
+        },
+        {
+          "ts": "2026-12-17T13:31:11.809777+00:00",
+          "action": "OVERRIDDEN_BY:cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "rationale": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed clean-slate quarantine (A2) pending proper E2E-EF / JESL v3 / Psychoscript rebuild.",
+          "evidence_refs": [
+            "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+            "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+          ]
+        }
+      ]
+    },
+    "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9": {
+      "decision_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "project": "fractal-intelligence-architecture",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "explicit-override",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-17T13:31:11.804207+00:00",
+      "updated_at": "2026-12-17T13:31:11.804207+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-17T19:31:11.804207+00:00",
+      "category": "audit-retraction",
+      "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+      "reasoning": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed clean-slate quarantine (A2) pending proper E2E-EF / JESL v3 / Psychoscript rebuild.",
+      "outcome": "RETRACTED_AND_QUARANTINED: Overnight FIC v1.1.1 (0% live host wiring) and FIA v1.0.1 (3 anti_lobotomy AST bypasses + hardcoded path) moved to _quarantine_2026-12-17/repos/ per operator A2 clean-slate reset.",
+      "confidence": 1.0,
+      "bound_symbols": [
+        "src/fia_core/tensor_kernel.py:StratifiedTensor",
+        "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+        "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+        "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+      ],
+      "invariant_expr": "fia_fic_production_verified == FALSE UNTIL live_host_hook_wired_and_e2e_ef_runtime_proven",
+      "rejected_alternatives": [
+        "Prior decision f5e4c9cb-5110-4f64-a979-69c16aa50712: FIC v1.1.1 @ 0d9f11c (84 pytest, live :8090 8/8 pos+neg) + Universal FIA v1.0.1 @ 754df36 (71 pytest, 14/14 Tensor-Kernel boilerplate) verified PRODUCTION_GRADE_VERIFIED by independent external auditor ext-auditor-2b with 0.0% Lock-20 dead modules"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+        "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+      ],
+      "overrides_target": "f5e4c9cb-5110-4f64-a979-69c16aa50712",
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-17T13:31:11.804207+00:00",
+          "action": "CREATE:SEALED",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/reports/FULL_RUNTIME_ZERO_TRUST_AUTOPSY_AND_RCA_v1.md",
+            "$FRACTAL_HOME/_quarantine_2026-12-17/QUARANTINE_MANIFEST.md"
+          ]
+        }
+      ]
+    },
+    "8ba3f8d2-5919-4794-8d70-060e1c5dd528": {
+      "decision_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "project": "fractal-intelligence-architecture",
+      "lifecycle": "SEALED",
+      "weight_tier": "W5",
+      "source_layer": "build-session",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-21T22:30:42.057562+00:00",
+      "updated_at": "2026-12-31T22:36:51.867491+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-22T04:30:42.057562+00:00",
+      "category": "system-brain-enforcement-substrate",
+      "scenario": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion",
+      "reasoning": "Following the 2026-12-17 quarantine retraction (cecb7391), operator directed building FASB and FISB atop frozen FAC v1.0 so no future FIA/FIC/AFMC/EpochSeal/Plutus build can ship 1D tensor cosplay, fake ablation infills, or unverified prose theater. Both system brains are now battle-hardened across 244-file polyglot scale, 1.5MB transcripts, live Helium container remediation, and N=6 concurrent swarms.",
+      "outcome": "Delivered runtime-proven frozen FAC v1.0 SDK (1bd98cd) plus battle-hardened enforcement brains FASB v2.0.3 (b9f31c2, 47/47) and FISB v2.0.3 (266f463, 47/47) as the mandatory mechanical pre-build and post-build gate before promoting any rebuilt FIA/FIC/AFMC/EpochSeal/Plutus artifacts (preserving retraction cecb7391 on quarantined overnight v1 builds).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+        "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      ],
+      "invariant_expr": "pre_build_gate(fisb_exit==0) AND post_build_gate(fasb_exit==0) AND fac_sdk_frozen=='1bd98cd' AND unfiltered_suites=='94/94'",
+      "rejected_alternatives": [
+        "Promoting quarantined overnight FIA/FIC/AFMC builds without live FISB+FASB mechanical gates",
+        "Relying on prompt prose or self-audit rubber stamps to prevent fractal regression"
+      ],
+      "evidence_refs": [
+        "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts",
+        "$FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+        "$FRACTAL_HOME/packages/fisb-cli/tests/w6_leviathan_scale_hardening.test.ts"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-21T22:30:42.057562+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/index.ts",
+            "$FRACTAL_HOME/packages/fasb-cli/tests/w6_leviathan_scale_hardening.test.ts",
+            "$FRACTAL_HOME/packages/fisb-cli/tests/w6_leviathan_scale_hardening.test.ts"
+          ]
+        },
+        {
+          "ts": "2026-12-31T22:36:51.867491+00:00",
+          "action": "SEAL",
+          "note": "Empirically verified: FAC + FASB + FISB v2.4.1 live enforcement stack proven across 9/9 repos and operator live build dogfood."
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-31T22:36:51.867565+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0002",
+  "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+  "targetFiles": [
+    "src/store.ts"
+  ],
+  "claimText": "Every WAL load recomputes stateSha256 over anchors, forces, and decision snapshots, raises FiaParityError on tamper, and preserves |w_reload - w_original| === 0.",
+  "boundAxioms": [
+    "FIC-AX-05",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0867
+}

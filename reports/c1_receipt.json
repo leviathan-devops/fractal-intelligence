@@ -1,0 +1,80 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T10:55:59Z",
+  "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+  "tree_sha256": "e13c89b3d5d8e967c0b6b9372987acabc3586f371ab2436cab265379a4102ba3",
+  "pb1_hmac": "pb1:7986133353a377771706876629e65295468d99cdd8d106b23cc6602459f7df4a",
+  "evidence_manifest": {
+    "total_files": 56,
+    "inlined_files": 45,
+    "un_inlined_files": 11
+  },
+  "role": "C1",
+  "session_id": "ses_d43b6bb2bffeZMpCcMKpDvmGpL",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 12,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 53.99,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "id": "C1-OBS-01",
+        "severity": "INFO",
+        "location": "bin/fia-engine",
+        "observation": "The executable wrapper (bash \u2192 bun run src/cli.ts) exists on disk and is a real entrypoint, but it was omitted from the [COMPLETE_FILE_MANIFEST] header (manifest listed 56 files, inlined 45, remaining 11 did not include bin/fia-engine). No functional defect; evidence-floor read confirmed it is not a stub."
+      },
+      {
+        "id": "C1-OBS-02",
+        "severity": "INFO",
+        "location": "tests/ + testing/pbt/fia_engine_invariants.pbt.ts",
+        "observation": "bun test files exist (spec \u00a77 mandates them), but no unit-test substitution: the test suite spawns live subprocesses (fia-fta-core, bin/fia-engine CLI verbs, git status zero-diff check on plutus-vision-evolved, bwrap connector run) and a separate FastCheck PBT suite with mutation probes covers veto dominance, zero-epoch-decay, 2-best Viterbi, Cauchy anchor convergence, DEGENERATE_AXIS_VARIANCE, SWE FcpDag ordering, and Plutus read-only invariance. No mocks/skips detected (grep for mock/skip/__mocks__ returned none)."
+      },
+      {
+        "id": "C1-OK-01",
+        "severity": "INFO",
+        "location": "src/planner.ts:148-158,200-235,238-293,304-320",
+        "observation": "Parent-Before-Leaf gate precedes tensor/solvers (FiaUnanchoredSessionError on 0 anchors); DecisionMatrix HARD_DENY \u2192 HARD_VETO with factorSolution/trajectory null persisted to WAL before assertAxisVariance and Cauchy; DEGENERATE_AXIS_VARIANCE routed through DecisionMatrix; UnanchoredFactorGraphError re-thrown preserving code. Compliant with \u00a73.1\u2013\u00a73.4."
+      },
+      {
+        "id": "C1-OK-02",
+        "severity": "INFO",
+        "location": "src/store.ts:99-141,218-244,414-466,485-675",
+        "observation": "SQLite PRAGMAs busy_timeout\u2192journal_mode=WAL\u2192foreign_keys=ON in correct order with quick_check; all freezeAnchor/addPolarityForce/recordStep run inside db.transaction; buildPolaritySnapshot throws FiaParityError on |weight-originalWeight| !== 0 (exact equality); buildStateFromRow recomputes stateSha256 over anchors/forces/decision/trajectory/factorSolution and throws FiaParityError on tamper. Compliant with \u00a73.6 and \u00a74."
+      },
+      {
+        "id": "C1-OK-03",
+        "severity": "INFO",
+        "location": "src/connectors/plutus.ts:90-105,142-191,216-223",
+        "observation": "Strictly read-only (Fn.openSync 'r' / readFileSync, zero write calls); allowlists on pair/month/pairPrefix/monday; resolveConfinedPath containment + realpath-based allowed-root check block traversal; missing/unavailable catalyst cells masked valid:false. Compliant with \u00a75."
+      },
+      {
+        "id": "C1-OK-04",
+        "severity": "INFO",
+        "location": "src/types.ts:9-72, src/planner.ts:17-23,428-448",
+        "observation": "All math primitives are imported/re-exported from frozen @fac/core and services composed from @fac/effect Layer (FacTensorServiceLive/FacDecisionServiceLive/FacDagServiceLive). Zero local shadow math classes and zero YAML files in manifest. Compliant with \u00a71/\u00a70."
+      }
+    ],
+    "summary": "Primary files (src/planner.ts, src/store.ts, src/types.ts, src/cli.ts, src/connectors/swe.ts, src/connectors/plutus.ts, testing/pbt/fia_engine_invariants.pbt.ts, bin/fia-engine) were independently read. Implementation satisfies the spec's fail-closed architecture: parent-before-leaf gate, -Infinity hard-veto dominance before variance/Cauchy, DEGENERATE_AXIS_VARIANCE routing, preserved UnanchoredFactorGraphError, exact |weight-original|===0 persistence with SHA-256 tamper detection, token-boundary wall matching (no substring .includes), non-finite wire scores masked valid:false (never tanh-flattened), read-only path-confined Plutus adapter, and a 7-verb pure-JSON CLI. PBT + live subprocess/CLI/bwrap dogfooding are present; no mocks, skips, stubs, or unit-test substitution were detected. Only non-blocking informational notes: bin/fia-engine omitted from manifest header (present and real on disk)."
+  },
+  "raw_tail": " math primitives are imported/re-exported from frozen @fac/core and services composed from @fac/effect Layer (FacTensorServiceLive/FacDecisionServiceLive/FacDagServiceLive). Zero local shadow math classes and zero YAML files in manifest. Compliant with \u00a71/\u00a70.\"\n    }\n  ],\n  \"summary\": \"Primary files (src/planner.ts, src/store.ts, src/types.ts, src/cli.ts, src/connectors/swe.ts, src/connectors/plutus.ts, testing/pbt/fia_engine_invariants.pbt.ts, bin/fia-engine) were independently read. Implementation satisfies the spec's fail-closed architecture: parent-before-leaf gate, -Infinity hard-veto dominance before variance/Cauchy, DEGENERATE_AXIS_VARIANCE routing, preserved UnanchoredFactorGraphError, exact |weight-original|===0 persistence with SHA-256 tamper detection, token-boundary wall matching (no substring .includes), non-finite wire scores masked valid:false (never tanh-flattened), read-only path-confined Plutus adapter, and a 7-verb pure-JSON CLI. PBT + live subprocess/CLI/bwrap dogfooding are present; no mocks, skips, stubs, or unit-test substitution were detected. Only non-blocking informational notes: bin/fia-engine omitted from manifest header (present and real on disk).\"\n}\n```",
+  "hmac_sig": "c1:68c782eaf7b639375143528024af9a9f8b76e2fd5ef2d6a01884786e123b36d8"
+}

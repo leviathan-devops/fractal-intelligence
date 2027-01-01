@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-02",
+  "name": "Split-Merge Acyclic FCP DAG & Orthogonal Branch Isolation",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Topological Split-Branch / Re-Merge Execution Graph",
+  "jesl_guard": "DAG_CYCLE_VIOLATION",
+  "csa_ref": "fac_core.fcp_dag.FcpDag | @fac/core:fcp_dag",
+  "tldr": "Orthogonal evidence planes with incompatible cadences or failure modes MUST split into disjoint parallel DAG branches with zero shared mutable state, execute strictly in Kahn topological order with 0 cycles, and re-merge cleanly at a dedicated synthesis node.",
+  "impulse_root_cured": "Entangling deterministic local geometry with flaky external feeds in one monolithic pipeline loop or creating hidden feedback imports between branches.",
+  "anchor": "SPRINT_1_E1_TENSOR_DAG_CAD_BLUEPRINT.md §0; FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §7",
+  "companion_md": "FAC-AX-02-split-remerge-acyclic-fcp-dag.md"
+}

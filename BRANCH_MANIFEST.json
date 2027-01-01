@@ -1,0 +1,40 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "fia-engine",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "8c826c275f73c187adf14b772c9e5fe60979a9de",
+  "role": "Stateful Effect-TS multi-turn Fractal Intelligence Architecture (FIA) planner & typed domain connectors",
+  "language": "ts",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "Fractal_Intelligence_Core"
+    ],
+    "semantica": [
+      "fractal-intelligence-architecture",
+      "fractal-intelligence-core"
+    ],
+    "codebase_graphs": [
+      "fia-engine"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fia-tensor-kernel",
+    "fractal-consciousness",
+    "e2e-dogfood-crash-test",
+    "mpse-pbt-kernel"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

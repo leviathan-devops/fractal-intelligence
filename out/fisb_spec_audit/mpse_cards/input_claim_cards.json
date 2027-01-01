@@ -1,0 +1,285 @@
+[
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:73",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "Parent-Before-Leaf (FIC-AX-01): step() checks parentAnchors.length > 0 before touching tensors or solvers, and zero anchors raises FiaUnanchoredSessionError with action HARD_VETO and score -Infinity.",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.11,
+    "cardId": "C-0001"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:74",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "DecisionMatrix runs on the normalized StratifiedTensor before variance scoring and Cauchy solving; any hard veto, non-RUNTIME_PROVEN proof class, or zero valid cells yields action HARD_VETO, decision.score === -Infinity, factorSolution: null, trajectory: null, persisted to WAL.",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09",
+      "FIC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0609,
+    "cardId": "C-0002"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:75",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "After the hard-veto check, assertAxisVariance(tensor, requiredSpreadAxes, varianceEps) rejects zero-valid axes and degenerate spread axes (validCount < 2 or variance <= eps) by routing DEGENERATE_AXIS_VARIANCE through DecisionMatrix to emit HARD_VETO (-Infinity).",
+    "boundAxioms": [
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1116,
+    "cardId": "C-0003"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:76",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "CauchyFactorGraph.solve runs with scaleC = 1.0, maxIter = 80, tol = 1e-7, and any disconnected unanchored component preserves and fails with @fac/core's UnanchoredFactorGraphError (code === UNANCHORED_FACTOR_GRAPH).",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1094,
+    "cardId": "C-0004"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:77",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "solveViterbi2Best computes primary path, runner-up path, and margin while preserving -Infinity barriers; DualPolarityField.score evaluates persistent +1 anchors and -1 repulsion walls with verified |w - w_orig| === 0 (partial w / partial epoch === 0).",
+    "boundAxioms": [
+      "FIC-AX-05",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1777,
+    "cardId": "C-0005"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:78",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "Every freezeAnchor, addRepulsionWall, and step executes in a SQLite transaction with PRAGMA journal_mode=WAL, busy_timeout=15000, and foreign_keys=ON, computing deterministic SHA-256 stateSha256; loadState()/maybeLoadState() recompute stateSha256 and throw FiaParityError on out-of-band tampering including parent_anchors or dual-column polarity_forces edits.",
+    "boundAxioms": [
+      "FIC-AX-05",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1789,
+    "cardId": "C-0006"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:94",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "SweFiaConnector propagates pass2_fcp_enrichment.hard_vetoes and non-finite -Infinity scores into DecisionMatrix hard vetoes while keeping non-finite wire scores masked valid:false (never flattened via Math.tanh), matches -1 repulsion walls by exact bugId token boundaries (never substring .includes()), orders findings via FcpDag, and builds a 3-axis tensor plus optional 4th triage_confidence axis with zero synthetic infill.",
+    "boundAxioms": [
+      "FIC-AX-05",
+      "FIC-AX-09",
+      "FIC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0587,
+    "cardId": "C-0007"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:95",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "PlutusFiaConnector is strictly read-only over data/tv-bars-evolved/ (D, 240, 60, 30), enforces wire-format allowlists on pair, month, pairPrefix, and monday plus confined Path.resolve() containment checks against directory traversal, builds a 4-timeframe StratifiedTensor, freezes HTF catalyst anchor hashes, solves anchored Cauchy coupling, and never writes to plutus-vision-evolved/.",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0939,
+    "cardId": "C-0008"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:8",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "Zero shadow math classes and zero YAML files are permitted; all mathematical primitives are imported strictly from frozen @fac/core and @fac/effect, and out-of-scope repos (fractal-architecture-core, jesl-v3-kernel, plutus-vision-evolved, fasb-cli, fisb-cli) must not be mutated.",
+    "boundAxioms": [
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.198,
+    "cardId": "C-0009"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:67",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "FiaParityError (code SCHEMA_MISMATCH, metric, delta) triggers when |weight - original_weight| !== 0 or when Python-to-TypeScript drift is >= 1e-6.",
+    "boundAxioms": [
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1251,
+    "cardId": "C-0010"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:124",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "Layered verification: L0 bunx tsc --noEmit + zero YAML + zero shadow classes must exit 0; L1 planner tests cover happy path, FiaUnanchoredSessionError, FiaAnchorTamperError, -Infinity veto dominance, UnanchoredFactorGraphError, and SQLite restart |dw| === 0; L2 parity tests require live fia-fta-core subprocess parity < 1e-6 with any skipped subprocess or drift >= 1e-6 hard-blocking.",
+    "boundAxioms": [
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0815,
+    "cardId": "C-0011"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:134",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "Acceptance requires bun test to exit 0 with 0 failures, 0 skips, and live cross-language parity max_abs_diff < 1e-6; fasb audit and fisb audit exit 0 with 0 atomic bugs, theatricality-gate --strict-swallows emits ZERO_REJECTIONS_DETECTED, and zero files are modified in the five out-of-scope repos.",
+    "boundAxioms": [
+      "FIC-AX-09",
+      "FIC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0508,
+    "cardId": "C-0012"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:8 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "In-scope deliverables: stateful multi-turn `FiaSessionPlanner` (`Effect.Service` / `Layer`) backed by SQLite-WAL (`fia_state.sqlite`, `PRAGMA journal_mode=WAL`, `PRAGMA busy_timeout=15000`), immutable parent-container anchor freeze (`FIC-AX-01`), zero-epoch-decay `DualPolarityField` persistence (`FIC-AX-05`, `Math.abs(reloaded - original) === 0`), `-Infinity` hard-veto `DecisionMatrix` dominance b",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.061,
+    "cardId": "C-0013"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:18 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "│       swe-plan, plutus-eval, parity-check (exit 0 or 2 fail-closed)    │",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0771,
+    "cardId": "C-0014"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:23 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "│     • PlutusFiaConnector: read-only 4-TF [1D,4H,1H,30m] bar adapter    │",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0854,
+    "cardId": "C-0015"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:27 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "│     • freezeAnchor() -> FIC-AX-01 tamper guard (overrideReceiptSha)    │",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0796,
+    "cardId": "C-0016"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:28 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "│     • addRepulsionWall() -> FIC-AX-05 persistent -1 wall               │",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1853,
+    "cardId": "C-0017"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:73 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "1. **Parent-Before-Leaf (`FIC-AX-01`):** `step()` checks `parentAnchors.length > 0` before touching tensors or solvers. Zero anchors raises `FiaUnanchoredSessionError` (`HARD_VETO`, `score = -Infinity`).",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0545,
+    "cardId": "C-0018"
+  },
+  {
+    "schema": "FisbInputClaimCard.v1",
+    "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:77 (spec_or_report)",
+    "targetFiles": [
+      "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+    ],
+    "claimText": "5. **Exact 2-Best Viterbi & Dual-Polarity Field:** `solveViterbi2Best` computes primary path, runner-up path, and margin while preserving `-Infinity` barriers. `DualPolarityField.score` evaluates persistent `+1` anchors and `-1` repulsion walls with verified `|w - w_orig| === 0` (`∂w/∂epoch === 0`).",
+    "boundAxioms": [
+      "FIC-AX-01",
+      "FIC-AX-09"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0677,
+    "cardId": "C-0019"
+  }
+]

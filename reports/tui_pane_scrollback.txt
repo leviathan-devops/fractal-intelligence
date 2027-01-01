@@ -1,0 +1,3 @@
+[FATE-v2.2 DOMAIN BWRAP SANDBOX | class=cli_or_mcp_tool | rc=0 | elapsed=0.14s]
+bun test v1.4.5 (a7733435c)
+

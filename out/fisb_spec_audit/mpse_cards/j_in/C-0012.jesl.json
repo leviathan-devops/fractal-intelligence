@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:134",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "Acceptance requires bun test to exit 0 with 0 failures, 0 skips, and live cross-language parity max_abs_diff < 1e-6; fasb audit and fisb audit exit 0 with 0 atomic bugs, theatricality-gate --strict-swallows emits ZERO_REJECTIONS_DETECTED, and zero files are modified in the five out-of-scope repos.",
+  "boundAxioms": [
+    "FIC-AX-09",
+    "FIC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0508,
+  "cardId": "C-0012"
+}

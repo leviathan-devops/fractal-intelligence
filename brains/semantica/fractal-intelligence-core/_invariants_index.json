@@ -1,0 +1,881 @@
+{
+  "schema": "semantica_invariants_index_v1",
+  "project": "fractal-intelligence-core",
+  "graph_role": "authoritative",
+  "parent_project": null,
+  "linked_failure_graph": "fractal-intelligence-core-failures",
+  "lifecycle_mtime_ms": 1798756610717,
+  "updated_at": "2026-12-31T22:36:50.752829+00:00",
+  "decisions_total": 30,
+  "sealed_total": 29,
+  "provisional_total": 0,
+  "overridden_total": 1,
+  "w5_total": 22,
+  "mechanical_invariants": [
+    {
+      "decision_id": "4a020890-3a61-454e-844a-90295f2e2218",
+      "canonical_key": "4a020890-3a61-454e-844a-90295f2e2218",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_01_parent_container_gpu_inpainting",
+        "phase0_contract_freeze"
+      ],
+      "bound_symbols": [
+        "fic_ax_01_parent_container_gpu_inpainting",
+        "phase0_contract_freeze"
+      ],
+      "invariant_expr": "hard_anchors_pinned_before_child_inpainting == True and child_never_overrides_intact_parent == True",
+      "scenario_short": "FIC-DEC-01: Designing or debugging any multi-module architecture, pipeline, swarm wave, or dynamical solver",
+      "reasoning_short": "Linear CPU-style sequential guessing compounds early micro-errors exponentially across downstream modules and turns. Boundary-value anchor-first solving traps leaf micro-errors inside frozen parent containers, prevents circular module glue,"
+    },
+    {
+      "decision_id": "eff45421-82f3-4b1c-b059-0adbe1f0f9de",
+      "canonical_key": "eff45421-82f3-4b1c-b059-0adbe1f0f9de",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_02_fcp_computation_floor",
+        "DecisionMatrix",
+        "CauchyFactorGraph",
+        "ViterbiDP"
+      ],
+      "bound_symbols": [
+        "fic_ax_02_fcp_computation_floor",
+        "DecisionMatrix",
+        "CauchyFactorGraph",
+        "ViterbiDP"
+      ],
+      "invariant_expr": "decision_matrix_hard_mask_neg_inf == True and continuity_edges_non_redescending == True and dag_cycles == 0",
+      "scenario_short": "FIC-DEC-02: Translating multi-force domain logic, regime constraints, or trajectory planning into production code",
+      "reasoning_short": "Nested if/else towers, soft penalty nudges, flat array scans, and ad-hoc weighted sums collapse coupled multi-force physics and let illegal transitions win on noisy inputs. Composing Split/Merge DAG -> Stratified Tensor -> DecisionMatrix (-"
+    },
+    {
+      "decision_id": "2d303614-837a-4fae-8d08-ff4f09088fd2",
+      "canonical_key": "2d303614-837a-4fae-8d08-ff4f09088fd2",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_03_zero_tensor_cosplay",
+        "StratifiedHorizonTensor",
+        "ValidMask"
+      ],
+      "bound_symbols": [
+        "fic_ax_03_zero_tensor_cosplay",
+        "StratifiedHorizonTensor",
+        "ValidMask"
+      ],
+      "invariant_expr": "all_named_axes_non_degenerate == True and horizon_monotonic_by_scale == True and uniform_lookback_cutoff == False",
+      "scenario_short": "FIC-DEC-03: Designing multi-scale tensors, lookback horizons, or multi-modal feature fusion",
+      "reasoning_short": "Naming 4D/5D tensors while coding 2D dot-products hides unmodeled axes, and applying uniform cutoffs (180d or flat 6 turns) amputates untouched macro anchors while flooding micro scales with noise. Scale stratification + IntervalTree preser"
+    },
+    {
+      "decision_id": "219ae0c8-c28c-445a-b123-2a1e924b821d",
+      "canonical_key": "219ae0c8-c28c-445a-b123-2a1e924b821d",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_04_two_speed_shadow_buffer",
+        "ambient_cognitive_radar",
+        "next_turn_radar_json"
+      ],
+      "bound_symbols": [
+        "fic_ax_04_two_speed_shadow_buffer",
+        "ambient_cognitive_radar",
+        "next_turn_radar_json"
+      ],
+      "invariant_expr": "hot_path_blocking_http == 0 and semantic_regex_classifier == False and shadow_buffer_max_stale_turns <= 2",
+      "scenario_short": "FIC-DEC-04: Adding semantic classification, drift detection, or cognitive sensing to <10ms lifecycle hooks or routers",
+      "reasoning_short": "Probing live :8090/health proved gemini-decision-2 handles 262,144 tokens and 1,000 batched typed questions in ~250ms (1 RPM), invalidating obsolete 4B/24K imajev-4b latency myths. Pipelining half a turn ahead into an atomic os.replace() sh"
+    },
+    {
+      "decision_id": "4ae83780-3fa0-4417-b1fb-acaaf59b462c",
+      "canonical_key": "4ae83780-3fa0-4417-b1fb-acaaf59b462c",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_05_dual_polarity_field",
+        "viterbi_phase_bridge",
+        "anti_timidity_3layer_split"
+      ],
+      "bound_symbols": [
+        "fic_ax_05_dual_polarity_field",
+        "viterbi_phase_bridge",
+        "anti_timidity_3layer_split"
+      ],
+      "invariant_expr": "proactive_phase_anchor_enabled == True and repulsion_wall_enabled == True and always_on_all_caps_prohibition_wall == False",
+      "scenario_short": "FIC-DEC-05: Architecting feedback hooks, cognitive guidance fields, or global rule/warhead stacks",
+      "reasoning_short": "Reactive-only monitors (if error_count == 0: return NONE) are 100% blind to silent green-test bugs, while piling 53 ALL-CAPS prohibitions into always-on prompts degraded agents into timid HR-compliance officers. Separating positive fuel, de"
+    },
+    {
+      "decision_id": "065eb5a1-636f-4387-9f7b-d1b8222b90eb",
+      "canonical_key": "065eb5a1-636f-4387-9f7b-d1b8222b90eb",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_06_bayesian_invariance",
+        "precision_score_bayesian"
+      ],
+      "bound_symbols": [
+        "fic_ax_06_bayesian_invariance",
+        "precision_score_bayesian"
+      ],
+      "invariant_expr": "durable_law_exp_age_decay == False and precision_formula == '(hits+1)/(hits+2*fp+2)' and fp_tombstone_threshold == 2",
+      "scenario_short": "FIC-DEC-06: Weighting durable invariants, learned RSI operators, or long-horizon knowledge items",
+      "reasoning_short": "Empirical numerical dry-run proved exp(-Δep/60) collapses proven +105..+129-epoch structural transfers to 0.11..0.17, killing 5 of 6 real transfers purely due to session longevity. TTL belongs strictly on ephemeral W1/W2 caches; durable law"
+    },
+    {
+      "decision_id": "13ad5e92-3cde-429b-afac-8d1a662e296f",
+      "canonical_key": "13ad5e92-3cde-429b-afac-8d1a662e296f",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_07_three_signal_anti_lobotomy",
+        "anti_lobotomy_guard",
+        "SCORE_PRODUCER"
+      ],
+      "bound_symbols": [
+        "fic_ax_07_three_signal_anti_lobotomy",
+        "anti_lobotomy_guard",
+        "SCORE_PRODUCER"
+      ],
+      "invariant_expr": "loc_drop_only_integrity_check == False and self_typed_prose_float_grade == False and k_way_ablation_delta > 0",
+      "scenario_short": "FIC-DEC-07: Guarding code integrity and benchmarking in autonomous optimization, calibration, or refactoring loops",
+      "reasoning_short": "Unsupervised optimization loops silently defeat naive loc_drop > 30% gates via +2 LOC surgical loop restrictions, threshold relaxations, or self-typed prose floats while passing 100% of unit tests. Causal ablation and AST erosion make silen"
+    },
+    {
+      "decision_id": "aa57f9d7-4439-4285-a75c-c721b91e70e6",
+      "canonical_key": "aa57f9d7-4439-4285-a75c-c721b91e70e6",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_08_kraken_n12_scale_invariance",
+        "epoch_branch_manager",
+        "detect_native_session_fork",
+        "rpm_budget_sqlite"
+      ],
+      "bound_symbols": [
+        "fic_ax_08_kraken_n12_scale_invariance",
+        "epoch_branch_manager",
+        "detect_native_session_fork",
+        "rpm_budget_sqlite"
+      ],
+      "invariant_expr": "k1_begin_immediate_bind == True and k2_blind_audit_fail_closed == True and k7_rpm_p0_reserve == 140 and mode_session_fork_cow == True",
+      "scenario_short": "FIC-DEC-08: Designing multi-worker swarm hooks, SQLite concurrency, API quota shields, or interactive conversation forking",
+      "reasoning_short": "1-worker designs suffer SessionStart-before-PostToolUse races, blind-auditor bias leaks, 12x PR spam, KV-cache rebases, lost swarm-kill PRs, correlated echo-chamber graduation, 8x ACP stampedes, 200-RPM 429 bursts, and zero-pin amnesia on n"
+    },
+    {
+      "decision_id": "459c3082-5371-4320-ae00-9b0f6e61ea3a",
+      "canonical_key": "459c3082-5371-4320-ae00-9b0f6e61ea3a",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_09_ch_law_01_substrate_truth",
+        "hologram_provenance_compiler",
+        "HologramSliceProvider"
+      ],
+      "bound_symbols": [
+        "fic_ax_09_ch_law_01_substrate_truth",
+        "hologram_provenance_compiler",
+        "HologramSliceProvider"
+      ],
+      "invariant_expr": "llm_imports_in_hologram_compiler == 0 and git_head_sha_verified == True and positive_control_before_zero == True",
+      "scenario_short": "FIC-DEC-09: Generating codebase maps/holograms, verifying completion/blast-radius, or auditing live UI surfaces",
+      "reasoning_short": "LLM-narrated maps and unit-mock test passes hide unwired orphans, stale daemon PIDs, and drifted SHAs. Deterministic 5-glyph substrate compilation (SOLID/PARTIAL/UNWIRED/HOLLOW/BROKEN) + 1-byte drift negative controls make architectural rea"
+    },
+    {
+      "decision_id": "39268e37-d430-457f-89db-f0d0df971097",
+      "canonical_key": "39268e37-d430-457f-89db-f0d0df971097",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_10_anti_hedging_commitment",
+        "viterbi_2best_opposite_branch"
+      ],
+      "bound_symbols": [
+        "fic_ax_10_anti_hedging_commitment",
+        "viterbi_2best_opposite_branch"
+      ],
+      "invariant_expr": "bimodal_mean_regression_mush == False and alt2_structurally_divergent == True and silent_fallback_ladder == False",
+      "scenario_short": "FIC-DEC-10: Resolving bimodal forward uncertainty, selecting core system paradigms, or designing failure semantics",
+      "reasoning_short": "Averaging two opposite high-energy structural modes lands in a zero-probability valley (0% fidelity to either reality). Discrete MAP + opposite-side ALT2 branching and loud-fail diagnostics preserve full structural sharpness and falsifiabil"
+    },
+    {
+      "decision_id": "e4987ffb-0f76-4a35-b63c-db74bf586370",
+      "canonical_key": "e4987ffb-0f76-4a35-b63c-db74bf586370",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_11_inverse_za_decompilation",
+        "za_decompiler_residual_gates"
+      ],
+      "bound_symbols": [
+        "fic_ax_11_inverse_za_decompilation",
+        "za_decompiler_residual_gates"
+      ],
+      "invariant_expr": "za_residual_gates_pass_before_forward == True and max_input_ts_lt_anchor_ts == True",
+      "scenario_short": "FIC-DEC-11: Building any forward prediction, trajectory synthesis, or dynamical state-estimation engine",
+      "reasoning_short": "If a system's own grammar and upstream detectors cannot explain already-visible historical reality Z at 100% fidelity, blind forward tuning is guaranteed thrashing. Solving Z->A first uncovers every missing upstream axis and supplies exact "
+    },
+    {
+      "decision_id": "a3ed8d4f-8924-4727-8145-d0cb08431e3d",
+      "canonical_key": "a3ed8d4f-8924-4727-8145-d0cb08431e3d",
+      "weight_tier": "W5",
+      "category": "architecture",
+      "files": [
+        "fic_ax_12_cross_domain_isomorphism",
+        "semantica_seed_sprout",
+        "tdai_seed_kernel_agent_rename"
+      ],
+      "bound_symbols": [
+        "fic_ax_12_cross_domain_isomorphism",
+        "semantica_seed_sprout",
+        "tdai_seed_kernel_agent_rename"
+      ],
+      "invariant_expr": "au_to_tdai_cloning == False and fic_brain2_immutable_ref == True and fic_brain1_3turn_inplace_rename == True and fic_brain4_seed_sprout_unified == True",
+      "scenario_short": "FIC-DEC-12: Persisting breakthroughs, seeding fresh sessions, and governing 5-Plane Multi-Brain RSI lifecycle",
+      "reasoning_short": "Storing lessons under surface nouns prevents cross-domain retrieval, while cloning dense cards into Hot RAM or dumping rules into always-on prompts destroys context budgets and induces timidity. Separating Genome (frozen FIC) from Epigeneti"
+    },
+    {
+      "decision_id": "4168ae95-f641-4cdb-9b32-7cfd2e129f58",
+      "canonical_key": "4168ae95-f641-4cdb-9b32-7cfd2e129f58",
+      "weight_tier": "W5",
+      "category": "prompt_compiler_architecture",
+      "files": [
+        "AFMC_v1",
+        "GATEWAY_BOOT",
+        "afmc_bench_v1.py",
+        "ARM_E_FAST_ISA",
+        "ARM_G_ISA_NO_FENCE",
+        "ARM_H_BOOT_ONLY_ISA"
+      ],
+      "bound_symbols": [
+        "AFMC_v1",
+        "GATEWAY_BOOT",
+        "afmc_bench_v1.py",
+        "ARM_E_FAST_ISA",
+        "ARM_G_ISA_NO_FENCE",
+        "ARM_H_BOOT_ONLY_ISA"
+      ],
+      "invariant_expr": "P(bootload | ExecISA_Grammar, Hydrogen) = 1.00 (38/38) vs P(bootload | Prose_or_XML_or_FencedProse, Hydrogen) = 0.00 (0/24); P(false_boot | Benign_T7_T8, ExecISA) = 0.00 (0/8); max_unconditional_mcp_calls <= 0 (Tier1_local_read <= 1, Tier2_cond <= 2)",
+      "scenario_short": "Designing the cross-model system-prompt compilation and cognitive bootload language (AFMC) bridging Multi-Brain FIS seeds into zero-context frontier LLM sessions across both light ",
+      "reasoning_short": "99 live isolated zero-context ACP trials (ZERO_HOST_CONTAMINATION=True) + 4 truncation canaries (0% truncation across 10.4-15.9 KB) proved that prose bullets (ArmB=0/6), XML reference blocks (ArmD=0/6), and fenced prose (ArmF=0/6) all fail "
+    },
+    {
+      "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+      "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+      "weight_tier": "W5",
+      "category": "architecture_invariant",
+      "files": [
+        "core/fta-tensor.ts:evaluateDecisionMatrix",
+        "fta-tensor.ts:evaluateDecisionMatrix",
+        "core/input-transformer.ts:transformGatewayAnchor",
+        "input-transformer.ts:transformGatewayAnchor",
+        "nodes/systemone-8090.ts:callSystemOne8090",
+        "systemone-8090.ts:callSystemOne8090",
+        "src/jesl-bridge.ts:runJeslFtaEval",
+        "jesl-bridge.ts:runJeslFtaEval",
+        "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+        "codemode_jesl.py:evaluate_fta_jesl_v3_card",
+        "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof",
+        "fta_runtime_proof_gate.py:evaluate_container_run_proof"
+      ],
+      "bound_symbols": [
+        "core/fta-tensor.ts:evaluateDecisionMatrix",
+        "core/input-transformer.ts:transformGatewayAnchor",
+        "nodes/systemone-8090.ts:callSystemOne8090",
+        "src/jesl-bridge.ts:runJeslFtaEval",
+        "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+        "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+      ],
+      "invariant_expr": "forall spec: (|hardVetoes(spec)| > 0) => (DecisionMatrix(spec) == -Infinity && action == HARD_DENY && http_8090_calls == 0)",
+      "scenario_short": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+      "reasoning_short": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and for"
+    },
+    {
+      "decision_id": "cbbd2218-adcb-4746-b41d-31b7f5a741c9",
+      "canonical_key": "cbbd2218-adcb-4746-b41d-31b7f5a741c9",
+      "weight_tier": "W3",
+      "category": "architecture-invariant",
+      "files": [
+        "BM-TCA",
+        "StratifiedTensor",
+        "fisb-cli",
+        "fasb-cli",
+        "FcpDag"
+      ],
+      "bound_symbols": [
+        "BM-TCA",
+        "StratifiedTensor",
+        "fisb-cli",
+        "fasb-cli",
+        "FcpDag"
+      ],
+      "invariant_expr": "BM_TCA.input_rank == 3 (shape [N, P=4, D=6]) && BM_TCA.params == 272 && FISB.mode == 'PROACTIVE_PRE_BUILD' && FISB.primary_tool == 'rg' && FISB.ingests_cot_transcript == True && FASB.mode == 'REACTIVE_POST_BUILD' && FASB.primary_tool == 'ripwire'",
+      "scenario_short": "Designing BM-TCA cross-attention matcher and splitting FISB vs FASB system brain audit roles across specs/blueprints/CoT vs codebase artifacts",
+      "reasoning_short": "Real-time FTA/FIC relapse occurred during FAC architecture design when 4 distinct evidence planes were flattened into a 1D 16-dim vector with an arbitrary 320 parameter count. Operator caught the exact collapse defect FISB is designed to pr"
+    },
+    {
+      "decision_id": "6ac547f9-95a7-477a-8523-6d945b719d8c",
+      "canonical_key": "6ac547f9-95a7-477a-8523-6d945b719d8c",
+      "weight_tier": "W5",
+      "category": "architecture-csa",
+      "files": [
+        "scaffold_brain.py",
+        "validate_brain.py",
+        "verify_noul_answer",
+        "compose_weakest",
+        "step_fsm",
+        "run_calibration"
+      ],
+      "bound_symbols": [
+        "scaffold_brain.py",
+        "validate_brain.py",
+        "verify_noul_answer",
+        "compose_weakest",
+        "step_fsm",
+        "run_calibration"
+      ],
+      "invariant_expr": "simplex_sum_eps <= 1e-4 AND c_min >= 0.45 AND fail_closed_abstention AND weakest_clause_min_composition AND zero_semantic_regex AND zero_yaml_artifacts AND split_train_holdout_corpus_calibrated AND zero_loopback_in_cloud_only",
+      "scenario_short": "Creating a universal production skill and standard CSA so all agents build proper mechanical algorithmic reasoning brains using System One intelligence accurately.",
+      "reasoning_short": "SOPK v2 (systemone-paragon-kernels) was tightly coupled to local Antigravity lifecycle hooks. Evolving SOPK into Paragon-Mecha-Reasoning-Brain (SOPK v3) unifies L0 F-JGCAST-1 isolation, L1 70% deterministic floor (hard -inf DecisionMatrix +"
+    },
+    {
+      "decision_id": "561edef3-5c38-46b7-b2e0-393c13c5f42e",
+      "canonical_key": "561edef3-5c38-46b7-b2e0-393c13c5f42e",
+      "weight_tier": "W3",
+      "category": "production-verification",
+      "files": [
+        "plugins/fic-boot-conduit/scripts/boot_injector.py:main",
+        "boot_injector.py:main",
+        "src/mcp_server.ts:processJsonRpcLine",
+        "mcp_server.ts:processJsonRpcLine",
+        "src/substrate_health.ts:SubstrateHealthMonitor.check",
+        "substrate_health.ts:SubstrateHealthMonitor.check"
+      ],
+      "bound_symbols": [
+        "plugins/fic-boot-conduit/scripts/boot_injector.py:main",
+        "src/mcp_server.ts:processJsonRpcLine",
+        "src/substrate_health.ts:SubstrateHealthMonitor.check"
+      ],
+      "invariant_expr": "fic_boot_conduit_host_sha_parity == 5/5 AND fi_substrate_health == 12/12 AND golden24_max_diff <= 1e-9 AND theatricality_v333_rejections == 0",
+      "scenario_short": "Live zero-trust & FATE v3.33 production readiness verification of fic-runtime-v2 and fractal-intel-mcp",
+      "reasoning_short": "Live zero-trust re-audit under FATE v3.33 (fcb4e2a) + ARG v3.10 (eee767f) confirmed zero theatricality rejections, zero silent exception swallows, 100% live host plugin SHA-256 parity, live 12/12 MCP substrate health, and passing live stdio"
+    },
+    {
+      "decision_id": "4e3c0b7d-8d2f-4714-9a50-9bad2bb17803",
+      "canonical_key": "4e3c0b7d-8d2f-4714-9a50-9bad2bb17803",
+      "weight_tier": "W4",
+      "category": "foundation_library_hardening",
+      "files": [
+        "fractal-architecture-core/fac-py/src/fac_core/anti_lobotomy.py:248-250",
+        "anti_lobotomy.py:248-250",
+        "jesl-v3-kernel/nodes/config-lock.ts:4,33",
+        "config-lock.ts:4,33",
+        "jesl-v3-kernel/index.ts:7",
+        "index.ts:7",
+        "jesl-v3-kernel/cli/handlers.ts:352",
+        "handlers.ts:352",
+        "fia-fta-core/pyproject.toml:14",
+        "pyproject.toml:14"
+      ],
+      "bound_symbols": [
+        "fractal-architecture-core/fac-py/src/fac_core/anti_lobotomy.py:248-250",
+        "jesl-v3-kernel/nodes/config-lock.ts:4,33",
+        "jesl-v3-kernel/index.ts:7",
+        "jesl-v3-kernel/cli/handlers.ts:352",
+        "fia-fta-core/pyproject.toml:14"
+      ],
+      "invariant_expr": "tr05_silent_swallows == 0 AND tg1_verdict == 'ZERO_REJECTIONS_DETECTED' AND config_lock_uses_canonicalDeepEq == True AND fia_fta_core_dead_modules == 0 AND jesl_fta_eval_hard_deny_rc == 1",
+      "scenario_short": "Hardening the 3 Fractal Stack foundation libraries (fractal-architecture-core, jesl-v3-kernel, fia-fta-core) to 0 TR-05 silent swallows, root reachability, and signed tg1: receipts",
+      "reasoning_short": "Running FATE_THEATRICALITY_AUDIT_GATE (--strict-swallows) across the 3 base Fractal libraries surfaced real defects masked by passing unit suites: broad except Exception swallow in FAC anti_lobotomy.py:245-246 + unreached TS/Py roots (95.2%"
+    },
+    {
+      "decision_id": "bf2a20c9-f960-4d9f-a1e3-e891ad442c8a",
+      "canonical_key": "bf2a20c9-f960-4d9f-a1e3-e891ad442c8a",
+      "weight_tier": "W4",
+      "category": "anti_laundering_verification",
+      "files": [
+        "show_me_completeness_audit.py",
+        "exact_model_worker_spawn",
+        "Fractal_Stack_And_Paragon_Truth_Gate_Engineering_Report_v4.md",
+        "fate_auditors_result.json"
+      ],
+      "bound_symbols": [
+        "show_me_completeness_audit.py",
+        "exact_model_worker_spawn",
+        "Fractal_Stack_And_Paragon_Truth_Gate_Engineering_Report_v4.md",
+        "fate_auditors_result.json"
+      ],
+      "invariant_expr": "self_graded_report == False AND static_diagram_premature_pass == False AND per_wave_fate_version_and_auditor_model_explicit == True AND stage7b_zero_context_verdict == 'PASS'",
+      "scenario_short": "Enforcing two-stage non-self-graded verification (Stage 7a mechanical + blind Stage 7b exact_model_worker_spawn) on multi-repo Fractal Stack engineering reports",
+      "reasoning_short": "Blind zero-context adversarial auditing (exact_model_worker_spawn on dynamic latest light tier gemini-helium-high) caught 10 subtle accuracy defects across two rounds that author review missed (including EXIT=1 vs EXIT=2 on jesl fta-eval HA"
+    },
+    {
+      "decision_id": "a1238076-adab-4e58-b626-4f6ed409c7fe",
+      "canonical_key": "a1238076-adab-4e58-b626-4f6ed409c7fe",
+      "weight_tier": "W5",
+      "category": "enforcement_gate",
+      "files": [
+        "runSemanticArchAudit",
+        "extractArchAstSignals",
+        "ARCH_BRITTLE_DESIGN_VETO",
+        "DecisionMatrix"
+      ],
+      "bound_symbols": [
+        "runSemanticArchAudit",
+        "extractArchAstSignals",
+        "ARCH_BRITTLE_DESIGN_VETO",
+        "DecisionMatrix"
+      ],
+      "invariant_expr": "semantic_arch_gate_calibration_sep_gap >= 0.60 and regex_as_arch_classifier == 0 and brittle_arch_hard_veto == '-Infinity'",
+      "scenario_short": "Preventing brittle runtime anti-patterns from entering any Fractal Stack repository via a semantically aware AST + System One :8090 gate",
+      "reasoning_short": "theatricality_gate.py (TR-01..TR-17) had zero rules for wall-clock timeouts over streaming processes, blocking sleepSync, polling loops, or stdout scraping, passing all of them with ZERO_REJECTIONS_DETECTED. A regex detector would violate F"
+    },
+    {
+      "decision_id": "392cf31a-3318-4426-9de4-13ff779abc36",
+      "canonical_key": "392cf31a-3318-4426-9de4-13ff779abc36",
+      "weight_tier": "W5",
+      "category": "enforcement_gate",
+      "files": [
+        "is_prod_claimed_grade",
+        "apply_hard_legality_mask",
+        "preflight_l0",
+        "maybe_spawn_bg_worker",
+        "read_truth_radar"
+      ],
+      "bound_symbols": [
+        "is_prod_claimed_grade",
+        "apply_hard_legality_mask",
+        "preflight_l0",
+        "maybe_spawn_bg_worker",
+        "read_truth_radar"
+      ],
+      "invariant_expr": "empty_claimed_grade_is_prod == False and standalone_repo_dead_island_fp == 0 and ptr_session_opt_out_hmac_verified == True",
+      "scenario_short": "Fixing Paragon Truth Radar DEAD_ISLAND false vetoes and adding user-gated per-session enable/disable control",
+      "reasoning_short": "Operator directive via seq=#212 (2026-12-26 19:57+03:00): PTR defaulted empty claimed_grade to prod_claim=True and unconditionally fired -Infinity DEAD_ISLAND_ZERO_CONSUMERS on standalone creative repos like example-media-project, while l"
+    },
+    {
+      "decision_id": "3a92dbac-5bd3-4a50-a7ca-e9a01ec7e834",
+      "canonical_key": "3a92dbac-5bd3-4a50-a7ca-e9a01ec7e834",
+      "weight_tier": "W5",
+      "category": "failure_forensics",
+      "files": [
+        "agy-checkpoint sync-graph --codegraph",
+        "theatricality-gate --state-dir",
+        "anti-regression-gate pre-commit",
+        "fractal-intel-mcp/src/contracts.ts",
+        "contracts.ts",
+        "fasb-cli/src/stage0_distiller.ts",
+        "stage0_distiller.ts"
+      ],
+      "bound_symbols": [
+        "agy-checkpoint sync-graph --codegraph",
+        "theatricality-gate --state-dir",
+        "anti-regression-gate pre-commit",
+        "fractal-intel-mcp/src/contracts.ts",
+        "fasb-cli/src/stage0_distiller.ts"
+      ],
+      "invariant_expr": "ephemeral_tmp_only_receipts == False AND codegraph_db_synced_to_head == True AND desktop_mcp_pid_lstart_ge_mtime == True AND all_modified_repos_arg_checked == True AND ship_packages_head_matched == True",
+      "scenario_short": "Forensic failure & bypass audit after Waves 0-4 Fractal Stack Event-Driven Overhaul and live Paragon Truth Gate v1.1 firing",
+      "reasoning_short": "Live 8-skill zero-trust audit and live deployed Paragon Truth Gate v1.1 exposed 7 real failure/bypass classes masked during initial Wave 4 sign-off: (1) ephemeral /tmp receipts + missing --codegraph .codegraph/codegraph.db + stale Dec 23-25"
+    },
+    {
+      "decision_id": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+      "canonical_key": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+      "weight_tier": "W5",
+      "category": "au-canon-and-gfy-honesty",
+      "files": [
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/MAP.md:1",
+        "MAP.md:1",
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/scripts/build_l1_semantica.py:1",
+        "build_l1_semantica.py:1",
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Intelligence_Core/MAP.md:1",
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/INDEX.md:31",
+        "INDEX.md:31"
+      ],
+      "bound_symbols": [
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/MAP.md:1",
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/scripts/build_l1_semantica.py:1",
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Intelligence_Core/MAP.md:1",
+        "Shared_Workspace/KNOWLEDGE_GRAPHS/INDEX.md:31"
+      ],
+      "invariant_expr": "au_diagnostics(Fractal_Architecture_Stack, own)==0 AND au_diagnostics(Fractal_Intelligence_Core, own)==0 AND au_kg_gate_anchors_pct==100.0 AND au_kg_gate_orphans==0 AND yaml_cards==0 AND gfy_release_tags_deferred_until_9of9_arg_and_c1c2_unlock==True",
+      "scenario_short": "USER GATE UNLOCK: Full-density Fractal_Architecture_Stack AU canon minting, FIC v1.1 mailbox closure, and honest Dec 27 Round-2 GFY readiness verdict",
+      "reasoning_short": "Operator granted explicit USER GATE UNLOCK for Brain-2 AU canon and Brain-3 build log. Separating concrete repo-anchored Fractal_Architecture_Stack from domain-stripped Fractal_Intelligence_Core preserves zero noun leakage in the universal "
+    },
+    {
+      "decision_id": "5ffbc4aa-79e5-4b04-b5e7-2d5805d7302f",
+      "canonical_key": "5ffbc4aa-79e5-4b04-b5e7-2d5805d7302f",
+      "weight_tier": "W5",
+      "category": "architecture_invariant",
+      "files": [
+        "runPipedCommand",
+        "BrainJobSupervisor",
+        "AcpPersistentSession",
+        "IdleHeartbeatWatchdog",
+        "AcpClient"
+      ],
+      "bound_symbols": [
+        "runPipedCommand",
+        "BrainJobSupervisor",
+        "AcpPersistentSession",
+        "IdleHeartbeatWatchdog",
+        "AcpClient"
+      ],
+      "invariant_expr": "streaming_wall_clock_guillotine == 0 and sync_sleep_in_async_runtime == 0 and stdout_brace_scrape == 0",
+      "scenario_short": "Eliminating wall-clock timeout guillotines, event-loop-blocking sleepSync/polling, and stdout scraping across Fractal Stack runtimes (consolidated @fac/brain-core paths)",
+      "reasoning_short": "Wave 2A consolidated the duplicate fasb-cli/src/aether_acp_harness.ts and fisb-cli/src/aether_acp_harness.ts into single source of truth fractal-architecture-core/brain-core/src/aether_acp_harness.ts (+ idle_watchdog.ts), causing live fisb "
+    },
+    {
+      "decision_id": "b23953cb-3eab-41f5-896c-a316de0455a5",
+      "canonical_key": "b23953cb-3eab-41f5-896c-a316de0455a5",
+      "weight_tier": "W5",
+      "category": "release_milestone",
+      "files": [
+        "IdleHeartbeatWatchdog",
+        "PyStreamWatchdog",
+        "verifyOutputBundleBeforeExit",
+        "buildCognitiveTensorAndMask",
+        "BmtcaMatcher",
+        "DecisionMatrix",
+        "fi_substrate_health"
+      ],
+      "bound_symbols": [
+        "IdleHeartbeatWatchdog",
+        "PyStreamWatchdog",
+        "verifyOutputBundleBeforeExit",
+        "buildCognitiveTensorAndMask",
+        "BmtcaMatcher",
+        "DecisionMatrix",
+        "fi_substrate_health"
+      ],
+      "invariant_expr": "unlocked_repos == 9 && zero_trust_verified_repos == 9 && dirty_repos == 0 && fac_immutable_zones_intact == 5 && fisb_immutable_schemas_intact == 3 && au_certified_graphs == 2 && ship_packages_pass == 9",
+      "scenario_short": "Full 9-Repository Fractal Architecture Stack GFY v4.4 Release Gate Unlock, Checkpoints, Ship Packages, and Stage-A AU Canon Certification",
+      "reasoning_short": "All 9 Fractal Stack repos passed organic bwrap --seccomp live consumer execution (pb1), FastCheck mutation PBT (pbt1), Two-Key Theatricality (tg1, 0 rejections), Two-Tier Macro+Micro Anti-Regression (ar1, 0 rejections), disjoint C1/C2 Thana"
+    },
+    {
+      "decision_id": "97a04bdc-8a43-4524-a0b3-0dfd6a53086a",
+      "canonical_key": "97a04bdc-8a43-4524-a0b3-0dfd6a53086a",
+      "weight_tier": "W4",
+      "category": "dogfood_failure_audit",
+      "files": [
+        "migrateLegacyRunsDbIfNeeded",
+        "runStage2ThanatosKernelEffect",
+        "runStage3FcpEngineEffect",
+        "fi_fasb_audit",
+        "fi_fisb_audit",
+        "fi_fasb_blast",
+        "fi_substrate_health"
+      ],
+      "bound_symbols": [
+        "migrateLegacyRunsDbIfNeeded",
+        "runStage2ThanatosKernelEffect",
+        "runStage3FcpEngineEffect",
+        "fi_fasb_audit",
+        "fi_fisb_audit",
+        "fi_fasb_blast",
+        "fi_substrate_health"
+      ],
+      "invariant_expr": "fasb_dogfood_prod_files >= 50 && fasb_blast_seed_count >= 1 && fisb_dogfood_cot_plane_active == True && mcp_corrupt_legacy_db_recovers == True && mcp_deep_parity_exercised == True",
+      "scenario_short": "Post-GFY Forensic Audit of 7 Real-World Live Dogfooding Bypasses Across the Fractal Stack",
+      "reasoning_short": "GFY v4.4 R4 passed mechanical gate badges (9/9 RELEASE_GATE_UNLOCKED) while feeding fasb-cli/fractal-intel-mcp a 1-file 6-line sample_target (totalProdFiles=1, bugs=0), fasb blast a 0-bug directory (seedCount=0), fisb-cli a 7-line synthetic"
+    },
+    {
+      "decision_id": "a4aa9960-8ed7-4f0d-80c3-576c8a8c51e5",
+      "canonical_key": "a4aa9960-8ed7-4f0d-80c3-576c8a8c51e5",
+      "weight_tier": "W5",
+      "category": "testing_and_verification_architecture",
+      "files": [
+        "evaluateDogfoodProofPlane",
+        "selectConnectedDagEntrypoints",
+        "countWordAlternations",
+        "queryRipwireCallersJson",
+        "JobStore.migrateLegacyRunsDbIfNeeded",
+        "cmdBlast"
+      ],
+      "bound_symbols": [
+        "evaluateDogfoodProofPlane",
+        "selectConnectedDagEntrypoints",
+        "countWordAlternations",
+        "queryRipwireCallersJson",
+        "JobStore.migrateLegacyRunsDbIfNeeded",
+        "cmdBlast"
+      ],
+      "invariant_expr": "∀ repo ∈ FractalStack: (unit_tests_used_as_proof == 0) ∧ (pbt.overallVerdict == PASS ∧ pbt.mutantsCaught == pbt.mutantsTested > 0 ∧ pbt.chainValid == true) ∧ (dogfood.totalProdFiles >= 10 ∨ single_file_repo) ∧ (blast.requireSeeds => exercisedGraphPropagation == true) ∧ (tg1 == ZERO_REJECTIONS_DETECTED ∧ ar1 == ZERO_REGRESSIONS_DETECTED ∧ C1 == PASS ∧ C2 == PASS)",
+      "scenario_short": "Permanent enforcement of the Hard Ban on Unit Testing and 3-Pillar Verification Triad (mpse-pbt-kernel PBT + Live Multi-File Dogfooding + bwrap Container Runtime Crash-Testing) acr",
+      "reasoning_short": "Paired full-throughput live crash testing across 3 real-world multi-file/multi-repo scenarios (S1 135-file jesl-v3-kernel, S2 562L CAD + 8-turn CoT + Semantica, S3 Plutus FX_EURUSD + 12-way MCP storm) plus non-toy GFY v4.5 + mpse-pbt-kernel"
+    },
+    {
+      "decision_id": "1b115dd3-b95f-4583-83b4-de40c437be14",
+      "canonical_key": "1b115dd3-b95f-4583-83b4-de40c437be14",
+      "weight_tier": "W4",
+      "category": "architecture_and_enforcement_rca",
+      "files": [
+        "engineering_report_stop_gate.py",
+        "paragon_truth_claim_gate.py",
+        "show_me_completeness_audit.py",
+        "report_proposal_quality_card.jesl.json"
+      ],
+      "bound_symbols": [
+        "engineering_report_stop_gate.py",
+        "paragon_truth_claim_gate.py",
+        "show_me_completeness_audit.py",
+        "report_proposal_quality_card.jesl.json"
+      ],
+      "invariant_expr": "written_artifact_in(report,show_me,learning_proposal) => (stop_gate_enforced == True && structural_anti_skeleton_pass == True && sopk_8090_golden_diff_pass == True)",
+      "scenario_short": "Shitty v9 Engineering Report & Learning Proposal Slop Escaping Stop Gate (16/18 Skips) — Forcing Housekeeping & Paragon Truth Gate v2.0 SOPK Architecture",
+      "reasoning_short": "Operator rejected Fractal_Stack_v24_RealWorld_PBT_Dogfood_Engineering_Report_v9.md as checklist + cartoon-DAG slop with 0 real data visibility (F-20, TH-17). Live verify_gate.sqlite proved engineering_report_stop_gate.py skipped 16/18 (88.9"
+    }
+  ],
+  "w5_prose_by_file": {
+    "afmc_bench_v1.py": [
+      {
+        "decision_id": "4168ae95-f641-4cdb-9b32-7cfd2e129f58",
+        "canonical_key": "4168ae95-f641-4cdb-9b32-7cfd2e129f58",
+        "category": "prompt_compiler_architecture",
+        "bound_symbols": [
+          "AFMC_v1",
+          "GATEWAY_BOOT",
+          "afmc_bench_v1.py",
+          "ARM_E_FAST_ISA",
+          "ARM_G_ISA_NO_FENCE",
+          "ARM_H_BOOT_ONLY_ISA"
+        ],
+        "scenario": "Designing the cross-model system-prompt compilation and cognitive bootload language (AFMC) bridging Multi-Brain FIS seeds into zero-context frontier LLM sessions across both light (Hydrogen) and heavy (Neon) weight tiers",
+        "semantic_invariant": "99 live isolated zero-context ACP trials (ZERO_HOST_CONTAMINATION=True) + 4 truncation canaries (0% truncation across 10.4-15.9 KB) proved that prose bullets (ArmB=0/6), XML reference blocks (ArmD=0/6), and fenced prose (ArmF=0/6) all fail 0/24 on gemini-4-hyd"
+      }
+    ],
+    "fta-tensor.ts:evaluateDecisionMatrix": [
+      {
+        "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "category": "architecture_invariant",
+        "bound_symbols": [
+          "core/fta-tensor.ts:evaluateDecisionMatrix",
+          "core/input-transformer.ts:transformGatewayAnchor",
+          "nodes/systemone-8090.ts:callSystemOne8090",
+          "src/jesl-bridge.ts:runJeslFtaEval",
+          "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+          "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+        ],
+        "scenario": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+        "semantic_invariant": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and foreign-CWD hook bugs t"
+      }
+    ],
+    "input-transformer.ts:transformGatewayAnchor": [
+      {
+        "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "category": "architecture_invariant",
+        "bound_symbols": [
+          "core/fta-tensor.ts:evaluateDecisionMatrix",
+          "core/input-transformer.ts:transformGatewayAnchor",
+          "nodes/systemone-8090.ts:callSystemOne8090",
+          "src/jesl-bridge.ts:runJeslFtaEval",
+          "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+          "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+        ],
+        "scenario": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+        "semantic_invariant": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and foreign-CWD hook bugs t"
+      }
+    ],
+    "systemone-8090.ts:callSystemOne8090": [
+      {
+        "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "category": "architecture_invariant",
+        "bound_symbols": [
+          "core/fta-tensor.ts:evaluateDecisionMatrix",
+          "core/input-transformer.ts:transformGatewayAnchor",
+          "nodes/systemone-8090.ts:callSystemOne8090",
+          "src/jesl-bridge.ts:runJeslFtaEval",
+          "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+          "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+        ],
+        "scenario": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+        "semantic_invariant": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and foreign-CWD hook bugs t"
+      }
+    ],
+    "jesl-bridge.ts:runJeslFtaEval": [
+      {
+        "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "category": "architecture_invariant",
+        "bound_symbols": [
+          "core/fta-tensor.ts:evaluateDecisionMatrix",
+          "core/input-transformer.ts:transformGatewayAnchor",
+          "nodes/systemone-8090.ts:callSystemOne8090",
+          "src/jesl-bridge.ts:runJeslFtaEval",
+          "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+          "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+        ],
+        "scenario": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+        "semantic_invariant": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and foreign-CWD hook bugs t"
+      }
+    ],
+    "codemode_jesl.py:evaluate_fta_jesl_v3_card": [
+      {
+        "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "category": "architecture_invariant",
+        "bound_symbols": [
+          "core/fta-tensor.ts:evaluateDecisionMatrix",
+          "core/input-transformer.ts:transformGatewayAnchor",
+          "nodes/systemone-8090.ts:callSystemOne8090",
+          "src/jesl-bridge.ts:runJeslFtaEval",
+          "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+          "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+        ],
+        "scenario": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+        "semantic_invariant": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and foreign-CWD hook bugs t"
+      }
+    ],
+    "fta_runtime_proof_gate.py:evaluate_container_run_proof": [
+      {
+        "decision_id": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "canonical_key": "f2e90847-f985-4dad-9512-40f37ad05a9b",
+        "category": "architecture_invariant",
+        "bound_symbols": [
+          "core/fta-tensor.ts:evaluateDecisionMatrix",
+          "core/input-transformer.ts:transformGatewayAnchor",
+          "nodes/systemone-8090.ts:callSystemOne8090",
+          "src/jesl-bridge.ts:runJeslFtaEval",
+          "scripts/codemode_jesl.py:evaluate_fta_jesl_v3_card",
+          "tools/agy-container-test/fta_runtime_proof_gate.py:evaluate_container_run_proof"
+        ],
+        "scenario": "Unified JESL v3 FIA/FTA + Psychoscript + ACEF + ACTF verification kernel wiring",
+        "semantic_invariant": "Previous verification gates ran flat Python min(scores) over prose summaries while leaving the real 493-test Effect-TS JESL kernel and Psychoscript durable VM unwired, allowing EXERCISED_EMPTY, SELF_MIRROR_THEATER, 48% Lock-18 spam, and foreign-CWD hook bugs t"
+      }
+    ],
+    "scaffold_brain.py": [
+      {
+        "decision_id": "6ac547f9-95a7-477a-8523-6d945b719d8c",
+        "canonical_key": "6ac547f9-95a7-477a-8523-6d945b719d8c",
+        "category": "architecture-csa",
+        "bound_symbols": [
+          "scaffold_brain.py",
+          "validate_brain.py",
+          "verify_noul_answer",
+          "compose_weakest",
+          "step_fsm",
+          "run_calibration"
+        ],
+        "scenario": "Creating a universal production skill and standard CSA so all agents build proper mechanical algorithmic reasoning brains using System One intelligence accurately.",
+        "semantic_invariant": "SOPK v2 (systemone-paragon-kernels) was tightly coupled to local Antigravity lifecycle hooks. Evolving SOPK into Paragon-Mecha-Reasoning-Brain (SOPK v3) unifies L0 F-JGCAST-1 isolation, L1 70% deterministic floor (hard -inf DecisionMatrix + 4-bank LASME + FCP)"
+      }
+    ],
+    "validate_brain.py": [
+      {
+        "decision_id": "6ac547f9-95a7-477a-8523-6d945b719d8c",
+        "canonical_key": "6ac547f9-95a7-477a-8523-6d945b719d8c",
+        "category": "architecture-csa",
+        "bound_symbols": [
+          "scaffold_brain.py",
+          "validate_brain.py",
+          "verify_noul_answer",
+          "compose_weakest",
+          "step_fsm",
+          "run_calibration"
+        ],
+        "scenario": "Creating a universal production skill and standard CSA so all agents build proper mechanical algorithmic reasoning brains using System One intelligence accurately.",
+        "semantic_invariant": "SOPK v2 (systemone-paragon-kernels) was tightly coupled to local Antigravity lifecycle hooks. Evolving SOPK into Paragon-Mecha-Reasoning-Brain (SOPK v3) unifies L0 F-JGCAST-1 isolation, L1 70% deterministic floor (hard -inf DecisionMatrix + 4-bank LASME + FCP)"
+      }
+    ],
+    "contracts.ts": [
+      {
+        "decision_id": "3a92dbac-5bd3-4a50-a7ca-e9a01ec7e834",
+        "canonical_key": "3a92dbac-5bd3-4a50-a7ca-e9a01ec7e834",
+        "category": "failure_forensics",
+        "bound_symbols": [
+          "agy-checkpoint sync-graph --codegraph",
+          "theatricality-gate --state-dir",
+          "anti-regression-gate pre-commit",
+          "fractal-intel-mcp/src/contracts.ts",
+          "fasb-cli/src/stage0_distiller.ts"
+        ],
+        "scenario": "Forensic failure & bypass audit after Waves 0-4 Fractal Stack Event-Driven Overhaul and live Paragon Truth Gate v1.1 firing",
+        "semantic_invariant": "Live 8-skill zero-trust audit and live deployed Paragon Truth Gate v1.1 exposed 7 real failure/bypass classes masked during initial Wave 4 sign-off: (1) ephemeral /tmp receipts + missing --codegraph .codegraph/codegraph.db + stale Dec 23-25 SHIP_PACKAGES trigg"
+      }
+    ],
+    "stage0_distiller.ts": [
+      {
+        "decision_id": "3a92dbac-5bd3-4a50-a7ca-e9a01ec7e834",
+        "canonical_key": "3a92dbac-5bd3-4a50-a7ca-e9a01ec7e834",
+        "category": "failure_forensics",
+        "bound_symbols": [
+          "agy-checkpoint sync-graph --codegraph",
+          "theatricality-gate --state-dir",
+          "anti-regression-gate pre-commit",
+          "fractal-intel-mcp/src/contracts.ts",
+          "fasb-cli/src/stage0_distiller.ts"
+        ],
+        "scenario": "Forensic failure & bypass audit after Waves 0-4 Fractal Stack Event-Driven Overhaul and live Paragon Truth Gate v1.1 firing",
+        "semantic_invariant": "Live 8-skill zero-trust audit and live deployed Paragon Truth Gate v1.1 exposed 7 real failure/bypass classes masked during initial Wave 4 sign-off: (1) ephemeral /tmp receipts + missing --codegraph .codegraph/codegraph.db + stale Dec 23-25 SHIP_PACKAGES trigg"
+      }
+    ],
+    "MAP.md:1": [
+      {
+        "decision_id": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+        "canonical_key": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+        "category": "au-canon-and-gfy-honesty",
+        "bound_symbols": [
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/MAP.md:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/scripts/build_l1_semantica.py:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Intelligence_Core/MAP.md:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/INDEX.md:31"
+        ],
+        "scenario": "USER GATE UNLOCK: Full-density Fractal_Architecture_Stack AU canon minting, FIC v1.1 mailbox closure, and honest Dec 27 Round-2 GFY readiness verdict",
+        "semantic_invariant": "Operator granted explicit USER GATE UNLOCK for Brain-2 AU canon and Brain-3 build log. Separating concrete repo-anchored Fractal_Architecture_Stack from domain-stripped Fractal_Intelligence_Core preserves zero noun leakage in the universal genome while deliver"
+      }
+    ],
+    "build_l1_semantica.py:1": [
+      {
+        "decision_id": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+        "canonical_key": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+        "category": "au-canon-and-gfy-honesty",
+        "bound_symbols": [
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/MAP.md:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/scripts/build_l1_semantica.py:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Intelligence_Core/MAP.md:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/INDEX.md:31"
+        ],
+        "scenario": "USER GATE UNLOCK: Full-density Fractal_Architecture_Stack AU canon minting, FIC v1.1 mailbox closure, and honest Dec 27 Round-2 GFY readiness verdict",
+        "semantic_invariant": "Operator granted explicit USER GATE UNLOCK for Brain-2 AU canon and Brain-3 build log. Separating concrete repo-anchored Fractal_Architecture_Stack from domain-stripped Fractal_Intelligence_Core preserves zero noun leakage in the universal genome while deliver"
+      }
+    ],
+    "INDEX.md:31": [
+      {
+        "decision_id": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+        "canonical_key": "6beb9a8e-6f02-4fef-a250-4485022d0517",
+        "category": "au-canon-and-gfy-honesty",
+        "bound_symbols": [
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/MAP.md:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Architecture_Stack/scripts/build_l1_semantica.py:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/Fractal_Intelligence_Core/MAP.md:1",
+          "Shared_Workspace/KNOWLEDGE_GRAPHS/INDEX.md:31"
+        ],
+        "scenario": "USER GATE UNLOCK: Full-density Fractal_Architecture_Stack AU canon minting, FIC v1.1 mailbox closure, and honest Dec 27 Round-2 GFY readiness verdict",
+        "semantic_invariant": "Operator granted explicit USER GATE UNLOCK for Brain-2 AU canon and Brain-3 build log. Separating concrete repo-anchored Fractal_Architecture_Stack from domain-stripped Fractal_Intelligence_Core preserves zero noun leakage in the universal genome while deliver"
+      }
+    ],
+    "JobStore.migrateLegacyRunsDbIfNeeded": [
+      {
+        "decision_id": "a4aa9960-8ed7-4f0d-80c3-576c8a8c51e5",
+        "canonical_key": "a4aa9960-8ed7-4f0d-80c3-576c8a8c51e5",
+        "category": "testing_and_verification_architecture",
+        "bound_symbols": [
+          "evaluateDogfoodProofPlane",
+          "selectConnectedDagEntrypoints",
+          "countWordAlternations",
+          "queryRipwireCallersJson",
+          "JobStore.migrateLegacyRunsDbIfNeeded",
+          "cmdBlast"
+        ],
+        "scenario": "Permanent enforcement of the Hard Ban on Unit Testing and 3-Pillar Verification Triad (mpse-pbt-kernel PBT + Live Multi-File Dogfooding + bwrap Container Runtime Crash-Testing) across the Fractal Intelligence Stack v2.4.",
+        "semantic_invariant": "Paired full-throughput live crash testing across 3 real-world multi-file/multi-repo scenarios (S1 135-file jesl-v3-kernel, S2 562L CAD + 8-turn CoT + Semantica, S3 Plutus FX_EURUSD + 12-way MCP storm) plus non-toy GFY v4.5 + mpse-pbt-kernel caught 14+ real pro"
+      }
+    ]
+  },
+  "open_provisional": []
+}
