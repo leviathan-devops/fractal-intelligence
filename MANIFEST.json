@@ -175,5 +175,16 @@
     "omp",
     "dsh",
     "mimocode"
-  ]
+  ],
+  "branch_commits": {
+    "fractal-architecture-core": "1af3e7096491",
+    "fia-fta-core": "b71a76f9959f",
+    "jesl-v3-kernel": "5b3d71afce79",
+    "afmc-v2": "f7a91691af6d",
+    "fic-runtime-v2": "aeea0aa11bfc",
+    "fasb-cli": "1feddf34c158",
+    "fisb-cli": "9bbbac4e0886",
+    "fia-engine": "4e7363623538",
+    "fractal-intel-mcp": "469b41818e32"
+  }
 }
