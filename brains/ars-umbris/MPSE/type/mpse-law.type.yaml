@@ -1,0 +1,6 @@
+fields:
+  id: 'String{/^[A-Z0-9][A-Z0-9-]*$/}'
+  tldr: String
+  statement: String
+  tier: [IMMUTABLE, EVOLVING, SUPERSEDED]
+  anchor: String

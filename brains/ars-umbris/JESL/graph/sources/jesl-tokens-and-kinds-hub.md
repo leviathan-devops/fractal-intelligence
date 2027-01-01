@@ -1,0 +1,56 @@
+# Source Hub — 8 Frozen Refusal Tokens & 38 Registry Node Kinds
+
+Authoritative sources:
+- `Bibles/Aether_Knowledge/Boilerplate_Prototypes/Aether-Circuit-Board-Edition-v1.0/jesl/core/errors.ts`
+- `Bibles/Aether_Knowledge/Boilerplate_Prototypes/Aether-Circuit-Board-Edition-v1.0/jesl/core/registry.ts`
+- `Bibles/Aether_Knowledge/Boilerplate_Prototypes/Aether-Circuit-Board-Edition-v1.0/jesl/sdk/kinds.ts`
+
+## Frozen Refusal Tokens (8)
+- [[token-01]]
+- [[token-02]]
+- [[token-03]]
+- [[token-04]]
+- [[token-05]]
+- [[token-06]]
+- [[token-07]]
+- [[token-08]]
+
+## Registry Node Kinds (38)
+- [[kind-audit-registry]]
+- [[kind-capture-engine]]
+- [[kind-circuit-breaker]]
+- [[kind-claim-gate]]
+- [[kind-config-lock]]
+- [[kind-cron-trigger]]
+- [[kind-escalation-memory]]
+- [[kind-event-filter]]
+- [[kind-event-reactivate]]
+- [[kind-evidence-gate]]
+- [[kind-evidence-machine]]
+- [[kind-fallback-chain]]
+- [[kind-file-io]]
+- [[kind-gate]]
+- [[kind-http-request]]
+- [[kind-intent-classifier]]
+- [[kind-journal-sink]]
+- [[kind-layer-loader]]
+- [[kind-machine]]
+- [[kind-math-eval]]
+- [[kind-mpse-discharge]]
+- [[kind-oracle-discharge]]
+- [[kind-oracle-gate]]
+- [[kind-parallel]]
+- [[kind-pause]]
+- [[kind-pipeline]]
+- [[kind-prompt]]
+- [[kind-python-exec]]
+- [[kind-ratio-classifier]]
+- [[kind-replay-source]]
+- [[kind-retry-chain]]
+- [[kind-shell-exec]]
+- [[kind-sqlite-sink]]
+- [[kind-state-machine]]
+- [[kind-subagent-dispatch]]
+- [[kind-synapse]]
+- [[kind-triplet-writer]]
+- [[kind-workflow-machine]]

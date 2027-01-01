@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-05",
+  "name": "Dual-Polarity Coupled Anchor & Repulsion Fields",
+  "weight_tier": "W5",
+  "importance_weight": "99",
+  "relevance_score": "0.99",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Coupled +1 Attractive Anchor vs -1 Repulsive Wall Field",
+  "jesl_guard": "FAC_POLARITY_NAN",
+  "csa_ref": "fac_core.solvers.DualPolarityField | @fac/core:decision_matrix",
+  "tldr": "Guidance and scoring systems MUST couple +1 attractive structural anchors with -1 repulsive hazard walls on a bounded [-1, +1] field with zero wall-clock epoch decay, replacing brittle 1D if/else proxy ladders and reactive-only crash checks.",
+  "impulse_root_cured": "Reactive-only error checks (if err_count > 0: act) and flat 1D if/else penalty ladders that stay blind to silent green-test regressions.",
+  "anchor": "fia-fta-core/solvers.py:275-327; jesl-v3-kernel/core/fta-tensor.ts:10; FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §6",
+  "companion_md": "FAC-AX-05-dual-polarity-anchor-repulsion-fields.md"
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-29T16:42:39Z",
+  "repo_root_sha": "d2bd4a5ed7f29be7294217cc",
+  "tree_sha256": "90bdbf335ced2c5de509b3b69f2166c0b5012d849be3b0e43ae0a0c03bdb4f04",
+  "pb1_hmac": "pb1:460be2931b235f5a10b748041f0f54f1f40c96a746474897d01572d478beca99",
+  "evidence_manifest": {
+    "total_files": 38,
+    "inlined_files": 20,
+    "un_inlined_files": 18
+  },
+  "role": "C1",
+  "session_id": "ses_d3d53186dffe4cv2bn62R7tD0j",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 28,
+  "independent_reads_sample": [
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 65.26,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/packages/fisb-cli/src/stage2_thanatos_kernel.ts",
+        "line": 673,
+        "finding": "Stage-2 prompt header still reads \"RED_FLAG + WARNING + 15% CLEAN\", but sampleTriagedCardsForShard (lines 258-264) actually passes 100% of shard-relevant cards (no 15% cap). Cosmetic wording drift only; no functional sampling cap."
+      },
+      {
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/packages/fisb-cli/src/adapters/semantica.ts",
+        "line": 347,
+        "finding": "SLOP_REASONING_SET / VAGUE_EVIDENCE_SET are exact-match English word sets used for seal-candidate slop rejection (seal-check grounding), not negation/keyword regex lists for spec classification. No PROTECTIVE_OR_NEGATION_GUARD_RE or English negation regex survives anywhere in src/ (grep 0 matches); the spec-semantic path in jesl_mpse_semantic_judge.ts is 100% :8090 batched with fail-closed FISB_SYSTEMONE_UNAVAILABLE."
+      },
+      {
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/packages/fisb-cli/CHECKPOINT_MANIFEST.md",
+        "line": 8,
+        "finding": "Latest recorded checkpoint/visual entry is v2.1.2b (2026-12-23); no v2.2.0 checkpoint or PNG entry is present in CHECKPOINT_MANIFEST.md or VISUAL_CHECKPOINTS_LOG.md. testing/v22_forward_iteration_contract.json:33 states v2.2 signed GFY v4.4 receipts live out-of-tree (reports/gfy_fractal_stack_v44_r4/fisb-cli/), so this is an in-repo evidence-manifest gap only, not an unimplemented source requirement."
+      },
+      {
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/packages/fisb-cli/testing/pbt/fisb_v22_invariants.pbt.ts",
+        "line": 24,
+        "finding": "PBT suite exists and fuzzes real @fac/core + @fac/brain-core exports with mutation probes (3 properties: -Infinity hard-veto dominance, YAML firewall + pair split, strict NDJSON round-trip), zero mocks. However no in-repo script references it (package.json test is bun test; testing/run_all_layers.sh delegates L0-L4 to external goal_closure_ledger run-test-census)."
+      }
+    ],
+    "summary": "Primary read audit of fisb-cli against FASB_FISB_V22 CAD blueprint. Verified from raw source: src/ has 13 files, no duplicate harness copies (no aether_acp_harness/scope_memory/jesl_output_gate/stage1_sopk_filter/jesl_mpse_spec_detectors); all four are imported from @fac/brain-core (exports confirmed in brain-core/package.json:11-24). package.json version=2.2.0 and --version reads it dynamically (cli.ts:43-47,993-995). Stage-3 (stage3_fcp_engine.ts:126-312) implements 6 honest measured axes with null + validMask=false masking of unmeasured planes (CoT plane all-false without transcript), zero +0.004/+0.002/+0.009 synthetic jitter (grep confirms only the comment at line 231). Spec semantic judging is fully rewired onto live :8090 batched choice questions (jesl_mpse_semantic_judge.ts:66-166, 383-512; fail-closed FISB_SYSTEMONE_UNAVAILABLE; ARCH_BRITTLE_DESIGN_VETO / SPEC_MISSING_LIVE_DOGFOOD_CONTRACT / YAML_FORBIDDEN_SPEC axes), wired through cot_transcript_parser.ts:516-778 -> stage0_claim_distiller.ts:544. NDJSON FractalStreamEvent.v1 identity is implemented on all four verbs via encodeFractalStreamEvent/makeFractalStreamEvent with heartbeat intervals and FRACTAL_STREAM_NDJSON env support (cli.ts:35-36,91,200,224-236,309-319,1029-1043). Chokepoint-3 verifyOutputBundleBeforeExit runs pre-stdout/pre-exit (cli.ts:299-307); exit 0/2 contract mapped in cli.ts:1047-1074. PBT suite and live-layer harness present. No stubs, no empty catches/TODOs, no unit-test substitution detected. Only cosmetic/evidence-manifest LOW observations noted."
+  },
+  "raw_tail": "0 and --version reads it dynamically (cli.ts:43-47,993-995). Stage-3 (stage3_fcp_engine.ts:126-312) implements 6 honest measured axes with null + validMask=false masking of unmeasured planes (CoT plane all-false without transcript), zero +0.004/+0.002/+0.009 synthetic jitter (grep confirms only the comment at line 231). Spec semantic judging is fully rewired onto live :8090 batched choice questions (jesl_mpse_semantic_judge.ts:66-166, 383-512; fail-closed FISB_SYSTEMONE_UNAVAILABLE; ARCH_BRITTLE_DESIGN_VETO / SPEC_MISSING_LIVE_DOGFOOD_CONTRACT / YAML_FORBIDDEN_SPEC axes), wired through cot_transcript_parser.ts:516-778 -> stage0_claim_distiller.ts:544. NDJSON FractalStreamEvent.v1 identity is implemented on all four verbs via encodeFractalStreamEvent/makeFractalStreamEvent with heartbeat intervals and FRACTAL_STREAM_NDJSON env support (cli.ts:35-36,91,200,224-236,309-319,1029-1043). Chokepoint-3 verifyOutputBundleBeforeExit runs pre-stdout/pre-exit (cli.ts:299-307); exit 0/2 contract mapped in cli.ts:1047-1074. PBT suite and live-layer harness present. No stubs, no empty catches/TODOs, no unit-test substitution detected. Only cosmetic/evidence-manifest LOW observations noted.\"\n}\n```",
+  "hmac_sig": "c1:02e40ee537cea8bc9515ae9ed101d5e5e30a6ea349a031fa1062a9e52dd25c2a"
+}

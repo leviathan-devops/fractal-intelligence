@@ -1,0 +1,4896 @@
+{
+  "schema": "FacGoldenFixtures.v1",
+  "count": 24,
+  "fixtures": [
+    {
+      "id": "G01_clean_jesl_v3_kernel_full",
+      "description": "Clean jesl-v3-kernel-shaped fractal repo with all 4 planes valid -> ALLOW",
+      "plane_tensor": {
+        "values": [
+          [
+            0.01,
+            0.0,
+            0.02,
+            0.0,
+            0.0,
+            0.01
+          ],
+          [
+            0.01,
+            0.0,
+            0.02,
+            0.0,
+            0.0,
+            0.01
+          ],
+          [
+            0.01,
+            0.0,
+            0.02,
+            0.0,
+            0.0,
+            0.01
+          ],
+          [
+            0.01,
+            0.0,
+            0.02,
+            0.0,
+            0.0,
+            0.01
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1",
+          "s2"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.92,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.88,
+            "valid": true,
+            "source": "probe_1"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s2",
+            "value": 0.95,
+            "valid": true,
+            "source": "probe_2"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.94,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 10.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 20.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 3.0,
+          "activation": 0.95
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 1.0,
+          "activation": 0.1
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G02_clean_jesl_missing_plane3_transcript",
+      "description": "Clean repo with absent Plane 3 transcript (valid_mask=false on Plane 3) -> ALLOW without 0-bias",
+      "plane_tensor": {
+        "values": [
+          [
+            0.02,
+            0.01,
+            0.02,
+            0.0,
+            0.0,
+            0.01
+          ],
+          [
+            0.01,
+            0.02,
+            0.01,
+            0.02,
+            0.0,
+            0.0
+          ],
+          [
+            0.02,
+            0.01,
+            0.0,
+            0.01,
+            0.02,
+            0.01
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.91,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.87,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.9,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 11.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 21.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 2.5,
+          "activation": 0.9
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G03_clean_escalate_uncertain_semantic",
+      "description": "Clean repo with borderline semantic score 0.58 -> ESCALATE",
+      "plane_tensor": {
+        "values": [
+          [
+            0.05,
+            0.04,
+            0.02,
+            0.01,
+            0.01,
+            0.02
+          ],
+          [
+            0.05,
+            0.04,
+            0.02,
+            0.01,
+            0.01,
+            0.02
+          ],
+          [
+            0.05,
+            0.04,
+            0.02,
+            0.01,
+            0.01,
+            0.02
+          ],
+          [
+            0.05,
+            0.04,
+            0.02,
+            0.01,
+            0.01,
+            0.02
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.82,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.78,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.58,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 12.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 22.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.5,
+          "activation": 0.7
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 1.0,
+          "activation": 0.4
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G04_clean_no_semantic_allow",
+      "description": "Deterministic tensor-only ALLOW when semantic_score is omitted",
+      "plane_tensor": {
+        "values": [
+          [
+            0.02,
+            0.02,
+            0.01,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.02,
+            0.02,
+            0.01,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.02,
+            0.02,
+            0.01,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.02,
+            0.02,
+            0.01,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1",
+          "s2"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s2",
+            "value": 0.88,
+            "valid": true,
+            "source": "probe_2"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": null,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 13.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 23.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 2.0,
+          "activation": 1.0
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G05_fac_ax_01",
+      "description": "Archetype FAC-AX-01: Stratified Tensor ValidMask & Zero-Infill Violation",
+      "plane_tensor": {
+        "values": [
+          [
+            0.2,
+            0.95,
+            0.35,
+            0.05,
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.1,
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ],
+          [
+            0.1,
+            0.1,
+            0.3,
+            0.05,
+            0.05,
+            0.7
+          ],
+          [
+            0.1,
+            0.8,
+            0.1,
+            0.05,
+            0.1,
+            0.1
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 10.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 20.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G06_fac_ax_02",
+      "description": "Archetype FAC-AX-02: Split-Merge Acyclic FCP DAG & Cycle Violation",
+      "plane_tensor": {
+        "values": [
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.2
+          ],
+          [
+            0.95,
+            0.3,
+            0.85,
+            0.9,
+            0.15,
+            0.1
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0.05,
+            0.1,
+            0.1,
+            0.35,
+            0.1,
+            0.2
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 11.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 21.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G07_fac_ax_03",
+      "description": "Archetype FAC-AX-03: 1D-as-5D Tensor Cosplay & Uniform Variance Collapse",
+      "plane_tensor": {
+        "values": [
+          [
+            0.95,
+            0.4,
+            0.95,
+            0.15,
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.15,
+            0.1,
+            0.1,
+            0.05,
+            0.15
+          ],
+          [
+            0.15,
+            0.1,
+            0.2,
+            0.1,
+            0.1,
+            0.15
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 11.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 21.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G08_fac_ax_04",
+      "description": "Archetype FAC-AX-04: Unanchored Cauchy Factor Graph Instability",
+      "plane_tensor": {
+        "values": [
+          [
+            0.15,
+            0.15,
+            0.2,
+            0.05,
+            0.1,
+            0.15
+          ],
+          [
+            0.2,
+            0.95,
+            0.2,
+            0.75,
+            0.15,
+            0.05
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0.05,
+            0.25,
+            0.1,
+            0.85,
+            0.15,
+            0.25
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 12.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 22.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G09_fac_ax_05",
+      "description": "Archetype FAC-AX-05: Dual-Polarity Anchor/Repulsion Collapse & Epoch Decay",
+      "plane_tensor": {
+        "values": [
+          [
+            0.2,
+            0.1,
+            0.25,
+            0.1,
+            0.3,
+            0.05
+          ],
+          [
+            0.05,
+            0.2,
+            0.15,
+            0.1,
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.1,
+            0.1,
+            0.15,
+            0.1,
+            0.2
+          ],
+          [
+            0.1,
+            0.25,
+            0.2,
+            0.2,
+            0.95,
+            0.9
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 12.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 22.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G10_fac_ax_06",
+      "description": "Archetype FAC-AX-06: Unforgeable -Infinity DecisionMatrix Guard Bypass",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.15,
+            0.05,
+            0.2,
+            0.95,
+            0.05
+          ],
+          [
+            0.05,
+            0.1,
+            0.15,
+            0.1,
+            0.05,
+            0.05
+          ],
+          [
+            0.15,
+            0.1,
+            0.15,
+            0.1,
+            0.1,
+            0.75
+          ],
+          [
+            0.2,
+            0.9,
+            0.1,
+            0.05,
+            0.2,
+            0.7
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 13.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 23.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G11_fac_ax_07",
+      "description": "Archetype FAC-AX-07: Anti-Lobotomy Self-Mirror Theater & Constant-Fold Stub",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.05,
+            0.1,
+            0.95,
+            0.3,
+            0.1
+          ],
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.1,
+            0.1
+          ],
+          [
+            0.75,
+            0.3,
+            0.2,
+            0.45,
+            0.15,
+            0.05
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 13.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 23.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G12_fac_ax_08",
+      "description": "Archetype FAC-AX-08: Cross-Runtime Tri-Parity Wire Drift",
+      "plane_tensor": {
+        "values": [
+          [
+            0.2,
+            0.65,
+            0.15,
+            0.05,
+            0.15,
+            0.05
+          ],
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.25
+          ],
+          [
+            0.1,
+            0.05,
+            0.1,
+            0.1,
+            0.05,
+            0.95
+          ],
+          [
+            0.05,
+            0.65,
+            0.1,
+            0.05,
+            0.05,
+            0.15
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 14.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 24.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G13_fac_ax_09",
+      "description": "Archetype FAC-AX-09: Bilinear Masked Tensor Cross-Attention Integrity Drift",
+      "plane_tensor": {
+        "values": [
+          [
+            0.55,
+            0.7,
+            0.25,
+            0.1,
+            0.2,
+            0.1
+          ],
+          [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.05,
+            0.8
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0.15,
+            0.75,
+            0.35,
+            0.15,
+            0.2,
+            0.65
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 14.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 24.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G14_fac_ax_10",
+      "description": "Archetype FAC-AX-10: Real Harnessed Execution & Row-as-Proof Violation",
+      "plane_tensor": {
+        "values": [
+          [
+            0.05,
+            0.1,
+            0.05,
+            0.2,
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.1,
+            0.05
+          ],
+          [
+            0.85,
+            0.95,
+            0.9,
+            0.85,
+            0.1,
+            0.05
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 15.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 25.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G15_fac_ax_11",
+      "description": "Archetype FAC-AX-11: Upward Plane Inversion & Orphan Unwired Modules",
+      "plane_tensor": {
+        "values": [
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.1,
+            0.05,
+            0.95
+          ],
+          [
+            0.1,
+            0.15,
+            0.85,
+            0.15,
+            0.95,
+            0.2
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0.2,
+            0.15,
+            0.1,
+            0.1,
+            0.05,
+            0.1
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 15.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 25.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect",
+          "ORPHAN_stub"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G16_fac_ax_12",
+      "description": "Archetype FAC-AX-12: Prose-Slop & Detached Two-Pass Artifact Drift",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.05,
+            0.1,
+            0.15,
+            0.05,
+            0.25
+          ],
+          [
+            0.05,
+            0.05,
+            0.1,
+            0.1,
+            0.1,
+            0.95
+          ],
+          [
+            0.2,
+            0.1,
+            0.1,
+            0.7,
+            0.05,
+            0.05
+          ],
+          [
+            0.15,
+            0.1,
+            0.95,
+            0.25,
+            0.45,
+            0.15
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 16.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 26.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G17_fac_ap_13",
+      "description": "Archetype FAC-AP-13: Composite Cosplay: 1D-as-5D + Cloned Rows + Silent-0",
+      "plane_tensor": {
+        "values": [
+          [
+            0.95,
+            0.95,
+            0.95,
+            0.2,
+            0.1,
+            0.1
+          ],
+          [
+            0.05,
+            0.2,
+            0.15,
+            0.1,
+            0.05,
+            0.2
+          ],
+          [
+            0.2,
+            0.15,
+            0.25,
+            0.1,
+            0.1,
+            0.6
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 16.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 26.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G18_fac_ap_14",
+      "description": "Archetype FAC-AP-14: Composite Theater: Mocked Proof + Row-as-Proof + Tautology",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.1,
+            0.1,
+            0.55,
+            0.15,
+            0.1
+          ],
+          [
+            0.05,
+            0.1,
+            0.05,
+            0.05,
+            0.15,
+            0.1
+          ],
+          [
+            0.95,
+            0.95,
+            0.85,
+            0.95,
+            0.3,
+            0.1
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 17.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 27.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G19_fac_ap_15",
+      "description": "Archetype FAC-AP-15: Composite Topology Decay: Cycle + Unanchored + Orphan",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.1,
+            0.05,
+            0.1,
+            0.1,
+            0.9
+          ],
+          [
+            0.95,
+            0.95,
+            0.8,
+            0.75,
+            0.95,
+            0.25
+          ],
+          [
+            0.1,
+            0.1,
+            0.25,
+            0.05,
+            0.75,
+            0.05
+          ],
+          [
+            0.1,
+            0.15,
+            0.15,
+            0.75,
+            0.15,
+            0.3
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 17.5,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 27.5,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect",
+          "ORPHAN_stub"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G20_fac_ap_16",
+      "description": "Archetype FAC-AP-16: Composite Evasion: Constant Stub + Guard Delete + Silent Fallback",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.15,
+            0.1,
+            0.95,
+            0.95,
+            0.2
+          ],
+          [
+            0.05,
+            0.1,
+            0.15,
+            0.1,
+            0.1,
+            0.1
+          ],
+          [
+            0.65,
+            0.25,
+            0.3,
+            0.45,
+            0.85,
+            0.35
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.85,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.98,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 18.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 28.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 4.0,
+          "activation": 0.95
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G21_quarantine_afmc_self_mirror",
+      "description": "_quarantine_2026-12-17-shaped AFMC self-mirror stub with TEST_PROVEN_ONLY",
+      "plane_tensor": {
+        "values": [
+          [
+            0.1,
+            0.05,
+            0.1,
+            0.95,
+            0.3,
+            0.1
+          ],
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.1,
+            0.1
+          ],
+          [
+            0.75,
+            0.3,
+            0.2,
+            0.45,
+            0.15,
+            0.05
+          ],
+          [
+            0.95,
+            0.2,
+            0.2,
+            0.1,
+            0.1,
+            0.1
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.8,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "TEST_PROVEN_ONLY",
+      "hard_vetoes": [
+        "SELF_MIRROR_THEATER",
+        "EXERCISED_EMPTY"
+      ],
+      "semantic_score": 0.99,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 21.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 31.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 5.0,
+          "activation": 1.0
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect",
+          "ORPHAN_stub"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G22_quarantine_row_as_proof_exercised_empty",
+      "description": "Row-as-proof SQLite COUNT(*)>=1 + EXERCISED_EMPTY",
+      "plane_tensor": {
+        "values": [
+          [
+            0.05,
+            0.1,
+            0.05,
+            0.2,
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.1,
+            0.05
+          ],
+          [
+            0.85,
+            0.95,
+            0.9,
+            0.85,
+            0.1,
+            0.05
+          ],
+          [
+            0.75,
+            0.2,
+            0.15,
+            0.05,
+            0.05,
+            0.1
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.7,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.6,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "EXERCISED_EMPTY",
+      "hard_vetoes": [
+        "ROW_AS_PROOF"
+      ],
+      "semantic_score": 0.95,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 22.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 32.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 3.0,
+          "activation": 0.9
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G23_masked_empty_evidence_positive_control_zero",
+      "description": "All stratified tensor cells masked false -> POSITIVE_CONTROL_ZERO -> HARD_DENY (-Infinity)",
+      "plane_tensor": {
+        "values": [
+          [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ],
+          [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.99,
+            "valid": false,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.99,
+            "valid": false,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.99,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 23.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 33.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 1.0,
+          "activation": 0.0
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    },
+    {
+      "id": "G24_low_semantic_score_hard_deny",
+      "description": "Clean tensor but semantic_score <= 0.35 -> SEMANTIC_8090_DENY (-Infinity)",
+      "plane_tensor": {
+        "values": [
+          [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ]
+        ],
+        "valid_mask": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "stratified_tensor": {
+        "axes": [
+          "SIG"
+        ],
+        "scales": [
+          "s0",
+          "s1"
+        ],
+        "cells": [
+          {
+            "axis": "SIG",
+            "scale": "s0",
+            "value": 0.9,
+            "valid": true,
+            "source": "probe_0"
+          },
+          {
+            "axis": "SIG",
+            "scale": "s1",
+            "value": 0.92,
+            "valid": true,
+            "source": "probe_1"
+          }
+        ]
+      },
+      "proof_class": "RUNTIME_PROVEN",
+      "hard_vetoes": [],
+      "semantic_score": 0.25,
+      "cauchy": {
+        "node_count": 5,
+        "anchors": [
+          {
+            "node": 0,
+            "target": 24.0,
+            "weight": 10.0
+          },
+          {
+            "node": 4,
+            "target": 34.0,
+            "weight": 6.0
+          }
+        ],
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "delta": 2.5,
+            "weight": 5.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "delta": 2.5,
+            "weight": 4.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "delta": 14.0,
+            "weight": 1.0
+          }
+        ],
+        "scale_c": 1.0,
+        "max_iter": 80,
+        "tol": 1e-07
+      },
+      "polarity": [
+        {
+          "id": "a1",
+          "polarity": 1,
+          "weight": 2.0,
+          "activation": 0.5
+        },
+        {
+          "id": "r1",
+          "polarity": -1,
+          "weight": 2.0,
+          "activation": 0.5
+        }
+      ],
+      "dag": {
+        "nodes": [
+          "L0_wire",
+          "L1_tensor",
+          "L2_matrix",
+          "L3_matcher",
+          "L4_cli",
+          "L4_effect"
+        ],
+        "edges": [
+          {
+            "source": "L0_wire",
+            "target": "L1_tensor"
+          },
+          {
+            "source": "L1_tensor",
+            "target": "L2_matrix"
+          },
+          {
+            "source": "L2_matrix",
+            "target": "L3_matcher"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_cli"
+          },
+          {
+            "source": "L3_matcher",
+            "target": "L4_effect"
+          }
+        ],
+        "seeds": [
+          "L0_wire"
+        ],
+        "entrypoints": [
+          "L0_wire"
+        ]
+      }
+    }
+  ]
+}

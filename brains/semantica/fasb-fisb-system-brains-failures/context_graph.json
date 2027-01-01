@@ -1,0 +1,1120 @@
+{
+  "graph_id": "3899bb73-8969-4d52-907b-9cd47f3c0188",
+  "nodes": [
+    {
+      "id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "type": "decision",
+      "properties": {
+        "category": "failure_reasoning",
+        "outcome": "FAILURE_ROOT_REASONING: Collapsed executable JSON JESL cards and Markdown MPSE violation views into a single YAML-frontmatter .jesl.md shortcut at blueprint time, rationalizing YAML headers as 'JESL at the top' and deferring real machine-executable JSON contracts.",
+        "confidence": 1.0,
+        "timestamp": 1797933364.789137,
+        "scenario": "Designing and implementing atomic JESL bug cards and Stage-0/Stage-3 emitters for FASB v2 and FISB v2",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "When translating the operator's Dec 18 instruction ('a JESL card at the top, and underneath it embedded markdown reports, MPSE card style entries') into FASB/FISB v2 CAD blueprints, the author took a single-file convenience shortcut: emitting YAML-frontmatter Markdown files named *.jesl.md instead of paired pure RFC 8259 *.jesl.json (machine-executable by jesl-v3-kernel with 0 LLM inference) + rendered *.md views. That single shortcut cascaded into dead unvalidated JSON schemas, unescaped YAML interpolation, brittle Pass-2 regex-patching over Markdown, stale Stage-0 input_jesl_cards.json arrays, and omitted mandatory notes fields in JSON/SQLite outputs.\n[INVARIANT] jesl_card_format == 'RFC8259_JSON' AND executable_by_zero_llm_kernel == TRUE AND jesl_md_hybrid_files == 0\n[REJECTED_ALTERNATIVES] Paired atomic emission: pure RFC 8259 *.jesl.json source of truth (with executable tier-1 JESL verification card + mandatory notes) + deterministically rendered *.md view\n[EVIDENCE] $FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278, $FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240, $FRACTAL_HOME/docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:170,270, $FRACTAL_HOME/reports/fractal_baseline_audit_2026-12-22/fasb_q_afmc_lang/bug_jesl_cards/BUG-0005-row-as-proof-theater.jesl.md:1-69",
+        "recorded_at": "2026-12-22T09:56:04.792923",
+        "project": "fasb-fisb-system-brains-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/atomic_bug_emitter.ts:renderAtomicBugCardMarkdown",
+          "fisb-cli/src/atomic_derail_emitter.ts:buildAtomicBugMarkdown",
+          "docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicBugEmitter",
+          "docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicDerailEmitter"
+        ],
+        "invariant_expr": "jesl_card_format == 'RFC8259_JSON' AND executable_by_zero_llm_kernel == TRUE AND jesl_md_hybrid_files == 0",
+        "rejected_alternatives": [
+          "Paired atomic emission: pure RFC 8259 *.jesl.json source of truth (with executable tier-1 JESL verification card + mandatory notes) + deterministically rendered *.md view"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278",
+          "$FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240",
+          "$FRACTAL_HOME/docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:170,270",
+          "$FRACTAL_HOME/reports/fractal_baseline_audit_2026-12-22/fasb_q_afmc_lang/bug_jesl_cards/BUG-0005-row-as-proof-theater.jesl.md:1-69"
+        ],
+        "source_layer": "failure-postmortem",
+        "content": "Designing and implementing atomic JESL bug cards and Stage-0/Stage-3 emitters for FASB v2 and FISB v2"
+      }
+    },
+    {
+      "id": "fasb-cli",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli",
+        "content": "fasb-cli"
+      }
+    },
+    {
+      "id": "fisb-cli",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli",
+        "content": "fisb-cli"
+      }
+    },
+    {
+      "id": "jesl-v3-kernel",
+      "type": "entity",
+      "properties": {
+        "name": "jesl-v3-kernel",
+        "content": "jesl-v3-kernel"
+      }
+    },
+    {
+      "id": "atomic-bug-card-schema",
+      "type": "entity",
+      "properties": {
+        "name": "atomic-bug-card-schema",
+        "content": "atomic-bug-card-schema"
+      }
+    },
+    {
+      "id": "fasb-cli/src/atomic_bug_emitter.ts:renderAtomicBugCardMarkdown",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/atomic_bug_emitter.ts:renderAtomicBugCardMarkdown",
+        "content": "fasb-cli/src/atomic_bug_emitter.ts:renderAtomicBugCardMarkdown"
+      }
+    },
+    {
+      "id": "fisb-cli/src/atomic_derail_emitter.ts:buildAtomicBugMarkdown",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/atomic_derail_emitter.ts:buildAtomicBugMarkdown",
+        "content": "fisb-cli/src/atomic_derail_emitter.ts:buildAtomicBugMarkdown"
+      }
+    },
+    {
+      "id": "docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicBugEmitter",
+      "type": "entity",
+      "properties": {
+        "name": "docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicBugEmitter",
+        "content": "docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicBugEmitter"
+      }
+    },
+    {
+      "id": "docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicDerailEmitter",
+      "type": "entity",
+      "properties": {
+        "name": "docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicDerailEmitter",
+        "content": "docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicDerailEmitter"
+      }
+    },
+    {
+      "id": "category_failure_reasoning",
+      "type": "category",
+      "properties": {
+        "name": "failure_reasoning",
+        "content": "category_failure_reasoning"
+      }
+    },
+    {
+      "id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "decision_maker",
+      "properties": {
+        "name": "f602c583-b090-4af4-826b-89b229f83d83",
+        "content": "maker_f602c583-b090-4af4-826b-89b229f83d83"
+      }
+    },
+    {
+      "id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "type": "decision",
+      "properties": {
+        "category": "failure_mechanism",
+        "outcome": "FAILURE_REJECTED: Operator caught '.jesl.md' non-JSON hybrid cards ('why is this a .md and not a .json... the J in JESL literally stands for JSON'); forensic scan exposed 5 cascading schema infections across both repos.",
+        "confidence": 1.0,
+        "timestamp": 1797933367.241714,
+        "scenario": "Live output emission and Pass-2 enrichment in FASB v2.0.3 (b9f31c2) and FISB v2.0.3 (266f463)",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Observable damage verified on disk: (1) BUG-*.jesl.md files are YAML-frontmatter Markdown that fail JSON.parse() and cannot be executed by jesl-v3-kernel or any 0-LLM mechanical kernel; (2) Stage-0 writes a stale monolithic mpse_cards/input_jesl_cards.json stuck at UNTRIAGED/null forever and never validated against dead templates/input_jesl_card.schema.json (which FISB drift/seal cards violate); (3) FISB Stage-3 regex-patches .jesl.md body lines while leaving YAML frontmatter ripwire_blast_hops permanently stale at {h1:0,h2:0,h3:0}, and Pass-2 report patching duplicates sections on re-run; (4) mandatory notes field is missing/optional across AtomicBugRecord, deterministic FISB bugs, semantica_rca.json, graphify_bugs.json, claim_graph.json, audit_receipt.json, fasb inspect, and SQLite scope_findings; (5) unescaped YAML interpolation, non-atomic JSON writes, FASB vs FISB Pass-2 JSON key drift, and FAC-AX-12 .jesl.md + fac_320w bleed.\n[INVARIANT] json_parse_pass(bug_jesl_cards) == TRUE AND jesl_v3_validate_pass(bug_jesl_cards) == TRUE AND required_notes_in_json == TRUE AND stale_frontmatter_drift == 0\n[REJECTED_ALTERNATIVES] Treating audit_receipt.json as a substitute for standalone executable per-bug .jesl.json cards\n[EVIDENCE] $FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-315, $FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366, $FRACTAL_HOME/packages/fasb-cli/src/stage0_distiller.ts:699-703, $FRACTAL_HOME/packages/fisb-cli/src/cot_transcript_parser.ts:256-289, $FRACTAL_HOME/packages/fasb-cli/templates/input_jesl_card.schema.json:18-25, $FRACTAL_HOME/packages/fractal-architecture-core/cards/FAC-AX-12-two-pass-in-place-artifact-enrichment.md:53-95",
+        "recorded_at": "2026-12-22T09:56:07.241728",
+        "project": "fasb-fisb-system-brains-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/atomic_bug_emitter.ts:emitAtomicBugCardsPass1",
+          "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+          "fasb-cli/src/stage0_distiller.ts:distillStage0Artifacts",
+          "fisb-cli/src/cot_transcript_parser.ts:analyzeTranscriptAndSpec",
+          "fasb-cli/src/contracts.ts:AtomicBugRecord"
+        ],
+        "invariant_expr": "json_parse_pass(bug_jesl_cards) == TRUE AND jesl_v3_validate_pass(bug_jesl_cards) == TRUE AND required_notes_in_json == TRUE AND stale_frontmatter_drift == 0",
+        "rejected_alternatives": [
+          "Treating audit_receipt.json as a substitute for standalone executable per-bug .jesl.json cards"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-315",
+          "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366",
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage0_distiller.ts:699-703",
+          "$FRACTAL_HOME/packages/fisb-cli/src/cot_transcript_parser.ts:256-289",
+          "$FRACTAL_HOME/packages/fasb-cli/templates/input_jesl_card.schema.json:18-25",
+          "$FRACTAL_HOME/packages/fractal-architecture-core/cards/FAC-AX-12-two-pass-in-place-artifact-enrichment.md:53-95"
+        ],
+        "source_layer": "failure-postmortem",
+        "content": "Live output emission and Pass-2 enrichment in FASB v2.0.3 (b9f31c2) and FISB v2.0.3 (266f463)"
+      }
+    },
+    {
+      "id": "jesl-md-infection",
+      "type": "entity",
+      "properties": {
+        "name": "jesl-md-infection",
+        "content": "jesl-md-infection"
+      }
+    },
+    {
+      "id": "pass2-regex-patch",
+      "type": "entity",
+      "properties": {
+        "name": "pass2-regex-patch",
+        "content": "pass2-regex-patch"
+      }
+    },
+    {
+      "id": "dead-json-schema",
+      "type": "entity",
+      "properties": {
+        "name": "dead-json-schema",
+        "content": "dead-json-schema"
+      }
+    },
+    {
+      "id": "missing-json-notes",
+      "type": "entity",
+      "properties": {
+        "name": "missing-json-notes",
+        "content": "missing-json-notes"
+      }
+    },
+    {
+      "id": "fasb-cli/src/atomic_bug_emitter.ts:emitAtomicBugCardsPass1",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/atomic_bug_emitter.ts:emitAtomicBugCardsPass1",
+        "content": "fasb-cli/src/atomic_bug_emitter.ts:emitAtomicBugCardsPass1"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+        "content": "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage0_distiller.ts:distillStage0Artifacts",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage0_distiller.ts:distillStage0Artifacts",
+        "content": "fasb-cli/src/stage0_distiller.ts:distillStage0Artifacts"
+      }
+    },
+    {
+      "id": "fisb-cli/src/cot_transcript_parser.ts:analyzeTranscriptAndSpec",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/cot_transcript_parser.ts:analyzeTranscriptAndSpec",
+        "content": "fisb-cli/src/cot_transcript_parser.ts:analyzeTranscriptAndSpec"
+      }
+    },
+    {
+      "id": "fasb-cli/src/contracts.ts:AtomicBugRecord",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/contracts.ts:AtomicBugRecord",
+        "content": "fasb-cli/src/contracts.ts:AtomicBugRecord"
+      }
+    },
+    {
+      "id": "category_failure_mechanism",
+      "type": "category",
+      "properties": {
+        "name": "failure_mechanism",
+        "content": "category_failure_mechanism"
+      }
+    },
+    {
+      "id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "type": "decision",
+      "properties": {
+        "category": "failure_firewall",
+        "outcome": "FIREWALL_SPEC: JESL_OUTPUT_GATE_FIREWALL_BLOCKED",
+        "confidence": 1.0,
+        "timestamp": 1797933369.287126,
+        "scenario": "Output-Gate Serialization Firewall intercepting JESL card writes, Pass-2 enrichment, and CLI JSON stdout emission across FASB and FISB",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Install a mandatory, fail-closed Output-Gate Serialization Firewall (JeslOutputGateFirewall) directly at the file-emission AND CLI stdout boundary of both fasb-cli and fisb-cli (not just stdout — gating the exact write/serialize chokepoint before any artifact leaves the process). Enforcement checks: (1) HARD-BAN any *.jesl.md file in bug_jesl_cards/ (refuse JESL_OUTPUT_GATE_HYBRID_MD_FORBIDDEN); (2) FORCE paired atomic temp+rename emission of BOTH BUG-NNNN-<slug>.jesl.json (pure RFC 8259 JSON source of truth) AND BUG-NNNN-<slug>.md (deterministically rendered human/MPSE view, NEVER regex-patched); (3) REQUIRE non-empty plain-English `notes` string inside EVERY .jesl.json card, Stage-0 J_in card, semantica_rca.json, graphify/claim graph, audit_receipt.json, and SQLite scope_findings; (4) REQUIRE an executable zero-LLM `jesl_verify_card` (tier:1 trident-workflow-v1 + fta_anchor GatewayAnchorSpec) verified mechanically by schema/compiler validator before write AND before CLI JSON stdout returns; (5) Pass-2 mutates ONLY the .jesl.json object and regenerates .md deterministically from the updated JSON so JSON and Markdown can NEVER drift.\n[INVARIANT] forbids_extension('.jesl.md') AND pair_1to1(BUG-*.jesl.json, BUG-*.md) AND valid_rfc8259_json(card) AND non_empty_string(card.notes) AND valid_tier1_jesl_verify_card(card.jesl_verify_card) AND md_rendered_strictly_from_json(card) AND atomic_tmp_rename == TRUE AND stage0_j_in_reconciled_post_sopk == TRUE\n[REJECTED_ALTERNATIVES] Stdout-only regex check without gating file writes in bug_jesl_cards/ and mpse_cards/; Optional notes field or Markdown-only Aether notes fallback; Pass-2 regex patching over .md files instead of JSON-first deterministic regeneration\n[EVIDENCE] $FRACTAL_HOME/packages/jesl-v3-kernel/core/schema.ts:7-55, $FRACTAL_HOME/packages/jesl-v3-kernel/core/input-transformer.ts:28-106, $FRACTAL_HOME/packages/jesl-v3-kernel/cli/handlers.ts:367-410",
+        "recorded_at": "2026-12-22T09:56:09.287309",
+        "project": "fasb-fisb-system-brains-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+          "fisb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+          "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+          "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+        ],
+        "invariant_expr": "forbids_extension('.jesl.md') AND pair_1to1(BUG-*.jesl.json, BUG-*.md) AND valid_rfc8259_json(card) AND non_empty_string(card.notes) AND valid_tier1_jesl_verify_card(card.jesl_verify_card) AND md_rendered_strictly_from_json(card) AND atomic_tmp_rename == TRUE AND stage0_j_in_reconciled_post_sopk == TRUE",
+        "rejected_alternatives": [
+          "Stdout-only regex check without gating file writes in bug_jesl_cards/ and mpse_cards/",
+          "Optional notes field or Markdown-only Aether notes fallback",
+          "Pass-2 regex patching over .md files instead of JSON-first deterministic regeneration"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/jesl-v3-kernel/core/schema.ts:7-55",
+          "$FRACTAL_HOME/packages/jesl-v3-kernel/core/input-transformer.ts:28-106",
+          "$FRACTAL_HOME/packages/jesl-v3-kernel/cli/handlers.ts:367-410"
+        ],
+        "source_layer": "failure-postmortem",
+        "content": "Output-Gate Serialization Firewall intercepting JESL card writes, Pass-2 enrichment, and CLI JSON stdout emission across FASB and FISB"
+      }
+    },
+    {
+      "id": "jesl-output-gate-firewall",
+      "type": "entity",
+      "properties": {
+        "name": "jesl-output-gate-firewall",
+        "content": "jesl-output-gate-firewall"
+      }
+    },
+    {
+      "id": "atomic-pair-emitter",
+      "type": "entity",
+      "properties": {
+        "name": "atomic-pair-emitter",
+        "content": "atomic-pair-emitter"
+      }
+    },
+    {
+      "id": "trident-workflow-v1-tier1",
+      "type": "entity",
+      "properties": {
+        "name": "trident-workflow-v1-tier1",
+        "content": "trident-workflow-v1-tier1"
+      }
+    },
+    {
+      "id": "fta-eval-anchor",
+      "type": "entity",
+      "properties": {
+        "name": "fta-eval-anchor",
+        "content": "fta-eval-anchor"
+      }
+    },
+    {
+      "id": "fasb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+        "content": "fasb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair"
+      }
+    },
+    {
+      "id": "fisb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+        "content": "fisb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "content": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine"
+      }
+    },
+    {
+      "id": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+        "content": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      }
+    },
+    {
+      "id": "category_failure_firewall",
+      "type": "category",
+      "properties": {
+        "name": "failure_firewall",
+        "content": "category_failure_firewall"
+      }
+    },
+    {
+      "id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "type": "decision",
+      "properties": {
+        "category": "failure_reasoning",
+        "outcome": "FAILURE_ROOT_REASONING: Cargo-culted Obsidian/Ars-Umbris YAML frontmatter from fic-ax-01 into mpse-card-writing and FAC mpse_validator.{ts,py} despite Core MPSE corpus having 0 YAML references, normalizing YAML-in-Markdown across the entire FAC/FASB/FISB stack.",
+        "confidence": 1.0,
+        "timestamp": 1797935942.413339,
+        "scenario": "Authoring mpse-card-writing/SKILL.md and fractal-architecture-core mpse_validator.{ts,py} for FAC v1.0",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Core MPSE canon (KNOWLEDGE_GRAPHS/MPSE/corpus/ — KB-MPSE-00..03 & MPSE_IR_EXTENSION_MATH_SPEC.md) has ZERO YAML references (rg returned ZERO_YAML_IN_CORE_MPSE_CORPUS) and explicitly defines pure math + JSON values. When creating mpse-card-writing/SKILL.md and fractal-architecture-core's mpse_validator.{ts,py}, the author copied the --- YAML frontmatter block from Ars Umbris Obsidian card fic-ax-01-parent-container-gpu-inpainting.md:1-15 and hardcoded a 13-key YAML frontmatter requirement. That stale cargo-cult normalized YAML-frontmatter Markdown across FAC, directly seeding the Blueprint v2 .jesl.md YAML hybrid shortcut (5c89c173).\n[INVARIANT] core_mpse_yaml_refs == 0 AND fac_mpse_validator_requires_yaml == FALSE AND yaml_writes_allowed == FALSE\n[REJECTED_ALTERNATIVES] Keeping machine metadata in pure RFC 8259 .json sidecars paired with pure .md prose documents aligned with core MPSE math + JSON law\n[EVIDENCE] $FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/kb/KB-MPSE-00.md:1-100, $FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32, $FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-01-parent-container-gpu-inpainting.md:1-15, $FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/mpse_validator.ts:8-118, $FRACTAL_HOME/packages/fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:10-155",
+        "recorded_at": "2026-12-22T10:39:02.418837",
+        "project": "fasb-fisb-system-brains-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fractal-architecture-core/fac-ts/src/mpse_validator.ts:parseYamlFrontmatter",
+          "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:_parse_yaml_frontmatter",
+          "skills/mpse-card-writing/SKILL.md:RequiredYAMLFrontmatterSchema"
+        ],
+        "invariant_expr": "core_mpse_yaml_refs == 0 AND fac_mpse_validator_requires_yaml == FALSE AND yaml_writes_allowed == FALSE",
+        "rejected_alternatives": [
+          "Keeping machine metadata in pure RFC 8259 .json sidecars paired with pure .md prose documents aligned with core MPSE math + JSON law"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/kb/KB-MPSE-00.md:1-100",
+          "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32",
+          "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-01-parent-container-gpu-inpainting.md:1-15",
+          "$FRACTAL_HOME/packages/fractal-architecture-core/fac-ts/src/mpse_validator.ts:8-118",
+          "$FRACTAL_HOME/packages/fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:10-155"
+        ],
+        "source_layer": "failure-postmortem",
+        "content": "Authoring mpse-card-writing/SKILL.md and fractal-architecture-core mpse_validator.{ts,py} for FAC v1.0"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:parseYamlFrontmatter",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:parseYamlFrontmatter",
+        "content": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:parseYamlFrontmatter"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:_parse_yaml_frontmatter",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:_parse_yaml_frontmatter",
+        "content": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:_parse_yaml_frontmatter"
+      }
+    },
+    {
+      "id": "skills/mpse-card-writing/SKILL.md:RequiredYAMLFrontmatterSchema",
+      "type": "entity",
+      "properties": {
+        "name": "skills/mpse-card-writing/SKILL.md:RequiredYAMLFrontmatterSchema",
+        "content": "skills/mpse-card-writing/SKILL.md:RequiredYAMLFrontmatterSchema"
+      }
+    },
+    {
+      "id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "type": "decision",
+      "properties": {
+        "category": "failure_mechanism",
+        "outcome": "FAILURE_REJECTED: Storing machine data inside YAML-frontmatter Markdown forced brittle Pass-2 .replace() text-splicing (leaving YAML ripwire_blast_hops stale at 0 and duplicating Pass-2 headers on re-run), while all 94/94 tests asserted the broken .jesl.md contract circularly without invoking JSON.parse() or jesl-v3-kernel validate.",
+        "confidence": 1.0,
+        "timestamp": 1797935944.01963,
+        "scenario": "Pass-2 in-place enrichment and 94/94 unit-test validation across FASB v2.0.3 (b9f31c2) and FISB v2.0.3 (266f463)",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Because BUG-NNNN.jesl.md mixed YAML headers with Markdown prose and lacked an Output-Gate Serialization Firewall: (1) FISB Stage-3 Pass-2 resorted to chained string/regex .replace() splicing (stage3_fcp_engine.ts:320-335) that mutated the body bullet '- **Downstream Blast Hops:**' while leaving YAML header 'ripwire_blast_hops: { h1: 0, h2: 0, h3: 0 }' permanently stale and unconditionally appending duplicate '## Stage-3 Phase-2 FCP Verdict' blocks on re-run (L366); (2) FASB Stage-3 likewise fell back to raw EOF append once the HTML slot marker was consumed (stage3_fcp_engine.ts:327-329); (3) all 94/94 unit tests asserted the broken .jesl.md shape itself rather than piping emitted cards into JSON.parse() and jesl-v3-kernel validate — textbook circular contract validation allowing all 5 schema infections (I-1..I-5) to pass green.\n[INVARIANT] pass2_md_replace_patches == 0 AND test_validates_jesl_v3_kernel_parse == TRUE AND pass2_idempotent_rerun == TRUE\n[REJECTED_ALTERNATIVES] Running JSON.parse() + jesl-v3-kernel validate inside an Output-Gate Firewall and unit suite, and mutating structured JSON objects cleanly in Pass-2\n[EVIDENCE] $FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366, $FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts:327-335, $FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278, $FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240",
+        "recorded_at": "2026-12-22T10:39:04.019643",
+        "project": "fasb-fisb-system-brains-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+          "fasb-cli/src/stage3_fcp_engine.ts:updateReportPass2InPlace",
+          "fasb-cli/tests/w5_fix8_invariants.test.ts",
+          "fisb-cli/tests/w3_convergence_invariants.test.ts"
+        ],
+        "invariant_expr": "pass2_md_replace_patches == 0 AND test_validates_jesl_v3_kernel_parse == TRUE AND pass2_idempotent_rerun == TRUE",
+        "rejected_alternatives": [
+          "Running JSON.parse() + jesl-v3-kernel validate inside an Output-Gate Firewall and unit suite, and mutating structured JSON objects cleanly in Pass-2"
+        ],
+        "evidence_refs": [
+          "$FRACTAL_HOME/packages/fisb-cli/src/stage3_fcp_engine.ts:314-366",
+          "$FRACTAL_HOME/packages/fasb-cli/src/stage3_fcp_engine.ts:327-335",
+          "$FRACTAL_HOME/packages/fasb-cli/src/atomic_bug_emitter.ts:198-278",
+          "$FRACTAL_HOME/packages/fisb-cli/src/atomic_derail_emitter.ts:49-240"
+        ],
+        "source_layer": "failure-postmortem",
+        "content": "Pass-2 in-place enrichment and 94/94 unit-test validation across FASB v2.0.3 (b9f31c2) and FISB v2.0.3 (266f463)"
+      }
+    },
+    {
+      "id": "fasb-cli/src/stage3_fcp_engine.ts:updateReportPass2InPlace",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/stage3_fcp_engine.ts:updateReportPass2InPlace",
+        "content": "fasb-cli/src/stage3_fcp_engine.ts:updateReportPass2InPlace"
+      }
+    },
+    {
+      "id": "fasb-cli/tests/w5_fix8_invariants.test.ts",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/tests/w5_fix8_invariants.test.ts",
+        "content": "fasb-cli/tests/w5_fix8_invariants.test.ts"
+      }
+    },
+    {
+      "id": "fisb-cli/tests/w3_convergence_invariants.test.ts",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/tests/w3_convergence_invariants.test.ts",
+        "content": "fisb-cli/tests/w3_convergence_invariants.test.ts"
+      }
+    },
+    {
+      "id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "type": "decision",
+      "properties": {
+        "category": "failure_firewall",
+        "outcome": "FIREWALL_SPEC: YAML_FORBIDDEN",
+        "confidence": 1.0,
+        "timestamp": 1797935945.355946,
+        "scenario": "Global output/write gate across FAC, FASB, FISB, JESL v3, AFMC v2, and host PreToolUse enforcement",
+        "decision_maker": "f602c583-b090-4af4-826b-89b229f83d83",
+        "reasoning": "Operator-mandated global YAML write ban + strict JSON/MD functional separation: (1) Castrate ALL YAML writes (.yaml/.yml files and --- ... --- YAML frontmatter) across all agent-authored repos, configs, schemas, MPSE cards, JESL cards, FAC, FASB, FISB, and downstream kernels — fail closed with YAML_FORBIDDEN; read-only parsing allowed strictly for upstream host loaders we do not own (Antigravity SKILL.md discovery header and read-only Ars Umbris SSD reads). (2) Separate functional roles cleanly: BUG-NNNN-<slug>.jesl.json is lean machine-executable RFC 8259 JSON (carrying a light 1-paragraph 'notes' executive summary + atomic evidence + tier-1 jesl_verify_card + pass2_fcp_enrichment — NOT the entire dense Markdown card stuffed into JSON), while BUG-NNNN-<slug>.md is the full dense Aether-authored Markdown report card (zero YAML frontmatter, deep narrative/CoT psychology/full MPSE equations/step-by-step fix, with ONLY a dedicated bounded Pass-2 block updated cleanly by Stage-3 and every hard fact parity-pinned against .jesl.json by the firewall).\n[INVARIANT] forbids_yaml_writes == TRUE AND permits_readonly_upstream_yaml_loaders_only == TRUE AND jesl_json_notes_is_concise_paragraph == TRUE AND md_card_holds_full_dense_aether_report == TRUE AND pinned_fact_parity(json, md) == TRUE\n[REJECTED_ALTERNATIVES] Allowing YAML frontmatter in BUILD-MPSE-01.md or FAC-AX cards; Stuffing the full dense Markdown report card inside a giant JSON string field instead of keeping .jesl.json lean with a 1-paragraph notes summary and .md as the full dense Aether-authored report\n[EVIDENCE] $HOME/.gemini/antigravity/brain/f602c583-b090-4af4-826b-89b229f83d83/implementation_plan.md, $FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32",
+        "recorded_at": "2026-12-22T10:39:05.355966",
+        "project": "fasb-fisb-system-brains-failures",
+        "lifecycle": "SEALED",
+        "weight_tier": "W5",
+        "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+        "bound_symbols": [
+          "fasb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+          "fisb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+          "fractal-architecture-core/fac-ts/src/mpse_validator.ts:validateMpseCardPair",
+          "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:validate_mpse_card_pair"
+        ],
+        "invariant_expr": "forbids_yaml_writes == TRUE AND permits_readonly_upstream_yaml_loaders_only == TRUE AND jesl_json_notes_is_concise_paragraph == TRUE AND md_card_holds_full_dense_aether_report == TRUE AND pinned_fact_parity(json, md) == TRUE",
+        "rejected_alternatives": [
+          "Allowing YAML frontmatter in BUILD-MPSE-01.md or FAC-AX cards",
+          "Stuffing the full dense Markdown report card inside a giant JSON string field instead of keeping .jesl.json lean with a 1-paragraph notes summary and .md as the full dense Aether-authored report"
+        ],
+        "evidence_refs": [
+          "$HOME/.gemini/antigravity/brain/f602c583-b090-4af4-826b-89b229f83d83/implementation_plan.md",
+          "$FRACTAL_HOME/brains/ars-umbris/MPSE/corpus/jesl/MPSE_IR_EXTENSION_MATH_SPEC.md:32"
+        ],
+        "source_layer": "failure-postmortem",
+        "content": "Global output/write gate across FAC, FASB, FISB, JESL v3, AFMC v2, and host PreToolUse enforcement"
+      }
+    },
+    {
+      "id": "fasb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+      "type": "entity",
+      "properties": {
+        "name": "fasb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+        "content": "fasb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree"
+      }
+    },
+    {
+      "id": "fisb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+      "type": "entity",
+      "properties": {
+        "name": "fisb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+        "content": "fisb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:validateMpseCardPair",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:validateMpseCardPair",
+        "content": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:validateMpseCardPair"
+      }
+    },
+    {
+      "id": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:validate_mpse_card_pair",
+      "type": "entity",
+      "properties": {
+        "name": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:validate_mpse_card_pair",
+        "content": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:validate_mpse_card_pair"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "73a100ed-4da6-57eb-b584-1e2bda7c6e44",
+      "familyId": "73a100ed-4da6-57eb-b584-1e2bda7c6e44",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "fasb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "8523890e-183a-5668-aaec-67fd0d2a8f6b",
+      "familyId": "8523890e-183a-5668-aaec-67fd0d2a8f6b",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "fisb-cli",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "9edb7e66-8038-5ea2-bc47-80ee68d7861b",
+      "familyId": "9edb7e66-8038-5ea2-bc47-80ee68d7861b",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "jesl-v3-kernel",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "7f955c29-4769-5759-afda-67f0ce39770b",
+      "familyId": "7f955c29-4769-5759-afda-67f0ce39770b",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "atomic-bug-card-schema",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "2448a696-6941-57d6-97bf-e3b02cc482a5",
+      "familyId": "2448a696-6941-57d6-97bf-e3b02cc482a5",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "fasb-cli/src/atomic_bug_emitter.ts:renderAtomicBugCardMarkdown",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "0dd4f7c3-9907-5045-8454-d3dd3acdcbd8",
+      "familyId": "0dd4f7c3-9907-5045-8454-d3dd3acdcbd8",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "fisb-cli/src/atomic_derail_emitter.ts:buildAtomicBugMarkdown",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "bfc8ad6a-14a5-57c5-ba7f-b3e768e351aa",
+      "familyId": "bfc8ad6a-14a5-57c5-ba7f-b3e768e351aa",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "docs/FASB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicBugEmitter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "43c33122-1e68-5417-8036-be2885b364b2",
+      "familyId": "43c33122-1e68-5417-8036-be2885b364b2",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "docs/FISB_RIPGREP_TOOL_THANATOS_FCP_CAD_BLUEPRINT_v2.md:AtomicDerailEmitter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "7479e85c-c69e-5614-b643-c2682207c6d1",
+      "familyId": "7479e85c-c69e-5614-b643-c2682207c6d1",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "category_failure_reasoning",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "8a950c41-60d7-5796-abe4-d6a88847c767",
+      "familyId": "8a950c41-60d7-5796-abe4-d6a88847c767",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "9a3420c6-1463-50af-9628-9336fa9c4bd8",
+      "familyId": "9a3420c6-1463-50af-9628-9336fa9c4bd8",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "jesl-md-infection",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "5259eefa-0ea4-5aee-b5fa-dfa9f3f943b7",
+      "familyId": "5259eefa-0ea4-5aee-b5fa-dfa9f3f943b7",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "pass2-regex-patch",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "3bfd54b3-e9dd-52ef-99ee-913933b6e006",
+      "familyId": "3bfd54b3-e9dd-52ef-99ee-913933b6e006",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "dead-json-schema",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "667824b4-b068-5ee9-a46a-99ed19436468",
+      "familyId": "667824b4-b068-5ee9-a46a-99ed19436468",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "missing-json-notes",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "916ca4d0-caab-5c10-9dcb-6d8127eca129",
+      "familyId": "916ca4d0-caab-5c10-9dcb-6d8127eca129",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "fasb-cli/src/atomic_bug_emitter.ts:emitAtomicBugCardsPass1",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "c2366765-bd50-506e-a0ba-0292e681a43e",
+      "familyId": "c2366765-bd50-506e-a0ba-0292e681a43e",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "f18b3a11-16fc-560e-86a9-84c46e6e57cf",
+      "familyId": "f18b3a11-16fc-560e-86a9-84c46e6e57cf",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "fasb-cli/src/stage0_distiller.ts:distillStage0Artifacts",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "a8ee5f87-890e-582c-a843-de4e95f566a4",
+      "familyId": "a8ee5f87-890e-582c-a843-de4e95f566a4",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "fisb-cli/src/cot_transcript_parser.ts:analyzeTranscriptAndSpec",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "bd555c4a-3ee0-518e-8636-306b8691c202",
+      "familyId": "bd555c4a-3ee0-518e-8636-306b8691c202",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "fasb-cli/src/contracts.ts:AtomicBugRecord",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "7d5ece83-0ea5-5af3-8c4f-dadf14e2bad5",
+      "familyId": "7d5ece83-0ea5-5af3-8c4f-dadf14e2bad5",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "category_failure_mechanism",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "c4c00475-d538-57bd-8fec-bdea0ffc39a2",
+      "familyId": "c4c00475-d538-57bd-8fec-bdea0ffc39a2",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "e17859fd-787f-5515-838e-ad1ce7250a8a",
+      "familyId": "e17859fd-787f-5515-838e-ad1ce7250a8a",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "jesl-output-gate-firewall",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "5d00194a-af5c-5515-9d7c-2c04a0227162",
+      "familyId": "5d00194a-af5c-5515-9d7c-2c04a0227162",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "atomic-pair-emitter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "25a95514-eeaa-538f-a672-d28abb4d6a52",
+      "familyId": "25a95514-eeaa-538f-a672-d28abb4d6a52",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "trident-workflow-v1-tier1",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "dab319aa-7cbc-50a9-b05b-1eb99af4d96e",
+      "familyId": "dab319aa-7cbc-50a9-b05b-1eb99af4d96e",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "fta-eval-anchor",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "d9916e72-f18b-5217-b2d9-16d9f5b31db2",
+      "familyId": "d9916e72-f18b-5217-b2d9-16d9f5b31db2",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "fasb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "5ff059d4-8c0a-5e26-97cd-a82b1e55980a",
+      "familyId": "5ff059d4-8c0a-5e26-97cd-a82b1e55980a",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "fisb-cli/src/jesl_output_gate.ts:emitValidatedJeslCardPair",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "5fd4270a-8dbf-5e8d-b43f-5525265e4ce9",
+      "familyId": "5fd4270a-8dbf-5e8d-b43f-5525265e4ce9",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "941b338a-196c-5e4a-b23a-1eb46de4d931",
+      "familyId": "941b338a-196c-5e4a-b23a-1eb46de4d931",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "38bcf7f8-8a11-5b41-ab6f-078eca718bfe",
+      "familyId": "38bcf7f8-8a11-5b41-ab6f-078eca718bfe",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "category_failure_firewall",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "4fb4eb5d-1198-5570-a967-c94d0384b898",
+      "familyId": "4fb4eb5d-1198-5570-a967-c94d0384b898",
+      "source_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "99435da0-a176-57a7-ab85-1c9dc3a4a622",
+      "familyId": "99435da0-a176-57a7-ab85-1c9dc3a4a622",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "type": "CAUSED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T09:56:53.148276"
+      }
+    },
+    {
+      "id": "d91e3ee8-5550-55f2-a305-84875fb2e9cf",
+      "familyId": "d91e3ee8-5550-55f2-a305-84875fb2e9cf",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "type": "PRECEDENT_FOR",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T09:56:55.205851"
+      }
+    },
+    {
+      "id": "02c998ba-e972-5d35-90b5-f6edcc71f1ce",
+      "familyId": "02c998ba-e972-5d35-90b5-f6edcc71f1ce",
+      "source_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "target_id": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:parseYamlFrontmatter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "9ad0418a-26f9-539a-92ea-2a7584ce6cce",
+      "familyId": "9ad0418a-26f9-539a-92ea-2a7584ce6cce",
+      "source_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "target_id": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:_parse_yaml_frontmatter",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "ab4d28c1-e23e-51e0-9150-2a5656ddd3b3",
+      "familyId": "ab4d28c1-e23e-51e0-9150-2a5656ddd3b3",
+      "source_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "target_id": "skills/mpse-card-writing/SKILL.md:RequiredYAMLFrontmatterSchema",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "cb34dfd2-b2ef-5ce6-9106-3b5167559bcb",
+      "familyId": "cb34dfd2-b2ef-5ce6-9106-3b5167559bcb",
+      "source_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "target_id": "category_failure_reasoning",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "5b3ca800-d402-5d7b-b672-310748eb9d00",
+      "familyId": "5b3ca800-d402-5d7b-b672-310748eb9d00",
+      "source_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "dcfeca26-e4ca-5ad8-8126-7cfceb4d1878",
+      "familyId": "dcfeca26-e4ca-5ad8-8126-7cfceb4d1878",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "fisb-cli/src/stage3_fcp_engine.ts:annotateFiveArtifactsPass2",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "1c453739-a0fc-5637-97d4-22cae55d7c53",
+      "familyId": "1c453739-a0fc-5637-97d4-22cae55d7c53",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "fasb-cli/src/stage3_fcp_engine.ts:updateReportPass2InPlace",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "81cabbf2-0aea-566b-8d12-8e4179b9a555",
+      "familyId": "81cabbf2-0aea-566b-8d12-8e4179b9a555",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "fasb-cli/tests/w5_fix8_invariants.test.ts",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "8b6891c4-b102-5882-85eb-85603cb34c31",
+      "familyId": "8b6891c4-b102-5882-85eb-85603cb34c31",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "fisb-cli/tests/w3_convergence_invariants.test.ts",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "0764a316-9ca0-55e8-99db-0e877f1c013e",
+      "familyId": "0764a316-9ca0-55e8-99db-0e877f1c013e",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "category_failure_mechanism",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "77a892d8-c8bb-5448-b47a-f85c561b4d7e",
+      "familyId": "77a892d8-c8bb-5448-b47a-f85c561b4d7e",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "9aedd12b-0da8-5949-9eee-f27f21f9f72b",
+      "familyId": "9aedd12b-0da8-5949-9eee-f27f21f9f72b",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "fasb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "2d866653-0316-5a94-aeb8-88989dadf676",
+      "familyId": "2d866653-0316-5a94-aeb8-88989dadf676",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "fisb-cli/src/jesl_output_gate.ts:assertZeroYamlInTree",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "d445e792-fadf-54ad-9fc3-bb3d3989ec51",
+      "familyId": "d445e792-fadf-54ad-9fc3-bb3d3989ec51",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "fractal-architecture-core/fac-ts/src/mpse_validator.ts:validateMpseCardPair",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "288b8dbe-699c-5b06-8969-a1454ba71c0f",
+      "familyId": "288b8dbe-699c-5b06-8969-a1454ba71c0f",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "fractal-architecture-core/fac-py/src/fac_core/mpse_validator.py:validate_mpse_card_pair",
+      "type": "involves",
+      "weight": 1.0,
+      "properties": {
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "78e5c936-8f52-5fa6-b1fd-72f35b934e8e",
+      "familyId": "78e5c936-8f52-5fa6-b1fd-72f35b934e8e",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "category_failure_firewall",
+      "type": "belongs_to",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "2f952939-c35c-58fd-b316-093406728a4a",
+      "familyId": "2f952939-c35c-58fd-b316-093406728a4a",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "maker_f602c583-b090-4af4-826b-89b229f83d83",
+      "type": "made_by",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "edc75d73-4695-5683-aafb-ed07c196070b",
+      "familyId": "edc75d73-4695-5683-aafb-ed07c196070b",
+      "source_id": "d1540b7c-0473-4972-9810-c82cd17134a0",
+      "target_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "type": "CAUSED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T10:39:32.335751"
+      }
+    },
+    {
+      "id": "0a651384-a20b-5454-9215-6c97f4e3fcd4",
+      "familyId": "0a651384-a20b-5454-9215-6c97f4e3fcd4",
+      "source_id": "5c89c173-b9f4-4889-8af0-2f1e94fbb8d9",
+      "target_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "type": "CAUSED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T10:39:33.708332"
+      }
+    },
+    {
+      "id": "5df0cbbd-b638-5f12-a8b8-0ed6d12586f1",
+      "familyId": "5df0cbbd-b638-5f12-a8b8-0ed6d12586f1",
+      "source_id": "d532d01f-d307-48e7-8446-4170f80f29c7",
+      "target_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "type": "CAUSED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T10:39:35.117221"
+      }
+    },
+    {
+      "id": "6826cabd-ddee-5dca-bc71-c22c91bf2841",
+      "familyId": "6826cabd-ddee-5dca-bc71-c22c91bf2841",
+      "source_id": "4c7e9479-4215-41db-94c7-c858da6cfba4",
+      "target_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "type": "PRECEDENT_FOR",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T10:39:36.452844"
+      }
+    },
+    {
+      "id": "2fc4da51-8150-5a6b-baba-8c7aa59c1de5",
+      "familyId": "2fc4da51-8150-5a6b-baba-8c7aa59c1de5",
+      "source_id": "8470f841-0798-41a1-97da-93a5e6172911",
+      "target_id": "ef981126-478e-4177-8c71-d0d01da10577",
+      "type": "INFLUENCED",
+      "weight": 1.0,
+      "properties": {
+        "recorded_at": "2026-12-22T10:39:37.751305"
+      }
+    }
+  ],
+  "links": []
+}

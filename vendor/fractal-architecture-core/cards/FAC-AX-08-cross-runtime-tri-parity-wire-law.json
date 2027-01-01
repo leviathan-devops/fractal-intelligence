@@ -1,0 +1,17 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "fac-axiom",
+  "id": "FAC-AX-08",
+  "name": "Cross-Runtime Tri-Parity & Tagged Non-Finite Wire Law",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "subconscious_ssd",
+  "fcp_axis": "Python ↔ Bun/TS ↔ Effect-TS Numerical & Wire Parity",
+  "jesl_guard": "FAC_PARITY_DRIFT",
+  "csa_ref": "schemas/fac_wire.json | cli/fac-ctl:parity",
+  "tldr": "Polyglot implementations across fac-py (Python 3.12), fac-ts (Bun/TS), and fac-effect (Effect-TS) MUST never import across runtimes, MUST exchange non-finite IEEE-754 values via explicit tagged wire sentinels (\\\"-Infinity\\\", \\\"NaN\\\") plus ValidMask, and MUST match numerically within < 1e-6 on golden fixtures.",
+  "impulse_root_cured": "Relying on native json.dumps/JSON.stringify for -Infinity/NaN (which silently turns -Infinity into null -> 0.0 in JS) or letting Python and TS solvers drift.",
+  "anchor": "FAC_FRACTAL_ARCHITECTURE_CORE_SDK_CAD_BLUEPRINT_v1.md §0, §4, §8; fia-fta-core/jesl_bridge.py:91-100",
+  "companion_md": "FAC-AX-08-cross-runtime-tri-parity-wire-law.md"
+}

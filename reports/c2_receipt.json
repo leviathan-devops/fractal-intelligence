@@ -1,0 +1,79 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-29T16:42:39Z",
+  "repo_root_sha": "d2bd4a5ed7f29be7294217cc",
+  "tree_sha256": "90bdbf335ced2c5de509b3b69f2166c0b5012d849be3b0e43ae0a0c03bdb4f04",
+  "pb1_hmac": "pb1:460be2931b235f5a10b748041f0f54f1f40c96a746474897d01572d478beca99",
+  "evidence_manifest": {
+    "total_files": 38,
+    "inlined_files": 20,
+    "un_inlined_files": 18
+  },
+  "role": "C2",
+  "session_id": "ses_d3d53181effeERW7T2ytlkkUv2",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 29,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 118.1,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "id": "C2_LIVE_CONSUMER_REAL_DATA_VERIFIED",
+        "evidence": "Primary reads of exported_artifacts/fisb_live_audit.ndjson (14 lines: 11 fractal.stream.v1 heartbeats at ~5s cadence during stage0_semantic_judge, 2 progress, 1 result version=2.2.0 status=FIC_ALIGNED exitCode=0) and exported_artifacts/fisb_live_audit/audit_receipt.json (14 stage0 claims, 5 artifact families, MANIFEST telemetry: acpSessionsOpened=1, sopk8090Calls=3, ripwireCalls=1, graphifyNodes=30, rgVerifications=1, arsumbrisCardsLoaded=15, jesl=102, mpse=113, semanticaDecisions=1, facBmtca/Matrix/Dag=1 each). Real live OpenCode ACP turn confirmed via exported mpse_cards/stage0_acp_provenance.json (sessionId ses_d3d653aacffe2262EwqSOJCzG7, durationMs=45951, model opencode-go/deepseek-v4.1-flash#high, 137 MPSE lines, 7 cards). Consumer command `bun run /workspace/src/cli.ts audit /fate-data/sample_spec --spec .../clean_spec.md --project fisb-live-smoke --ndjson --db /export/aether_runs.sqlite --out /export/fisb_live_audit` returned rc=0. Zero .yaml/.yml/.jesl.md in the 25-file export manifest."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2_ADVERSARIAL_FAULTS_FAIL_CLOSED",
+        "evidence": "Primary reads: exported_artifacts/fisb_seal_check_fault.json (schema FisbSealCheck.v1, status FISB_SLOP_SEAL_BLOCKED, grounded=false, reasons include 'Phantom evidence_ref does not exist on disk: /workspace/src/does_not_exist_phantom.ts' and live :8090 RED_FLAG p=0.9822); exported_artifacts/fisb_seal_check_pos.json (status SEAL_GROUNDING_PASS, grounded=true, evidenceRefsExistingOnDisk=1); exported_artifacts/fisb_semantic_judge_probe.json (clean probe 15 candidate claims / 2 live :8090 calls / 0 vetoes; brittle negative-control probe produces 7 vetoes incl. ARCH_BRITTLE_DESIGN_VETO, SPEC_BRITTLE_OR_THEATER, ROW_AS_PROOF, YAML_FORBIDDEN_SPEC, SPEC_MISSING_LIVE_DOGFOOD_CONTRACT; classifyHardVetoViaSystemOne -> ROW_AS_PROOF). Phase-B stdout_tail confirms dead :8090 exit 2 FISB_SYSTEMONE_UNAVAILABLE, missing Semantica project exit 2 FISB_SEMANTICA_UNAVAILABLE, out-of-range --dogfood-proof-score 1.5 exit 2 FISB_INVALID_ARGS, and corrupt JSONL transcript leaving hasTranscript=false / 0 turns (verified in src/cot_transcript_parser.ts:446-497)."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2_SANDBOX_PERSISTENCE_NONEMPTY_ZERO_HOST_LEAK",
+        "evidence": "phase_b_receipt.sqlite_audit: ok=true, quick_check ok, aether_runs=1 row, scope_findings=0, row_floor_unmet=false, host_sqlite_leak_detected=false, leaked_paths=[], empty_dbs=[], corrupt_dbs=[]; exported aether_runs.sqlite + -wal + -shm present (real WAL). bwrap_isolated=true, seccomp_armed=true, audit_pipe_write_only=true, partial_home_mount=false, zombie_pids_leaked=0, host_mcp_delta=0, host VRAM delta=0, container_swap=0.0 MiB. grep over exported_artifacts for $HOME|/root/|host_sqlite_leak returned zero path leaks (only spec prose mentions of .jesl.md/.yaml as forbidden formats). net_unshared=false is structurally required for the live host :8090 + opencode ACP consumer endpoints and no host file/DB leak was observed."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2_ORGANIC_PIPE_COVERAGE_AND_ZERO_UNIT_THEATER",
+        "evidence": "ast_coverage: mode=js:git_changed, ORGANIC_AST_COVERAGE_OK, required_files=[adapters/semantica.ts, cli.ts, cot_transcript_parser.ts, semantica_rca_builder.ts, stage3_fcp_engine.ts], hit_files=13, missed=[], uncovered_changed_functions_info=[]. Primary read of repos/fisb-cli/testing/pbt/fisb_v22_invariants.pbt.ts: 3 genuine FastCheck property suites importing live @fac/core (DecisionMatrix/makeStratifiedTensor) and @fac/brain-core (JeslOutputGateError, NdjsonProtocolCorruptError, encodeFractalStreamEvent...) with strataArbitraries + boundaryCorpus + 4 mutationProbes; PBT receipt PASS, 129 trials, 0 counterexamples, mutantsCaught=4/4, chainValid=true. grep src/** for bun test|vitest|jest|pytest|unittest|mock found zero unit-test runners (only prose remediation/clause strings). fractal_verdict.unit_wire.detected=false (PHASE_B_NOT_UNIT_RUNNER). No unit-test substitution."
+      },
+      {
+        "severity": "INFO",
+        "id": "C2_PRIOR_C1_FINDINGS_FIXED_IN_CURRENT_TREE",
+        "evidence": "Current tree_sha256 90bdbf33... differs from stale c1_receipt.json/c2_receipt.json (tree 94ea55e3..., C1 NEEDS_FIX). Independently re-verified all three C1 defects against current source: (F1) src/stage3_fcp_engine.ts:206-229,266-283 masks Axis 5 off (null + validMask=false) unless explicit dogfoodProofScore or dogfood violation; live exported audit_receipt.json verdict.validMask rows are [true,true,true,true,true,false] x3 with plane 2 [false,...] (Axis 5 masked). (F2) src/cot_transcript_parser.ts:446-497 sets hasTranscript only when transcriptTurnsParsed>0 and stage3 :247-283 masks Plane 2 off otherwise. (F3) src/cli.ts:1047-1073 maps MpseBugAppendationError and FISB_THANATOS_ABORTED / FISB_PASS1_ARTIFACT_MISSING / FISB_PASS2_VERIFY_FAIL / FISB_SCOPE_RECORD_FAIL / FISB_INVALID_ARGS to exit 2; fault probe confirms FISB_INVALID_ARGS exit 2. src tree contains 13 files with zero duplicate aether_acp_harness/scope_memory/jesl_output_gate/stage1_sopk_filter modules (only a comment reference in atomic_derail_emitter.ts:4)."
+      },
+      {
+        "severity": "LOW",
+        "id": "STALE_C1_C2_RECEIPTS_ON_DISK",
+        "evidence": "c1_receipt.json and c2_receipt.json in reports/gfy_fractal_stack_v44_r4/fisb-cli are stamped 2026-12-29T16:13:05Z for tree 94ea55e3... (C1 NEEDS_FIX, C2 PASS) while the current verified tree is 90bdbf33... (phase_b 16:20-16:21Z, arg_full 16:40Z). The C1 findings' fixes are present and verified in current source; the stale receipts should be re-minted by the orchestrator for tree 90bdbf33 before seal. No runtime-proof defect."
+      },
+      {
+        "severity": "LOW",
+        "id": "COSMETIC_STAGE0_DUPLICATE_CARDS",
+        "evidence": "Exported audit_receipt.json stage0Cards / input_claim_cards.json contain heading-only and compound-duplicate cards C-0008..C-0014 (e.g., '# Clean Fractal Spec', '## Mandatory Contracts', and compound lines 4-6) alongside distilled C-0001..C-0007; fisb_seal_check_fault.json reasons repeat the SEALED-conflict string. Cosmetic distillation noise only; verdict FIC_ALIGNED, schema validity, and fail-closed exit codes unaffected."
+      }
+    ],
+    "summary": "C2 PASS on primary evidence (12 primary files read/grepped directly: exported audit_receipt.json, claim_graph.json, fisb_live_audit.ndjson, semantica_rca.json, fi sb_seal_check_pos/fault.json, fisb_semantic_judge_probe.json, mpse_cards/BUILD-MPSE-01.{json,md}, stage0_acp_provenance.json, thanatos_report.md, plus repo package.json, PBT spec, stage3_fcp_engine.ts, cot_transcript_parser.ts, cli.ts, jesl_mpse_semantic_judge.ts, bin/fisb, and reports lifecycle/arg/theatricality/crash-dossier receipts). GENUINE LIVE CONSUMER on real staged spec data: `fisb audit --ndjson` returned rc=0 FIC_ALIGNED with 14 fractal.stream.v1 frames (5s idle heartbeats proving event-driven watchdog), a real 45.9s live OpenCode ACP turn (model opencode-go/deepseek-v4.1-flash#high, session ses_d3d653aacffe2262EwqSOJCzG7), live :8090 SOPK/semantic calls (3 during audit + 2 seal-check + 2 probe), ripwire/graphify/rg/AU-15/JESL-102/MPSE-113/Semantica telemetry, and 5 pure JSON+MD artifact families with zero YAML/.jesl.md. REAL ADVERSARIAL FAULTS fail closed with exit 2: phantom evidence_ref slop seal (FISB_SLOP_SEAL_BLOCKED, grounded=false), dead :8090 (FISB_SYSTEMONE_UNAVAILABLE), missing Semantica project (FISB_SEMANTICA_UNAVAILABLE), out-of-range --dogfood-proof-score (FISB_INVALID_ARGS), corrupt transcript keeps CoT plane masked, brittle-spec negative control yields 7 semantic vetoes incl. ARCH_BRITTLE_DESIGN_VETO+SPEC_BRITTLE_OR_THEATER while the clean probe yields 0 vetoes, and positive seal-check exits 0 SEAL_GROUNDING_PASS. NON-EMPTY SANDBOX PERSISTENCE: WAL aether_runs.sqlite with 1 row (quick_check ok) plus 25 exported files; ZERO HOST LEAKAGE (host_sqlite_leak_detected=false, leaked_paths=[], zombies=0, MCP delta=0, VRAM delta=0, no host paths in exports). ORGANIC PIPE COVERAGE: js:git_changed, 13 hit files, 0 missed. ZERO UNIT-TEST THEATER: genuine FastCheck PBT (3 properties, 129 trials, 0 counterexamples, 4/4 mutants caught, chainValid=true) against live @fac/core + @fac/brain-core exports, no test runner in src, unit_wire.detected=false. Stale prior C1/C2 receipts (old tree 94ea55e3) noted; the three prior C1 defects are verified fixed in current tree 90bdbf33 (Axis-5 masked, Plane-2 masked on empty/corrupt transcript, stage-2/3 gates now exit 2). No PNG screenshots were attached to this run and the target is a non-visual cli_or_mcp_tool. Verdict: PASS."
+  },
+  "raw_tail": "a project (FISB_SEMANTICA_UNAVAILABLE), out-of-range --dogfood-proof-score (FISB_INVALID_ARGS), corrupt transcript keeps CoT plane masked, brittle-spec negative control yields 7 semantic vetoes incl. ARCH_BRITTLE_DESIGN_VETO+SPEC_BRITTLE_OR_THEATER while the clean probe yields 0 vetoes, and positive seal-check exits 0 SEAL_GROUNDING_PASS. NON-EMPTY SANDBOX PERSISTENCE: WAL aether_runs.sqlite with 1 row (quick_check ok) plus 25 exported files; ZERO HOST LEAKAGE (host_sqlite_leak_detected=false, leaked_paths=[], zombies=0, MCP delta=0, VRAM delta=0, no host paths in exports). ORGANIC PIPE COVERAGE: js:git_changed, 13 hit files, 0 missed. ZERO UNIT-TEST THEATER: genuine FastCheck PBT (3 properties, 129 trials, 0 counterexamples, 4/4 mutants caught, chainValid=true) against live @fac/core + @fac/brain-core exports, no test runner in src, unit_wire.detected=false. Stale prior C1/C2 receipts (old tree 94ea55e3) noted; the three prior C1 defects are verified fixed in current tree 90bdbf33 (Axis-5 masked, Plane-2 masked on empty/corrupt transcript, stage-2/3 gates now exit 2). No PNG screenshots were attached to this run and the target is a non-visual cli_or_mcp_tool. Verdict: PASS.\"\n}\n```",
+  "hmac_sig": "c2:75ff32851a6e8b0db013acfe4cb6d4d4e280ade9d09bcf46d3313eb4f3af1ecd"
+}

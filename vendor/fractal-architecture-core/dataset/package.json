@@ -1,0 +1,7 @@
+{
+  "name": "@fac/dataset",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Fractal Architecture Core archetypes & BM-TCA dataset JSON artifacts"
+}

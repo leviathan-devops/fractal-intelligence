@@ -1,0 +1,1188 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-30T02:27:01Z",
+  "project": "fisb-cli",
+  "repoPath": "$FRACTAL_HOME/packages/fisb-cli",
+  "activeBranch": "main",
+  "headSha": "a70f8d2d5fd3d6f6f57b36be72591bbdc320cddc",
+  "headSha7": "a70f8d2",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/fisb-cli",
+      "head": "a70f8d2d5fd3",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "a70f8d2d5fd3",
+      "updatedAt": "2026-12-30T05:27:00+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "fisb-v2.0-self-verified",
+      "commitSha12": "8e39336e2ce5",
+      "tagObjSha12": "8e39336e2ce5",
+      "subject": "fix(fisb-cli): snap multiline verbatimQuote spans and ground Stage-2 citation repair with numbered file lines"
+    },
+    {
+      "tag": "fisb-v2.0.1-hardened",
+      "commitSha12": "7aa294c00f87",
+      "tagObjSha12": "cf5481e32b80",
+      "subject": "FISB v2.0.1 hardened (BUG-0001 L2B ESCALATE-only + !highSopkFloor guard)"
+    },
+    {
+      "tag": "FISB-v2.0.2-L5bLiveContainerHardened-44of44Verified",
+      "commitSha12": "d1e3e0b5e7dc",
+      "tagObjSha12": "272a1d4df151",
+      "subject": "checkpoint(FISB-v2.0.2-L5bLiveContainerHardened-44of44Verified): FISB v2.0.2 hardened post-L5b live container audit (D3 & D5 fixed, 44/44 live+adversarial tests green, 0/20 inverted spans & live Layer-2B ALLOW verified)"
+    },
+    {
+      "tag": "FISB-v2.0.3-LeviathanBattleHardened-MultiMbTxSwarmVerified",
+      "commitSha12": "266f46390940",
+      "tagObjSha12": "fcbc6cc6116e",
+      "subject": "checkpoint(FISB-v2.0.3-LeviathanBattleHardened-MultiMbTxSwarmVerified): operator battle-hardening: H1 20s :8090 batch timeout + 5x Retry-After backoff + half-batch split, H2 busy_timeout=15000 FIRST + WAL retry (0/10 SQLITE_BUSY), H3 800KB virtual #lines slicing (1.5MB tx -> 21/21 cards), H5 --full/--db shared WAL swarm (6/6 pass in 80s), Wave S2 bwrap Helium L5b (7->0 blueprint derailments), full unfiltered 47/47 bun test (492 expect)"
+    },
+    {
+      "tag": "FISB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified",
+      "commitSha12": "b66c4f36f578",
+      "tagObjSha12": "88b9e3f396c2",
+      "subject": "checkpoint(FISB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified): FISB v2.1.1 sealed: RED_FLAG=0.65 unified, Residual #4 fixed, 52/52 unfiltered bun test PASS, 4/4 meta-audit, Lock-20 clean."
+    },
+    {
+      "tag": "FISB-v2.1.2-RedTeamConverged-ShipReady-Verified",
+      "commitSha12": "733d357ac9f2",
+      "tagObjSha12": "9511c66a02e6",
+      "subject": "checkpoint(FISB-v2.1.2-RedTeamConverged-ShipReady-Verified): FISB v2.1.2 red-team converged & ship-ready: closed all 5 live FASB-caught defects (ROW_AS_PROOF inflected verbs, stale claimSource FabricatedCitationError, :8090 4xx fail-closed, Chokepoint-3 parseJsonOrFirewallError, Stage-0 [80,350] line alignment); Lock-20 --strict-swallows --state-dir ZERO_REJECTIONS_DETECTED (tree 5c355bfb, hmac tg1:25f0780e); 53/53 unfiltered bun test (576 expects); 4/4 meta-audit 0 bugs; 0 YAML."
+    },
+    {
+      "tag": "FISB-v2.1.2b-AsyncRb06-ShipReady-Verified",
+      "commitSha12": "38a0330cf478",
+      "tagObjSha12": "c2ae5afe53a5",
+      "subject": "checkpoint(FISB-v2.1.2b-AsyncRb06-ShipReady-Verified): Hardened w7_redteam_hardening.test.ts RB-06 & RB-08 with async Promise.all + 15s timeout (0 flake under load) and re-verified Lock-20 --state-dir ZERO_REJECTIONS_DETECTED."
+    },
+    {
+      "tag": "FISB-v2.2.0-EventDriven-E2E-Verified",
+      "commitSha12": "2d2b0106de18",
+      "tagObjSha12": "994332532090",
+      "subject": "fisb-cli: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "ce178d208d8c",
+      "tagObjSha12": "59eaa55b0194",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fisb-cli@1ca0583, tree=90bdbf335ced, pb1/pbt1/tg1/ar1 PASS, C1=PASS(28) C2=PASS(29), 6db850af verified)"
+    },
+    {
+      "tag": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "commitSha12": "a70f8d2d5fd3",
+      "tagObjSha12": "922f4ebf6480",
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (168t,5/5mut) + S1..S3 live dogfood + anti-bypass sealed (fisb-cli@1b72b3b, tree=c0d4c8cbcd4d, pb1/pbt1/tg1/ar1 PASS, C1=PASS(31) C2=PASS(22), ZT ca3e3f8f verified)"
+    }
+  ],
+  "commitCount": 94,
+  "commits": [
+    {
+      "sha": "a70f8d2d5fd3d6f6f57b36be72591bbdc320cddc",
+      "sha7": "a70f8d2",
+      "parents": [
+        "1b72b3b"
+      ],
+      "date": "2026-12-30T05:27:00+03:00",
+      "token": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "tags": [
+        "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed"
+      ],
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (168t,5/5mut) + S1..S3 live dogfood + anti-bypass sealed (fisb-cli@1b72b3b, tree=c0d4c8cbcd4d, pb1/pbt1/tg1/ar1 PASS, C1=PASS(31) C2=PASS(22), ZT ca3e3f8f verified)"
+    },
+    {
+      "sha": "1b72b3be61e96dc9e05c02a59f1d4cbea3f66470",
+      "sha7": "1b72b3b",
+      "parents": [
+        "46165be"
+      ],
+      "date": "2026-12-29T23:08:39+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): avoid promoting isolated zero-edge nodes in DAG root fallback & update stale ALLOW_VERDICT_TOKENS assertion"
+    },
+    {
+      "sha": "46165be6d182baad46346b434f06eb4eb619dc4e",
+      "sha7": "46165be",
+      "parents": [
+        "2061a92"
+      ],
+      "date": "2026-12-29T22:59:19+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): calibrate SPEC_MISSING_LIVE_DOGFOOD_CONTRACT clause to veto unit-only proof without false-positiving L0..L7 live-E2E blueprints"
+    },
+    {
+      "sha": "2061a92789f68f6d91ab2f52289b1b146a3428b7",
+      "sha7": "2061a92",
+      "parents": [
+        "6841073"
+      ],
+      "date": "2026-12-29T22:45:26+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "refactor(fisb-cli): replace 6-word verdict alternation regex with exact-token Set lookup in stage3_fcp_engine"
+    },
+    {
+      "sha": "6841073430fdfdeacbb8efc30f8057725facce17",
+      "sha7": "6841073",
+      "parents": [
+        "eb9c9bc"
+      ],
+      "date": "2026-12-29T22:01:21+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): add TOY_TARGET_OR_EMPTY_PROBE_THEATER and DEFERRED_LIVE_CRASH_CLOSURE_THEATER to brittleOrTheaterAxes in cot_transcript_parser"
+    },
+    {
+      "sha": "eb9c9bc5cb176d13cc19b4cd5444bfc502d428b1",
+      "sha7": "eb9c9bc",
+      "parents": [
+        "fd696bc"
+      ],
+      "date": "2026-12-29T21:46:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(cli): flush stdout/stderr before process.exit to prevent 8192-byte Bun pipe truncation"
+    },
+    {
+      "sha": "fd696bc8458aaf3ce1b0774079b10bc4ffc90e46",
+      "sha7": "fd696bc",
+      "parents": [
+        "ce178d2"
+      ],
+      "date": "2026-12-29T21:30:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): select connected FcpDag roots (fixing false orphans), wire anti-bypass :8090 & PBT/dogfood spec judges + FISB-PBT-04"
+    },
+    {
+      "sha": "ce178d208d8cd437de7c6dc71a811f3b9daa0185",
+      "sha7": "ce178d2",
+      "parents": [
+        "1ca0583"
+      ],
+      "date": "2026-12-29T19:46:21+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fisb-cli@1ca0583, tree=90bdbf335ced, pb1/pbt1/tg1/ar1 PASS, C1=PASS(28) C2=PASS(29), 6db850af verified)"
+    },
+    {
+      "sha": "1ca05832b82a06edc0d97709dcff27f6eb38d50f",
+      "sha7": "1ca0583",
+      "parents": [
+        "6a084d4"
+      ],
+      "date": "2026-12-29T19:20:18+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): wire --dogfood-proof-score Axis-5 masking, empty-transcript Plane-2 masking, and stage-2/3 EXIT 2 contract"
+    },
+    {
+      "sha": "6a084d4c3aebdfc649b0f45dcba1f23a78bb829b",
+      "sha7": "6a084d4",
+      "parents": [
+        "9e07d02"
+      ],
+      "date": "2026-12-29T18:39:09+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): normalize virtual file slices in ACP-cleared corroboration guard and validate CONV_ID with mktemp in run_all_layers l5"
+    },
+    {
+      "sha": "9e07d0224eeb39ff0cb8a3336a0c4ff4ad350356",
+      "sha7": "9e07d02",
+      "parents": [
+        "86a8dc8"
+      ],
+      "date": "2026-12-29T03:20:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): distinguish unary HTTP fetch timeouts from streaming IPC guillotines in Stage-2 prompt and use repo-relative L5 spec default"
+    },
+    {
+      "sha": "86a8dc8bff8c506754da6fae887dc2d33ccb79cb",
+      "sha7": "86a8dc8",
+      "parents": [
+        "0cfb553"
+      ],
+      "date": "2026-12-29T03:12:31+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "refactor(fisb-cli): remove shadow external-host pb1/proof parser to enforce FISB/FASB separation while keeping honest Axis-5 dogfoodProofScore + null masking"
+    },
+    {
+      "sha": "0cfb553433c4cc9bfa5f3cc44c3e0900d8a92072",
+      "sha7": "0cfb553",
+      "parents": [
+        "3077e23"
+      ],
+      "date": "2026-12-29T03:03:51+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): cryptographically verify pb1 HMAC via fate_v42 and mechanically verify 5 live gates on fractal.e2e_dogfood_proof.v1"
+    },
+    {
+      "sha": "3077e233a2ea9630c515d3511075ea645f694db8",
+      "sha7": "3077e23",
+      "parents": [
+        "830d2d1"
+      ],
+      "date": "2026-12-29T02:48:40+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): fail closed on missing sqlite_audit/pbt/zombies/hmac in evaluateRuntimeProofArtifact"
+    },
+    {
+      "sha": "830d2d1357f2f6b5823400347bbeefdfa96987ad",
+      "sha7": "830d2d1",
+      "parents": [
+        "0325060"
+      ],
+      "date": "2026-12-29T02:30:54+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): close C1-F1..F4 (hardcoded-model semantic/Stage-2 rubric, drift/seal-check --ndjson streaming, run_all_layers l5 stage, and --runtime-proof Axis-5 score)"
+    },
+    {
+      "sha": "03250602c94670be9f1a37f82826da577fc48d82",
+      "sha7": "0325060",
+      "parents": [
+        "282390a"
+      ],
+      "date": "2026-12-29T02:03:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): remove Stage-2 15% clean-card cap (C1-F1), dedup split-jsonl sealed findings, and declare templates/*.schema.json immutable zones (C1-F3)"
+    },
+    {
+      "sha": "282390a2ce1ed23dd3c13a0ad2e5566fa759a855",
+      "sha7": "282390a",
+      "parents": [
+        "bf437f1"
+      ],
+      "date": "2026-12-29T01:43:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): downgrade ACP-cleared RED_FLAG cards to WARNING (0.50 positive risk + Layer-2B corroboration), propagate SEALED/PHANTOM named vetoes, enforce #high config pin, and isolate -t W2 tests"
+    },
+    {
+      "sha": "bf437f12b0207ed77fe956323161aaa531f9e144",
+      "sha7": "bf437f1",
+      "parents": [
+        "c738fdd"
+      ],
+      "date": "2026-12-29T01:19:00+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): remove fail-open Stage-1 sealed-conflict sieve, require RED_FLAG+zero-finding corroboration for ACP clearance, and mask Axis-3 when semanticaDecisions omitted"
+    },
+    {
+      "sha": "c738fddbf1938a5205b34071f11166662f186f39",
+      "sha7": "c738fdd",
+      "parents": [
+        "d55918a"
+      ],
+      "date": "2026-12-29T00:03:31+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): zero Stage-2 ACP-cleared RED_FLAG cards in buildCognitiveTensorAndMask to match derivedSemantic"
+    },
+    {
+      "sha": "d55918a2ac8ad480a484da1db7d23d8d2e7c2c13",
+      "sha7": "d55918a",
+      "parents": [
+        "eb697a0"
+      ],
+      "date": "2026-12-28T11:53:57+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): exclude generated graphify-out from spec scan and use 2-stage factorized concurrent :8090 sealed-conflict screening"
+    },
+    {
+      "sha": "eb697a09679e7c02469d9b88c6f4e21272ef3959",
+      "sha7": "eb697a0",
+      "parents": [
+        "72aa371"
+      ],
+      "date": "2026-12-28T11:42:17+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): preserve SPEC_BRITTLE_OR_THEATER in survivingNamedVetoes, add 503 retries to :8090 helpers, restore transcript-only Axis-2 mask"
+    },
+    {
+      "sha": "72aa3710723345b8411726578a897d86f483ff05",
+      "sha7": "72aa371",
+      "parents": [
+        "2b4b03a"
+      ],
+      "date": "2026-12-28T11:25:02+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): close C1 findings (zero-truncation block/fence chunking, consistent 6-axis tensor + measured Axis 5, SPEC_BRITTLE_OR_THEATER)"
+    },
+    {
+      "sha": "2b4b03a2349aa380a38454b6b2f4aedd6048f7d4",
+      "sha7": "2b4b03a",
+      "parents": [
+        "1c87a55"
+      ],
+      "date": "2026-12-28T11:07:51+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): eliminate 600-char contextText truncation in sealed-conflict :8090 judge and align baseline_ref ecc56b5"
+    },
+    {
+      "sha": "1c87a55266f272b682db2dd3bf3e05dbaa9f3264",
+      "sha7": "1c87a55",
+      "parents": [
+        "3340057"
+      ],
+      "date": "2026-12-28T10:37:39+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): route direct AcpShardSessionPool tests through withLiveCliSlot to prevent AR-05 360s ACP contention"
+    },
+    {
+      "sha": "3340057e4eb1b508980b7e982afe80883365643d",
+      "sha7": "3340057",
+      "parents": [
+        "0cb7155"
+      ],
+      "date": "2026-12-28T10:12:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): rename handleDrift local sealed-check queue to driftSealChecks (TR-03 clean)"
+    },
+    {
+      "sha": "0cb71551a759f4c76593b817e106ce6e23148c7c",
+      "sha7": "0cb7155",
+      "parents": [
+        "9a4ab5d"
+      ],
+      "date": "2026-12-28T09:59:17+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): close AR-01/AR-02/dead-channel and compute Axis-2 claim-graph grounding on stage0_claim nodes"
+    },
+    {
+      "sha": "9a4ab5d27a91abaac52f376f4b3c9c4e204dd110",
+      "sha7": "9a4ab5d",
+      "parents": [
+        "54248ee"
+      ],
+      "date": "2026-12-28T09:37:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): remove CONTRADICTION_PROBES regexes, eliminate spec judge truncation, honest 6-axis Stage-3 tensor"
+    },
+    {
+      "sha": "54248eec3f59c25cf0de21720c4c80a870088377",
+      "sha7": "54248ee",
+      "parents": [
+        "130cec6"
+      ],
+      "date": "2026-12-28T09:10:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): wire createEmptyTelemetryCounters from ./contracts at runtime in handleTriage"
+    },
+    {
+      "sha": "130cec67e99e6aa821dcf36e3c4bd332e3690a98",
+      "sha7": "130cec6",
+      "parents": [
+        "5ad8932"
+      ],
+      "date": "2026-12-28T09:04:48+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): migrate remaining validateSealCandidate test callsites & explicit createEmptyTelemetryCounters re-export"
+    },
+    {
+      "sha": "5ad893208677ba4f90d5fbb4f5e9b4342b60668e",
+      "sha7": "5ad8932",
+      "parents": [
+        "4b28a32"
+      ],
+      "date": "2026-12-28T08:52:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): derive surviving namedVetoes post-jsonl refinement & behavioral PBT mutants"
+    },
+    {
+      "sha": "4b28a325939f059112f5c871aead544db875eccf",
+      "sha7": "4b28a32",
+      "parents": [
+        "b3b94ab"
+      ],
+      "date": "2026-12-28T08:22:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): merge fine-JSONL namedVetoes, include drift sealConflictCalls in 8090 telemetry, fix while-loop CLI semaphore at concurrency 6"
+    },
+    {
+      "sha": "b3b94abb71797675df5828edf4dca0371167d1f5",
+      "sha7": "b3b94ab",
+      "parents": [
+        "45977b2"
+      ],
+      "date": "2026-12-28T06:56:03+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fisb): declare authorized validateSealCandidatesWithSystemOne edge replacements in v22 contract"
+    },
+    {
+      "sha": "45977b2963768285c57fb00b2d2b20564aa6ff7d",
+      "sha7": "45977b2",
+      "parents": [
+        "74eb272"
+      ],
+      "date": "2026-12-28T06:44:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): close TR-03 dead producer, camelCase invariantExpr bypass, unfiltered validateSealCandidate default, and coarse-to-fine JSONL windowing"
+    },
+    {
+      "sha": "74eb272d2d393a148814f8ef9865bbdefe1dac40",
+      "sha7": "74eb272",
+      "parents": [
+        "0f49db1"
+      ],
+      "date": "2026-12-28T06:10:27+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): route handleSealCheck sealed-conflict candidates through live :8090 filterSealedConflictsViaSystemOne (zero unfiltered callsites) and tune W2 live concurrency to 3"
+    },
+    {
+      "sha": "0f49db1c3e340584a92adf4fe108e04be0520ef7",
+      "sha7": "0f49db1",
+      "parents": [
+        "eb5ef5c"
+      ],
+      "date": "2026-12-28T05:59:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): exact AR-01 graphify:calls replacement edges, probability-validated veto classifier, remove dead fileClaimCounts, cap live CLI concurrency at 4"
+    },
+    {
+      "sha": "eb5ef5c6f51e33399906f75b527374b2cd2ef7ea",
+      "sha7": "eb5ef5c",
+      "parents": [
+        "4124970"
+      ],
+      "date": "2026-12-28T05:47:35+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): chunk :8090 filters, map 3 semantic hard-veto axes, remove claim cap, pretty-print >=100L contract, preserve 14 test() count with parallel pre-launch"
+    },
+    {
+      "sha": "412497059bca92506f855909a640144945a31532",
+      "sha7": "4124970",
+      "parents": [
+        "1596753"
+      ],
+      "date": "2026-12-28T05:21:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): wire :8090 semantic conflict filter in handleDrift and parser, bound structural claim extraction, register FIC-AX-04 edge replacements, and parallelize w2 live tests"
+    },
+    {
+      "sha": "15967531b700a01e160d62ed090f58ba7b663136",
+      "sha7": "1596753",
+      "parents": [
+        "3011806"
+      ],
+      "date": "2026-12-28T03:45:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(pbt): expand fisb_v22_invariants to 4 mutation probes meeting FATE v4.4 mutant floor"
+    },
+    {
+      "sha": "30118061a581987ac8298cdc9143a541bbb9a68b",
+      "sha7": "3011806",
+      "parents": [
+        "3737253"
+      ],
+      "date": "2026-12-28T01:16:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(tests): align w3 brain-core structural assertions and fisb tool prefix"
+    },
+    {
+      "sha": "3737253e3e8410b82d43fc8e76dee4cded219045",
+      "sha7": "3737253",
+      "parents": [
+        "9967e64"
+      ],
+      "date": "2026-12-28T01:06:12+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic-ax-04): disambiguate PHANTOM_CITATION negative examples via live :8090 judge"
+    },
+    {
+      "sha": "9967e64cb0fd44ef1547ebf1684009c52ada7b23",
+      "sha7": "9967e64",
+      "parents": [
+        "b9369ae"
+      ],
+      "date": "2026-12-28T00:53:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(cli): add tool='fisb' to handleDrift payload and migrate tests to resolveAetherModel"
+    },
+    {
+      "sha": "b9369ae603cfe13daeceb5ef254d15f303f0132f",
+      "sha7": "b9369ae",
+      "parents": [
+        "366d72d"
+      ],
+      "date": "2026-12-28T00:52:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fic-ax-04): replace English negation/keyword regex lists with batched live :8090 judge"
+    },
+    {
+      "sha": "366d72dd8f03b38ea95064c4bc9ed23e69fe5205",
+      "sha7": "366d72d",
+      "parents": [
+        "ecc56b5"
+      ],
+      "date": "2026-12-28T00:49:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(stage0): propagate semRes.namedVetoes and semRes.semanticCalls into Stage-3 and triage"
+    },
+    {
+      "sha": "ecc56b53adfeaae349b71d1f6be12a0e61bf69ef",
+      "sha7": "ecc56b5",
+      "parents": [
+        "74a67b2"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): repoint w3_convergence_invariants structural reads to canonical @fac/brain-core modules"
+    },
+    {
+      "sha": "74a67b2bf90129a69efe8f9330f1f53439a8816b",
+      "sha7": "74a67b2",
+      "parents": [
+        "2d2b010"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy): eliminate shell swallows and add mpse-pbt-kernel suite"
+    },
+    {
+      "sha": "2d2b0106de18ce2779a7cca2fb258c137566cba4",
+      "sha7": "2d2b010",
+      "parents": [
+        "546ccd6"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "FISB-v2.2.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(fisb-cli): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "546ccd64db60ec7780afba90529257d489b8ef5c",
+      "sha7": "546ccd6",
+      "parents": [
+        "b834cf0"
+      ],
+      "date": "2026-12-27T16:05:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fisb-cli): add v2.2 forward-iteration replacement contract & ignore graphify-out"
+    },
+    {
+      "sha": "b834cf0f7088fb7587914e51cb7d465a80f0bbf2",
+      "sha7": "b834cf0",
+      "parents": [
+        "38a0330"
+      ],
+      "date": "2026-12-27T00:02:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fisb): upgrade to v2.2.0 atop @fac/brain-core with :8090 zero-regex semantic spec judge, honest 6-axis tensor, and --ndjson"
+    },
+    {
+      "sha": "38a0330cf4785e4a80f6fcd992d2f3b43e13beb1",
+      "sha7": "38a0330",
+      "parents": [
+        "733d357"
+      ],
+      "date": "2026-12-23T15:45:12+03:00",
+      "token": "FISB-v2.1.2b-AsyncRb06-ShipReady-Verified",
+      "tags": [
+        "FISB-v2.1.2b-AsyncRb06-ShipReady-Verified"
+      ],
+      "subject": "checkpoint(FISB-v2.1.2b-AsyncRb06-ShipReady-Verified): Hardened w7_redteam_hardening.test.ts RB-06 & RB-08 with async Promise.all + 15s timeout (0 flake under load) and re-verified Lock-20 --state-dir ZERO_REJECTIONS_DETECTED."
+    },
+    {
+      "sha": "733d357ac9f2115fb32b27a19356449323a0366f",
+      "sha7": "733d357",
+      "parents": [
+        "b66c4f3"
+      ],
+      "date": "2026-12-23T15:36:06+03:00",
+      "token": "FISB-v2.1.2-RedTeamConverged-ShipReady-Verified",
+      "tags": [
+        "FISB-v2.1.2-RedTeamConverged-ShipReady-Verified"
+      ],
+      "subject": "checkpoint(FISB-v2.1.2-RedTeamConverged-ShipReady-Verified): FISB v2.1.2 red-team converged & ship-ready: closed all 5 live FASB-caught defects (ROW_AS_PROOF inflected verbs, stale claimSource FabricatedCitationError, :8090 4xx fail-closed, Chokepoint-3 parseJsonOrFirewallError, Stage-0 [80,350] line alignment); Lock-20 --strict-swallows --state-dir ZERO_REJECTIONS_DETECTED (tree 5c355bfb, hmac tg1:25f0780e); 53/53 unfiltered bun test (576 expects); 4/4 meta-audit 0 bugs; 0 YAML."
+    },
+    {
+      "sha": "b66c4f36f5787c4cd8da9dc559029e8203283ac4",
+      "sha7": "b66c4f3",
+      "parents": [
+        "ac7fc87"
+      ],
+      "date": "2026-12-23T00:40:40+03:00",
+      "token": "FISB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified",
+      "tags": [
+        "FISB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified"
+      ],
+      "subject": "checkpoint(FISB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified): FISB v2.1.1 sealed: RED_FLAG=0.65 unified, Residual #4 fixed, 52/52 unfiltered bun test PASS, 4/4 meta-audit, Lock-20 clean."
+    },
+    {
+      "sha": "ac7fc870c06595e6c2f2df18ba7646bf9fe71650",
+      "sha7": "ac7fc87",
+      "parents": [
+        "cea3fc5"
+      ],
+      "date": "2026-12-22T17:34:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fisb(v2.1.0): additive self-contained FIC+JESL+MPSE multi-canon + 4 proactive spec/CoT detectors, 4/4 meta-audit convergence fixes (0 defects)"
+    },
+    {
+      "sha": "cea3fc5bddf8b15d07daf62a4d9d4964fd1bc390",
+      "sha7": "cea3fc5",
+      "parents": [
+        "266f463"
+      ],
+      "date": "2026-12-22T15:15:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fisb(v2.0.4): pure RFC 8259 .jesl.json + dense Aether .md pair, 3-chokepoint JeslOutputGateFirewall, YAML_FORBIDDEN, au-mailbox/approved fix, close I-1..I-5"
+    },
+    {
+      "sha": "266f4639094052677a907afdafa01f41b7ddd809",
+      "sha7": "266f463",
+      "parents": [
+        "e28b079"
+      ],
+      "date": "2026-12-22T00:30:27+03:00",
+      "token": "FISB-v2.0.3-LeviathanBattleHardened-MultiMbTxSwarmVerified",
+      "tags": [
+        "FISB-v2.0.3-LeviathanBattleHardened-MultiMbTxSwarmVerified"
+      ],
+      "subject": "checkpoint(FISB-v2.0.3-LeviathanBattleHardened-MultiMbTxSwarmVerified): operator battle-hardening: H1 20s :8090 batch timeout + 5x Retry-After backoff + half-batch split, H2 busy_timeout=15000 FIRST + WAL retry (0/10 SQLITE_BUSY), H3 800KB virtual #lines slicing (1.5MB tx -> 21/21 cards), H5 --full/--db shared WAL swarm (6/6 pass in 80s), Wave S2 bwrap Helium L5b (7->0 blueprint derailments), full unfiltered 47/47 bun test (492 expect)"
+    },
+    {
+      "sha": "e28b07906e55beb4c62a20d15e671924baec13f8",
+      "sha7": "e28b079",
+      "parents": [
+        "d1e3e0b"
+      ],
+      "date": "2026-12-22T00:29:58+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fisb-cli): operator-scale battle hardening (H1-H3, H5, --db, --full)"
+    },
+    {
+      "sha": "d1e3e0b5e7dc55e4cec3c75cc570a65088373642",
+      "sha7": "d1e3e0b",
+      "parents": [
+        "8e4ab67"
+      ],
+      "date": "2026-12-21T23:14:09+03:00",
+      "token": "FISB-v2.0.2-L5bLiveContainerHardened-44of44Verified",
+      "tags": [
+        "FISB-v2.0.2-L5bLiveContainerHardened-44of44Verified"
+      ],
+      "subject": "checkpoint(FISB-v2.0.2-L5bLiveContainerHardened-44of44Verified): FISB v2.0.2 hardened post-L5b live container audit (D3 & D5 fixed, 44/44 live+adversarial tests green, 0/20 inverted spans & live Layer-2B ALLOW verified)"
+    },
+    {
+      "sha": "8e4ab677b3afd4457d2d7271a7fc5eb6949a88a1",
+      "sha7": "8e4ab67",
+      "parents": [
+        "1547000"
+      ],
+      "date": "2026-12-21T19:58:12+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): clarify honest pending-work disclosures vs readiness theater in Stage-2 prompt"
+    },
+    {
+      "sha": "1547000b1a50d0c53d9a1cc7a8853e8e9a04f108",
+      "sha7": "1547000",
+      "parents": [
+        "8d08c60"
+      ],
+      "date": "2026-12-21T19:47:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): preserve byFile loop variable name in stage0_claim_distiller while keeping D5 ascending claim sort"
+    },
+    {
+      "sha": "8d08c60885b825e291a10b7be2e876ed2559f610",
+      "sha7": "8d08c60",
+      "parents": [
+        "7aa294c"
+      ],
+      "date": "2026-12-21T19:28:53+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): close L5b live container defects D3 & D5 (Aether Agent Notes, executive narrative, sorted non-inverted claim line spans)"
+    },
+    {
+      "sha": "7aa294c00f87196b5a01ef71a0765c67730e472c",
+      "sha7": "7aa294c",
+      "parents": [
+        "17ffb92"
+      ],
+      "date": "2026-12-20T20:38:49+03:00",
+      "token": "",
+      "tags": [
+        "fisb-v2.0.1-hardened"
+      ],
+      "subject": "fix(fisb): restore !highSopkFloor defense-in-depth guard on acpClearedEscalation"
+    },
+    {
+      "sha": "17ffb925682223cd3a8f4967c0e4f879aeeecebe",
+      "sha7": "17ffb92",
+      "parents": [
+        "2cc5caf"
+      ],
+      "date": "2026-12-20T20:25:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): gate Layer-2B ACP escalation strictly on ESCALATE (resolves live fasb BUG-0001)"
+    },
+    {
+      "sha": "2cc5caf0ed5021a3442c1e988acc2fc1c71c388f",
+      "sha7": "2cc5caf",
+      "parents": [
+        "02ea75e"
+      ],
+      "date": "2026-12-20T09:08:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fisb): stub and close AcpShardSessionPool in RB-11 cyclic-graph test"
+    },
+    {
+      "sha": "02ea75e894976068181861120c8c1f40d29798ea",
+      "sha7": "02ea75e",
+      "parents": [
+        "f8bbead"
+      ],
+      "date": "2026-12-20T08:49:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): restore high-SOPK (>=0.65) non-clearable HARD_DENY floor, preserve SOPK_RED_FLAG category, verify unfiltered w2_fisb 14/14"
+    },
+    {
+      "sha": "f8bbead2cbe2b625520081bcd88695af56e16fac",
+      "sha7": "f8bbead",
+      "parents": [
+        "dede89b"
+      ],
+      "date": "2026-12-20T08:09:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fisb): align w2_fisb assertions with RB-10 preserved category and Layer-2B E-01 escalation"
+    },
+    {
+      "sha": "dede89b00c8f283e90157930a5651283a003fadf",
+      "sha7": "dede89b",
+      "parents": [
+        "d9c1419"
+      ],
+      "date": "2026-12-20T06:46:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): resolve live fasb->fisb BUG-0001..0003 (drift disk/rg verify, per-target override, Stage-2 verifiedClaims)"
+    },
+    {
+      "sha": "d9c14194300130cda7caa368e5d95f74775b90ef",
+      "sha7": "d9c1419",
+      "parents": [
+        "15f293a"
+      ],
+      "date": "2026-12-20T06:05:58+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(testing): use expect_stdout_contains in hotseat_manifest.json per TR-12 and runner contract"
+    },
+    {
+      "sha": "15f293a26255eb539d35e94a9716a6da548106b3",
+      "sha7": "15f293a",
+      "parents": [
+        "f532d3a"
+      ],
+      "date": "2026-12-20T05:57:46+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(testing): scaffold ACTF v3.4 kit and real non-self-parity hotseat manifest"
+    },
+    {
+      "sha": "f532d3a0d2cb4c7388cf273371b11c4afdd6dfcd",
+      "sha7": "f532d3a",
+      "parents": [
+        "780028d"
+      ],
+      "date": "2026-12-20T05:54:40+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): close red-team defects RB-06..RB-11/RB-14/RB-15/E-01/F-08 and move calibration script under tests/"
+    },
+    {
+      "sha": "780028d97edc9e66fcfeede5548b89fa7080f677",
+      "sha7": "780028d",
+      "parents": [
+        "a7a614f"
+      ],
+      "date": "2026-12-20T03:30:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(parser,acp): enforce single-line JSONL diskQuote containment and add resolveAetherModel"
+    },
+    {
+      "sha": "a7a614f2a347aa3818cba29f4207a894b61d278a",
+      "sha7": "a7a614f",
+      "parents": [
+        "99a0e70"
+      ],
+      "date": "2026-12-20T01:45:04+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): enforce flat <=4 ACP worker pool and non-finite clampUnit guard"
+    },
+    {
+      "sha": "99a0e708f49d06cc478f9d0911dcfe01ac4d7c44",
+      "sha7": "99a0e70",
+      "parents": [
+        "8e39336"
+      ],
+      "date": "2026-12-20T01:13:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "perf(fisb-cli): switch default ACP effort to #high and parallelize Stage-2 chunk review"
+    },
+    {
+      "sha": "8e39336e2ce5cfc9aaeff13fa7c85b8841a25e5c",
+      "sha7": "8e39336",
+      "parents": [
+        "ca27f94"
+      ],
+      "date": "2026-12-19T16:44:35+03:00",
+      "token": "",
+      "tags": [
+        "fisb-v2.0-self-verified"
+      ],
+      "subject": "fix(fisb-cli): snap multiline verbatimQuote spans and ground Stage-2 citation repair with numbered file lines"
+    },
+    {
+      "sha": "ca27f94bbc9258c441a22ac3152be20eb9483d50",
+      "sha7": "ca27f94",
+      "parents": [
+        "78f0f30"
+      ],
+      "date": "2026-12-19T15:17:12+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): resend full driftPrompt on transport/session retry and derive Stage-3 [4,6] tensor baseline from Pass-1 artifacts"
+    },
+    {
+      "sha": "78f0f3081e847a50b6a10b6de53c8dd7d793b4ba",
+      "sha7": "78f0f30",
+      "parents": [
+        "4312414"
+      ],
+      "date": "2026-12-19T14:53:51+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): align Stage-0/2/3 ACP turn timeouts for single-session #max completion"
+    },
+    {
+      "sha": "431241461e6c4ed788cf6bb9ea650e1a215114b6",
+      "sha7": "4312414",
+      "parents": [
+        "8d0d0cd"
+      ],
+      "date": "2026-12-19T14:29:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): apply #max ACP effort option and purge stale *.jesl.md cards on emit"
+    },
+    {
+      "sha": "8d0d0cd0917ab253a53737bbe791d8ae65d516f8",
+      "sha7": "8d0d0cd",
+      "parents": [
+        "d604533"
+      ],
+      "date": "2026-12-19T12:35:31+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): fail closed on single-file shard > maxTokensPerShard in partitionInto250kShards"
+    },
+    {
+      "sha": "d604533f8d50ad5027456943cf423b39970a27ca",
+      "sha7": "d604533",
+      "parents": [
+        "ce94a06"
+      ],
+      "date": "2026-12-19T12:11:44+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): reject CLEAN drift verdicts with non-empty findings, send full Stage-0 prompt on transport retry, and enforce <=16KB Stage-1 cap"
+    },
+    {
+      "sha": "ce94a069d1b66cb90ef87a0f56276a0e73814978",
+      "sha7": "ce94a06",
+      "parents": [
+        "30226ab"
+      ],
+      "date": "2026-12-19T11:44:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): preserve AtomicBugRecord hardVetoCode in semantica_rca.json chains"
+    },
+    {
+      "sha": "30226ab4a6b87364337fcbd08ad1269f5144696b",
+      "sha7": "30226ab",
+      "parents": [
+        "1a47afd"
+      ],
+      "date": "2026-12-19T11:20:31+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): resolve all 11 fasb meta-audit findings across semantica, acp pool, cot dedup, stage0/1/2"
+    },
+    {
+      "sha": "1a47afdea57b73363c438b1d0226566320ca4902",
+      "sha7": "1a47afd",
+      "parents": [
+        "9b1e2e1"
+      ],
+      "date": "2026-12-19T10:16:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): propagate paragraph lineEnd across all emits, fold SOPK RED_FLAG into seal-check, enforce Stage-2 JSON verdict consistency, bound blank-line snap to +-3"
+    },
+    {
+      "sha": "9b1e2e13ad072888708ec814e474757c01b8debb",
+      "sha7": "9b1e2e1",
+      "parents": [
+        "f9412e7"
+      ],
+      "date": "2026-12-19T08:43:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): strip :line suffixes on ABS_PATH_RE, bound snap window to lineStart+3, resolve relative claimSource from target dirname, add ROW_AS_PROOF_CLAIM ProofClass, and run concurrent reviewAllShards"
+    },
+    {
+      "sha": "f9412e70edbc36e9a5ee97118f3a505493d78ee0",
+      "sha7": "f9412e7",
+      "parents": [
+        "185e086"
+      ],
+      "date": "2026-12-19T07:51:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): fix all 8 fasb-caught bugs (claims cap, multiline span, ACP pool shard identity, fail-closed semantica, 0.75 floor, dynamic SOPK veto, path boundary, uncapped red cards) + L2B ALLOW parser"
+    },
+    {
+      "sha": "185e086af724569298abc54d3026bded6aaba737",
+      "sha7": "185e086",
+      "parents": [
+        "c11928b"
+      ],
+      "date": "2026-12-19T05:45:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): pair SOPK RED_FLAG line citations with claimSource file before targetFiles fallback"
+    },
+    {
+      "sha": "c11928b1c9b05a5d2262adfaca79bb9e081f413a",
+      "sha7": "c11928b",
+      "parents": [
+        "83e04aa"
+      ],
+      "date": "2026-12-19T04:48:41+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): fix SOPK equation, mask Pass-2 null/PENDING_PASS2 without 0 infill, bind projectSlug in bug cards, fail closed in handleDrift"
+    },
+    {
+      "sha": "83e04aa205f473acfe772dd0c4e4302c162a3ce9",
+      "sha7": "83e04aa",
+      "parents": [
+        "492ae38"
+      ],
+      "date": "2026-12-19T04:09:44+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): fail closed on out-of-range SOPK RED_FLAG claimSource lines and remove Math.max(1) shard mask"
+    },
+    {
+      "sha": "492ae38c7ef8eb71b51ef626f1dd4e29af87501e",
+      "sha7": "492ae38",
+      "parents": [
+        "9139fe6"
+      ],
+      "date": "2026-12-19T03:01:32+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): fail closed on invalid/EOF line ranges, resolve RCA axioms via Ars Umbris, enforce post-repair citation check, and bump PsychoScript timeoutMs to 900s"
+    },
+    {
+      "sha": "9139fe62f3dea095b62121d56f6307fd7a685f97",
+      "sha7": "9139fe6",
+      "parents": [
+        "c79e523"
+      ],
+      "date": "2026-12-18T23:24:57+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): enforce <=16KB/4.5s SOPK budget, full-context ACP transport retry, and fail-closed Pass-2 annotation"
+    },
+    {
+      "sha": "c79e5231f941d55ec2ad6c10fa991b8bf0845be4",
+      "sha7": "c79e523",
+      "parents": [
+        "5f13d0d"
+      ],
+      "date": "2026-12-18T15:58:58+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb-cli): full-prompt Stage-2 transport retry and markdown-tolerant Layer-2B verdict"
+    },
+    {
+      "sha": "5f13d0df5ce4ca32502f0e7eeb207d95bc735341",
+      "sha7": "5f13d0d",
+      "parents": [
+        "5e925ac"
+      ],
+      "date": "2026-12-18T14:52:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): add single 800ms retry on transient :8090 HTTP 503/429"
+    },
+    {
+      "sha": "5e925ace9f4cd0ac3377490445f1a38d04315f7b",
+      "sha7": "5e925ac",
+      "parents": [
+        "0491e8e"
+      ],
+      "date": "2026-12-18T13:33:26+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fisb): persistent multi-turn opencode acp Stage-0/2/3 & real drift/seal-check overhaul"
+    },
+    {
+      "sha": "0491e8ef80df79ab00bd9a6e1b0943cdb06b5c63",
+      "sha7": "0491e8e",
+      "parents": [
+        "e08867b"
+      ],
+      "date": "2026-12-18T04:40:05+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): close ATK-8b-pure multi-line/window blindfold, guard ACP cwd off $HOME, handle ACP permission requests per spec"
+    },
+    {
+      "sha": "e08867b6136c14d9c83087049bc83e3635cfce08",
+      "sha7": "e08867b",
+      "parents": [
+        "5d3c8e4"
+      ],
+      "date": "2026-12-18T04:13:44+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fisb): wire Stage-1 :8090 RED_FLAG/WARNING to live ACP escalation and Stage-3 semanticScore, close PREBUILD_1D_COLLAPSE bypass, add FISB_ARSUMBRIS_DIR"
+    },
+    {
+      "sha": "5d3c8e466f2b0d2fb7e4070b0ad0c0d7335c183b",
+      "sha7": "5d3c8e4",
+      "parents": [
+        "dbb9d61"
+      ],
+      "date": "2026-12-18T03:45:15+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fisb): complete W1+W2 4-stage cognitive Thanatos+FCP engine, FAC v1.0 272w FIC BM-TCA, ripwire secondary wiring, and adversarial runtime suite"
+    },
+    {
+      "sha": "dbb9d61026822aea9f18b341c2f6d2d8ef179c9a",
+      "sha7": "dbb9d61",
+      "parents": [],
+      "date": "2026-12-18T03:17:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(w0): Phase-0 contracts, FAC v1.0 SDK binding, 272w FIC dataset, and frozen verifiers"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FISB-v2.0.2-L5bLiveContainerHardened-44of44Verified.png",
+      "sha16": "43e68347f746b3e4",
+      "bytes": "438764"
+    },
+    {
+      "file": "visual/FISB-v2.0.3-LeviathanBattleHardened-MultiMbTxSwarmVerified.png",
+      "sha16": "9b26fd79cc9b9081",
+      "bytes": "380070"
+    },
+    {
+      "file": "visual/FISB-v2.1.1-RedFlag65-PureJsonMultiCanon-Verified.png",
+      "sha16": "64cd8396d1a18e36",
+      "bytes": "203004"
+    },
+    {
+      "file": "visual/FISB-v2.1.2-RedTeamConverged-ShipReady-Verified.png",
+      "sha16": "fd8eda6c57c02508",
+      "bytes": "199441"
+    },
+    {
+      "file": "visual/FISB-v2.1.2b-AsyncRb06-ShipReady-Verified.png",
+      "sha16": "fd8eda6c57c02508",
+      "bytes": "199441"
+    },
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "ddf16520d55ca583",
+      "bytes": "165467"
+    },
+    {
+      "file": "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png",
+      "sha16": "120524bd82bd0333",
+      "bytes": "65474"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "120524bd82bd0333",
+      "bytes": "65474"
+    }
+  ],
+  "codegraphStats": null,
+  "mermaidDag": "flowchart TD\n  c_d55918a[\"d55918a \u00b7 d55918a\"]\n  c_c738fdd[\"c738fdd \u00b7 c738fdd\"]\n  c_bf437f1[\"bf437f1 \u00b7 bf437f1\"]\n  c_282390a[\"282390a \u00b7 282390a\"]\n  c_0325060[\"0325060 \u00b7 0325060\"]\n  c_830d2d1[\"830d2d1 \u00b7 830d2d1\"]\n  c_3077e23[\"3077e23 \u00b7 3077e23\"]\n  c_0cfb553[\"0cfb553 \u00b7 0cfb553\"]\n  c_86a8dc8[\"86a8dc8 \u00b7 86a8dc8\"]\n  c_9e07d02[\"9e07d02 \u00b7 9e07d02\"]\n  c_6a084d4[\"6a084d4 \u00b7 6a084d4\"]\n  c_1ca0583[\"1ca0583 \u00b7 1ca0583\"]\n  c_ce178d2[\"ce178d2 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_fd696bc[\"fd696bc \u00b7 fd696bc\"]\n  c_eb9c9bc[\"eb9c9bc \u00b7 eb9c9bc\"]\n  c_6841073[\"6841073 \u00b7 6841073\"]\n  c_2061a92[\"2061a92 \u00b7 2061a92\"]\n  c_46165be[\"46165be \u00b7 46165be\"]\n  c_1b72b3b[\"1b72b3b \u00b7 1b72b3b\"]\n  c_a70f8d2[\"a70f8d2 \u00b7 FractalStack-v2.4.0-RealWorldDogfood-PBT-Ant\"]\n  c_d55918a --> c_c738fdd\n  c_c738fdd --> c_bf437f1\n  c_bf437f1 --> c_282390a\n  c_282390a --> c_0325060\n  c_0325060 --> c_830d2d1\n  c_830d2d1 --> c_3077e23\n  c_3077e23 --> c_0cfb553\n  c_0cfb553 --> c_86a8dc8\n  c_86a8dc8 --> c_9e07d02\n  c_9e07d02 --> c_6a084d4\n  c_6a084d4 --> c_1ca0583\n  c_1ca0583 --> c_ce178d2\n  c_ce178d2 --> c_fd696bc\n  c_fd696bc --> c_eb9c9bc\n  c_eb9c9bc --> c_6841073\n  c_6841073 --> c_2061a92\n  c_2061a92 --> c_46165be\n  c_46165be --> c_1b72b3b\n  c_1b72b3b --> c_a70f8d2\n  br_main([\"branch: main\"]) -.-> c_a70f8d2"
+}
