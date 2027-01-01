@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:09:19.739Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/jesl-v3-kernel",
+  "base_sha": "a5cbdd93fcee92e3cdb3db471cad8b5dd34ad8a3",
+  "head_sha": "50ff2784cad01e066b3168a9bc1627c478bddcd6",
+  "head_tree_sha256": "25b55b44ed68b9078f3e1f571fec07751f3beca61cf875a51485d54a712b9eaf",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "1754b487f85be4afc6787ab7ee32fa7dce2918e16340063866ceeff7f222d7ec",
+  "hmac_sig": "ar1:5a1fbb14b41df780268409455312e0f265fcb6dc440ad8c5911f5ecf2f248d2e"
+}

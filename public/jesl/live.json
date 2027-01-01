@@ -1,0 +1,1311 @@
+{
+  "schema": "jesl-live-v1",
+  "when": "2026-12-28T07:44:12.439Z",
+  "cwd": "$FRACTAL_HOME/packages/jesl-v3-kernel",
+  "bun": "1.4.5",
+  "effect": "3.22.1",
+  "masterNodes": 8,
+  "mk": "MK-3",
+  "gates": [
+    {
+      "id": "compile-smoke",
+      "cmd": "$HOME/.bun/bin/bun run kernels/kernel-builder/compile-smoke.ts",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 132,
+      "stdout": "compile.golden guard caps (none extra) nodes 4\ncompile.negative [JESL UNKNOWN-NODE]\nCOMPILE_SMOKE_OK\n",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "builder-proof",
+      "cmd": "$HOME/.bun/bin/bun run kernels/kernel-builder/proof.ts",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 148,
+      "stdout": "| name | expected | observed | verdict |\n|---|---|---|---|\n| master.nodeCount | 8 | 8 | PASS |\n| master.tsc-gate | present | present | PASS |\n| master.prove | present | present | PASS |\n| master.idRoster | seed,emit,tsc-gate,validate,prove,assert-sub,receipt,sink | seed,emit,tsc-gate,validate,prove,assert-sub,receipt,sink | PASS |\n| emit.ok | ok=true | ok=true | PASS |\n| emit.workflow.json | exists | true | PASS |\n| emit.doc.shape | $schema+meta.name+5 nodes | trident-workflow-v1/proof-kernel/5 | PASS |\n| emit.SKILL.md | Inputs+Outputs+When+PASS sections | true/true/true/true | PASS |\n| emit.fixtures | golden.vars.json readable | {\"outputs\":[\"a\"]} | PASS |\n| emit.activities skeleton | compilable placeholder | true | PASS |\n| emit.schema.ts | exists | true | PASS |\n| emit.driver.ts | exists | true | PASS |\n| emit.proof.ts | exists | true | PASS |\n| recursive cast | PASS | PASS | PASS |\n| child evidence real | 5 real patterns, 0 executor.invoke | gate.assert,math-eval,gate.assert,proof.kernel,journal-sink | PASS |\n| journal chain verifies | true | true | PASS |\n| recursive cast negative (broken) | FAIL@assert-check | FAIL@FAIL | PASS |\n| nested workflow-machine CAP-UNBOUND propagation | [JESL CAP-UNBOUND] | [JESL CAP-UNBOUND] | PASS |\n| refusal.missing-name | BLUEPRINT_NAME_MISSING + nothing written | BLUEPRINT_NAME_MISSING + empty=true | PASS |\n| refusal.bad-name | BLUEPRINT_NAME_INVALID + nothing written | BLUEPRINT_NAME_INVALID + empty=true | PASS |\n| refusal.empty-nodes | BLUEPRINT_NODES_EMPTY + nothing written | BLUEPRINT_NODES_EMPTY + empty=true | PASS |\n| refusal.duplicate-id | BLUEPRINT_NODE_ID_DUPLICATE + nothing written | BLUEPRINT_NODE_ID_DUPLICATE + empty=true | PASS |\n| refusal.unknown-kind | BLUEPRINT_NODE_KIND_UNKNOWN + nothing written | BLUEPRINT_NODE_KIND_UNKNOWN + empty=true | PASS |\n| refusal.bad-edge | BLUEPRINT_EDGE_TO_UNKNOWN + nothing written | BLUEPRINT_EDGE_TO_UNKNOWN + empty=true | PASS |\n| refusal.unreachable-cycle | BLUEPRINT_NODE_UNREACHABLE + nothing written | BLUEPRINT_NODE_UNREACHABLE + empty=true | PASS |\n| refusal.no-golden | BLUEPRINT_GOLDEN_FIXTURE_MISSING + nothing written | BLUEPRINT_GOLDEN_FIXTURE_MISSING + empty=true | PASS |\n| refusal.bad-expect | BLUEPRINT_FIXTURE_EXPECT_INVALID + nothing written | BLUEPRINT_FIXTURE_EXPECT_INVALID + empty=true | PASS |\n| refusal.llm-without-driver | DRIVER_MISSING_WHEN_LLM + nothing written | DRIVER_MISSING_WHEN_LLM + empty=true | PASS |\n| refusal.dead-driver | DRIVER_WITHOUT_LLM + nothing written | DRIVER_WITHOUT_LLM + empty=true | PASS |\n| refusal.kind-tier-mismatch | KIND_TIER_MISMATCH + nothing written | KIND_TIER_MISMATCH + empty=true | PASS |\n| refusal.unknown-kind-archetype | BLUEPRINT_KIND_UNKNOWN + nothing written | BLUEPRINT_KIND_UNKNOWN + empty=true | PASS |\n| refusal.tier2-gen-no-bracket | BLUEPRINT_BRACKET_MISSING + nothing written | BLUEPRINT_BRACKET_MISSING + empty=true | PASS |\n| refusal.negative-at-unknown | BLUEPRINT_NEGATIVE_AT_UNKNOWN + nothing written | BLUEPRINT_NEGATIVE_AT_UNKNOWN + empty=true | PASS |\n| refusal.missing-description | BLUEPRINT_DESCRIPTION_MISSING | BLUEPRINT_DESCRIPTION_MISSING | PASS |\n| emit.autoresearch.ok | ok=true | ok=true err= | PASS |\n| emit.autoresearch.workflow.json | exists | true | PASS |\n| emit.autoresearch.schema.ts | exists | true | PASS |\n| emit.autoresearch.driver.ts | exists | true | PASS |\n| emit.autoresearch.proof.ts | exists | true | PASS |\n| emit.autoresearch.SKILL.md | exists | true | PASS |\n| emit.autoresearch.circuit.json | exists | true | PASS |\n| emit.autoresearch.effect-program.ts | exists | true | PASS |\n| emit.autoresearch.aether-machine.ts | exists | true | PASS |\n| emit.autoresearch.hostile-name | BLUEPRINT_NAME_MISSING + zero files | BLUEPRINT_NAME_MISSING + empty=true | PASS |\n\nTOTAL: 44 rows, 44 PASS, 0 FAIL\n",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "cast-guard",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run algorithms/guard.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 202,
+      "stdout": "{\n  \"verdict\": \"PASS\",\n  \"results\": {\n    \"gateA\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"gate.gateA\": true,\n        \"gate\": true,\n        \"default\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"gateA:0\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844741,\n        \"endMs\": 1798443844742\n      }\n    },\n    \"work-slot\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"output\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        },\n        \"result\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        },\n        \"context\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        },\n        \"evidence\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        },\n        \"architecture\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        },\n        \"seed\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        },\n        \"default\": {\n          \"gate.gateA\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"pipeline\",\n        \"state\": \"PIPED\",\n        \"anchor\": \"work-slot:piped\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844743,\n        \"endMs\": 1798443844743\n      }\n    },\n    \"triplet\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"triplet\": {\n          \"pattern\": \"guard.work\",\n          \"state\": \"PASS\",\n          \"anchor\": \"guard:1\"\n        },\n        \"default\": {\n          \"pattern\": \"guard.work\",\n          \"state\": \"PASS\",\n          \"anchor\": \"guard:1\"\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"guard.work\",\n        \"state\": \"PASS\",\n        \"anchor\": \"guard:1\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844744,\n        \"endMs\": 1798443844744\n      }\n    },\n    \"sink\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"written\": {\n          \"pattern\": \"guard.work\",\n          \"state\": \"PASS\",\n          \"anchor\": \"guard:1\"\n        },\n        \"row\": {\n          \"seq\": 1,\n          \"ts\": 1798443844745,\n          \"run\": \"wf-1798443844727-9avd4n\",\n          \"node\": \"sink\",\n          \"kind\": \"verdict\",\n          \"verdict\": \"PASS\",\n          \"evidence\": {\n            \"pattern\": \"journal-sink\",\n            \"state\": \"WRITTEN\",\n            \"anchor\": \"sink:1\"\n          },\n          \"source\": \"workflow/guard/sink\",\n          \"prev\": \"b6d4e634498003af9d3203d40a26c56013762b6ddd253cc5234c41315d591f7e\",\n          \"self\": \"01c9eb92e7464d43525befdeb06ffde7aeb77530df5dcd143e38c4c75c64ab1a\"\n        },\n        \"default\": {\n          \"written\": {\n            \"pattern\": \"guard.work\",\n            \"state\": \"PASS\",\n            \"anchor\": \"guard:1\"\n          },\n          \"row\": {\n            \"seq\": 1,\n            \"ts\": 1798443844745,\n            \"run\": \"wf-1798443844727-9avd4n\",\n            \"node\": \"sink\",\n            \"kind\": \"verdict\",\n            \"verdict\": \"PASS\",\n            \"evidence\": {\n              \"pattern\": \"journal-sink\",\n              \"state\": \"WRITTEN\",\n              \"anchor\": \"sink:1\"\n            },\n            \"source\": \"workflow/guard/sink\",\n            \"prev\": \"b6d4e634498003af9d3203d40a26c56013762b6ddd253cc5234c41315d591f7e\",\n            \"self\": \"01c9eb92e7464d43525befdeb06ffde7aeb77530df5dcd143e38c4c75c64ab1a\"\n          }\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844745,\n        \"endMs\": 1798443844745\n      }\n    }\n  },\n  \"batches\": [\n    [\n      \"gateA\"\n    ],\n    [\n      \"work-slot\"\n    ],\n    [\n      \"triplet\"\n    ],\n    [\n      \"sink\"\n    ]\n  ],\n  \"rows\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443844741,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"gateA\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/gateA\",\n      \"prev\": \"genesis\",\n      \"self\": \"bd76cc31bd7bb1aa39fb4fa88740c9c3d2a76e30e5031eac7c7c52719ad89f06\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443844742,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"gateA\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"gateA:0\"\n      },\n      \"source\": \"workflow/guard/gateA\",\n      \"prev\": \"bd76cc31bd7bb1aa39fb4fa88740c9c3d2a76e30e5031eac7c7c52719ad89f06\",\n      \"self\": \"796a97cda4bc01446e85a74ac456147dd251b17d7baaad5007c93b35889152fa\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443844743,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"work-slot\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/work-slot\",\n      \"prev\": \"796a97cda4bc01446e85a74ac456147dd251b17d7baaad5007c93b35889152fa\",\n      \"self\": \"194bf2f6202c556198f76847dffc807b6def22e0274d0fdd5f2a8798328a7b0b\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443844743,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"work-slot\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"pipeline\",\n        \"state\": \"PIPED\",\n        \"anchor\": \"work-slot:piped\"\n      },\n      \"source\": \"workflow/guard/work-slot\",\n      \"prev\": \"194bf2f6202c556198f76847dffc807b6def22e0274d0fdd5f2a8798328a7b0b\",\n      \"self\": \"75a4e81550a930a9e63235eb0fb05e333e8c3af0bcdddd02b14149950c8847b2\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443844744,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"triplet\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/triplet\",\n      \"prev\": \"75a4e81550a930a9e63235eb0fb05e333e8c3af0bcdddd02b14149950c8847b2\",\n      \"self\": \"49ce47a46d4c39eccada3e4de5dfecd8dc9fda68eac2d5c687324baffe3a4a65\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443844744,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"triplet\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"guard.work\",\n        \"state\": \"PASS\",\n        \"anchor\": \"guard:1\"\n      },\n      \"source\": \"workflow/guard/triplet\",\n      \"prev\": \"49ce47a46d4c39eccada3e4de5dfecd8dc9fda68eac2d5c687324baffe3a4a65\",\n      \"self\": \"b6d834394f94328ee5130c8e321aac066cde5c4cda60e5d6390e0c82c36b0070\"\n    },\n    {\n      \"seq\": 6,\n      \"ts\": 1798443844745,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/sink\",\n      \"prev\": \"b6d834394f94328ee5130c8e321aac066cde5c4cda60e5d6390e0c82c36b0070\",\n      \"self\": \"25f144cfbcb2918f17ac0d2af4e6ff349b3ed9746f6b8f30e9927a254f8a7070\"\n    },\n    {\n      \"seq\": 7,\n      \"ts\": 1798443844745,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/guard/sink\",\n      \"prev\": \"25f144cfbcb2918f17ac0d2af4e6ff349b3ed9746f6b8f30e9927a254f8a7070\",\n      \"self\": \"30a18a00b423961f174b7ef2a692c97b65763c7360c14be7434c32b17dd163f4\"\n    }\n  ],\n  \"journal\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443844741,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"gateA\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/gateA\",\n      \"prev\": \"genesis\",\n      \"self\": \"bd76cc31bd7bb1aa39fb4fa88740c9c3d2a76e30e5031eac7c7c52719ad89f06\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443844742,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"gateA\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"gateA:0\"\n      },\n      \"source\": \"workflow/guard/gateA\",\n      \"prev\": \"bd76cc31bd7bb1aa39fb4fa88740c9c3d2a76e30e5031eac7c7c52719ad89f06\",\n      \"self\": \"796a97cda4bc01446e85a74ac456147dd251b17d7baaad5007c93b35889152fa\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443844743,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"work-slot\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/work-slot\",\n      \"prev\": \"796a97cda4bc01446e85a74ac456147dd251b17d7baaad5007c93b35889152fa\",\n      \"self\": \"194bf2f6202c556198f76847dffc807b6def22e0274d0fdd5f2a8798328a7b0b\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443844743,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"work-slot\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"pipeline\",\n        \"state\": \"PIPED\",\n        \"anchor\": \"work-slot:piped\"\n      },\n      \"source\": \"workflow/guard/work-slot\",\n      \"prev\": \"194bf2f6202c556198f76847dffc807b6def22e0274d0fdd5f2a8798328a7b0b\",\n      \"self\": \"75a4e81550a930a9e63235eb0fb05e333e8c3af0bcdddd02b14149950c8847b2\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443844744,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"triplet\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/triplet\",\n      \"prev\": \"75a4e81550a930a9e63235eb0fb05e333e8c3af0bcdddd02b14149950c8847b2\",\n      \"self\": \"49ce47a46d4c39eccada3e4de5dfecd8dc9fda68eac2d5c687324baffe3a4a65\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443844744,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"triplet\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"guard.work\",\n        \"state\": \"PASS\",\n        \"anchor\": \"guard:1\"\n      },\n      \"source\": \"workflow/guard/triplet\",\n      \"prev\": \"49ce47a46d4c39eccada3e4de5dfecd8dc9fda68eac2d5c687324baffe3a4a65\",\n      \"self\": \"b6d834394f94328ee5130c8e321aac066cde5c4cda60e5d6390e0c82c36b0070\"\n    },\n    {\n      \"seq\": 6,\n      \"ts\": 1798443844745,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/guard/sink\",\n      \"prev\": \"b6d834394f94328ee5130c8e321aac066cde5c4cda60e5d6390e0c82c36b0070\",\n      \"self\": \"25f144cfbcb2918f17ac0d2af4e6ff349b3ed9746f6b8f30e9927a254f8a7070\"\n    },\n    {\n      \"seq\": 7,\n      \"ts\": 1798443844745,\n      \"run\": \"wf-1798443844727-9avd4n\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/guard/sink\",\n      \"prev\": \"25f144cfbcb2918f17ac0d2af4e6ff349b3ed9746f6b8f30e9927a254f8a7070\",\n      \"self\": \"30a18a00b423961f174b7ef2a692c97b65763c7360c14be7434c32b17dd163f4\"\n    }\n  ]\n}\n",
+      "stderr": "",
+      "verdict": "PASS",
+      "batches": [
+        [
+          "gateA"
+        ],
+        [
+          "work-slot"
+        ],
+        [
+          "triplet"
+        ],
+        [
+          "sink"
+        ]
+      ],
+      "results": {
+        "gateA": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.gateA": true,
+            "gate": true,
+            "default": {
+              "gate.gateA": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "gateA:0"
+          },
+          "timing": {
+            "startMs": 1798443844741,
+            "endMs": 1798443844742
+          }
+        },
+        "work-slot": {
+          "verdict": "PASS",
+          "outputs": {
+            "output": {
+              "gate.gateA": true,
+              "gate": true
+            },
+            "result": {
+              "gate.gateA": true,
+              "gate": true
+            },
+            "context": {
+              "gate.gateA": true,
+              "gate": true
+            },
+            "evidence": {
+              "gate.gateA": true,
+              "gate": true
+            },
+            "architecture": {
+              "gate.gateA": true,
+              "gate": true
+            },
+            "seed": {
+              "gate.gateA": true,
+              "gate": true
+            },
+            "default": {
+              "gate.gateA": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "pipeline",
+            "state": "PIPED",
+            "anchor": "work-slot:piped"
+          },
+          "timing": {
+            "startMs": 1798443844743,
+            "endMs": 1798443844743
+          }
+        },
+        "triplet": {
+          "verdict": "PASS",
+          "outputs": {
+            "triplet": {
+              "pattern": "guard.work",
+              "state": "PASS",
+              "anchor": "guard:1"
+            },
+            "default": {
+              "pattern": "guard.work",
+              "state": "PASS",
+              "anchor": "guard:1"
+            }
+          },
+          "evidence": {
+            "pattern": "guard.work",
+            "state": "PASS",
+            "anchor": "guard:1"
+          },
+          "timing": {
+            "startMs": 1798443844744,
+            "endMs": 1798443844744
+          }
+        },
+        "sink": {
+          "verdict": "PASS",
+          "outputs": {
+            "written": {
+              "pattern": "guard.work",
+              "state": "PASS",
+              "anchor": "guard:1"
+            },
+            "row": {
+              "seq": 1,
+              "ts": 1798443844745,
+              "run": "wf-1798443844727-9avd4n",
+              "node": "sink",
+              "kind": "verdict",
+              "verdict": "PASS",
+              "evidence": {
+                "pattern": "journal-sink",
+                "state": "WRITTEN",
+                "anchor": "sink:1"
+              },
+              "source": "workflow/guard/sink",
+              "prev": "b6d4e634498003af9d3203d40a26c56013762b6ddd253cc5234c41315d591f7e",
+              "self": "01c9eb92e7464d43525befdeb06ffde7aeb77530df5dcd143e38c4c75c64ab1a"
+            },
+            "default": {
+              "written": {
+                "pattern": "guard.work",
+                "state": "PASS",
+                "anchor": "guard:1"
+              },
+              "row": {
+                "seq": 1,
+                "ts": 1798443844745,
+                "run": "wf-1798443844727-9avd4n",
+                "node": "sink",
+                "kind": "verdict",
+                "verdict": "PASS",
+                "evidence": {
+                  "pattern": "journal-sink",
+                  "state": "WRITTEN",
+                  "anchor": "sink:1"
+                },
+                "source": "workflow/guard/sink",
+                "prev": "b6d4e634498003af9d3203d40a26c56013762b6ddd253cc5234c41315d591f7e",
+                "self": "01c9eb92e7464d43525befdeb06ffde7aeb77530df5dcd143e38c4c75c64ab1a"
+              }
+            }
+          },
+          "evidence": {
+            "pattern": "journal-sink",
+            "state": "WRITTEN",
+            "anchor": "sink:written"
+          },
+          "timing": {
+            "startMs": 1798443844745,
+            "endMs": 1798443844745
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "id": "cast-oracle",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run algorithms/oracle.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 158,
+      "stdout": "{\n  \"verdict\": \"PASS\",\n  \"results\": {\n    \"calc\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"result\": 42,\n        \"value\": 42,\n        \"default\": 42\n      },\n      \"evidence\": {\n        \"pattern\": \"math-eval\",\n        \"state\": \"EVALLED\",\n        \"anchor\": \"calc:eval VERIFY-ON-INSTALL\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844900,\n        \"endMs\": 1798443844902\n      }\n    },\n    \"check\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"gate.check\": true,\n        \"gate\": true,\n        \"default\": {\n          \"gate.check\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"check:1\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844902,\n        \"endMs\": 1798443844903\n      }\n    },\n    \"sink\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"written\": {\n          \"gate.check\": true,\n          \"gate\": true\n        },\n        \"row\": {\n          \"seq\": 0,\n          \"ts\": 1798443844904,\n          \"run\": \"wf-1798443844889-h3dz4a\",\n          \"node\": \"sink\",\n          \"kind\": \"verdict\",\n          \"verdict\": \"PASS\",\n          \"evidence\": {\n            \"pattern\": \"journal-sink\",\n            \"state\": \"WRITTEN\",\n            \"anchor\": \"sink:1\"\n          },\n          \"source\": \"workflow/oracle/sink\",\n          \"prev\": \"genesis\",\n          \"self\": \"bd014f329ac4611b781db7f0ec239ad62f83520f94de193d0f9ae322c7d1751f\"\n        },\n        \"default\": {\n          \"written\": {\n            \"gate.check\": true,\n            \"gate\": true\n          },\n          \"row\": {\n            \"seq\": 0,\n            \"ts\": 1798443844904,\n            \"run\": \"wf-1798443844889-h3dz4a\",\n            \"node\": \"sink\",\n            \"kind\": \"verdict\",\n            \"verdict\": \"PASS\",\n            \"evidence\": {\n              \"pattern\": \"journal-sink\",\n              \"state\": \"WRITTEN\",\n              \"anchor\": \"sink:1\"\n            },\n            \"source\": \"workflow/oracle/sink\",\n            \"prev\": \"genesis\",\n            \"self\": \"bd014f329ac4611b781db7f0ec239ad62f83520f94de193d0f9ae322c7d1751f\"\n          }\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443844903,\n        \"endMs\": 1798443844904\n      }\n    }\n  },\n  \"batches\": [\n    [\n      \"calc\"\n    ],\n    [\n      \"check\"\n    ],\n    [\n      \"sink\"\n    ]\n  ],\n  \"rows\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443844900,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"calc\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/oracle/calc\",\n      \"prev\": \"genesis\",\n      \"self\": \"5e5edae5fbf6024d9ce89004850a3f37dd850080818c78a7268765dee5636d9d\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443844902,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"calc\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"math-eval\",\n        \"state\": \"EVALLED\",\n        \"anchor\": \"calc:eval VERIFY-ON-INSTALL\"\n      },\n      \"source\": \"workflow/oracle/calc\",\n      \"prev\": \"5e5edae5fbf6024d9ce89004850a3f37dd850080818c78a7268765dee5636d9d\",\n      \"self\": \"51b9d29eef4e4385bb21413a5b89390201f34757a6f84ae890690b58a99d2e17\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443844902,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"check\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/oracle/check\",\n      \"prev\": \"51b9d29eef4e4385bb21413a5b89390201f34757a6f84ae890690b58a99d2e17\",\n      \"self\": \"ff6e750299a7c99302c2da62f083169fbd892b2b27407aebb722106d67962c45\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443844903,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"check\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"check:1\"\n      },\n      \"source\": \"workflow/oracle/check\",\n      \"prev\": \"ff6e750299a7c99302c2da62f083169fbd892b2b27407aebb722106d67962c45\",\n      \"self\": \"00e0cf28e3095a0b11ae4d88a308737a96e1c9127b45fad3996dc12a2acfd12b\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443844903,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/oracle/sink\",\n      \"prev\": \"00e0cf28e3095a0b11ae4d88a308737a96e1c9127b45fad3996dc12a2acfd12b\",\n      \"self\": \"15b5a4aff36839f0d2febfe4ffee87d24739d3eda6d2d34abf7024a17ced096e\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443844904,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/oracle/sink\",\n      \"prev\": \"15b5a4aff36839f0d2febfe4ffee87d24739d3eda6d2d34abf7024a17ced096e\",\n      \"self\": \"1f9873ff09a62284fed5412fd80188bfadc59851e43d5d56e054fb4cc6555b13\"\n    }\n  ],\n  \"journal\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443844900,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"calc\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/oracle/calc\",\n      \"prev\": \"genesis\",\n      \"self\": \"5e5edae5fbf6024d9ce89004850a3f37dd850080818c78a7268765dee5636d9d\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443844902,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"calc\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"math-eval\",\n        \"state\": \"EVALLED\",\n        \"anchor\": \"calc:eval VERIFY-ON-INSTALL\"\n      },\n      \"source\": \"workflow/oracle/calc\",\n      \"prev\": \"5e5edae5fbf6024d9ce89004850a3f37dd850080818c78a7268765dee5636d9d\",\n      \"self\": \"51b9d29eef4e4385bb21413a5b89390201f34757a6f84ae890690b58a99d2e17\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443844902,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"check\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/oracle/check\",\n      \"prev\": \"51b9d29eef4e4385bb21413a5b89390201f34757a6f84ae890690b58a99d2e17\",\n      \"self\": \"ff6e750299a7c99302c2da62f083169fbd892b2b27407aebb722106d67962c45\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443844903,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"check\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"check:1\"\n      },\n      \"source\": \"workflow/oracle/check\",\n      \"prev\": \"ff6e750299a7c99302c2da62f083169fbd892b2b27407aebb722106d67962c45\",\n      \"self\": \"00e0cf28e3095a0b11ae4d88a308737a96e1c9127b45fad3996dc12a2acfd12b\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443844903,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/oracle/sink\",\n      \"prev\": \"00e0cf28e3095a0b11ae4d88a308737a96e1c9127b45fad3996dc12a2acfd12b\",\n      \"self\": \"15b5a4aff36839f0d2febfe4ffee87d24739d3eda6d2d34abf7024a17ced096e\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443844904,\n      \"run\": \"wf-1798443844889-h3dz4a\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/oracle/sink\",\n      \"prev\": \"15b5a4aff36839f0d2febfe4ffee87d24739d3eda6d2d34abf7024a17ced096e\",\n      \"self\": \"1f9873ff09a62284fed5412fd80188bfadc59851e43d5d56e054fb4cc6555b13\"\n    }\n  ]\n}\n",
+      "stderr": "",
+      "verdict": "PASS",
+      "batches": [
+        [
+          "calc"
+        ],
+        [
+          "check"
+        ],
+        [
+          "sink"
+        ]
+      ],
+      "results": {
+        "calc": {
+          "verdict": "PASS",
+          "outputs": {
+            "result": 42,
+            "value": 42,
+            "default": 42
+          },
+          "evidence": {
+            "pattern": "math-eval",
+            "state": "EVALLED",
+            "anchor": "calc:eval VERIFY-ON-INSTALL"
+          },
+          "timing": {
+            "startMs": 1798443844900,
+            "endMs": 1798443844902
+          }
+        },
+        "check": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.check": true,
+            "gate": true,
+            "default": {
+              "gate.check": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "check:1"
+          },
+          "timing": {
+            "startMs": 1798443844902,
+            "endMs": 1798443844903
+          }
+        },
+        "sink": {
+          "verdict": "PASS",
+          "outputs": {
+            "written": {
+              "gate.check": true,
+              "gate": true
+            },
+            "row": {
+              "seq": 0,
+              "ts": 1798443844904,
+              "run": "wf-1798443844889-h3dz4a",
+              "node": "sink",
+              "kind": "verdict",
+              "verdict": "PASS",
+              "evidence": {
+                "pattern": "journal-sink",
+                "state": "WRITTEN",
+                "anchor": "sink:1"
+              },
+              "source": "workflow/oracle/sink",
+              "prev": "genesis",
+              "self": "bd014f329ac4611b781db7f0ec239ad62f83520f94de193d0f9ae322c7d1751f"
+            },
+            "default": {
+              "written": {
+                "gate.check": true,
+                "gate": true
+              },
+              "row": {
+                "seq": 0,
+                "ts": 1798443844904,
+                "run": "wf-1798443844889-h3dz4a",
+                "node": "sink",
+                "kind": "verdict",
+                "verdict": "PASS",
+                "evidence": {
+                  "pattern": "journal-sink",
+                  "state": "WRITTEN",
+                  "anchor": "sink:1"
+                },
+                "source": "workflow/oracle/sink",
+                "prev": "genesis",
+                "self": "bd014f329ac4611b781db7f0ec239ad62f83520f94de193d0f9ae322c7d1751f"
+              }
+            }
+          },
+          "evidence": {
+            "pattern": "journal-sink",
+            "state": "WRITTEN",
+            "anchor": "sink:written"
+          },
+          "timing": {
+            "startMs": 1798443844903,
+            "endMs": 1798443844904
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "id": "emit-scope-check",
+      "cmd": "$HOME/.bun/bin/bun run kernels/kernel-builder/emit.ts kernels/kernel-builder/fixtures/scope-check.spec.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 110,
+      "stdout": "{\"$schema\":\"trident-workflow-v1\",\"meta\":{\"name\":\"scope-check\",\"tier\":1,\"description\":\"Scope-creep guard: refuses when operation outputs leave the authorized set.\",\"kernelKind\":\"tier1-machine\",\"caps\":[\"Shell\",\"Fs\"]},\"nodes\":[{\"id\":\"seed\",\"type\":\"gate\"},{\"id\":\"scope\",\"type\":\"math-eval\",\"config\":{\"inputVars\":[\"outputs\"],\"env\":{\"outputs\":[\"src/auth/login.ts\",\"src/auth/session.ts\"],\"authorized\":[\"src/auth/login.ts\",\"src/auth/session.ts\",\"src/api/router.ts\"]},\"expr\":{\"_tag\":\"subset\",\"left\":{\"_tag\":\"var\",\"name\":\"outputs\"},\"right\":{\"_tag\":\"var\",\"name\":\"authorized\"}}}},{\"id\":\"assert-scope\",\"type\":\"gate\",\"config\":{\"asserts\":[{\"path\":\"$.result\",\"op\":\"eq\",\"value\":true}]}},{\"id\":\"receipt\",\"type\":\"triplet-writer\",\"config\":{\"triplet\":{\"pattern\":\"scopecheck.enforced\",\"state\":\"PASS\",\"anchor\":\"scope-check:d4-native\"}}},{\"id\":\"sink\",\"type\":\"journal-sink\"}],\"edges\":[{\"from\":\"seed\",\"to\":\"scope\",\"via\":\"seed\"},{\"from\":\"scope\",\"to\":\"assert-scope\",\"via\":\"result\"},{\"from\":\"assert-scope\",\"to\":\"receipt\",\"via\":\"gate\"},{\"from\":\"receipt\",\"to\":\"sink\",\"via\":\"data\"}],\"vars\":{}}",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "emit-event-bus",
+      "cmd": "$HOME/.bun/bin/bun run kernels/kernel-builder/emit.ts kernels/kernel-builder/fixtures/event-bus.spec.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 109,
+      "stdout": "{\"$schema\":\"trident-workflow-v1\",\"meta\":{\"name\":\"event-bus\",\"tier\":1,\"description\":\"LASME backplane: admit a typed event, write a bus triplet, seal the journal.\",\"kernelKind\":\"tier1-machine\",\"caps\":[\"Shell\",\"Fs\"]},\"nodes\":[{\"id\":\"seed\",\"type\":\"gate\"},{\"id\":\"receipt\",\"type\":\"triplet-writer\",\"config\":{\"triplet\":{\"pattern\":\"bus.event.admitted\",\"state\":\"PASS\",\"anchor\":\"event-bus:1\"}}},{\"id\":\"sink\",\"type\":\"journal-sink\"}],\"edges\":[{\"from\":\"seed\",\"to\":\"receipt\",\"via\":\"seed\"},{\"from\":\"receipt\",\"to\":\"sink\",\"via\":\"data\"}],\"vars\":{\"event\":\"bash.tool.after\"}}",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "born-scope-check",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run kernels/scope-check/workflow.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 145,
+      "stdout": "{\n  \"verdict\": \"PASS\",\n  \"results\": {\n    \"seed\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"gate.seed\": true,\n        \"gate\": true,\n        \"default\": {\n          \"gate.seed\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845265,\n        \"endMs\": 1798443845266\n      }\n    },\n    \"scope\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"result\": true,\n        \"value\": true,\n        \"default\": true\n      },\n      \"evidence\": {\n        \"pattern\": \"math-eval\",\n        \"state\": \"EVALLED\",\n        \"anchor\": \"scope:eval VERIFY-ON-INSTALL\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845266,\n        \"endMs\": 1798443845268\n      }\n    },\n    \"assert-scope\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"gate.assert-scope\": true,\n        \"gate\": true,\n        \"default\": {\n          \"gate.assert-scope\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"assert-scope:1\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845268,\n        \"endMs\": 1798443845268\n      }\n    },\n    \"receipt\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"triplet\": {\n          \"pattern\": \"scopecheck.enforced\",\n          \"state\": \"PASS\",\n          \"anchor\": \"scope-check:d4-native\"\n        },\n        \"default\": {\n          \"pattern\": \"scopecheck.enforced\",\n          \"state\": \"PASS\",\n          \"anchor\": \"scope-check:d4-native\"\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"scopecheck.enforced\",\n        \"state\": \"PASS\",\n        \"anchor\": \"scope-check:d4-native\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845268,\n        \"endMs\": 1798443845269\n      }\n    },\n    \"sink\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"written\": {\n          \"pattern\": \"scopecheck.enforced\",\n          \"state\": \"PASS\",\n          \"anchor\": \"scope-check:d4-native\"\n        },\n        \"row\": {\n          \"seq\": 1,\n          \"ts\": 1798443845270,\n          \"run\": \"wf-1798443845254-4xemfn\",\n          \"node\": \"sink\",\n          \"kind\": \"verdict\",\n          \"verdict\": \"PASS\",\n          \"evidence\": {\n            \"pattern\": \"journal-sink\",\n            \"state\": \"WRITTEN\",\n            \"anchor\": \"sink:1\"\n          },\n          \"source\": \"workflow/scope-check/sink\",\n          \"prev\": \"3f878b3e895c5607de9131d9a71ba4467e087a066b117964b9abdf1e4ae665c1\",\n          \"self\": \"3a6a486341e7a1af42e09a88da0b10ee97b02b986e635ff9a188ac0e4ac0a7de\"\n        },\n        \"default\": {\n          \"written\": {\n            \"pattern\": \"scopecheck.enforced\",\n            \"state\": \"PASS\",\n            \"anchor\": \"scope-check:d4-native\"\n          },\n          \"row\": {\n            \"seq\": 1,\n            \"ts\": 1798443845270,\n            \"run\": \"wf-1798443845254-4xemfn\",\n            \"node\": \"sink\",\n            \"kind\": \"verdict\",\n            \"verdict\": \"PASS\",\n            \"evidence\": {\n              \"pattern\": \"journal-sink\",\n              \"state\": \"WRITTEN\",\n              \"anchor\": \"sink:1\"\n            },\n            \"source\": \"workflow/scope-check/sink\",\n            \"prev\": \"3f878b3e895c5607de9131d9a71ba4467e087a066b117964b9abdf1e4ae665c1\",\n            \"self\": \"3a6a486341e7a1af42e09a88da0b10ee97b02b986e635ff9a188ac0e4ac0a7de\"\n          }\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845269,\n        \"endMs\": 1798443845270\n      }\n    }\n  },\n  \"batches\": [\n    [\n      \"seed\"\n    ],\n    [\n      \"scope\"\n    ],\n    [\n      \"assert-scope\"\n    ],\n    [\n      \"receipt\"\n    ],\n    [\n      \"sink\"\n    ]\n  ],\n  \"rows\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443845265,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"seed\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/seed\",\n      \"prev\": \"genesis\",\n      \"self\": \"004b5eaa5263953fcf5ee2e7b5c37ebe3dbdb5aab83cd01ad456bd36952e80d4\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443845266,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"seed\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"source\": \"workflow/scope-check/seed\",\n      \"prev\": \"004b5eaa5263953fcf5ee2e7b5c37ebe3dbdb5aab83cd01ad456bd36952e80d4\",\n      \"self\": \"198e15bb1211e33da328ad9a0c34c7591e8e23ee2a42be71b4301d5dbe6d525e\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443845266,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"scope\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/scope\",\n      \"prev\": \"198e15bb1211e33da328ad9a0c34c7591e8e23ee2a42be71b4301d5dbe6d525e\",\n      \"self\": \"fc061622fc2fc68f9fecc1182f87a06f89a0dddd02c6f1662d903ebdbf401e30\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"scope\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"math-eval\",\n        \"state\": \"EVALLED\",\n        \"anchor\": \"scope:eval VERIFY-ON-INSTALL\"\n      },\n      \"source\": \"workflow/scope-check/scope\",\n      \"prev\": \"fc061622fc2fc68f9fecc1182f87a06f89a0dddd02c6f1662d903ebdbf401e30\",\n      \"self\": \"973db33fbdeb57e97f2adeb0ce6de9e99dfd407a7f82d5f8b464c901de422f3a\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"assert-scope\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/assert-scope\",\n      \"prev\": \"973db33fbdeb57e97f2adeb0ce6de9e99dfd407a7f82d5f8b464c901de422f3a\",\n      \"self\": \"11a43a9d82be8c6e63417583a9dbd90c9c085a19830ac00cfe81a77f606cd504\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"assert-scope\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"assert-scope:1\"\n      },\n      \"source\": \"workflow/scope-check/assert-scope\",\n      \"prev\": \"11a43a9d82be8c6e63417583a9dbd90c9c085a19830ac00cfe81a77f606cd504\",\n      \"self\": \"9af5de058122937bc42e9298abd2ecec55089769a0b5b205c78814ace7f6bc9d\"\n    },\n    {\n      \"seq\": 6,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"receipt\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/receipt\",\n      \"prev\": \"9af5de058122937bc42e9298abd2ecec55089769a0b5b205c78814ace7f6bc9d\",\n      \"self\": \"0837b2c8211e3b1c5452714b240868b9307e4debbfbc6db2d90f114fee3a75b8\"\n    },\n    {\n      \"seq\": 7,\n      \"ts\": 1798443845269,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"receipt\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"scopecheck.enforced\",\n        \"state\": \"PASS\",\n        \"anchor\": \"scope-check:d4-native\"\n      },\n      \"source\": \"workflow/scope-check/receipt\",\n      \"prev\": \"0837b2c8211e3b1c5452714b240868b9307e4debbfbc6db2d90f114fee3a75b8\",\n      \"self\": \"6f08196a04193f01e1b6a44ff0029c1310b1cbadd0c62f6ce133fb2355154025\"\n    },\n    {\n      \"seq\": 8,\n      \"ts\": 1798443845269,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/sink\",\n      \"prev\": \"6f08196a04193f01e1b6a44ff0029c1310b1cbadd0c62f6ce133fb2355154025\",\n      \"self\": \"32b6b36af2927b56545a02b34dadc58069d8d5845236c905b8c255d194076c6d\"\n    },\n    {\n      \"seq\": 9,\n      \"ts\": 1798443845270,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/scope-check/sink\",\n      \"prev\": \"32b6b36af2927b56545a02b34dadc58069d8d5845236c905b8c255d194076c6d\",\n      \"self\": \"d28ed267a8414f0961ee0fdfc744152b156737930b775f9b4a48a4262d44fa13\"\n    }\n  ],\n  \"journal\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443845265,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"seed\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/seed\",\n      \"prev\": \"genesis\",\n      \"self\": \"004b5eaa5263953fcf5ee2e7b5c37ebe3dbdb5aab83cd01ad456bd36952e80d4\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443845266,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"seed\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"source\": \"workflow/scope-check/seed\",\n      \"prev\": \"004b5eaa5263953fcf5ee2e7b5c37ebe3dbdb5aab83cd01ad456bd36952e80d4\",\n      \"self\": \"198e15bb1211e33da328ad9a0c34c7591e8e23ee2a42be71b4301d5dbe6d525e\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443845266,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"scope\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/scope\",\n      \"prev\": \"198e15bb1211e33da328ad9a0c34c7591e8e23ee2a42be71b4301d5dbe6d525e\",\n      \"self\": \"fc061622fc2fc68f9fecc1182f87a06f89a0dddd02c6f1662d903ebdbf401e30\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"scope\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"math-eval\",\n        \"state\": \"EVALLED\",\n        \"anchor\": \"scope:eval VERIFY-ON-INSTALL\"\n      },\n      \"source\": \"workflow/scope-check/scope\",\n      \"prev\": \"fc061622fc2fc68f9fecc1182f87a06f89a0dddd02c6f1662d903ebdbf401e30\",\n      \"self\": \"973db33fbdeb57e97f2adeb0ce6de9e99dfd407a7f82d5f8b464c901de422f3a\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"assert-scope\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/assert-scope\",\n      \"prev\": \"973db33fbdeb57e97f2adeb0ce6de9e99dfd407a7f82d5f8b464c901de422f3a\",\n      \"self\": \"11a43a9d82be8c6e63417583a9dbd90c9c085a19830ac00cfe81a77f606cd504\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"assert-scope\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"assert-scope:1\"\n      },\n      \"source\": \"workflow/scope-check/assert-scope\",\n      \"prev\": \"11a43a9d82be8c6e63417583a9dbd90c9c085a19830ac00cfe81a77f606cd504\",\n      \"self\": \"9af5de058122937bc42e9298abd2ecec55089769a0b5b205c78814ace7f6bc9d\"\n    },\n    {\n      \"seq\": 6,\n      \"ts\": 1798443845268,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"receipt\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/receipt\",\n      \"prev\": \"9af5de058122937bc42e9298abd2ecec55089769a0b5b205c78814ace7f6bc9d\",\n      \"self\": \"0837b2c8211e3b1c5452714b240868b9307e4debbfbc6db2d90f114fee3a75b8\"\n    },\n    {\n      \"seq\": 7,\n      \"ts\": 1798443845269,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"receipt\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"scopecheck.enforced\",\n        \"state\": \"PASS\",\n        \"anchor\": \"scope-check:d4-native\"\n      },\n      \"source\": \"workflow/scope-check/receipt\",\n      \"prev\": \"0837b2c8211e3b1c5452714b240868b9307e4debbfbc6db2d90f114fee3a75b8\",\n      \"self\": \"6f08196a04193f01e1b6a44ff0029c1310b1cbadd0c62f6ce133fb2355154025\"\n    },\n    {\n      \"seq\": 8,\n      \"ts\": 1798443845269,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/scope-check/sink\",\n      \"prev\": \"6f08196a04193f01e1b6a44ff0029c1310b1cbadd0c62f6ce133fb2355154025\",\n      \"self\": \"32b6b36af2927b56545a02b34dadc58069d8d5845236c905b8c255d194076c6d\"\n    },\n    {\n      \"seq\": 9,\n      \"ts\": 1798443845270,\n      \"run\": \"wf-1798443845254-4xemfn\",\n      \"node\": \"sink\",\n      \"kind\": \"ver",
+      "stderr": "",
+      "verdict": "PASS",
+      "batches": [
+        [
+          "seed"
+        ],
+        [
+          "scope"
+        ],
+        [
+          "assert-scope"
+        ],
+        [
+          "receipt"
+        ],
+        [
+          "sink"
+        ]
+      ],
+      "results": {
+        "seed": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.seed": true,
+            "gate": true,
+            "default": {
+              "gate.seed": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "seed:0"
+          },
+          "timing": {
+            "startMs": 1798443845265,
+            "endMs": 1798443845266
+          }
+        },
+        "scope": {
+          "verdict": "PASS",
+          "outputs": {
+            "result": true,
+            "value": true,
+            "default": true
+          },
+          "evidence": {
+            "pattern": "math-eval",
+            "state": "EVALLED",
+            "anchor": "scope:eval VERIFY-ON-INSTALL"
+          },
+          "timing": {
+            "startMs": 1798443845266,
+            "endMs": 1798443845268
+          }
+        },
+        "assert-scope": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.assert-scope": true,
+            "gate": true,
+            "default": {
+              "gate.assert-scope": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "assert-scope:1"
+          },
+          "timing": {
+            "startMs": 1798443845268,
+            "endMs": 1798443845268
+          }
+        },
+        "receipt": {
+          "verdict": "PASS",
+          "outputs": {
+            "triplet": {
+              "pattern": "scopecheck.enforced",
+              "state": "PASS",
+              "anchor": "scope-check:d4-native"
+            },
+            "default": {
+              "pattern": "scopecheck.enforced",
+              "state": "PASS",
+              "anchor": "scope-check:d4-native"
+            }
+          },
+          "evidence": {
+            "pattern": "scopecheck.enforced",
+            "state": "PASS",
+            "anchor": "scope-check:d4-native"
+          },
+          "timing": {
+            "startMs": 1798443845268,
+            "endMs": 1798443845269
+          }
+        },
+        "sink": {
+          "verdict": "PASS",
+          "outputs": {
+            "written": {
+              "pattern": "scopecheck.enforced",
+              "state": "PASS",
+              "anchor": "scope-check:d4-native"
+            },
+            "row": {
+              "seq": 1,
+              "ts": 1798443845270,
+              "run": "wf-1798443845254-4xemfn",
+              "node": "sink",
+              "kind": "verdict",
+              "verdict": "PASS",
+              "evidence": {
+                "pattern": "journal-sink",
+                "state": "WRITTEN",
+                "anchor": "sink:1"
+              },
+              "source": "workflow/scope-check/sink",
+              "prev": "3f878b3e895c5607de9131d9a71ba4467e087a066b117964b9abdf1e4ae665c1",
+              "self": "3a6a486341e7a1af42e09a88da0b10ee97b02b986e635ff9a188ac0e4ac0a7de"
+            },
+            "default": {
+              "written": {
+                "pattern": "scopecheck.enforced",
+                "state": "PASS",
+                "anchor": "scope-check:d4-native"
+              },
+              "row": {
+                "seq": 1,
+                "ts": 1798443845270,
+                "run": "wf-1798443845254-4xemfn",
+                "node": "sink",
+                "kind": "verdict",
+                "verdict": "PASS",
+                "evidence": {
+                  "pattern": "journal-sink",
+                  "state": "WRITTEN",
+                  "anchor": "sink:1"
+                },
+                "source": "workflow/scope-check/sink",
+                "prev": "3f878b3e895c5607de9131d9a71ba4467e087a066b117964b9abdf1e4ae665c1",
+                "self": "3a6a486341e7a1af42e09a88da0b10ee97b02b986e635ff9a188ac0e4ac0a7de"
+              }
+            }
+          },
+          "evidence": {
+            "pattern": "journal-sink",
+            "state": "WRITTEN",
+            "anchor": "sink:written"
+          },
+          "timing": {
+            "startMs": 1798443845269,
+            "endMs": 1798443845270
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "id": "born-scope-check-proof",
+      "cmd": "$HOME/.bun/bin/bun run kernels/scope-check/proof.ts",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 147,
+      "stdout": "| name | expected | observed | verdict |\n|---|---|---|---|\n| pinout.schema.ts | valid schema exports | tier1-machine | PASS |\n| pinout.driver.ts | valid driver exports | cli | PASS |\n| pinout.circuit.json | components=5,nets=4,erc=0 | components=5,nets=4 | PASS |\n| pinout.effect-program.ts | program() PASS | true | PASS |\n| pinout.aether-machine.ts | kernel=scope-check | scope-check | PASS |\n| fixture.golden.verdict | PASS | PASS | PASS |\n| fixture.golden.chain | verified | true | PASS |\n| fixture.golden.no-invoke-lie | false | false | PASS |\n| fixture.creep.verdict | FAIL | FAIL | PASS |\n| fixture.creep.chain | verified | true | PASS |\n| fixture.creep.no-invoke-lie | false | false | PASS |\n\nTOTAL: 11 rows, 11 PASS, 0 FAIL\n",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "born-event-bus",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run kernels/event-bus/workflow.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 151,
+      "stdout": "{\n  \"verdict\": \"PASS\",\n  \"results\": {\n    \"seed\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"gate.seed\": true,\n        \"gate\": true,\n        \"default\": {\n          \"gate.seed\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845563,\n        \"endMs\": 1798443845564\n      }\n    },\n    \"receipt\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"triplet\": {\n          \"pattern\": \"bus.event.admitted\",\n          \"state\": \"PASS\",\n          \"anchor\": \"event-bus:1\"\n        },\n        \"default\": {\n          \"pattern\": \"bus.event.admitted\",\n          \"state\": \"PASS\",\n          \"anchor\": \"event-bus:1\"\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"bus.event.admitted\",\n        \"state\": \"PASS\",\n        \"anchor\": \"event-bus:1\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845564,\n        \"endMs\": 1798443845565\n      }\n    },\n    \"sink\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"written\": {\n          \"pattern\": \"bus.event.admitted\",\n          \"state\": \"PASS\",\n          \"anchor\": \"event-bus:1\"\n        },\n        \"row\": {\n          \"seq\": 1,\n          \"ts\": 1798443845566,\n          \"run\": \"wf-1798443845552-azt8al\",\n          \"node\": \"sink\",\n          \"kind\": \"verdict\",\n          \"verdict\": \"PASS\",\n          \"evidence\": {\n            \"pattern\": \"journal-sink\",\n            \"state\": \"WRITTEN\",\n            \"anchor\": \"sink:1\"\n          },\n          \"source\": \"workflow/event-bus/sink\",\n          \"prev\": \"693274c6d4bd3db62c09cf646eba1b7cc8e3fc57d404d3b778dbb9d0ad2bdfee\",\n          \"self\": \"3593dcbca76a592ecfe0b59c20f28641ae0f754010eb97cfdb502e7cb15015af\"\n        },\n        \"default\": {\n          \"written\": {\n            \"pattern\": \"bus.event.admitted\",\n            \"state\": \"PASS\",\n            \"anchor\": \"event-bus:1\"\n          },\n          \"row\": {\n            \"seq\": 1,\n            \"ts\": 1798443845566,\n            \"run\": \"wf-1798443845552-azt8al\",\n            \"node\": \"sink\",\n            \"kind\": \"verdict\",\n            \"verdict\": \"PASS\",\n            \"evidence\": {\n              \"pattern\": \"journal-sink\",\n              \"state\": \"WRITTEN\",\n              \"anchor\": \"sink:1\"\n            },\n            \"source\": \"workflow/event-bus/sink\",\n            \"prev\": \"693274c6d4bd3db62c09cf646eba1b7cc8e3fc57d404d3b778dbb9d0ad2bdfee\",\n            \"self\": \"3593dcbca76a592ecfe0b59c20f28641ae0f754010eb97cfdb502e7cb15015af\"\n          }\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845566,\n        \"endMs\": 1798443845566\n      }\n    }\n  },\n  \"batches\": [\n    [\n      \"seed\"\n    ],\n    [\n      \"receipt\"\n    ],\n    [\n      \"sink\"\n    ]\n  ],\n  \"rows\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443845563,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"seed\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/event-bus/seed\",\n      \"prev\": \"genesis\",\n      \"self\": \"460543104fc3c73dee3a762fdd0fa4613030b9125b1fe38b74151056e528d525\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443845564,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"seed\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"source\": \"workflow/event-bus/seed\",\n      \"prev\": \"460543104fc3c73dee3a762fdd0fa4613030b9125b1fe38b74151056e528d525\",\n      \"self\": \"1b46ff5861a731a110192ae3701baa602406fbad71fc03b5d519ca00f43f69d6\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443845564,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"receipt\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/event-bus/receipt\",\n      \"prev\": \"1b46ff5861a731a110192ae3701baa602406fbad71fc03b5d519ca00f43f69d6\",\n      \"self\": \"6d176ea967f07a632a28295de2d69b1e56fc5cca436ebae59f47c70785f6e028\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443845565,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"receipt\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"bus.event.admitted\",\n        \"state\": \"PASS\",\n        \"anchor\": \"event-bus:1\"\n      },\n      \"source\": \"workflow/event-bus/receipt\",\n      \"prev\": \"6d176ea967f07a632a28295de2d69b1e56fc5cca436ebae59f47c70785f6e028\",\n      \"self\": \"f173c5cf232443868443605ab434a6e2efe4d4a1739ff9c596d8c33e081d44d2\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443845566,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/event-bus/sink\",\n      \"prev\": \"f173c5cf232443868443605ab434a6e2efe4d4a1739ff9c596d8c33e081d44d2\",\n      \"self\": \"ac2c9b1a1ffd569519aca468c3606d260dece47ec1accfb1a916542ec792002b\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443845566,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/event-bus/sink\",\n      \"prev\": \"ac2c9b1a1ffd569519aca468c3606d260dece47ec1accfb1a916542ec792002b\",\n      \"self\": \"d68044db66a9f23d5f555d58da41a391110145357b8876268db6f290e202cd35\"\n    }\n  ],\n  \"journal\": [\n    {\n      \"seq\": 0,\n      \"ts\": 1798443845563,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"seed\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/event-bus/seed\",\n      \"prev\": \"genesis\",\n      \"self\": \"460543104fc3c73dee3a762fdd0fa4613030b9125b1fe38b74151056e528d525\"\n    },\n    {\n      \"seq\": 1,\n      \"ts\": 1798443845564,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"seed\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"source\": \"workflow/event-bus/seed\",\n      \"prev\": \"460543104fc3c73dee3a762fdd0fa4613030b9125b1fe38b74151056e528d525\",\n      \"self\": \"1b46ff5861a731a110192ae3701baa602406fbad71fc03b5d519ca00f43f69d6\"\n    },\n    {\n      \"seq\": 2,\n      \"ts\": 1798443845564,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"receipt\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/event-bus/receipt\",\n      \"prev\": \"1b46ff5861a731a110192ae3701baa602406fbad71fc03b5d519ca00f43f69d6\",\n      \"self\": \"6d176ea967f07a632a28295de2d69b1e56fc5cca436ebae59f47c70785f6e028\"\n    },\n    {\n      \"seq\": 3,\n      \"ts\": 1798443845565,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"receipt\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"bus.event.admitted\",\n        \"state\": \"PASS\",\n        \"anchor\": \"event-bus:1\"\n      },\n      \"source\": \"workflow/event-bus/receipt\",\n      \"prev\": \"6d176ea967f07a632a28295de2d69b1e56fc5cca436ebae59f47c70785f6e028\",\n      \"self\": \"f173c5cf232443868443605ab434a6e2efe4d4a1739ff9c596d8c33e081d44d2\"\n    },\n    {\n      \"seq\": 4,\n      \"ts\": 1798443845566,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"sink\",\n      \"kind\": \"invoke\",\n      \"source\": \"workflow/event-bus/sink\",\n      \"prev\": \"f173c5cf232443868443605ab434a6e2efe4d4a1739ff9c596d8c33e081d44d2\",\n      \"self\": \"ac2c9b1a1ffd569519aca468c3606d260dece47ec1accfb1a916542ec792002b\"\n    },\n    {\n      \"seq\": 5,\n      \"ts\": 1798443845566,\n      \"run\": \"wf-1798443845552-azt8al\",\n      \"node\": \"sink\",\n      \"kind\": \"verdict\",\n      \"verdict\": \"PASS\",\n      \"evidence\": {\n        \"pattern\": \"journal-sink\",\n        \"state\": \"WRITTEN\",\n        \"anchor\": \"sink:written\"\n      },\n      \"source\": \"workflow/event-bus/sink\",\n      \"prev\": \"ac2c9b1a1ffd569519aca468c3606d260dece47ec1accfb1a916542ec792002b\",\n      \"self\": \"d68044db66a9f23d5f555d58da41a391110145357b8876268db6f290e202cd35\"\n    }\n  ]\n}\n",
+      "stderr": "",
+      "verdict": "PASS",
+      "batches": [
+        [
+          "seed"
+        ],
+        [
+          "receipt"
+        ],
+        [
+          "sink"
+        ]
+      ],
+      "results": {
+        "seed": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.seed": true,
+            "gate": true,
+            "default": {
+              "gate.seed": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "seed:0"
+          },
+          "timing": {
+            "startMs": 1798443845563,
+            "endMs": 1798443845564
+          }
+        },
+        "receipt": {
+          "verdict": "PASS",
+          "outputs": {
+            "triplet": {
+              "pattern": "bus.event.admitted",
+              "state": "PASS",
+              "anchor": "event-bus:1"
+            },
+            "default": {
+              "pattern": "bus.event.admitted",
+              "state": "PASS",
+              "anchor": "event-bus:1"
+            }
+          },
+          "evidence": {
+            "pattern": "bus.event.admitted",
+            "state": "PASS",
+            "anchor": "event-bus:1"
+          },
+          "timing": {
+            "startMs": 1798443845564,
+            "endMs": 1798443845565
+          }
+        },
+        "sink": {
+          "verdict": "PASS",
+          "outputs": {
+            "written": {
+              "pattern": "bus.event.admitted",
+              "state": "PASS",
+              "anchor": "event-bus:1"
+            },
+            "row": {
+              "seq": 1,
+              "ts": 1798443845566,
+              "run": "wf-1798443845552-azt8al",
+              "node": "sink",
+              "kind": "verdict",
+              "verdict": "PASS",
+              "evidence": {
+                "pattern": "journal-sink",
+                "state": "WRITTEN",
+                "anchor": "sink:1"
+              },
+              "source": "workflow/event-bus/sink",
+              "prev": "693274c6d4bd3db62c09cf646eba1b7cc8e3fc57d404d3b778dbb9d0ad2bdfee",
+              "self": "3593dcbca76a592ecfe0b59c20f28641ae0f754010eb97cfdb502e7cb15015af"
+            },
+            "default": {
+              "written": {
+                "pattern": "bus.event.admitted",
+                "state": "PASS",
+                "anchor": "event-bus:1"
+              },
+              "row": {
+                "seq": 1,
+                "ts": 1798443845566,
+                "run": "wf-1798443845552-azt8al",
+                "node": "sink",
+                "kind": "verdict",
+                "verdict": "PASS",
+                "evidence": {
+                  "pattern": "journal-sink",
+                  "state": "WRITTEN",
+                  "anchor": "sink:1"
+                },
+                "source": "workflow/event-bus/sink",
+                "prev": "693274c6d4bd3db62c09cf646eba1b7cc8e3fc57d404d3b778dbb9d0ad2bdfee",
+                "self": "3593dcbca76a592ecfe0b59c20f28641ae0f754010eb97cfdb502e7cb15015af"
+              }
+            }
+          },
+          "evidence": {
+            "pattern": "journal-sink",
+            "state": "WRITTEN",
+            "anchor": "sink:written"
+          },
+          "timing": {
+            "startMs": 1798443845566,
+            "endMs": 1798443845566
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "id": "born-event-bus-proof",
+      "cmd": "$HOME/.bun/bin/bun run kernels/event-bus/proof.ts",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 147,
+      "stdout": "| name | expected | observed | verdict |\n|---|---|---|---|\n| pinout.schema.ts | valid schema exports | tier1-machine | PASS |\n| pinout.driver.ts | valid driver exports | cli | PASS |\n| pinout.circuit.json | components=3,nets=2,erc=0 | components=3,nets=2 | PASS |\n| pinout.effect-program.ts | program() PASS | true | PASS |\n| pinout.aether-machine.ts | kernel=event-bus | event-bus | PASS |\n| fixture.golden.verdict | PASS | PASS | PASS |\n| fixture.golden.chain | verified | true | PASS |\n| fixture.golden.no-invoke-lie | false | false | PASS |\n\nTOTAL: 8 rows, 8 PASS, 0 FAIL\n",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "master-card-e2e",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run kernels/kernel-builder/workflow.json",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 3435,
+      "stdout": "{\n  \"verdict\": \"PASS\",\n  \"results\": {\n    \"seed\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"gate.seed\": true,\n        \"gate\": true,\n        \"default\": {\n          \"gate.seed\": true,\n          \"gate\": true\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"gate.assert\",\n        \"state\": \"PASS\",\n        \"anchor\": \"seed:0\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845873,\n        \"endMs\": 1798443845874\n      }\n    },\n    \"emit\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"stdout\": \"{\\\"$schema\\\":\\\"trident-workflow-v1\\\",\\\"meta\\\":{\\\"name\\\":\\\"scope-check\\\",\\\"tier\\\":1,\\\"description\\\":\\\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\\\",\\\"kernelKind\\\":\\\"tier1-machine\\\",\\\"caps\\\":[\\\"Shell\\\",\\\"Fs\\\"]},\\\"nodes\\\":[{\\\"id\\\":\\\"seed\\\",\\\"type\\\":\\\"gate\\\"},{\\\"id\\\":\\\"scope\\\",\\\"type\\\":\\\"math-eval\\\",\\\"config\\\":{\\\"inputVars\\\":[\\\"outputs\\\"],\\\"env\\\":{\\\"outputs\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\"],\\\"authorized\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\",\\\"src/api/router.ts\\\"]},\\\"expr\\\":{\\\"_tag\\\":\\\"subset\\\",\\\"left\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"outputs\\\"},\\\"right\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"authorized\\\"}}}},{\\\"id\\\":\\\"assert-scope\\\",\\\"type\\\":\\\"gate\\\",\\\"config\\\":{\\\"asserts\\\":[{\\\"path\\\":\\\"$.result\\\",\\\"op\\\":\\\"eq\\\",\\\"value\\\":true}]}},{\\\"id\\\":\\\"receipt\\\",\\\"type\\\":\\\"triplet-writer\\\",\\\"config\\\":{\\\"triplet\\\":{\\\"pattern\\\":\\\"scopecheck.enforced\\\",\\\"state\\\":\\\"PASS\\\",\\\"anchor\\\":\\\"scope-check:d4-native\\\"}}},{\\\"id\\\":\\\"sink\\\",\\\"type\\\":\\\"journal-sink\\\"}],\\\"edges\\\":[{\\\"from\\\":\\\"seed\\\",\\\"to\\\":\\\"scope\\\",\\\"via\\\":\\\"seed\\\"},{\\\"from\\\":\\\"scope\\\",\\\"to\\\":\\\"assert-scope\\\",\\\"via\\\":\\\"result\\\"},{\\\"from\\\":\\\"assert-scope\\\",\\\"to\\\":\\\"receipt\\\",\\\"via\\\":\\\"gate\\\"},{\\\"from\\\":\\\"receipt\\\",\\\"to\\\":\\\"sink\\\",\\\"via\\\":\\\"data\\\"}],\\\"vars\\\":{}}\",\n        \"stderr\": \"\",\n        \"exitCode\": 0,\n        \"output\": \"{\\\"$schema\\\":\\\"trident-workflow-v1\\\",\\\"meta\\\":{\\\"name\\\":\\\"scope-check\\\",\\\"tier\\\":1,\\\"description\\\":\\\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\\\",\\\"kernelKind\\\":\\\"tier1-machine\\\",\\\"caps\\\":[\\\"Shell\\\",\\\"Fs\\\"]},\\\"nodes\\\":[{\\\"id\\\":\\\"seed\\\",\\\"type\\\":\\\"gate\\\"},{\\\"id\\\":\\\"scope\\\",\\\"type\\\":\\\"math-eval\\\",\\\"config\\\":{\\\"inputVars\\\":[\\\"outputs\\\"],\\\"env\\\":{\\\"outputs\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\"],\\\"authorized\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\",\\\"src/api/router.ts\\\"]},\\\"expr\\\":{\\\"_tag\\\":\\\"subset\\\",\\\"left\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"outputs\\\"},\\\"right\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"authorized\\\"}}}},{\\\"id\\\":\\\"assert-scope\\\",\\\"type\\\":\\\"gate\\\",\\\"config\\\":{\\\"asserts\\\":[{\\\"path\\\":\\\"$.result\\\",\\\"op\\\":\\\"eq\\\",\\\"value\\\":true}]}},{\\\"id\\\":\\\"receipt\\\",\\\"type\\\":\\\"triplet-writer\\\",\\\"config\\\":{\\\"triplet\\\":{\\\"pattern\\\":\\\"scopecheck.enforced\\\",\\\"state\\\":\\\"PASS\\\",\\\"anchor\\\":\\\"scope-check:d4-native\\\"}}},{\\\"id\\\":\\\"sink\\\",\\\"type\\\":\\\"journal-sink\\\"}],\\\"edges\\\":[{\\\"from\\\":\\\"seed\\\",\\\"to\\\":\\\"scope\\\",\\\"via\\\":\\\"seed\\\"},{\\\"from\\\":\\\"scope\\\",\\\"to\\\":\\\"assert-scope\\\",\\\"via\\\":\\\"result\\\"},{\\\"from\\\":\\\"assert-scope\\\",\\\"to\\\":\\\"receipt\\\",\\\"via\\\":\\\"gate\\\"},{\\\"from\\\":\\\"receipt\\\",\\\"to\\\":\\\"sink\\\",\\\"via\\\":\\\"data\\\"}],\\\"vars\\\":{}}\",\n        \"default\": {\n          \"stdout\": \"{\\\"$schema\\\":\\\"trident-workflow-v1\\\",\\\"meta\\\":{\\\"name\\\":\\\"scope-check\\\",\\\"tier\\\":1,\\\"description\\\":\\\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\\\",\\\"kernelKind\\\":\\\"tier1-machine\\\",\\\"caps\\\":[\\\"Shell\\\",\\\"Fs\\\"]},\\\"nodes\\\":[{\\\"id\\\":\\\"seed\\\",\\\"type\\\":\\\"gate\\\"},{\\\"id\\\":\\\"scope\\\",\\\"type\\\":\\\"math-eval\\\",\\\"config\\\":{\\\"inputVars\\\":[\\\"outputs\\\"],\\\"env\\\":{\\\"outputs\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\"],\\\"authorized\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\",\\\"src/api/router.ts\\\"]},\\\"expr\\\":{\\\"_tag\\\":\\\"subset\\\",\\\"left\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"outputs\\\"},\\\"right\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"authorized\\\"}}}},{\\\"id\\\":\\\"assert-scope\\\",\\\"type\\\":\\\"gate\\\",\\\"config\\\":{\\\"asserts\\\":[{\\\"path\\\":\\\"$.result\\\",\\\"op\\\":\\\"eq\\\",\\\"value\\\":true}]}},{\\\"id\\\":\\\"receipt\\\",\\\"type\\\":\\\"triplet-writer\\\",\\\"config\\\":{\\\"triplet\\\":{\\\"pattern\\\":\\\"scopecheck.enforced\\\",\\\"state\\\":\\\"PASS\\\",\\\"anchor\\\":\\\"scope-check:d4-native\\\"}}},{\\\"id\\\":\\\"sink\\\",\\\"type\\\":\\\"journal-sink\\\"}],\\\"edges\\\":[{\\\"from\\\":\\\"seed\\\",\\\"to\\\":\\\"scope\\\",\\\"via\\\":\\\"seed\\\"},{\\\"from\\\":\\\"scope\\\",\\\"to\\\":\\\"assert-scope\\\",\\\"via\\\":\\\"result\\\"},{\\\"from\\\":\\\"assert-scope\\\",\\\"to\\\":\\\"receipt\\\",\\\"via\\\":\\\"gate\\\"},{\\\"from\\\":\\\"receipt\\\",\\\"to\\\":\\\"sink\\\",\\\"via\\\":\\\"data\\\"}],\\\"vars\\\":{}}\",\n          \"stderr\": \"\",\n          \"exitCode\": 0,\n          \"output\": \"{\\\"$schema\\\":\\\"trident-workflow-v1\\\",\\\"meta\\\":{\\\"name\\\":\\\"scope-check\\\",\\\"tier\\\":1,\\\"description\\\":\\\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\\\",\\\"kernelKind\\\":\\\"tier1-machine\\\",\\\"caps\\\":[\\\"Shell\\\",\\\"Fs\\\"]},\\\"nodes\\\":[{\\\"id\\\":\\\"seed\\\",\\\"type\\\":\\\"gate\\\"},{\\\"id\\\":\\\"scope\\\",\\\"type\\\":\\\"math-eval\\\",\\\"config\\\":{\\\"inputVars\\\":[\\\"outputs\\\"],\\\"env\\\":{\\\"outputs\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\"],\\\"authorized\\\":[\\\"src/auth/login.ts\\\",\\\"src/auth/session.ts\\\",\\\"src/api/router.ts\\\"]},\\\"expr\\\":{\\\"_tag\\\":\\\"subset\\\",\\\"left\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"outputs\\\"},\\\"right\\\":{\\\"_tag\\\":\\\"var\\\",\\\"name\\\":\\\"authorized\\\"}}}},{\\\"id\\\":\\\"assert-scope\\\",\\\"type\\\":\\\"gate\\\",\\\"config\\\":{\\\"asserts\\\":[{\\\"path\\\":\\\"$.result\\\",\\\"op\\\":\\\"eq\\\",\\\"value\\\":true}]}},{\\\"id\\\":\\\"receipt\\\",\\\"type\\\":\\\"triplet-writer\\\",\\\"config\\\":{\\\"triplet\\\":{\\\"pattern\\\":\\\"scopecheck.enforced\\\",\\\"state\\\":\\\"PASS\\\",\\\"anchor\\\":\\\"scope-check:d4-native\\\"}}},{\\\"id\\\":\\\"sink\\\",\\\"type\\\":\\\"journal-sink\\\"}],\\\"edges\\\":[{\\\"from\\\":\\\"seed\\\",\\\"to\\\":\\\"scope\\\",\\\"via\\\":\\\"seed\\\"},{\\\"from\\\":\\\"scope\\\",\\\"to\\\":\\\"assert-scope\\\",\\\"via\\\":\\\"result\\\"},{\\\"from\\\":\\\"assert-scope\\\",\\\"to\\\":\\\"receipt\\\",\\\"via\\\":\\\"gate\\\"},{\\\"from\\\":\\\"receipt\\\",\\\"to\\\":\\\"sink\\\",\\\"via\\\":\\\"data\\\"}],\\\"vars\\\":{}}\"\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"shell-exec.exec\",\n        \"state\": \"PASS\",\n        \"anchor\": \"emit:bun run kernels/kernel-builder\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845875,\n        \"endMs\": 1798443845991\n      }\n    },\n    \"tsc-gate\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"stdout\": \"\",\n        \"stderr\": \"\",\n        \"exitCode\": 0,\n        \"output\": \"\",\n        \"default\": {\n          \"stdout\": \"\",\n          \"stderr\": \"\",\n          \"exitCode\": 0,\n          \"output\": \"\"\n        }\n      },\n      \"evidence\": {\n        \"pattern\": \"shell-exec.exec\",\n        \"state\": \"PASS\",\n        \"anchor\": \"tsc-gate:bunx tsc --noEmit\"\n      },\n      \"timing\": {\n        \"startMs\": 1798443845992,\n        \"endMs\": 1798443848973\n      }\n    },\n    \"validate\": {\n      \"verdict\": \"PASS\",\n      \"outputs\": {\n        \"summary\": {\n          \"results\": {\n            \"seed\": {\n              \"verdict\": \"PASS\",\n              \"outputs\": {\n                \"gate.seed\": true,\n                \"gate\": true,\n                \"default\": {\n                  \"gate.seed\": true,\n                  \"gate\": true\n                }\n              },\n              \"evidence\": {\n                \"pattern\": \"gate.assert\",\n                \"state\": \"PASS\",\n                \"anchor\": \"seed:0\"\n              },\n              \"timing\": {\n                \"startMs\": 1798443848975,\n                \"endMs\": 1798443848975\n              }\n            },\n            \"scope\": {\n              \"verdict\": \"PASS\",\n              \"outputs\": {\n                \"result\": true,\n                \"value\": true,\n                \"default\": true\n              },\n              \"evidence\": {\n                \"pattern\": \"math-eval\",\n                \"state\": \"EVALLED\",\n                \"anchor\": \"scope:eval VERIFY-ON-INSTALL\"\n              },\n              \"timing\": {\n                \"startMs\": 1798443848976,\n                \"endMs\": 1798443848977\n              }\n            },\n            \"assert-scope\": {\n              \"verdict\": \"PASS\",\n              \"outputs\": {\n                \"gate.assert-scope\": true,\n                \"gate\": true,\n                \"default\": {\n                  \"gate.assert-scope\": true,\n                  \"gate\": true\n                }\n              },\n              \"evidence\": {\n                \"pattern\": \"gate.assert\",\n                \"state\": \"PASS\",\n                \"anchor\": \"assert-scope:1\"\n              },\n              \"timing\": {\n                \"startMs\": 1798443848977,\n                \"endMs\": 1798443848978\n              }\n            },\n            \"receipt\": {\n              \"verdict\": \"PASS\",\n              \"outputs\": {\n                \"triplet\": {\n                  \"pattern\": \"scopecheck.enforced\",\n                  \"state\": \"PASS\",\n                  \"anchor\": \"scope-check:d4-native\"\n                },\n                \"default\": {\n                  \"pattern\": \"scopecheck.enforced\",\n                  \"state\": \"PASS\",\n                  \"anchor\": \"scope-check:d4-native\"\n                }\n              },\n              \"evidence\": {\n                \"pattern\": \"scopecheck.enforced\",\n                \"state\": \"PASS\",\n                \"anchor\": \"scope-check:d4-native\"\n              },\n              \"timing\": {\n                \"startMs\": 1798443848978,\n                \"endMs\": 1798443848979\n              }\n            },\n            \"sink\": {\n              \"verdict\": \"PASS\",\n              \"outputs\": {\n                \"written\": {\n                  \"pattern\": \"scopecheck.enforced\",\n                  \"state\": \"PASS\",\n                  \"anchor\": \"scope-check:d4-native\"\n                },\n                \"row\": {\n                  \"seq\": 1,\n                  \"ts\": 1798443848979,\n                  \"run\": \"wf-1798443845858-cl4sm6:wf:validate:1\",\n                  \"node\": \"sink\",\n                  \"kind\": \"verdict\",\n                  \"verdict\": \"PASS\",\n                  \"evidence\": {\n                    \"pattern\": \"journal-sink\",\n                    \"state\": \"WRITTEN\",\n                    \"anchor\": \"sink:1\"\n                  },\n                  \"source\": \"workflow/scope-check/sink\",\n                  \"prev\": \"72fbde17f54f079a2323ac7864c5fc651120597ea17d502fa6da63121c50caf2\",\n                  \"self\": \"66f5490daf8d2dc2433b470ae4f607805a013f066702566df085ab403290751d\"\n                },\n                \"default\": {\n                  \"written\": {\n                    \"pattern\": \"scopecheck.enforced\",\n                    \"state\": \"PASS\",\n                    \"anchor\": \"scope-check:d4-native\"\n                  },\n                  \"row\": {\n                    \"seq\": 1,\n                    \"ts\": 1798443848979,\n                    \"run\": \"wf-1798443845858-cl4sm6:wf:validate:1\",\n                    \"node\": \"sink\",\n                    \"kind\": \"verdict\",\n                    \"verdict\": \"PASS\",\n                    \"evidence\": {\n                      \"pattern\": \"journal-sink\",\n                      \"state\": \"WRITTEN\",\n                      \"anchor\": \"sink:1\"\n                    },\n                    \"source\": \"workflow/scope-check/sink\",\n                    \"prev\": \"72fbde17f54f079a2323ac7864c5fc651120597ea17d502fa6da63121c50caf2\",\n                    \"self\": \"66f5490daf8d2dc2433b470ae4f607805a013f066702566df085ab403290751d\"\n                  }\n                }\n              },\n              \"evidence\": {\n                \"pattern\": \"journal-sink\",\n                \"state\": \"WRITTEN\",\n                \"anchor\": \"sink:written\"\n              },\n              \"timing\": {\n                \"startMs\": 1798443848979,\n                \"endMs\": 1798443848979\n              }\n            }\n          },\n          \"batches\": [\n            [\n              \"seed\"\n            ],\n            [\n              \"scope\"\n            ],\n            [\n              \"assert-scope\"\n            ],\n            [\n              \"receipt\"\n            ],\n            [\n              \"sink\"\n            ]\n          ],\n          \"rows\": [\n            {\n              \"seq\": 0,\n              \"ts\": 1798443848975,\n              \"run\": \"wf-1798443845858-cl4sm6:wf:validate:1\",\n              \"node\": \"seed\",\n           ",
+      "stderr": "",
+      "verdict": "PASS",
+      "batches": [
+        [
+          "seed"
+        ],
+        [
+          "emit"
+        ],
+        [
+          "tsc-gate"
+        ],
+        [
+          "validate"
+        ],
+        [
+          "prove"
+        ],
+        [
+          "assert-sub"
+        ],
+        [
+          "receipt"
+        ],
+        [
+          "sink"
+        ]
+      ],
+      "results": {
+        "seed": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.seed": true,
+            "gate": true,
+            "default": {
+              "gate.seed": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "seed:0"
+          },
+          "timing": {
+            "startMs": 1798443845873,
+            "endMs": 1798443845874
+          }
+        },
+        "emit": {
+          "verdict": "PASS",
+          "outputs": {
+            "stdout": "{\"$schema\":\"trident-workflow-v1\",\"meta\":{\"name\":\"scope-check\",\"tier\":1,\"description\":\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\",\"kernelKind\":\"tier1-machine\",\"caps\":[\"Shell\",\"Fs\"]},\"nodes\":[{\"id\":\"seed\",\"type\":\"gate\"},{\"id\":\"scope\",\"type\":\"math-eval\",\"config\":{\"inputVars\":[\"outputs\"],\"env\":{\"outputs\":[\"src/auth/login.ts\",\"src/auth/session.ts\"],\"authorized\":[\"src/auth/login.ts\",\"src/auth/session.ts\",\"src/api/router.ts\"]},\"expr\":{\"_tag\":\"subset\",\"left\":{\"_tag\":\"var\",\"name\":\"outputs\"},\"right\":{\"_tag\":\"var\",\"name\":\"authorized\"}}}},{\"id\":\"assert-scope\",\"type\":\"gate\",\"config\":{\"asserts\":[{\"path\":\"$.result\",\"op\":\"eq\",\"value\":true}]}},{\"id\":\"receipt\",\"type\":\"triplet-writer\",\"config\":{\"triplet\":{\"pattern\":\"scopecheck.enforced\",\"state\":\"PASS\",\"anchor\":\"scope-check:d4-native\"}}},{\"id\":\"sink\",\"type\":\"journal-sink\"}],\"edges\":[{\"from\":\"seed\",\"to\":\"scope\",\"via\":\"seed\"},{\"from\":\"scope\",\"to\":\"assert-scope\",\"via\":\"result\"},{\"from\":\"assert-scope\",\"to\":\"receipt\",\"via\":\"gate\"},{\"from\":\"receipt\",\"to\":\"sink\",\"via\":\"data\"}],\"vars\":{}}",
+            "stderr": "",
+            "exitCode": 0,
+            "output": "{\"$schema\":\"trident-workflow-v1\",\"meta\":{\"name\":\"scope-check\",\"tier\":1,\"description\":\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\",\"kernelKind\":\"tier1-machine\",\"caps\":[\"Shell\",\"Fs\"]},\"nodes\":[{\"id\":\"seed\",\"type\":\"gate\"},{\"id\":\"scope\",\"type\":\"math-eval\",\"config\":{\"inputVars\":[\"outputs\"],\"env\":{\"outputs\":[\"src/auth/login.ts\",\"src/auth/session.ts\"],\"authorized\":[\"src/auth/login.ts\",\"src/auth/session.ts\",\"src/api/router.ts\"]},\"expr\":{\"_tag\":\"subset\",\"left\":{\"_tag\":\"var\",\"name\":\"outputs\"},\"right\":{\"_tag\":\"var\",\"name\":\"authorized\"}}}},{\"id\":\"assert-scope\",\"type\":\"gate\",\"config\":{\"asserts\":[{\"path\":\"$.result\",\"op\":\"eq\",\"value\":true}]}},{\"id\":\"receipt\",\"type\":\"triplet-writer\",\"config\":{\"triplet\":{\"pattern\":\"scopecheck.enforced\",\"state\":\"PASS\",\"anchor\":\"scope-check:d4-native\"}}},{\"id\":\"sink\",\"type\":\"journal-sink\"}],\"edges\":[{\"from\":\"seed\",\"to\":\"scope\",\"via\":\"seed\"},{\"from\":\"scope\",\"to\":\"assert-scope\",\"via\":\"result\"},{\"from\":\"assert-scope\",\"to\":\"receipt\",\"via\":\"gate\"},{\"from\":\"receipt\",\"to\":\"sink\",\"via\":\"data\"}],\"vars\":{}}",
+            "default": {
+              "stdout": "{\"$schema\":\"trident-workflow-v1\",\"meta\":{\"name\":\"scope-check\",\"tier\":1,\"description\":\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\",\"kernelKind\":\"tier1-machine\",\"caps\":[\"Shell\",\"Fs\"]},\"nodes\":[{\"id\":\"seed\",\"type\":\"gate\"},{\"id\":\"scope\",\"type\":\"math-eval\",\"config\":{\"inputVars\":[\"outputs\"],\"env\":{\"outputs\":[\"src/auth/login.ts\",\"src/auth/session.ts\"],\"authorized\":[\"src/auth/login.ts\",\"src/auth/session.ts\",\"src/api/router.ts\"]},\"expr\":{\"_tag\":\"subset\",\"left\":{\"_tag\":\"var\",\"name\":\"outputs\"},\"right\":{\"_tag\":\"var\",\"name\":\"authorized\"}}}},{\"id\":\"assert-scope\",\"type\":\"gate\",\"config\":{\"asserts\":[{\"path\":\"$.result\",\"op\":\"eq\",\"value\":true}]}},{\"id\":\"receipt\",\"type\":\"triplet-writer\",\"config\":{\"triplet\":{\"pattern\":\"scopecheck.enforced\",\"state\":\"PASS\",\"anchor\":\"scope-check:d4-native\"}}},{\"id\":\"sink\",\"type\":\"journal-sink\"}],\"edges\":[{\"from\":\"seed\",\"to\":\"scope\",\"via\":\"seed\"},{\"from\":\"scope\",\"to\":\"assert-scope\",\"via\":\"result\"},{\"from\":\"assert-scope\",\"to\":\"receipt\",\"via\":\"gate\"},{\"from\":\"receipt\",\"to\":\"sink\",\"via\":\"data\"}],\"vars\":{}}",
+              "stderr": "",
+              "exitCode": 0,
+              "output": "{\"$schema\":\"trident-workflow-v1\",\"meta\":{\"name\":\"scope-check\",\"tier\":1,\"description\":\"Scope-creep guard: refuses when the operation's outputs leave the authorized set (D4 in production)\",\"kernelKind\":\"tier1-machine\",\"caps\":[\"Shell\",\"Fs\"]},\"nodes\":[{\"id\":\"seed\",\"type\":\"gate\"},{\"id\":\"scope\",\"type\":\"math-eval\",\"config\":{\"inputVars\":[\"outputs\"],\"env\":{\"outputs\":[\"src/auth/login.ts\",\"src/auth/session.ts\"],\"authorized\":[\"src/auth/login.ts\",\"src/auth/session.ts\",\"src/api/router.ts\"]},\"expr\":{\"_tag\":\"subset\",\"left\":{\"_tag\":\"var\",\"name\":\"outputs\"},\"right\":{\"_tag\":\"var\",\"name\":\"authorized\"}}}},{\"id\":\"assert-scope\",\"type\":\"gate\",\"config\":{\"asserts\":[{\"path\":\"$.result\",\"op\":\"eq\",\"value\":true}]}},{\"id\":\"receipt\",\"type\":\"triplet-writer\",\"config\":{\"triplet\":{\"pattern\":\"scopecheck.enforced\",\"state\":\"PASS\",\"anchor\":\"scope-check:d4-native\"}}},{\"id\":\"sink\",\"type\":\"journal-sink\"}],\"edges\":[{\"from\":\"seed\",\"to\":\"scope\",\"via\":\"seed\"},{\"from\":\"scope\",\"to\":\"assert-scope\",\"via\":\"result\"},{\"from\":\"assert-scope\",\"to\":\"receipt\",\"via\":\"gate\"},{\"from\":\"receipt\",\"to\":\"sink\",\"via\":\"data\"}],\"vars\":{}}"
+            }
+          },
+          "evidence": {
+            "pattern": "shell-exec.exec",
+            "state": "PASS",
+            "anchor": "emit:bun run kernels/kernel-builder"
+          },
+          "timing": {
+            "startMs": 1798443845875,
+            "endMs": 1798443845991
+          }
+        },
+        "tsc-gate": {
+          "verdict": "PASS",
+          "outputs": {
+            "stdout": "",
+            "stderr": "",
+            "exitCode": 0,
+            "output": "",
+            "default": {
+              "stdout": "",
+              "stderr": "",
+              "exitCode": 0,
+              "output": ""
+            }
+          },
+          "evidence": {
+            "pattern": "shell-exec.exec",
+            "state": "PASS",
+            "anchor": "tsc-gate:bunx tsc --noEmit"
+          },
+          "timing": {
+            "startMs": 1798443845992,
+            "endMs": 1798443848973
+          }
+        },
+        "validate": {
+          "verdict": "PASS",
+          "outputs": {
+            "summary": {
+              "results": {
+                "seed": {
+                  "verdict": "PASS",
+                  "outputs": {
+                    "gate.seed": true,
+                    "gate": true,
+                    "default": {
+                      "gate.seed": true,
+                      "gate": true
+                    }
+                  },
+                  "evidence": {
+                    "pattern": "gate.assert",
+                    "state": "PASS",
+                    "anchor": "seed:0"
+                  },
+                  "timing": {
+                    "startMs": 1798443848975,
+                    "endMs": 1798443848975
+                  }
+                },
+                "scope": {
+                  "verdict": "PASS",
+                  "outputs": {
+                    "result": true,
+                    "value": true,
+                    "default": true
+                  },
+                  "evidence": {
+                    "pattern": "math-eval",
+                    "state": "EVALLED",
+                    "anchor": "scope:eval VERIFY-ON-INSTALL"
+                  },
+                  "timing": {
+                    "startMs": 1798443848976,
+                    "endMs": 1798443848977
+                  }
+                },
+                "assert-scope": {
+                  "verdict": "PASS",
+                  "outputs": {
+                    "gate.assert-scope": true,
+                    "gate": true,
+                    "default": {
+                      "gate.assert-scope": true,
+                      "gate": true
+                    }
+                  },
+                  "evidence": {
+                    "pattern": "gate.assert",
+                    "state": "PASS",
+                    "anchor": "assert-scope:1"
+                  },
+                  "timing": {
+                    "startMs": 1798443848977,
+                    "endMs": 1798443848978
+                  }
+                },
+                "receipt": {
+                  "verdict": "PASS",
+                  "outputs": {
+                    "triplet": {
+                      "pattern": "scopecheck.enforced",
+                      "state": "PASS",
+                      "anchor": "scope-check:d4-native"
+                    },
+                    "default": {
+                      "pattern": "scopecheck.enforced",
+                      "state": "PASS",
+                      "anchor": "scope-check:d4-native"
+                    }
+                  },
+                  "evidence": {
+                    "pattern": "scopecheck.enforced",
+                    "state": "PASS",
+                    "anchor": "scope-check:d4-native"
+                  },
+                  "timing": {
+                    "startMs": 1798443848978,
+                    "endMs": 1798443848979
+                  }
+                },
+                "sink": {
+                  "verdict": "PASS",
+                  "outputs": {
+                    "written": {
+                      "pattern": "scopecheck.enforced",
+                      "state": "PASS",
+                      "anchor": "scope-check:d4-native"
+                    },
+                    "row": {
+                      "seq": 1,
+                      "ts": 1798443848979,
+                      "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                      "node": "sink",
+                      "kind": "verdict",
+                      "verdict": "PASS",
+                      "evidence": {
+                        "pattern": "journal-sink",
+                        "state": "WRITTEN",
+                        "anchor": "sink:1"
+                      },
+                      "source": "workflow/scope-check/sink",
+                      "prev": "72fbde17f54f079a2323ac7864c5fc651120597ea17d502fa6da63121c50caf2",
+                      "self": "66f5490daf8d2dc2433b470ae4f607805a013f066702566df085ab403290751d"
+                    },
+                    "default": {
+                      "written": {
+                        "pattern": "scopecheck.enforced",
+                        "state": "PASS",
+                        "anchor": "scope-check:d4-native"
+                      },
+                      "row": {
+                        "seq": 1,
+                        "ts": 1798443848979,
+                        "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                        "node": "sink",
+                        "kind": "verdict",
+                        "verdict": "PASS",
+                        "evidence": {
+                          "pattern": "journal-sink",
+                          "state": "WRITTEN",
+                          "anchor": "sink:1"
+                        },
+                        "source": "workflow/scope-check/sink",
+                        "prev": "72fbde17f54f079a2323ac7864c5fc651120597ea17d502fa6da63121c50caf2",
+                        "self": "66f5490daf8d2dc2433b470ae4f607805a013f066702566df085ab403290751d"
+                      }
+                    }
+                  },
+                  "evidence": {
+                    "pattern": "journal-sink",
+                    "state": "WRITTEN",
+                    "anchor": "sink:written"
+                  },
+                  "timing": {
+                    "startMs": 1798443848979,
+                    "endMs": 1798443848979
+                  }
+                }
+              },
+              "batches": [
+                [
+                  "seed"
+                ],
+                [
+                  "scope"
+                ],
+                [
+                  "assert-scope"
+                ],
+                [
+                  "receipt"
+                ],
+                [
+                  "sink"
+                ]
+              ],
+              "rows": [
+                {
+                  "seq": 0,
+                  "ts": 1798443848975,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "seed",
+                  "kind": "invoke",
+                  "source": "workflow/scope-check/seed",
+                  "prev": "genesis",
+                  "self": "8d81fea6270d574697f57d19109ae5aef6289465e1bf10ae274a3aa38dbfa9b3"
+                },
+                {
+                  "seq": 1,
+                  "ts": 1798443848975,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "seed",
+                  "kind": "verdict",
+                  "verdict": "PASS",
+                  "evidence": {
+                    "pattern": "gate.assert",
+                    "state": "PASS",
+                    "anchor": "seed:0"
+                  },
+                  "source": "workflow/scope-check/seed",
+                  "prev": "8d81fea6270d574697f57d19109ae5aef6289465e1bf10ae274a3aa38dbfa9b3",
+                  "self": "110a92a3bb9e6e3c55ee498bf07f633a71e6aea10ce95522d59630155c5b2fe1"
+                },
+                {
+                  "seq": 2,
+                  "ts": 1798443848976,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "scope",
+                  "kind": "invoke",
+                  "source": "workflow/scope-check/scope",
+                  "prev": "110a92a3bb9e6e3c55ee498bf07f633a71e6aea10ce95522d59630155c5b2fe1",
+                  "self": "a277cace6242001517aa2e603519090e0ba2ebc227244dab571ad68f36426c26"
+                },
+                {
+                  "seq": 3,
+                  "ts": 1798443848977,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "scope",
+                  "kind": "verdict",
+                  "verdict": "PASS",
+                  "evidence": {
+                    "pattern": "math-eval",
+                    "state": "EVALLED",
+                    "anchor": "scope:eval VERIFY-ON-INSTALL"
+                  },
+                  "source": "workflow/scope-check/scope",
+                  "prev": "a277cace6242001517aa2e603519090e0ba2ebc227244dab571ad68f36426c26",
+                  "self": "8ffdb62bcde7ad425dbd0cd719f15bc7cc6f5343dd8b2352bcc4b8736d715da9"
+                },
+                {
+                  "seq": 4,
+                  "ts": 1798443848977,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "assert-scope",
+                  "kind": "invoke",
+                  "source": "workflow/scope-check/assert-scope",
+                  "prev": "8ffdb62bcde7ad425dbd0cd719f15bc7cc6f5343dd8b2352bcc4b8736d715da9",
+                  "self": "5ade2d9df144b0703f5964fa8a1974d7c81cd126e1ae19e9c04d539623819b5a"
+                },
+                {
+                  "seq": 5,
+                  "ts": 1798443848978,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "assert-scope",
+                  "kind": "verdict",
+                  "verdict": "PASS",
+                  "evidence": {
+                    "pattern": "gate.assert",
+                    "state": "PASS",
+                    "anchor": "assert-scope:1"
+                  },
+                  "source": "workflow/scope-check/assert-scope",
+                  "prev": "5ade2d9df144b0703f5964fa8a1974d7c81cd126e1ae19e9c04d539623819b5a",
+                  "self": "184e48f5b47f49e5b9b9576a8080942a8e8b726c41da31eb6fcfa4692b4fb35f"
+                },
+                {
+                  "seq": 6,
+                  "ts": 1798443848978,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "receipt",
+                  "kind": "invoke",
+                  "source": "workflow/scope-check/receipt",
+                  "prev": "184e48f5b47f49e5b9b9576a8080942a8e8b726c41da31eb6fcfa4692b4fb35f",
+                  "self": "c10738b321bcb43769cc82e3e80f6b841a03051696e333eaa5a37acfb83c209c"
+                },
+                {
+                  "seq": 7,
+                  "ts": 1798443848979,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "receipt",
+                  "kind": "verdict",
+                  "verdict": "PASS",
+                  "evidence": {
+                    "pattern": "scopecheck.enforced",
+                    "state": "PASS",
+                    "anchor": "scope-check:d4-native"
+                  },
+                  "source": "workflow/scope-check/receipt",
+                  "prev": "c10738b321bcb43769cc82e3e80f6b841a03051696e333eaa5a37acfb83c209c",
+                  "self": "dd28c8cb57b491e7c89cdeb4f9a64056fb34c8d48d54925d37b84e000210a439"
+                },
+                {
+                  "seq": 8,
+                  "ts": 1798443848979,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "sink",
+                  "kind": "invoke",
+                  "source": "workflow/scope-check/sink",
+                  "prev": "dd28c8cb57b491e7c89cdeb4f9a64056fb34c8d48d54925d37b84e000210a439",
+                  "self": "6a9010574ca9148e3867aedb316b151b85919e820f92f2fce0a584c8aad4e402"
+                },
+                {
+                  "seq": 9,
+                  "ts": 1798443848979,
+                  "run": "wf-1798443845858-cl4sm6:wf:validate:1",
+                  "node": "sink",
+                  "kind": "verdict",
+                  "verdict": "PASS",
+                  "evidence": {
+                    "pattern": "journal-sink",
+                    "state": "WRITTEN",
+                    "anchor": "sink:written"
+                  },
+                  "source": "workflow/scope-check/sink",
+                  "prev": "6a9010574ca9148e3867aedb316b151b85919e820f92f2fce0a584c8aad4e402",
+                  "self": "80cab3e87f9b2ff36fb8c4d6c81dc1bedebef37c9a601b9157d03859570bd4a8"
+                }
+              ],
+              "verdict": "PASS"
+            },
+            "verdict": "PASS",
+            "depth": 1
+          },
+          "evidence": {
+            "pattern": "workflow-machine",
+            "state": "PASS",
+            "anchor": "validate:sub:PASS"
+          },
+          "timing": {
+            "startMs": 1798443848974,
+            "endMs": 1798443848980
+          }
+        },
+        "prove": {
+          "verdict": "PASS",
+          "outputs": {
+            "stdout": "| name | expected | observed | verdict |\n|---|---|---|---|\n| pinout.schema.ts | valid schema exports | tier1-machine | PASS |\n| pinout.driver.ts | valid driver exports | cli | PASS |\n| pinout.circuit.json | components=5,nets=4,erc=0 | components=5,nets=4 | PASS |\n| pinout.effect-program.ts | program() PASS | true | PASS |\n| pinout.aether-machine.ts | kernel=scope-check | scope-check | PASS |\n| fixture.golden.verdict | PASS | PASS | PASS |\n| fixture.golden.chain | verified | true | PASS |\n| fixture.golden.no-invoke-lie | false | false | PASS |\n| fixture.creep.verdict | FAIL | FAIL | PASS |\n| fixture.creep.chain | verified | true | PASS |\n| fixture.creep.no-invoke-lie | false | false | PASS |\n\nTOTAL: 11 rows, 11 PASS, 0 FAIL\n",
+            "stderr": "",
+            "exitCode": 0,
+            "output": "| name | expected | observed | verdict |\n|---|---|---|---|\n| pinout.schema.ts | valid schema exports | tier1-machine | PASS |\n| pinout.driver.ts | valid driver exports | cli | PASS |\n| pinout.circuit.json | components=5,nets=4,erc=0 | components=5,nets=4 | PASS |\n| pinout.effect-program.ts | program() PASS | true | PASS |\n| pinout.aether-machine.ts | kernel=scope-check | scope-check | PASS |\n| fixture.golden.verdict | PASS | PASS | PASS |\n| fixture.golden.chain | verified | true | PASS |\n| fixture.golden.no-invoke-lie | false | false | PASS |\n| fixture.creep.verdict | FAIL | FAIL | PASS |\n| fixture.creep.chain | verified | true | PASS |\n| fixture.creep.no-invoke-lie | false | false | PASS |\n\nTOTAL: 11 rows, 11 PASS, 0 FAIL\n",
+            "default": {
+              "stdout": "| name | expected | observed | verdict |\n|---|---|---|---|\n| pinout.schema.ts | valid schema exports | tier1-machine | PASS |\n| pinout.driver.ts | valid driver exports | cli | PASS |\n| pinout.circuit.json | components=5,nets=4,erc=0 | components=5,nets=4 | PASS |\n| pinout.effect-program.ts | program() PASS | true | PASS |\n| pinout.aether-machine.ts | kernel=scope-check | scope-check | PASS |\n| fixture.golden.verdict | PASS | PASS | PASS |\n| fixture.golden.chain | verified | true | PASS |\n| fixture.golden.no-invoke-lie | false | false | PASS |\n| fixture.creep.verdict | FAIL | FAIL | PASS |\n| fixture.creep.chain | verified | true | PASS |\n| fixture.creep.no-invoke-lie | false | false | PASS |\n\nTOTAL: 11 rows, 11 PASS, 0 FAIL\n",
+              "stderr": "",
+              "exitCode": 0,
+              "output": "| name | expected | observed | verdict |\n|---|---|---|---|\n| pinout.schema.ts | valid schema exports | tier1-machine | PASS |\n| pinout.driver.ts | valid driver exports | cli | PASS |\n| pinout.circuit.json | components=5,nets=4,erc=0 | components=5,nets=4 | PASS |\n| pinout.effect-program.ts | program() PASS | true | PASS |\n| pinout.aether-machine.ts | kernel=scope-check | scope-check | PASS |\n| fixture.golden.verdict | PASS | PASS | PASS |\n| fixture.golden.chain | verified | true | PASS |\n| fixture.golden.no-invoke-lie | false | false | PASS |\n| fixture.creep.verdict | FAIL | FAIL | PASS |\n| fixture.creep.chain | verified | true | PASS |\n| fixture.creep.no-invoke-lie | false | false | PASS |\n\nTOTAL: 11 rows, 11 PASS, 0 FAIL\n"
+            }
+          },
+          "evidence": {
+            "pattern": "shell-exec.exec",
+            "state": "PASS",
+            "anchor": "prove:bun run kernels/scope-check/pr"
+          },
+          "timing": {
+            "startMs": 1798443848980,
+            "endMs": 1798443849146
+          }
+        },
+        "assert-sub": {
+          "verdict": "PASS",
+          "outputs": {
+            "gate.assert-sub": true,
+            "gate": true,
+            "default": {
+              "gate.assert-sub": true,
+              "gate": true
+            }
+          },
+          "evidence": {
+            "pattern": "gate.assert",
+            "state": "PASS",
+            "anchor": "assert-sub:2"
+          },
+          "timing": {
+            "startMs": 1798443849147,
+            "endMs": 1798443849147
+          }
+        },
+        "receipt": {
+          "verdict": "PASS",
+          "outputs": {
+            "triplet": {
+              "pattern": "master-kernel.built",
+              "state": "PASS",
+              "anchor": "kernel-builder:mk3-eight-node"
+            },
+            "default": {
+              "pattern": "master-kernel.built",
+              "state": "PASS",
+              "anchor": "kernel-builder:mk3-eight-node"
+            }
+          },
+          "evidence": {
+            "pattern": "master-kernel.built",
+            "state": "PASS",
+            "anchor": "kernel-builder:mk3-eight-node"
+          },
+          "timing": {
+            "startMs": 1798443849147,
+            "endMs": 1798443849147
+          }
+        },
+        "sink": {
+          "verdict": "PASS",
+          "outputs": {
+            "written": {
+              "pattern": "master-kernel.built",
+              "state": "PASS",
+              "anchor": "kernel-builder:mk3-eight-node"
+            },
+            "row": {
+              "seq": 1,
+              "ts": 1798443849148,
+              "run": "wf-1798443845858-cl4sm6",
+              "node": "sink",
+              "kind": "verdict",
+              "verdict": "PASS",
+              "evidence": {
+                "pattern": "journal-sink",
+                "state": "WRITTEN",
+                "anchor": "sink:1"
+              },
+              "source": "workflow/kernel-builder/sink",
+              "prev": "342b4c79059a2092211a1951f1df6c2eed8804f96dab55ee18ba4b33e96e2214",
+              "self": "1618fdfddec3d667c673907396f0b5c309ac42b457b876555ea63b2412f6f9ed"
+            },
+            "default": {
+              "written": {
+                "pattern": "master-kernel.built",
+                "state": "PASS",
+                "anchor": "kernel-builder:mk3-eight-node"
+              },
+              "row": {
+                "seq": 1,
+                "ts": 1798443849148,
+                "run": "wf-1798443845858-cl4sm6",
+                "node": "sink",
+                "kind": "verdict",
+                "verdict": "PASS",
+                "evidence": {
+                  "pattern": "journal-sink",
+                  "state": "WRITTEN",
+                  "anchor": "sink:1"
+                },
+                "source": "workflow/kernel-builder/sink",
+                "prev": "342b4c79059a2092211a1951f1df6c2eed8804f96dab55ee18ba4b33e96e2214",
+                "self": "1618fdfddec3d667c673907396f0b5c309ac42b457b876555ea63b2412f6f9ed"
+              }
+            }
+          },
+          "evidence": {
+            "pattern": "journal-sink",
+            "state": "WRITTEN",
+            "anchor": "sink:written"
+          },
+          "timing": {
+            "startMs": 1798443849148,
+            "endMs": 1798443849148
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "id": "token-UNKNOWN-NODE",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run fixtures/bad-unknown-kind.json",
+      "exit": 2,
+      "wantExit": 2,
+      "ms": 125,
+      "stdout": "",
+      "stderr": "[JESL UNKNOWN-NODE] node=n1 field=type actual=print remedy=fix the typo or append the kind to the registry (append-only)\n[JESL UNKNOWN-NODE]\n",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "token-CYCLE",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run tests/fixtures/bad-cycle.json",
+      "exit": 2,
+      "wantExit": 2,
+      "ms": 134,
+      "stdout": "",
+      "stderr": "[JESL CYCLE] node=a field=edges actual=cycle through [a→b→c] remedy=break the cycle with a gate, or re-arm via event-reactivate\n[JESL CYCLE]\n",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "token-CAP-UNBOUND",
+      "cmd": "$HOME/.bun/bin/bun run cli/main.ts run tests/fixtures/needs-llm.json",
+      "exit": 2,
+      "wantExit": 2,
+      "ms": 149,
+      "stdout": "",
+      "stderr": "[JESL CAP-UNBOUND] node=llm1 field=caps actual=Llm remedy=run under a driver that binds the cap, or drop the node\n[JESL CAP-UNBOUND]\n",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    },
+    {
+      "id": "tsc",
+      "cmd": "$HOME/.bun/bin/bun x tsc --noEmit",
+      "exit": 0,
+      "wantExit": 0,
+      "ms": 2876,
+      "stdout": "",
+      "stderr": "",
+      "verdict": null,
+      "batches": null,
+      "results": null,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "pass": 15,
+    "fail": 0
+  },
+  "notes": {
+    "tsc": "EXIT 0",
+    "builderProof": "TOTAL: 44 rows, 44 PASS, 0 FAIL",
+    "masterBatches": [
+      [
+        "seed"
+      ],
+      [
+        "emit"
+      ],
+      [
+        "tsc-gate"
+      ],
+      [
+        "validate"
+      ],
+      [
+        "prove"
+      ],
+      [
+        "assert-sub"
+      ],
+      [
+        "receipt"
+      ],
+      [
+        "sink"
+      ]
+    ],
+    "eightFrozenTokens": [
+      "[JESL UNKNOWN-NODE]",
+      "[JESL CYCLE]",
+      "[JESL TIER-VIOLATION]",
+      "[JESL UNBRACKETED-GENERATION]",
+      "[JESL CAP-UNBOUND]",
+      "[JESL ORACLE-MISSING]",
+      "[JESL CHANNEL-UNSET]",
+      "[JESL NO-SEED]"
+    ]
+  }
+}

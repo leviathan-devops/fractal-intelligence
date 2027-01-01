@@ -1,0 +1,7 @@
+{
+  "outputs": [
+    "src/auth/login.ts",
+    "src/outsider/evil.ts"
+  ],
+  "note": "swap config.env.outputs to include an outsider"
+}

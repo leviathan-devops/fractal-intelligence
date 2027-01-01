@@ -1,0 +1,14 @@
+#: A design decision — chosen plus the rejected alternative plus why it lost.
+fields:
+  #: The stable id (D-01-D-24).
+  id: String
+  #: What was decided.
+  chosen: String
+  #: The alternative that lost.
+  rejected: String
+  #: Why it was rejected.
+  why: String
+  #: Cost of reversal.
+  cost: String
+  #: The file:line anchor, grep-verified.
+  anchor: String

@@ -1,0 +1,14 @@
+{
+  "project": "jesl-v3-kernel",
+  "repo_root": "$FRACTAL_HOME/packages/jesl-v3-kernel",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "1367105ba1ed167b7daf5668b46c2b665992d8c357c60103c81909a7cf8bb279",
+  "phase": "PHASE_B_VERIFIED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/jesl-v3-kernel/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/jesl-v3-kernel/jesl-v3-kernel_crash_test_dossier.md",
+  "pb1_hmac": "pb1:94c09e6994a19ca24b164d7e510497251e1b3e9df1ffc15107c39c1be69fa02c",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-30T20:28:35Z",
+  "hmac_sig": "cf2:0466246c5c887376fa3ba7092696b53ce1d3f1995f56dc53bf05bc240a05621a"
+}

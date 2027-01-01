@@ -1,0 +1,40 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "jesl-v3-kernel",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "2c192084559032d89c8ad5469479f652fd9d5384",
+  "role": "Effect-TS JESL v3 0-LLM schema validator, -Infinity FTA evaluator, diagnose & replay kernel",
+  "language": "ts",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "JESL",
+      "Fractal_Architecture_Stack"
+    ],
+    "semantica": [
+      "fractal-intelligence-core",
+      "fractal-intelligence-architecture"
+    ],
+    "codebase_graphs": [
+      "jesl-v3-kernel"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "jesl-warhead-writing",
+    "mpse-card-writing",
+    "fia-tensor-kernel",
+    "aether-circuit-schematic"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-29T16:46:19Z",
+  "project": "jesl-v3-kernel",
+  "repoPath": "$FRACTAL_HOME/packages/jesl-v3-kernel",
+  "activeBranch": "main",
+  "headSha": "8b6d83563f8ee2d9f2c9931bbdb0295acc970a76",
+  "headSha7": "8b6d835",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/jesl-v3-kernel",
+      "head": "8b6d83563f8e",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "8b6d83563f8e",
+      "updatedAt": "2026-12-29T19:46:18+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "JESL-v3-Wave1A-ZeroBugs-519Tests-Verified",
+      "commitSha12": "9c2354408cf3",
+      "tagObjSha12": "50e266cef214",
+      "subject": "checkpoint(JESL-v3-Wave1A-ZeroBugs-519Tests-Verified): Wave 1A B1 sealed: 83->0 FASB v2.1.1 bugs (FRACTAL_VERIFIED matrix=0.7963), 8-edge DAG cycle broken, nodes/stubs.ts deleted, 519/519 vitest + 6/6 testing-pipeline/proof.ts + CLI validate/fta-eval PASS."
+    },
+    {
+      "tag": "JESL-v3-MathEval-CanonicalDeepEq-520Tests-Verified",
+      "commitSha12": "78e89c7f6099",
+      "tagObjSha12": "776c85343ff4",
+      "subject": "checkpoint(JESL-v3-MathEval-CanonicalDeepEq-520Tests-Verified): Fix key-order-sensitive JSON.stringify equality across all 7 sites in nodes/math-eval.ts with recursive canonicalDeepEq; verified 51/51 files, 520/520 vitest PASS"
+    },
+    {
+      "tag": "JESL-v3.0.2-ZeroSwallows-521Tests-Tg1-Verified",
+      "commitSha12": "a5cbdd93fcee",
+      "tagObjSha12": "2dc45214bd40",
+      "subject": "JESL v3.0.2 hardened at a5cbdd9: 0 TR-05 swallows, canonicalDeepEq config-lock, root index.ts barrel, 521/521 vitest PASS (3.8% dead), tg1:ec3b8867534dd0f4 ZERO_REJECTIONS_DETECTED, .codegraph synced."
+    },
+    {
+      "tag": "JESL-v3.1.0-EventDriven-E2E-Verified",
+      "commitSha12": "50ff2784cad0",
+      "tagObjSha12": "6fa8bb137726",
+      "subject": "jesl-v3-kernel: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "8b6d83563f8e",
+      "tagObjSha12": "34bb59818407",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (jesl-v3-kernel@f0f563b, tree=476632814d10, pb1/pbt1/tg1/ar1 PASS, C1=PASS(24) C2=PASS(19), 6db850af verified)"
+    }
+  ],
+  "commitCount": 46,
+  "commits": [
+    {
+      "sha": "8b6d83563f8ee2d9f2c9931bbdb0295acc970a76",
+      "sha7": "8b6d835",
+      "parents": [
+        "f0f563b"
+      ],
+      "date": "2026-12-29T19:46:18+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (jesl-v3-kernel@f0f563b, tree=476632814d10, pb1/pbt1/tg1/ar1 PASS, C1=PASS(24) C2=PASS(19), 6db850af verified)"
+    },
+    {
+      "sha": "f0f563b62e612e5619a293962f3b24109e569e87",
+      "sha7": "f0f563b",
+      "parents": [
+        "71f91c9"
+      ],
+      "date": "2026-12-28T10:45:09+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): preserve Llm import edge, guard non-finite call builtins in evalExpr, deny tools in pure synthesis ACP"
+    },
+    {
+      "sha": "71f91c988107fb266d6bac97afe8e6c9b78c0bbc",
+      "sha7": "71f91c9",
+      "parents": [
+        "21d7050"
+      ],
+      "date": "2026-12-28T10:28:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): close C1-01..04 (live Tier-2 driver.ts, nested CAP-UNBOUND propagation, real failing broken fixture, scope-check metadata)"
+    },
+    {
+      "sha": "21d70509c9c30c0746b76bb2c4d26297bd877cbc",
+      "sha7": "21d7050",
+      "parents": [
+        "301044b"
+      ],
+      "date": "2026-12-28T10:02:50+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): fail-closed shell-exec missing exitCode, honest warhead template descriptions, align runtime bible"
+    },
+    {
+      "sha": "301044bb3b280c456c9da0fb7e572d201ad49ed7",
+      "sha7": "301044b",
+      "parents": [
+        "fd56f08"
+      ],
+      "date": "2026-12-28T09:47:03+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(jesl-v3): ignore generated artifacts/jesl-live.json snapshot"
+    },
+    {
+      "sha": "fd56f088871cc9bc76ef2011d56445c055d623fa",
+      "sha7": "fd56f08",
+      "parents": [
+        "4faf9dd"
+      ],
+      "date": "2026-12-28T09:46:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): emit both public/jesl/live.json and artifacts/jesl-live.json from prove-plant"
+    },
+    {
+      "sha": "4faf9dd3b8896fbae90701bd966215299bb4bf8b",
+      "sha7": "4faf9dd",
+      "parents": [
+        "988586f"
+      ],
+      "date": "2026-12-28T09:44:09+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): freeze autoresearchProgram namespace export in index.ts"
+    },
+    {
+      "sha": "988586f1ee3fe168958eef4592caea56e3c416be",
+      "sha7": "988586f",
+      "parents": [
+        "581371d"
+      ],
+      "date": "2026-12-28T09:42:41+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(jesl-v3): bind autoresearch effect-program edge contract to exported program symbol"
+    },
+    {
+      "sha": "581371d75564e058d5df337a3b161bba97a90cba",
+      "sha7": "581371d",
+      "parents": [
+        "21c6305"
+      ],
+      "date": "2026-12-28T09:40:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(jesl-v3): enumerate all 902fabe..HEAD zones in forward-iteration contract"
+    },
+    {
+      "sha": "21c6305b41f2600e4e1ebdc1e1527a599d8ddc81",
+      "sha7": "21c6305",
+      "parents": [
+        "d8a4528"
+      ],
+      "date": "2026-12-28T09:38:54+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): restore nodes/ purity, route opencode-live :8090 via realHttpService, document effect-program basename contract"
+    },
+    {
+      "sha": "d8a45287397efd8cec9d0754564638975ae72eca",
+      "sha7": "d8a4528",
+      "parents": [
+        "e5e4012"
+      ],
+      "date": "2026-12-28T09:06:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): read workflow.json via fs.readFileSync in emitted effect-program.ts for runtime portability"
+    },
+    {
+      "sha": "e5e4012132e193de4e55a377afa6410d07d55671",
+      "sha7": "e5e4012",
+      "parents": [
+        "852d2da"
+      ],
+      "date": "2026-12-28T08:59:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): eliminate empty catches in live ACP driver and fail closed on corrupt JSON-RPC stdout"
+    },
+    {
+      "sha": "852d2daa16527ad3371fea7bd9120d0326a8aa92",
+      "sha7": "852d2da",
+      "parents": [
+        "3d85c05"
+      ],
+      "date": "2026-12-28T08:50:17+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): live opencode acp Tier-2 proof, real netlist pinouts, finite mpse eval"
+    },
+    {
+      "sha": "3d85c05d82323999913c7199551f9c31a8be5cff",
+      "sha7": "3d85c05",
+      "parents": [
+        "3503878"
+      ],
+      "date": "2026-12-28T07:55:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(math-eval,mpse): restrict ctx.vars strictly to inputVars (excluding lookahead_off) and disable host fn calls in evalExpr"
+    },
+    {
+      "sha": "3503878518f658026edae75dc36bf5161c429c0a",
+      "sha7": "3503878",
+      "parents": [
+        "73e8409"
+      ],
+      "date": "2026-12-28T07:42:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): lock math-eval allowlist with inputVars, freeze hostTransformIo, restore pure-Effect callSystemOne8090 edges"
+    },
+    {
+      "sha": "73e84091b5c71e7dac9ddba294d15ca93cdb72dd",
+      "sha7": "73e8409",
+      "parents": [
+        "95da2a5"
+      ],
+      "date": "2026-12-28T07:18:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): close C1-01..C1-06 (fail-closed evidence, hostTransformIo, pure Effect 8090, exact token+creep proofs)"
+    },
+    {
+      "sha": "95da2a5a8fb8b7cd98ced22e29021725a1f4ec17",
+      "sha7": "95da2a5",
+      "parents": [
+        "ea8a5d8"
+      ],
+      "date": "2026-12-28T06:51:58+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(jesl): commit prove-plant regenerated scope-check creep fixture and proof"
+    },
+    {
+      "sha": "ea8a5d8d17df9cf7c53769808e99cc773113ad54",
+      "sha7": "ea8a5d8",
+      "parents": [
+        "284e720"
+      ],
+      "date": "2026-12-28T06:51:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): restore historical checkpoint rows and working creep negative fixture via math-eval ctx.vars overlay"
+    },
+    {
+      "sha": "284e7207c049b9f3554138a9a707a2aa93704b36",
+      "sha7": "284e720",
+      "parents": [
+        "2428de6"
+      ],
+      "date": "2026-12-28T06:27:54+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): JSON-serialize object template vars in prompt node and raise :8090 proof timeout to 15s"
+    },
+    {
+      "sha": "2428de65961ed844c75e17228defc9523cfb9595",
+      "sha7": "2428de6",
+      "parents": [
+        "55e24d3"
+      ],
+      "date": "2026-12-28T05:51:14+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): align RunSummary.verdict rollup with CLI (incomplete->FAIL, READY_FALSE) and untrack generated public/jesl/live.json"
+    },
+    {
+      "sha": "55e24d3fba80e0eb88d034902aec236abf087947",
+      "sha7": "55e24d3",
+      "parents": [
+        "0ed91f9"
+      ],
+      "date": "2026-12-28T05:40:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): restore E10 capability boundary (omit mpse:calibrate from cli/test/default drivers)"
+    },
+    {
+      "sha": "0ed91f9ea57405480a9de1a9321bc8bd30fe656b",
+      "sha7": "0ed91f9",
+      "parents": [
+        "16537b8"
+      ],
+      "date": "2026-12-28T05:21:53+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3-kernel): preserve golden fixture in fixtureMap when blueprint omits negatives array"
+    },
+    {
+      "sha": "16537b88102589f1b912f8639b75ed95d3035280",
+      "sha7": "16537b8",
+      "parents": [
+        "ab16d1f"
+      ],
+      "date": "2026-12-28T05:12:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3-kernel): guard born proof CLI execution with import.meta.main and consume live :8090 answers/pPass without hardcoded confidence"
+    },
+    {
+      "sha": "ab16d1f5f37c25ee65483f14a006765e09737983",
+      "sha7": "ab16d1f",
+      "parents": [
+        "03ada62"
+      ],
+      "date": "2026-12-28T05:05:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3-kernel): export born kernel effect-program and aether-machine modules in public barrel"
+    },
+    {
+      "sha": "03ada62c38dd6af8a60230eb795883f0beb714c6",
+      "sha7": "03ada62",
+      "parents": [
+        "59da6f6"
+      ],
+      "date": "2026-12-28T04:47:39+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3-kernel): close all 10 C1 findings (remove vitest proof claims & MockLlm, in-repo public/jesl/live.json, RunSummary verdict rollup, 41-kind registry lockstep, fixtureMap no-drop, re-emit born kernels, Bible v3.1 alignment)"
+    },
+    {
+      "sha": "59da6f6c4a2db678330120889251ee45004d29d4",
+      "sha7": "59da6f6",
+      "parents": [
+        "391ead8"
+      ],
+      "date": "2026-12-28T03:45:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(pbt): expand jesl_v3_invariants to 4 mutation probes meeting FATE v4.4 mutant floor"
+    },
+    {
+      "sha": "391ead8c75a5e22e183ed3fec047fd612b1545be",
+      "sha7": "391ead8",
+      "parents": [
+        "5cdb328"
+      ],
+      "date": "2026-12-28T03:29:50+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-cli): drain stdout/stderr before process.exit to prevent 16KB pipe truncation"
+    },
+    {
+      "sha": "5cdb3280521753330b820599c592215b0076b104",
+      "sha7": "5cdb328",
+      "parents": [
+        "766a8d8"
+      ],
+      "date": "2026-12-28T03:16:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): strip cross-origin redirect auth headers, guard redirect errors, fail-closed unlisted choice clauses, catch fta-eval SystemOne errors, update POS-1 to <=38-col ASCII"
+    },
+    {
+      "sha": "766a8d887dc4a49bba8c235df85ba9a7019304bf",
+      "sha7": "766a8d8",
+      "parents": [
+        "f2bf891"
+      ],
+      "date": "2026-12-28T02:01:39+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): restore tscOk edge via shell-exec default output and add HTTP total deadline + 3xx redirect support"
+    },
+    {
+      "sha": "f2bf891508d28f4b07323b8feeb490c1136cd45f",
+      "sha7": "f2bf891",
+      "parents": [
+        "76aa37b"
+      ],
+      "date": "2026-12-28T01:33:48+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): restore fail-closed JeslChannelUnset, ts tamper-evidence in SHA-256 journal, and callSystemOne8090 wiring"
+    },
+    {
+      "sha": "76aa37bcff668eb9ebce9bc69dae19acfce8f115",
+      "sha7": "76aa37b",
+      "parents": [
+        "68b1f9a"
+      ],
+      "date": "2026-12-28T00:53:50+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(battery): align t3 determinism ts exclusion assertion with JESL \u00a72.5 SHA-256 contract"
+    },
+    {
+      "sha": "68b1f9a19904131f3bfc8c04e4a07214cf690f95",
+      "sha7": "68b1f9a",
+      "parents": [
+        "ffbe27e"
+      ],
+      "date": "2026-12-28T00:50:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(kernel): SHA-256 journal excluding ts, export evalExpr, wire subagent-dispatch (41==41) & mpse:calibrate, remove dead activities, organic --db WAL SQLite"
+    },
+    {
+      "sha": "ffbe27ec6f503ed3e41545a68f2bc9def3f4bfab",
+      "sha7": "ffbe27e",
+      "parents": [
+        "0c6e272"
+      ],
+      "date": "2026-12-28T00:47:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(executor): apply canonical {ok:1} channel fallback on PASS nodes (fixes 8-node Master Kernel)"
+    },
+    {
+      "sha": "0c6e27218798d6e6c887a0c1ab25cef867b78123",
+      "sha7": "0c6e272",
+      "parents": [
+        "902fabe"
+      ],
+      "date": "2026-12-28T00:47:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(systemone-8090): route HTTP through Effect Http cap with idle watchdog and enforce policy.required_choice"
+    },
+    {
+      "sha": "902fabec8c21b735420a80e6e1950ee189112eb0",
+      "sha7": "902fabe",
+      "parents": [
+        "50ff278"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(gfy): add mpse-pbt-kernel invariant and mutant-kill suite"
+    },
+    {
+      "sha": "50ff2784cad01e066b3168a9bc1627c478bddcd6",
+      "sha7": "50ff278",
+      "parents": [
+        "c808824"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "JESL-v3.1.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(jesl-v3-kernel): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "c80882435a8c38b5abb52243270a8fba1abb2f73",
+      "sha7": "c808824",
+      "parents": [
+        "b4c11de"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(jesl-v3-kernel): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "b4c11de1c68a9820971db1c8c746b56729c3ebc7",
+      "sha7": "b4c11de",
+      "parents": [
+        "d931190"
+      ],
+      "date": "2026-12-27T00:55:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl): eliminate TR-05 empty catch in core/caps.ts killProcessGroup"
+    },
+    {
+      "sha": "d9311907bedf99053050ed4995cd0675053b81ec",
+      "sha7": "d931190",
+      "parents": [
+        "a5cbdd9"
+      ],
+      "date": "2026-12-27T00:37:24+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): replace wall-clock Shell setTimeout guillotine with process-group idle watchdog and deduplicate cli-live"
+    },
+    {
+      "sha": "a5cbdd93fcee92e3cdb3db471cad8b5dd34ad8a3",
+      "sha7": "a5cbdd9",
+      "parents": [
+        "232fc11"
+      ],
+      "date": "2026-12-25T09:45:52+03:00",
+      "token": "",
+      "tags": [
+        "JESL-v3.0.2-ZeroSwallows-521Tests-Tg1-Verified"
+      ],
+      "subject": "chore(jesl-v3): set executable bit on cli/main.ts for ~/.local/bin/jesl"
+    },
+    {
+      "sha": "232fc11eb4172a597e0e2c528ba2c3a11d031591",
+      "sha7": "232fc11",
+      "parents": [
+        "19c245f"
+      ],
+      "date": "2026-12-25T09:45:21+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(jesl-v3): add root @jesl/kernel barrel, guard proof runners, wire HostTransport adapter, and close 3 TR-05 swallows (ZERO_REJECTIONS_DETECTED)"
+    },
+    {
+      "sha": "19c245f1b98fbd771babf9077b30903ffe740ab5",
+      "sha7": "19c245f",
+      "parents": [
+        "78e89c7"
+      ],
+      "date": "2026-12-25T09:28:46+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(jesl-v3): replace config-lock JSON.stringify + empty catch swallow with canonicalDeepEq (0 TR-05 swallows)"
+    },
+    {
+      "sha": "78e89c7f60992d92ce828a62be3eb32098881861",
+      "sha7": "78e89c7",
+      "parents": [
+        "9c23544"
+      ],
+      "date": "2026-12-23T22:59:49+03:00",
+      "token": "JESL-v3-MathEval-CanonicalDeepEq-520Tests-Verified",
+      "tags": [
+        "JESL-v3-MathEval-CanonicalDeepEq-520Tests-Verified"
+      ],
+      "subject": "checkpoint(JESL-v3-MathEval-CanonicalDeepEq-520Tests-Verified): Fix key-order-sensitive JSON.stringify equality across all 7 sites in nodes/math-eval.ts with recursive canonicalDeepEq; verified 51/51 files, 520/520 vitest PASS"
+    },
+    {
+      "sha": "9c2354408cf39c0633ccee50443063e70a46843d",
+      "sha7": "9c23544",
+      "parents": [
+        "e42c66b"
+      ],
+      "date": "2026-12-23T01:14:42+03:00",
+      "token": "JESL-v3-Wave1A-ZeroBugs-519Tests-Verified",
+      "tags": [
+        "JESL-v3-Wave1A-ZeroBugs-519Tests-Verified"
+      ],
+      "subject": "checkpoint(JESL-v3-Wave1A-ZeroBugs-519Tests-Verified): Wave 1A B1 sealed: 83->0 FASB v2.1.1 bugs (FRACTAL_VERIFIED matrix=0.7963), 8-edge DAG cycle broken, nodes/stubs.ts deleted, 519/519 vitest + 6/6 testing-pipeline/proof.ts + CLI validate/fta-eval PASS."
+    },
+    {
+      "sha": "e42c66b321069f35b9fbb117fdf64ecada224b4d",
+      "sha7": "e42c66b",
+      "parents": [
+        "52fd852"
+      ],
+      "date": "2026-12-17T23:50:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(jesl-v3): add native FTA tensor engine, dynamic gateway anchors, live :8090 node, and fta-eval CLI (499/499 passing)"
+    },
+    {
+      "sha": "52fd8524ab0cd68e38b027b89cb5957bebae1f24",
+      "sha7": "52fd852",
+      "parents": [],
+      "date": "2026-12-17T23:30:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(jesl-v3-kernel): clean fork from Aether-Circuit-Board-Edition-v1.0/jesl baseline (493/493 green)"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "4a59d7831c5c312b",
+      "bytes": "165438"
+    },
+    {
+      "file": "visual/JESL-v3-MathEval-CanonicalDeepEq-520Tests-Verified.png",
+      "sha16": "e1ba5e4efc4e8d62",
+      "bytes": "101716"
+    },
+    {
+      "file": "visual/JESL-v3-Wave1A-ZeroBugs-519Tests-Verified.png",
+      "sha16": "441dccbc2646f9e8",
+      "bytes": "155638"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "4a59d7831c5c312b",
+      "bytes": "165438"
+    }
+  ],
+  "codegraphStats": {
+    "nodeCount": 3840,
+    "edgeCount": 10069,
+    "fileCount": 199,
+    "nodesByKind": {
+      "class": 62,
+      "constant": 544,
+      "file": 199,
+      "function": 734,
+      "import": 1132,
+      "interface": 172,
+      "method": 106,
+      "property": 846,
+      "type_alias": 41,
+      "variable": 4
+    },
+    "edgesByKind": {
+      "calls": 2677,
+      "contains": 3641,
+      "extends": 11,
+      "implements": 11,
+      "imports": 2092,
+      "instantiates": 158,
+      "references": 1479
+    },
+    "filesByLanguage": {
+      "typescript": 199
+    },
+    "dbSizeBytes": 11677696,
+    "walSizeBytes": 49114552,
+    "lastUpdated": 1798562780433
+  },
+  "mermaidDag": "flowchart TD\n  c_2428de6[\"2428de6 \u00b7 2428de6\"]\n  c_284e720[\"284e720 \u00b7 284e720\"]\n  c_ea8a5d8[\"ea8a5d8 \u00b7 ea8a5d8\"]\n  c_95da2a5[\"95da2a5 \u00b7 95da2a5\"]\n  c_73e8409[\"73e8409 \u00b7 73e8409\"]\n  c_3503878[\"3503878 \u00b7 3503878\"]\n  c_3d85c05[\"3d85c05 \u00b7 3d85c05\"]\n  c_852d2da[\"852d2da \u00b7 852d2da\"]\n  c_e5e4012[\"e5e4012 \u00b7 e5e4012\"]\n  c_d8a4528[\"d8a4528 \u00b7 d8a4528\"]\n  c_21c6305[\"21c6305 \u00b7 21c6305\"]\n  c_581371d[\"581371d \u00b7 581371d\"]\n  c_988586f[\"988586f \u00b7 988586f\"]\n  c_4faf9dd[\"4faf9dd \u00b7 4faf9dd\"]\n  c_fd56f08[\"fd56f08 \u00b7 fd56f08\"]\n  c_301044b[\"301044b \u00b7 301044b\"]\n  c_21d7050[\"21d7050 \u00b7 21d7050\"]\n  c_71f91c9[\"71f91c9 \u00b7 71f91c9\"]\n  c_f0f563b[\"f0f563b \u00b7 f0f563b\"]\n  c_8b6d835[\"8b6d835 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_2428de6 --> c_284e720\n  c_284e720 --> c_ea8a5d8\n  c_ea8a5d8 --> c_95da2a5\n  c_95da2a5 --> c_73e8409\n  c_73e8409 --> c_3503878\n  c_3503878 --> c_3d85c05\n  c_3d85c05 --> c_852d2da\n  c_852d2da --> c_e5e4012\n  c_e5e4012 --> c_d8a4528\n  c_d8a4528 --> c_21c6305\n  c_21c6305 --> c_581371d\n  c_581371d --> c_988586f\n  c_988586f --> c_4faf9dd\n  c_4faf9dd --> c_fd56f08\n  c_fd56f08 --> c_301044b\n  c_301044b --> c_21d7050\n  c_21d7050 --> c_71f91c9\n  c_71f91c9 --> c_f0f563b\n  c_f0f563b --> c_8b6d835\n  br_main([\"branch: main\"]) -.-> c_8b6d835"
+}

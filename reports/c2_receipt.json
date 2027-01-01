@@ -1,0 +1,98 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T07:51:48Z",
+  "repo_root_sha": "74db1f8f975c0ef9ea656188",
+  "tree_sha256": "476632814d10e37a072f3bab2059d41ef2645e35082b1a537f5ef62228e116ef",
+  "pb1_hmac": "pb1:6c304d26090701d694f8ede9bff980d2aaab9c611e1233e45f3fd85c81771236",
+  "evidence_manifest": {
+    "total_files": 261,
+    "inlined_files": 29,
+    "un_inlined_files": 232
+  },
+  "role": "C2",
+  "session_id": "ses_d445f743affeSUuTykQHOu3Pcs",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 19,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 97.18,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "code": "PRIMARY_EVIDENCE_READ_VERIFIED",
+        "evidence": "Independently read phase_b_receipt.json:1-250, pbt_receipt.json:1-18, theatricality_full_receipt.json:1-167, lifecycle_ledger.json:1-14, arg_full_receipt.json:1-34, testing/pbt/jesl_v3_invariants.pbt.ts:1-196, kernels/kernel-builder/prove-plant.ts:1-120, kernels/autoresearch/proof.ts:1-132, kernels/autoresearch/driver.ts:1-19, kernels/kernel-builder/emit.ts:275-305, and nodes/workflow-machine.ts:90-143; also grepped the exported SQLite binary directly.",
+        "file": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/jesl-v3-kernel/phase_b_receipt.json"
+      },
+      {
+        "severity": "INFO",
+        "code": "LIVE_CONSUMER_EXECUTION_VERIFIED",
+        "evidence": "phase_b_receipt.json:121 stdout records CONSUMER_JESL_VALIDATE_POS: 0 ok; CONSUMER_MASTER_KERNEL_8NODE: 0 PASS nodes= 8; CONSUMER_FTA_EVAL_POS: 0 action ALLOW score 1 RUNTIME_PROVEN; CONSUMER_BORN_KERNEL rc=0 for kernels/scope-check/proof.ts, kernels/event-bus/proof.ts, kernels/autoresearch/proof.ts, and kernels/kernel-builder/prove-plant.ts. exec_audit_cmds lines 90-116 show real bun CLI subprocesses against /workspace/cli/main.ts, emit.ts, tsc, and born-kernel proof scripts, not unit runners.",
+        "file": "phase_b_receipt.json:90-121"
+      },
+      {
+        "severity": "INFO",
+        "code": "ADVERSARIAL_FAULT_PROBES_VERIFIED",
+        "evidence": "phase_b_receipt.json:121 records FAULT_JESL_VALIDATE_NEG: exit 2 with [JESL UNKNOWN-NODE]; FAULT_FTA_EVAL_HARD_DENY: exit 1 with action HARD_DENY, score -Infinity, proofClass EXERCISED_EMPTY; FAULT_ALLOWLIST_OVERRIDE_BLOCKED: exit 1; CONSUMER_MPSE_EVAL_EXPR_OK: 7 with MPSE_EVAL_UNKNOWN_CALL (constructor not bound) and MPSE_EVAL_DIV_ZERO. These are real fail-closed negative controls.",
+        "file": "phase_b_receipt.json:121"
+      },
+      {
+        "severity": "INFO",
+        "code": "ORGANIC_SQLITE_PERSISTENCE_VERIFIED",
+        "evidence": "Native grep over exported_artifacts/jesl_runs.sqlite recovered 5 persisted rows: run scope-check/workflow.json FAIL {nodes:5,rows:6}; fta-eval HARD_DENY {EXERCISED_EMPTY, score:-Infinity}; fta-eval ALLOW {RUNTIME_PROVEN, score:1}; run kernel-builder/workflow.json PASS {nodes:8,rows:16}; validate mech-gate.json PASS {nodes:4,edges:3}. phase_b_receipt.json sqlite_audit shows quick_check=ok, jesl_runs=5 rows (>=4 floor), WAL asserted, host_sqlite_leak_detected=false, leaked_paths=[].",
+        "file": "exported_artifacts/jesl_runs.sqlite"
+      },
+      {
+        "severity": "INFO",
+        "code": "ORGANIC_PIPE_COVERAGE_VERIFIED",
+        "evidence": "phase_b_receipt.json ast_coverage: ok=true, mode=js:git_changed, required_files=[drivers/opencode-live.ts, kernels/autoresearch/driver.ts, kernels/kernel-builder/emit.ts, mpse/parser.ts], all present in hit_files, missed=[], uncovered_changed_functions_info=[], code=ORGANIC_AST_COVERAGE_OK. exec_audit_cmds confirms those surfaces were exercised via bun run paths.",
+        "file": "phase_b_receipt.json:188-250"
+      },
+      {
+        "severity": "INFO",
+        "code": "ZERO_UNIT_TEST_THEATER_AND_PBT_VERIFIED",
+        "evidence": "exec_audit_cmds in phase_b_receipt.json:86-116 contain no vitest, pytest, bun test, unittest, go test, or cargo test invocation. PBT is real: pbt_receipt.json:1-18 ok=true, code=PBT_PASS, properties_count=3, journal_entries=6, totalTrials=129, mutantsCaught=4/4, chainValid=true; testing/pbt/jesl_v3_invariants.pbt.ts:1-196 defines real FastCheck strata executing makeStratifiedTensor, evaluateDecisionMatrix, assertAxisVariance, solveViterbi2Best, solveCauchyFactorGraph with zero mocks.",
+        "file": "testing/pbt/jesl_v3_invariants.pbt.ts:1-196"
+      },
+      {
+        "severity": "INFO",
+        "code": "ISOLATION_AND_NO_HOST_LEAKAGE_VERIFIED",
+        "evidence": "phase_b_receipt.json shows bwrap_isolated=true, seccomp_armed=true, audit_pipe_write_only=true, ipc_uts_unshared=true, rw_audit_or_cov_mounts=0, partial_home_mount=false, kill_trips=0, zombie_pids_leaked=0, exported_files only jesl_runs.sqlite plus -shm/-wal. Host telemetry delta is swap_delta_mib=18.1, mcp_proc_delta=0, VRAM delta=0; net_unshared=false is required for live opencode acp + :8090 and is not a leaked SQLite/host path.",
+        "file": "phase_b_receipt.json:75-186"
+      },
+      {
+        "severity": "INFO",
+        "code": "NO_PNG_ATTACHED_CLI_TARGET",
+        "evidence": "Exported artifact manifest contains only jesl_runs.sqlite, jesl_runs.sqlite-shm, and jesl_runs.sqlite-wal; no PNG screenshots were attached. target_class=cli_or_mcp_tool, so there is no claimed TUI/UI visual surface; verification is stdout, SQLite, and source evidence.",
+        "file": "phase_b_receipt.json:157-161"
+      },
+      {
+        "severity": "INFO",
+        "code": "STALE_C1_RECEIPT_NOT_AUTHORITATIVE_FOR_CURRENT_TREE",
+        "evidence": "c1_receipt.json:5 records tree_sha256=90c116..., while current phase_b_receipt.json:10 records tree_sha256=476632...; c1_receipt is therefore from an earlier tree. On the current tree, emit.ts:286-300 now emits a live makeLiveAcpLlmLayer driver, kernels/autoresearch/driver.ts:1-19 wraps makeLiveAcpLlmLayer, and nodes/workflow-machine.ts:102-107 rethrows Effect failures carrying a '[JESL ' token instead of swallowing them.",
+        "file": "c1_receipt.json:5"
+      }
+    ],
+    "summary": "PASS \u2014 Phase-B dogfood substance independently verified from primary files and exported SQLite. Genuine live CLI execution occurred on repo workflow data (validate mech-gate 0 ok, 8-node Master Kernel PASS nodes=8, fta-eval ALLOW 0/score 1, born-kernel and prove-plant proofs rc=0). Real adversarial fault probes fail closed (UNKNOWN-NODE exit 2, HARD_DENY -Infinity exit 1, allowlist override exit 1, MPSE_UNKNOWN_CALL and MPSE_DIV_ZERO). Exported WAL SQLite contains 5 organic rows confirmed by direct grep over the DB (scope-check FAIL, fta-eval HARD_DENY/ALLOW, master kernel PASS nodes=8 rows=16, mech-gate validate PASS), quick_check ok, min rows met, zero host SQLite/path leak. Organic AST coverage is ok with 0 missed required files. Zero unit-test substitution: no vitest/pytest/bun test in exec audit; PBT is real FastCheck over core/fta-tensor with 129 trials, 4/4 mutants caught, chainValid=true. bwrap+seccomp isolation armed, rw audit mounts=0, zombies=0. No PNG attached and target is CLI-only; old C1 receipt is stale versus current tree and its previously flagged driver/workflow-machine issues are fixed on disk."
+  },
+  "raw_tail": "\",\n      \"file\": \"c1_receipt.json:5\"\n    }\n  ],\n  \"summary\": \"PASS \u2014 Phase-B dogfood substance independently verified from primary files and exported SQLite. Genuine live CLI execution occurred on repo workflow data (validate mech-gate 0 ok, 8-node Master Kernel PASS nodes=8, fta-eval ALLOW 0/score 1, born-kernel and prove-plant proofs rc=0). Real adversarial fault probes fail closed (UNKNOWN-NODE exit 2, HARD_DENY -Infinity exit 1, allowlist override exit 1, MPSE_UNKNOWN_CALL and MPSE_DIV_ZERO). Exported WAL SQLite contains 5 organic rows confirmed by direct grep over the DB (scope-check FAIL, fta-eval HARD_DENY/ALLOW, master kernel PASS nodes=8 rows=16, mech-gate validate PASS), quick_check ok, min rows met, zero host SQLite/path leak. Organic AST coverage is ok with 0 missed required files. Zero unit-test substitution: no vitest/pytest/bun test in exec audit; PBT is real FastCheck over core/fta-tensor with 129 trials, 4/4 mutants caught, chainValid=true. bwrap+seccomp isolation armed, rw audit mounts=0, zombies=0. No PNG attached and target is CLI-only; old C1 receipt is stale versus current tree and its previously flagged driver/workflow-machine issues are fixed on disk.\"\n}\n```",
+  "hmac_sig": "c2:b01cb94c45a2784363de13e41fb07ea2d6b59803105511dedd1926a5fd904056"
+}
