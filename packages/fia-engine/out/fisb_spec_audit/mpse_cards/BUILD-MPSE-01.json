@@ -1,0 +1,30 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "companion_md": "BUILD-MPSE-01.md",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "FIA Engine Stateful Effect-TS Fractal Planner — Anchor-First, Hard-Veto, Zero-Shadow-Math Spec Audit",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "Parent-Container Anchor -> ValidMask -> DecisionMatrix Hard-Veto -> Axis Variance -> Cauchy IRLS -> Viterbi 2-Best -> Dual-Polarity -> SQLite-WAL commit",
+  "jesl_guard": "Pure RFC 8259 JSON cards and CLI; zero YAML files or frontmatter; zero shadow math classes; frozen @fac/core and @fac/effect reused directly",
+  "csa_ref": "FIA_ENGINE_SPEC.md §0-§7 + Acceptance Criteria; Effect 3.22.1 + Bun + SQLite-WAL; parity with fia-fta-core",
+  "tldr": "Stateful planner that enforces parent-before-leaf anchors (FIC-AX-01), persistent -1 repulsion walls (FIC-AX-05), -Infinity hard-veto dominance before variance/scoring, Cauchy IRLS with UnanchoredFactorGraphError preserved, exact 2-best Viterbi, zero-epoch-decay dual polarity, and SHA-256 checked SQLite-WAL persistence with fail-closed exit 0|2 CLI.",
+  "impulse_root_cured": "Linear left-to-right leaf-first planning that guesses before anchoring, reactive-only scoring without repulsion walls, prose/prose-mock architecture claims instead of deterministic parity-gated execution, and shadow re-implementation of frozen math primitives.",
+  "anchor": "FIA_ENGINE_SPEC.md §3.1 Parent-Before-Leaf (FIC-AX-01), §3.2 -Infinity HARD_VETO, §3.5 ∂w/∂epoch = 0",
+  "pass2_fcp_enrichment": {
+    "status": "FIC_ALIGNED",
+    "matrix_score": 0.9367405882352942,
+    "matrix_action": "ALLOW",
+    "hard_vetoes": [],
+    "matched_archetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "risk_prob": 0.0012,
+    "blast_hops": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0
+    }
+  }
+}

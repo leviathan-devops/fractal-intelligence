@@ -1,0 +1,707 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-30T02:26:51Z",
+  "project": "fractal-architecture-core",
+  "repoPath": "$FRACTAL_HOME/packages/fractal-architecture-core",
+  "activeBranch": "master",
+  "headSha": "af8701d4a1bede4a33e027b297545a2d44ff41e9",
+  "headSha7": "af8701d",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/fractal-architecture-core",
+      "head": "af8701d4a1be",
+      "branch": "master"
+    }
+  ],
+  "branches": [
+    {
+      "name": "master",
+      "sha12": "af8701d4a1be",
+      "updatedAt": "2026-12-30T05:26:48+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "fac-v1.0.1-hardened",
+      "commitSha12": "1bd98cddb86c",
+      "tagObjSha12": "3e2f3c49de04",
+      "subject": "FAC v1.0.1 hardened (RB-01..RB-05, F-09, ACTF scaffold)"
+    },
+    {
+      "tag": "FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified",
+      "commitSha12": "c7b84704d1b6",
+      "tagObjSha12": "6850e28a2961",
+      "subject": "checkpoint(FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified): FAC v1.0.2 frozen baseline sealed with VC-3 visual proof (0 YAML, pure JSON+MD MPSE G1..G5 validator, 272w BM-TCA)."
+    },
+    {
+      "tag": "FAC-v1.0.3-ZeroSwallows-Tg1-Verified",
+      "commitSha12": "11da1f8653f0",
+      "tagObjSha12": "8e0043fa25f4",
+      "subject": "FAC v1.0.3 hardened at 11da1f8: 0 TR-05 swallows (anti_lobotomy.py:248-250), TS/Py CLI entrypoints (4.5% dead), 23/23 tests PASS, tg1:42d5eb898b91046b ZERO_REJECTIONS_DETECTED, .codegraph synced."
+    },
+    {
+      "tag": "FAC-v1.1.0-EventDriven-E2E-Verified",
+      "commitSha12": "501060f9a888",
+      "tagObjSha12": "ba6a07d5cdf8",
+      "subject": "fractal-architecture-core: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "13304723a806",
+      "tagObjSha12": "03779db21d8e",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fractal-architecture-core@8ad777a, tree=37b823b656c9, pb1/pbt1/tg1/ar1 PASS, C1=PASS(29) C2=PASS(55), 6db850af verified)"
+    },
+    {
+      "tag": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "commitSha12": "af8701d4a1be",
+      "tagObjSha12": "699b0acfd9a4",
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (215t,5/5mut) + S1..S3 live dogfood + anti-bypass sealed (fractal-architecture-core@5f1bb3a, tree=aa8f7feebbc5, pb1/pbt1/tg1/ar1 PASS, C1=PASS(72) C2=PASS(62), ZT ca3e3f8f verified)"
+    }
+  ],
+  "commitCount": 55,
+  "commits": [
+    {
+      "sha": "af8701d4a1bede4a33e027b297545a2d44ff41e9",
+      "sha7": "af8701d",
+      "parents": [
+        "5f1bb3a"
+      ],
+      "date": "2026-12-30T05:26:48+03:00",
+      "token": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "tags": [
+        "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed"
+      ],
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (215t,5/5mut) + S1..S3 live dogfood + anti-bypass sealed (fractal-architecture-core@5f1bb3a, tree=aa8f7feebbc5, pb1/pbt1/tg1/ar1 PASS, C1=PASS(72) C2=PASS(62), ZT ca3e3f8f verified)"
+    },
+    {
+      "sha": "5f1bb3afac2d3c5a06d64618d047301d648982f7",
+      "sha7": "5f1bb3a",
+      "parents": [
+        "1330472"
+      ],
+      "date": "2026-12-29T21:30:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): iterative regex wrapper peeling, ACP cold-boot retry, and FAC-PBT-05 anti-bypass invariant"
+    },
+    {
+      "sha": "13304723a806610929607e2f19784be8433c6d81",
+      "sha7": "1330472",
+      "parents": [
+        "8ad777a"
+      ],
+      "date": "2026-12-29T19:46:24+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fractal-architecture-core@8ad777a, tree=37b823b656c9, pb1/pbt1/tg1/ar1 PASS, C1=PASS(29) C2=PASS(55), 6db850af verified)"
+    },
+    {
+      "sha": "8ad777ade601d461cd6728f3da18ac71a47fa497",
+      "sha7": "8ad777a",
+      "parents": [
+        "c3640e9"
+      ],
+      "date": "2026-12-28T13:32:23+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): ignore stderr chatter on idle watchdog by default and stat-validate model cache (C1 advisories)"
+    },
+    {
+      "sha": "c3640e92c4ba1d804630207f84ce10b88382392d",
+      "sha7": "c3640e9",
+      "parents": [
+        "a3753c3"
+      ],
+      "date": "2026-12-28T12:47:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): close C1-03/05/07 (strict RFC-8259 Py tsMs, real-source 0-cand :8090 review, zero hard-banned warnings in ST-2)"
+    },
+    {
+      "sha": "a3753c3b4a9a210b5dd6bfcd45b8de9dfba38126",
+      "sha7": "a3753c3",
+      "parents": [
+        "3aa93ab"
+      ],
+      "date": "2026-12-28T12:27:13+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(testing): pass --allow-network in testing/run_all_layers.sh l5 driver"
+    },
+    {
+      "sha": "3aa93ab16f70bbdbeae9138f967ffcea1a4c3670",
+      "sha7": "3aa93ab",
+      "parents": [
+        "1f86abd"
+      ],
+      "date": "2026-12-28T12:19:48+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): ignore awaited async sleep outside loops and validate calibrated :8090 decision probe on 0-candidate path"
+    },
+    {
+      "sha": "1f86abd30b72f7ecc70c2af8e7f17f46ba265906",
+      "sha7": "1f86abd",
+      "parents": [
+        "4b093ed"
+      ],
+      "date": "2026-12-28T12:12:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): retry transient 502/503/504 in semantic_arch_gate :8090 batch helper while staying fail-closed"
+    },
+    {
+      "sha": "4b093edf236cd4f9f8cb7e34f292b8e9388a1b22",
+      "sha7": "4b093ed",
+      "parents": [
+        "76e1566"
+      ],
+      "date": "2026-12-28T12:08:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): restore bmtca_matcher.ts to baseline 0be1d62 and rename JeslOutputGateFirewall.checkNoYamlWrite to preserve AR-01 edges"
+    },
+    {
+      "sha": "76e156690a8a21b196f3bc8f648dac2da7878cce",
+      "sha7": "76e1566",
+      "parents": [
+        "f0e9ae6"
+      ],
+      "date": "2026-12-28T11:26:11+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac-ts): resolve DEFAULT_DATASET_DIR portably across host, node_modules/@fac/dataset, and FAC_DATASET_DIR"
+    },
+    {
+      "sha": "f0e9ae6af3ae22beb729a28e6531c8eb95d1ece1",
+      "sha7": "f0e9ae6",
+      "parents": [
+        "1914af8"
+      ],
+      "date": "2026-12-28T09:07:26+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac-brain-core): validate pass2 blast_hops/matrix_score, export JeslOutputGateFirewall, /health zero-candidate check"
+    },
+    {
+      "sha": "1914af82190a174b851870e089114499f14ef642",
+      "sha7": "1914af8",
+      "parents": [
+        "40a0afd"
+      ],
+      "date": "2026-12-28T08:30:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(testing): resolve REPO_ROOT and DEFAULT_SPEC dynamically in run_all_layers.sh"
+    },
+    {
+      "sha": "40a0afdd6ecc27b1e37c973db241b8b4a89f47a1",
+      "sha7": "40a0afd",
+      "parents": [
+        "8d5132d"
+      ],
+      "date": "2026-12-28T08:15:59+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core,fac-py,testing): harden AtomicJeslBugCard.v2 schema, protect progress-stall streak from stderr bumps, prove >75s TS+Py in st1 and 6-repo L0-L1 + L5 bwrap"
+    },
+    {
+      "sha": "8d5132d84d71de3314d3029cd5f8527590fbe478",
+      "sha7": "8d5132d",
+      "parents": [
+        "fd68cdd"
+      ],
+      "date": "2026-12-28T07:48:04+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core,fac-py): hash multi-repo AST candidate IDs, bump watchdogs on stderr activity, verify 0-candidate :8090 sanity prob"
+    },
+    {
+      "sha": "fd68cddede9e171c059f8cda9f09c54f569d3fc4",
+      "sha7": "fd68cdd",
+      "parents": [
+        "d902298"
+      ],
+      "date": "2026-12-28T07:29:01+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core,fac-py,st2): fail-closed missing T2 siblings and align TS/Py watchdog reset + cursor schema"
+    },
+    {
+      "sha": "d902298296cbaf92b62818c4794a3ab84ed6be38",
+      "sha7": "d902298",
+      "parents": [
+        "1393d54"
+      ],
+      "date": "2026-12-28T07:16:32+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac-py): reset cursorless heartbeat counter on advancing non-heartbeat frames"
+    },
+    {
+      "sha": "1393d5418f92609af9480f01e60c605cd3187d7b",
+      "sha7": "1393d54",
+      "parents": [
+        "1068fbe"
+      ],
+      "date": "2026-12-28T06:58:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): match full-repo --src scope in run_all_layers.sh ledger commands to fate check-theatricality tree_sha256"
+    },
+    {
+      "sha": "1068fbe1811eaf467d73ca462bf6560eb350382e",
+      "sha7": "1068fbe",
+      "parents": [
+        "7b919cc"
+      ],
+      "date": "2026-12-28T06:57:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): store FATE gate receipts out-of-tree under reports/gfy_fractal_stack_v44_r4 so repo tree_sha256 remains invariant"
+    },
+    {
+      "sha": "7b919ccb3d58ef43eb250dc08b3e9d2f56d859fb",
+      "sha7": "7b919cc",
+      "parents": [
+        "a58e84c"
+      ],
+      "date": "2026-12-28T06:51:31+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): audit brain-core/fac-py/fac-ts in run_all_layers.sh and hotseat_manifest.json, add l6-arg, log scope_memory git-ctx errors"
+    },
+    {
+      "sha": "a58e84cdae2cee2500fa30061cebdd432efd2f46",
+      "sha7": "a58e84c",
+      "parents": [
+        "836a9bd"
+      ],
+      "date": "2026-12-28T06:31:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): use fate static-preflight in run_all_layers.sh l0-l4 so PBT receipt generates cleanly"
+    },
+    {
+      "sha": "836a9bd6a022987e2a0e89ef2ec316934f32fc3b",
+      "sha7": "836a9bd",
+      "parents": [
+        "15e1ccb"
+      ],
+      "date": "2026-12-28T06:28:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): wire st1_watchdog_stream and live T-1/T-3 proofs into run_all_layers.sh and hotseat_manifest.json"
+    },
+    {
+      "sha": "15e1ccb09f7256834b2c9f863819e86b3f6c637d",
+      "sha7": "15e1ccb",
+      "parents": [
+        "1e49251"
+      ],
+      "date": "2026-12-28T06:06:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): add cli/fac-ctl to allowed_edit_zones in forward-iteration contract"
+    },
+    {
+      "sha": "1e49251e8e45b752be7e56127b06802a4d878931",
+      "sha7": "1e49251",
+      "parents": [
+        "b83b334"
+      ],
+      "date": "2026-12-28T05:58:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): narrow fac-py allowed_edit_zones to eliminate ArgZoneOverlapError with immutable fac_core kernels"
+    },
+    {
+      "sha": "b83b33487d0202338a6c03327729c8a288ddcdcd",
+      "sha7": "b83b334",
+      "parents": [
+        "c455315"
+      ],
+      "date": "2026-12-28T05:51:54+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): export resolveDefaultAetherModel and declare >=100L forward-iteration contract with 5 IMMUTABLE_ZONES + authorized_edge_replacements"
+    },
+    {
+      "sha": "c455315700590035e98721454dec79723583f828",
+      "sha7": "c455315",
+      "parents": [
+        "d5adb2e"
+      ],
+      "date": "2026-12-28T05:42:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): avoid self-match in verify_fresh_pid /proc scan and guard kill -TERM under set -e"
+    },
+    {
+      "sha": "d5adb2eaae3a4ad4e3299251f026da68637b6579",
+      "sha7": "d5adb2e",
+      "parents": [
+        "5bd2ac8"
+      ],
+      "date": "2026-12-28T05:36:27+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): close C1 findings \u2014 async sleep AST extraction, hermetic ST-2 :8090 gate, real PBT/tsc layers, fail-closed hotreload verifier"
+    },
+    {
+      "sha": "5bd2ac882a4e762a9a6058eb940eb4fe00a49f55",
+      "sha7": "5bd2ac8",
+      "parents": [
+        "9c87287"
+      ],
+      "date": "2026-12-28T04:11:25+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): close C1 findings (RB-13 line-start normative words, T-2 zero-brittle gate, run_all_layers l0-l5 wiring, idle_watchdog return)"
+    },
+    {
+      "sha": "9c8728792d0b2a94294fa2db178a0d0fc4ba2b70",
+      "sha7": "9c87287",
+      "parents": [
+        "8fb8f21"
+      ],
+      "date": "2026-12-28T03:45:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): skip empty/whitespace env vars in resolveAetherModel precedence chain"
+    },
+    {
+      "sha": "8fb8f21d5d50dc982c8c88d51fbd6c61eecf7083",
+      "sha7": "8fb8f21",
+      "parents": [
+        "39493ec"
+      ],
+      "date": "2026-12-28T03:37:58+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): replace regex alternation in extractMpseGoverningDigest and make ST-2 sibling census falsifiable"
+    },
+    {
+      "sha": "39493ecb076559b78ba9a633c2fd0b2108f5fd62",
+      "sha7": "39493ec",
+      "parents": [
+        "d035bf1"
+      ],
+      "date": "2026-12-28T02:00:19+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): resolve fac-effect local effect@3.x entrypoint in fac-ctl parity temp script"
+    },
+    {
+      "sha": "d035bf14a607d1d64731865022e709ee4739034c",
+      "sha7": "d035bf1",
+      "parents": [
+        "229ddc5"
+      ],
+      "date": "2026-12-28T01:58:48+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac): match -Infinity in MPSE digest without leading \\b and run fac-ctl parity via temp script file"
+    },
+    {
+      "sha": "229ddc5c817d938c442c31e2cfa4536e1be22f46",
+      "sha7": "229ddc5",
+      "parents": [
+        "2bf6ed7"
+      ],
+      "date": "2026-12-28T01:34:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): key resolved default ACP model cache by OPENCODE_CONFIG_PATH"
+    },
+    {
+      "sha": "2bf6ed77446fb51fadb7b5f9b97a10941c64ddb4",
+      "sha7": "2bf6ed7",
+      "parents": [
+        "9299df3"
+      ],
+      "date": "2026-12-28T01:16:44+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): preserve RFC-2119 normative clauses in extractMpseGoverningDigest (RB-13)"
+    },
+    {
+      "sha": "9299df39a08e0fa03b8dfca8cb402fdcb96c88e7",
+      "sha7": "9299df3",
+      "parents": [
+        "8df6da2"
+      ],
+      "date": "2026-12-28T00:57:43+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): resolve default OpenCode ACP model dynamically from opencode.json"
+    },
+    {
+      "sha": "8df6da2005fb456f265e61765d5641ce3bca6e9d",
+      "sha7": "8df6da2",
+      "parents": [
+        "346356e"
+      ],
+      "date": "2026-12-28T00:47:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "docs(cards): sync FAC-AX-09 to shipped 272w active-plane sigmoid-normalized BM-TCA architecture"
+    },
+    {
+      "sha": "346356e3a90354ece87ce43761595463053d9847",
+      "sha7": "346356e",
+      "parents": [
+        "86256b0"
+      ],
+      "date": "2026-12-28T00:46:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): replace hardcoded DEFAULT_AETHER_MODEL with dynamic agy-resolve-model lookup (TR-18)"
+    },
+    {
+      "sha": "86256b016a5e9206be5f3b28c69f1e4b4b2ccebd",
+      "sha7": "86256b0",
+      "parents": [
+        "0be1d62"
+      ],
+      "date": "2026-12-28T00:45:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac-py): normalize cursorless heartbeat frames to __NO_CURSOR__ in PyStreamWatchdog (PY_STREAM_PROGRESS_STALL parity)"
+    },
+    {
+      "sha": "0be1d62b64da53ffc4de2d8dd7729978385c8618",
+      "sha7": "0be1d62",
+      "parents": [
+        "cbbe4f4"
+      ],
+      "date": "2026-12-27T21:50:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2c): align AcpShardSessionPool default initIdleMs to STREAM_IDLE_TIMEOUT_MS (60s) matching AcpPersistentSession.open (Macro ARG)"
+    },
+    {
+      "sha": "cbbe4f4ba1048d4b677125207ce471d4d86481a1",
+      "sha7": "cbbe4f4",
+      "parents": [
+        "d7173b2"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): enforce cursorless heartbeat stall detection, fail-closed @fac symlink audit, 60s ACP init idle window, and pytest fac_core conftest"
+    },
+    {
+      "sha": "d7173b2a7f864fa659d8824d82f6eaf3529af546",
+      "sha7": "d7173b2",
+      "parents": [
+        "f09e527"
+      ],
+      "date": "2026-12-27T20:13:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r1): add missing import sys in stream_watchdog teardown fallback"
+    },
+    {
+      "sha": "f09e527ed2f6b8ee3757e087dabdb1932b3a782b",
+      "sha7": "f09e527",
+      "parents": [
+        "d9a2255"
+      ],
+      "date": "2026-12-27T19:28:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac-py): serialize MpseDirReport via to_dict() and check .passed in validate-mpse CLI"
+    },
+    {
+      "sha": "d9a225555a70ce98200c3344c2845927632fef42",
+      "sha7": "d9a2255",
+      "parents": [
+        "501060f"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy): eliminate swallows/TR-19 fixture leaks and add mpse-pbt-kernel suite"
+    },
+    {
+      "sha": "501060f9a8880a1b1a6dc3fcad82af635a882a47",
+      "sha7": "501060f",
+      "parents": [
+        "51bf656"
+      ],
+      "date": "2026-12-27T16:08:25+03:00",
+      "token": "",
+      "tags": [
+        "FAC-v1.1.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(fractal-architecture-core): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "51bf656746c82e00791b1136c5df2e8a83ea8074",
+      "sha7": "51bf656",
+      "parents": [
+        "0702c3d"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fractal-architecture-core): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "0702c3dab893fe1780b05842c8fb2cb8c893edef",
+      "sha7": "0702c3d",
+      "parents": [
+        "ac9ea80"
+      ],
+      "date": "2026-12-27T01:31:57+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): prevent double-prefixing NDJSON_PROTOCOL_CORRUPT in StreamWatchdogError and NdjsonProtocolCorruptError"
+    },
+    {
+      "sha": "ac9ea80df6facda415a160d8688a29e918fb097b",
+      "sha7": "ac9ea80",
+      "parents": [
+        "65b47d1"
+      ],
+      "date": "2026-12-27T00:55:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core,fac): clear TR-05/TR-03/TR-19 and structural MPSE/SOPK digest (9-repo gate 0/236)"
+    },
+    {
+      "sha": "65b47d1587d02464884f137ab2ce3a82541212ec",
+      "sha7": "65b47d1",
+      "parents": [
+        "bb6dbfa"
+      ],
+      "date": "2026-12-26T23:56:10+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(brain-core): use 4-shingle symbol-aware AST fingerprints for clone detection + ignore brain-core/node_modules"
+    },
+    {
+      "sha": "bb6dbfa296284eb054d08d2e5e35a26cd9fb0259",
+      "sha7": "bb6dbfa",
+      "parents": [
+        "9b6a898"
+      ],
+      "date": "2026-12-26T23:12:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(brain-core): add event-driven runtime substrate, PyStreamWatchdog, and AST+:8090 semantic arch gate"
+    },
+    {
+      "sha": "9b6a8980a431025e0b177e3a543a40fcdb13058e",
+      "sha7": "9b6a898",
+      "parents": [
+        "11da1f8"
+      ],
+      "date": "2026-12-26T18:26:13+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(cauchy): deterministic 5-start + Jacobi weighted-median + GNC IRLS escaping single-BFS outlier local minima"
+    },
+    {
+      "sha": "11da1f8653f0133f7526b5b2c85ec07562bc8b0f",
+      "sha7": "11da1f8",
+      "parents": [
+        "c7b8470"
+      ],
+      "date": "2026-12-25T09:31:47+03:00",
+      "token": "",
+      "tags": [
+        "FAC-v1.0.3-ZeroSwallows-Tg1-Verified"
+      ],
+      "subject": "fix(fac): add TS package main entries, fac-core Python CLI entrypoint, and narrow anti_lobotomy static-const exception handler (0 TR-05 swallows)"
+    },
+    {
+      "sha": "c7b84704d1b608b07221881bcb5afec354ca731c",
+      "sha7": "c7b8470",
+      "parents": [
+        "ce58ebf"
+      ],
+      "date": "2026-12-23T00:40:37+03:00",
+      "token": "FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified",
+      "tags": [
+        "FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified"
+      ],
+      "subject": "checkpoint(FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified): FAC v1.0.2 frozen baseline sealed with VC-3 visual proof (0 YAML, pure JSON+MD MPSE G1..G5 validator, 272w BM-TCA)."
+    },
+    {
+      "sha": "ce58ebf716e4f3fb591ca4aacfe79cbbc54a2473",
+      "sha7": "ce58ebf",
+      "parents": [
+        "1bd98cd"
+      ],
+      "date": "2026-12-22T15:15:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fac(v1.0.2): castrate YAML frontmatter (YAML_FORBIDDEN) and migrate FAC-AX-01..12 to pure JSON+MD pairs"
+    },
+    {
+      "sha": "1bd98cddb86c625a385ce9f7123c8c58df2b72a0",
+      "sha7": "1bd98cd",
+      "parents": [
+        "9285c6e"
+      ],
+      "date": "2026-12-20T05:57:46+03:00",
+      "token": "",
+      "tags": [
+        "fac-v1.0.1-hardened"
+      ],
+      "subject": "chore(testing): scaffold ACTF v3.4 testing kit for library repo"
+    },
+    {
+      "sha": "9285c6eedb7e8ed9579c8bf71bc8595342d5a8ce",
+      "sha7": "9285c6e",
+      "parents": [
+        "ff4d21d"
+      ],
+      "date": "2026-12-20T05:32:33+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fac-core): reject NaN bounds/anchors, enforce 4 planes and non-empty axes, infer Effect deny codes (RB-01..RB-05, F-09)"
+    },
+    {
+      "sha": "ff4d21d2e2333fd3c82fdb4d402ea8f1ff4422b9",
+      "sha7": "ff4d21d",
+      "parents": [],
+      "date": "2026-12-18T02:21:49+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fac): tri-parity FAC v1.0 baseline (fac-py + fac-ts + fac-effect, 272w BM-TCA, FAC-AX-01..12 MPSE cards, fac-ctl)"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FAC-v1.0.2-YamlForbidden-PureJsonMd-Verified.png",
+      "sha16": "64cd8396d1a18e36",
+      "bytes": "203004"
+    },
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "b57de921c72870c4",
+      "bytes": "166847"
+    },
+    {
+      "file": "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png",
+      "sha16": "d05f7c594e066377",
+      "bytes": "66273"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "d05f7c594e066377",
+      "bytes": "66273"
+    }
+  ],
+  "codegraphStats": null,
+  "mermaidDag": "flowchart TD\n  c_a58e84c[\"a58e84c \u00b7 a58e84c\"]\n  c_7b919cc[\"7b919cc \u00b7 7b919cc\"]\n  c_1068fbe[\"1068fbe \u00b7 1068fbe\"]\n  c_1393d54[\"1393d54 \u00b7 1393d54\"]\n  c_d902298[\"d902298 \u00b7 d902298\"]\n  c_fd68cdd[\"fd68cdd \u00b7 fd68cdd\"]\n  c_8d5132d[\"8d5132d \u00b7 8d5132d\"]\n  c_40a0afd[\"40a0afd \u00b7 40a0afd\"]\n  c_1914af8[\"1914af8 \u00b7 1914af8\"]\n  c_f0e9ae6[\"f0e9ae6 \u00b7 f0e9ae6\"]\n  c_76e1566[\"76e1566 \u00b7 76e1566\"]\n  c_4b093ed[\"4b093ed \u00b7 4b093ed\"]\n  c_1f86abd[\"1f86abd \u00b7 1f86abd\"]\n  c_3aa93ab[\"3aa93ab \u00b7 3aa93ab\"]\n  c_a3753c3[\"a3753c3 \u00b7 a3753c3\"]\n  c_c3640e9[\"c3640e9 \u00b7 c3640e9\"]\n  c_8ad777a[\"8ad777a \u00b7 8ad777a\"]\n  c_1330472[\"1330472 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_5f1bb3a[\"5f1bb3a \u00b7 5f1bb3a\"]\n  c_af8701d[\"af8701d \u00b7 FractalStack-v2.4.0-RealWorldDogfood-PBT-Ant\"]\n  c_a58e84c --> c_7b919cc\n  c_7b919cc --> c_1068fbe\n  c_1068fbe --> c_1393d54\n  c_1393d54 --> c_d902298\n  c_d902298 --> c_fd68cdd\n  c_fd68cdd --> c_8d5132d\n  c_8d5132d --> c_40a0afd\n  c_40a0afd --> c_1914af8\n  c_1914af8 --> c_f0e9ae6\n  c_f0e9ae6 --> c_76e1566\n  c_76e1566 --> c_4b093ed\n  c_4b093ed --> c_1f86abd\n  c_1f86abd --> c_3aa93ab\n  c_3aa93ab --> c_a3753c3\n  c_a3753c3 --> c_c3640e9\n  c_c3640e9 --> c_8ad777a\n  c_8ad777a --> c_1330472\n  c_1330472 --> c_5f1bb3a\n  c_5f1bb3a --> c_af8701d\n  br_master([\"branch: master\"]) -.-> c_af8701d"
+}

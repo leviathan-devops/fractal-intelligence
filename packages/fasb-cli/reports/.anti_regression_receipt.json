@@ -1,0 +1,63 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ANTI_REGRESSION_REJECTED",
+  "at": "2026-12-27T13:08:37.433Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fasb-cli",
+  "base_sha": "857236a0f6c5a01857d9cb9ccdcfcb7856e21d4e",
+  "head_sha": "7e36a2a0fdbfe2ec45b68c989cc4da9c509ff53f",
+  "head_tree_sha256": "1cf1b8b305573180633088da9a64f4f03140ce9103212c9eea1ea06fd68bfdbf",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 5,
+  "micro_rejections": [
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "CRITICAL",
+      "location": "src/contracts.ts",
+      "detail": "Production wiring edge dropped compared to baseline 857236a: symbol:createEmptyTelemetryCounters."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/aether_acp_harness.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 857236a."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/jesl_output_gate.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 857236a."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/scope_memory.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 857236a."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/stage1_sopk_filter.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 857236a."
+    }
+  ],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "ecd6f694482074e0979edd397ca967c84f3832b74fbcf30018d0cb14f050d226",
+  "hmac_sig": "ar1:b4f6f451f2bccceae3c19021469fd1b499b02742e35b4d0ab64c5fecc0ea50b3"
+}

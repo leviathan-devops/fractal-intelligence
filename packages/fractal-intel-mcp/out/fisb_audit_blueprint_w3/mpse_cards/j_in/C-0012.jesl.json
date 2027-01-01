@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:306",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "fi_substrate_health requires a positive-control count > 0 for sopk, acp, fac, fic, fasb, fisb, fta, fia, rg and ripwire; any failure returns FI_MCP_SUBSTRATE_DEGRADED.",
+  "boundAxioms": [
+    "FIC-AX-07",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0782,
+  "cardId": "C-0012"
+}

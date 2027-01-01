@@ -1,0 +1,16 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:144",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "Zero Silent Degradation: every missing binary, offline `:8090`, empty AU graph, or `EXIT=2` verdict surfaces as a typed error token plus exact remediation hint.",
+  "boundAxioms": [
+    "FIC-AX-05",
+    "FIC-AX-09",
+    "FIC-AX-10"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.041,
+  "cardId": "C-0009"
+}

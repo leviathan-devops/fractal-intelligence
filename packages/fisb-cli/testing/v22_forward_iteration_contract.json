@@ -1,0 +1,142 @@
+{
+  "iteration_mode": "FORWARD_ITERATION",
+  "baseline_ref": "ecc56b5",
+  "immutable_zones": [
+    {
+      "path": "templates/build_mpse_card.schema.json",
+      "reason": "Spec §2 protected canonical MPSE card schema (backward-compatible additive only; untouched in v2.2)"
+    },
+    {
+      "path": "templates/atomic_bug_card.schema.json",
+      "reason": "Spec §2 protected canonical atomic bug card schema (backward-compatible additive only; untouched in v2.2)"
+    },
+    {
+      "path": "templates/input_jesl_card.schema.json",
+      "reason": "Spec §2 protected canonical Stage-0 input JESL card schema (backward-compatible additive only; untouched in v2.2)"
+    }
+  ],
+  "allowed_edit_zones": [
+    {
+      "path": "package.json",
+      "reason": "FISB v2.2.0 version & @fac/brain-core workspace symlink"
+    },
+    {
+      "path": "src/",
+      "reason": "FISB v2.2.0 migration onto @fac/brain-core, :8090 semantic spec judge, honest 6-axis FCP, --ndjson"
+    },
+    {
+      "path": "tests/",
+      "reason": "Align v2.2.0 assertions"
+    },
+    {
+      "path": "testing/",
+      "reason": "Forward-iteration contract, PBT invariants, and runtime test harness scripts (signed GFY v4.4 receipts live out-of-tree under reports/gfy_fractal_stack_v44_r4/fisb-cli/)"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "reason": "Document FISB v2.2.0 --ndjson and :8090 semantic spec judge"
+    },
+    {
+      "path": ".gitignore",
+      "reason": "Ignore local graphify-out/ artifact directory"
+    }
+  ],
+  "authorized_edge_replacements": [
+    {
+      "file": "src/aether_acp_harness.ts",
+      "removed_edge": "src/aether_acp_harness.ts",
+      "replaced_by": "AcpShardSessionPool",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/jesl_output_gate.ts",
+      "removed_edge": "src/jesl_output_gate.ts",
+      "replaced_by": "verifyOutputBundleBeforeExit",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/scope_memory.ts",
+      "removed_edge": "src/scope_memory.ts",
+      "replaced_by": "partitionInto250kShards",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/stage1_sopk_filter.ts",
+      "removed_edge": "src/stage1_sopk_filter.ts",
+      "replaced_by": "runStage1SopkFilter",
+      "reason": "Deduplicated into canonical @fac/brain-core parent substrate per FASB_FISB_V22 CAD blueprint"
+    },
+    {
+      "file": "src/contracts.ts",
+      "removed_edge": "symbol:createEmptyTelemetryCounters",
+      "replaced_by": "createEmptyTelemetryCounters",
+      "reason": "Migrated telemetry counter factory to @fac/brain-core/src/contracts.ts"
+    },
+    {
+      "file": "src/detectors/jesl_mpse_spec_detectors.ts",
+      "removed_edge": "src/detectors/jesl_mpse_spec_detectors.ts",
+      "replaced_by": "runFisbJeslMpseSemanticJudge",
+      "reason": "Deleted regex-as-intelligence spec detector replaced by calibrated :8090 semantic judge per FIC-AX-04"
+    },
+    {
+      "file": "src/adapters/semantica.ts",
+      "removed_edge": "graphify:calls:detectSealedConflicts()->hasProhibitionContext()",
+      "replaced_by": "validateSealCandidatesWithSystemOne",
+      "reason": "Deleted English prohibition keyword regex hasProhibitionContext() and CONTRADICTION_PROBES table; detectSealedConflicts() pairs all non-empty claims against SEALED decisions for live :8090 adjudication in validateSealCandidatesWithSystemOne() and runSemanticSpecJudgeForInputs() per FIC-AX-04"
+    },
+    {
+      "file": "src/cot_transcript_parser.ts",
+      "removed_edge": "graphify:calls:classifyFindingsInText()->detectSealedConflicts()",
+      "replaced_by": "runSemanticSpecJudgeForInputs",
+      "reason": "Moved SEALED Semantica conflict pairing from line-level classifyFindingsInText() to block-level runSemanticSpecJudgeForInputs() so every block is adjudicated via live :8090 filterSealedConflictsViaSystemOne() with zero regex prefiltering"
+    },
+    {
+      "file": "src/cot_transcript_parser.ts",
+      "removed_edge": "graphify:calls:classifyFindingsInText()->isNegatedOrDetectorText()",
+      "replaced_by": "runSemanticSpecJudgeForInputs",
+      "reason": "Replaced English negation regex list isNegatedOrDetectorText() with batched live :8090 runSemanticSpecJudgeForInputs() per FIC-AX-04"
+    },
+    {
+      "file": "src/cot_transcript_parser.ts",
+      "removed_edge": "graphify:calls:classifyFindingsInText()->isInterestingClaimText()",
+      "replaced_by": "PURE_STRUCTURAL_CHROME_RE",
+      "reason": "Replaced English keyword claim filter isInterestingClaimText() with pure structural Markdown chrome filter PURE_STRUCTURAL_CHROME_RE per FIC-AX-04"
+    },
+    {
+      "file": "src/cot_transcript_parser.ts",
+      "removed_edge": "graphify:calls:classifyFindingsInText()->isPrebuild1dGuarded()",
+      "replaced_by": "runSemanticSpecJudgeForInputs",
+      "reason": "Replaced 1D prohibition regex isPrebuild1dGuarded() with batched live :8090 runSemanticSpecJudgeForInputs() per FIC-AX-04"
+    },
+    {
+      "file": "src/cot_transcript_parser.ts",
+      "removed_edge": "graphify:calls:parseCognitiveInputs()->isNonProposalHeading()",
+      "replaced_by": "runSemanticSpecJudgeForInputs",
+      "reason": "Replaced English heading regex list isNonProposalHeading() with live :8090 phantom-citation disambiguator in runSemanticSpecJudgeForInputs() per FIC-AX-04"
+    },
+    {
+      "file": "src/cot_transcript_parser.ts",
+      "removed_edge": "graphify:calls:parseCognitiveInputs()->isExampleFenceContext()",
+      "replaced_by": "runSemanticSpecJudgeForInputs",
+      "reason": "Replaced English fence-context regex list isExampleFenceContext() with live :8090 semantic disambiguator in runSemanticSpecJudgeForInputs() per FIC-AX-04"
+    },
+    {
+      "file": "src/adapters/semantica.ts",
+      "removed_edge": "graphify:calls:validateSealCandidate()->detectSealedConflicts()",
+      "replaced_by": "validateSealCandidatesWithSystemOne",
+      "reason": "Fail-closed validateSealCandidate requires :8090 preFilteredConflicts via validateSealCandidatesWithSystemOne() instead of calling raw unfiltered detectSealedConflicts()"
+    },
+    {
+      "file": "src/cli.ts",
+      "removed_edge": "graphify:imports:cli.ts->validateSealCandidate()",
+      "replaced_by": "validateSealCandidatesWithSystemOne",
+      "reason": "handleSealCheck imports and invokes validateSealCandidatesWithSystemOne() to adjudicate all seal conflicts through live :8090"
+    },
+    {
+      "file": "src/cli.ts",
+      "removed_edge": "graphify:calls:handleSealCheck()->validateSealCandidate()",
+      "replaced_by": "validateSealCandidatesWithSystemOne",
+      "reason": "handleSealCheck delegates seal candidate validation and :8090 conflict adjudication to validateSealCandidatesWithSystemOne()"
+    }
+  ]
+}

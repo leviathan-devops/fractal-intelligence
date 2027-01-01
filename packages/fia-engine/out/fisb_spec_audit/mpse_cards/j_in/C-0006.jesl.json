@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:78",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "Every freezeAnchor, addRepulsionWall, and step executes in a SQLite transaction with PRAGMA journal_mode=WAL, busy_timeout=15000, and foreign_keys=ON, computing deterministic SHA-256 stateSha256; loadState()/maybeLoadState() recompute stateSha256 and throw FiaParityError on out-of-band tampering including parent_anchors or dual-column polarity_forces edits.",
+  "boundAxioms": [
+    "FIC-AX-05",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1789,
+  "cardId": "C-0006"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "fate.phase-a-census.v2",
+  "at": "2026-12-24T01:30:27Z",
+  "project": "afmc-v2",
+  "repo": "$FRACTAL_HOME/packages/afmc-v2",
+  "tree_sha256": "13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8",
+  "jitter_retries": 0,
+  "ok": true,
+  "code": "FULL_CENSUS_PASS",
+  "suites_total": 2,
+  "suites_passed": 2,
+  "failed_suites": [],
+  "erosion": {
+    "ok": true,
+    "code": "TEST_EROSION_OK",
+    "erosions": [],
+    "baseline_files": 2,
+    "current_files": 2
+  },
+  "suites": [
+    {
+      "suite": "afmc-v2/tests/test_afmc_v2.py",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 3.94,
+      "tail": "...................                                                      [100%]\n19 passed in 3.11s"
+    },
+    {
+      "suite": "afmc-v2/tests/test_afmc_v2_1.py",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 7.45,
+      "tail": ".............                                                            [100%]\n13 passed in 6.60s"
+    }
+  ],
+  "census_sha256": "98c38c9bea15d154",
+  "hmac_sig": "pa1:6f6f094c7d9f901133a13ef5f2ba02bead4bd04985082758b1d050f50a047342"
+}

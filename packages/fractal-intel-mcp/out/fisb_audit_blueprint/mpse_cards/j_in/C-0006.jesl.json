@@ -1,0 +1,16 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:32",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "FD-1 Isolation Law: child processes (`fasb`, `fisb`, `bun`, `python3`, `rg`, `ripwire`) pipe `stdout`/`stderr` into captured buffers or `runs.sqlite` log files; only serialized JSON-RPC 2.0 frames write to `process.stdout`.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-08",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0518,
+  "cardId": "C-0006"
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "MpseCardMetadata.v2",
+  "title": "Mode-A MPSE Card Companion JSON Metadata (Zero YAML)",
+  "type": "object",
+  "required": [
+    "$schema",
+    "type",
+    "id",
+    "name",
+    "weight_tier",
+    "importance_weight",
+    "relevance_score",
+    "memory_layer",
+    "fcp_axis",
+    "jesl_guard",
+    "csa_ref",
+    "tldr",
+    "impulse_root_cured",
+    "anchor",
+    "companion_md"
+  ],
+  "properties": {
+    "$schema": { "const": "MpseCardMetadata.v2" },
+    "type": { "type": "string", "minLength": 1 },
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "weight_tier": { "type": "string", "minLength": 1 },
+    "importance_weight": { "type": "string", "minLength": 1 },
+    "relevance_score": { "type": "string", "minLength": 1 },
+    "memory_layer": { "type": "string", "minLength": 1 },
+    "fcp_axis": { "type": "string", "minLength": 1 },
+    "jesl_guard": { "type": "string", "minLength": 1 },
+    "csa_ref": { "type": "string", "minLength": 1 },
+    "tldr": { "type": "string", "minLength": 1 },
+    "impulse_root_cured": { "type": "string", "minLength": 1 },
+    "anchor": { "type": "string", "minLength": 1 },
+    "companion_md": { "type": "string", "pattern": "\\.md$" },
+    "pass2_fcp_enrichment": { "type": ["object", "null"] }
+  }
+}

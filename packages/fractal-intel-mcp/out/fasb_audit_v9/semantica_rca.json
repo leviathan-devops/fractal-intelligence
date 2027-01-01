@@ -1,0 +1,76 @@
+{
+  "schema": "SemanticaRca.v1",
+  "brain": "FASB",
+  "transcriptPresent": false,
+  "transcriptPath": null,
+  "transcriptTurnsAnalyzed": 0,
+  "cotSignals": [],
+  "cotSignalEvidence": [],
+  "validMaskCotPlane": false,
+  "defectCount": 0,
+  "nodes": [],
+  "edges": [],
+  "pass2_fcp_enrichment": {
+    "status": "FRACTAL_VERIFIED",
+    "matrix_score": 0.9074238888888889,
+    "matrixScore": 0.9074238888888889,
+    "hard_vetoes": [],
+    "hardVetoes": [],
+    "matched_archetype": "FAC-AX-09",
+    "bmtcaTopArchetype": "FAC-AX-09",
+    "risk_prob": 0.0053,
+    "bmtcaMaxRisk": 0.005315724997147705,
+    "activePlanes": [
+      0,
+      1,
+      2
+    ],
+    "validMask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    },
+    "blastSummary": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0,
+      "totalImpacted": 11,
+      "orphanNodes": []
+    },
+    "escalatedCells": []
+  }
+}

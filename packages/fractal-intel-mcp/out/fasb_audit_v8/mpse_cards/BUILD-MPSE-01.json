@@ -1,0 +1,33 @@
+{
+  "$schema": "MpseCardMetadata.v2",
+  "type": "build-mpse",
+  "id": "BUILD-MPSE-01",
+  "name": "FD-1 Isolation, In-Process FAC, and WAL-Bounded Audit Execution",
+  "weight_tier": "W5",
+  "importance_weight": "100",
+  "relevance_score": "1.00",
+  "memory_layer": "build_spec_audit",
+  "fcp_axis": "substrate-integrity -> fd1-isolation -> wal-job-supervision",
+  "jesl_guard": "HARD_DENY",
+  "csa_ref": "fractal-intel-mcp",
+  "tldr": "fractal-intel-mcp keeps one JSON-RPC 2.0 FD-1 stream, delegates FAC/FTA/FIA math to frozen kernels, keeps canon O_RDONLY, and runs FASB/FISB audits as WAL jobs under fail-closed guards.",
+  "impulse_root_cured": "The shortcut of wrapping raw CLIs, reimplementing FAC classes, letting child output leak to MCP stdout, and running long audits inline instead of using frozen kernels and detached WAL job supervision.",
+  "anchor": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:1",
+  "companion_md": "BUILD-MPSE-01.md",
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0
+    }
+  }
+}

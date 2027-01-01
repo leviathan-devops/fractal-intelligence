@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:222",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "Concurrent subprocess spawns cap at MAX_CONCURRENT_FAST = 8 and MAX_CONCURRENT_AUDITS = 3 via Effect.makeSemaphore; timeout or signal reaps the process group with SIGTERM then SIGKILL after 3s and marks the fi_jobs row TIMEOUT.",
+  "boundAxioms": [
+    "FIC-AX-08",
+    "FIC-AX-07"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0463,
+  "cardId": "C-0008"
+}

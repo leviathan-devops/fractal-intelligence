@@ -1,0 +1,387 @@
+{
+  "schema": "AuditRunReceipt.v1",
+  "tool": "fisb",
+  "targetPath": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+  "specPath": null,
+  "promptPath": null,
+  "shipPath": null,
+  "transcriptPath": null,
+  "projectSlug": null,
+  "exitCode": 0,
+  "timestampIso": "2026-12-23T16:12:37.110Z",
+  "manifest": {
+    "mpseCardsDir": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fisb_audit_blueprint/mpse_cards",
+    "bugJeslCardsDir": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fisb_audit_blueprint/bug_jesl_cards",
+    "reportMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fisb_audit_blueprint/thanatos_report.md",
+    "semanticaRcaPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fisb_audit_blueprint/semantica_rca.json",
+    "graphPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fisb_audit_blueprint/claim_graph.json",
+    "pass1Complete": true,
+    "pass2Annotated": true,
+    "facSdkSha256": "fdcd935696345ba56c103d529cf78a46278606e09aa3ce0344480f5cc6312cf0",
+    "datasetSha256": "fa7defdce3c886ec83afa948c83872df73e06f3ecdca31388d047ab824d10dcf",
+    "telemetry": {
+      "acpSessionsOpened": 1,
+      "acpShardsProcessed": 1,
+      "acpStage0DistillTurns": 1,
+      "acpStage2ShardReviewTurns": 1,
+      "acpEscalationTurns": 1,
+      "acpPersistentSessionReuses": 2,
+      "acpSessionIds": [
+        "ses_d5c55e5fcffeKO5X2qBrxCqV6V"
+      ],
+      "stage0SessionId": "ses_d5c55e5fcffeKO5X2qBrxCqV6V",
+      "stage2SessionIds": [
+        "ses_d5c55e5fcffeKO5X2qBrxCqV6V"
+      ],
+      "sopk8090Calls": 2,
+      "ripwireCalls": 0,
+      "graphifyNodes": 31,
+      "rgVerifications": 1,
+      "arsumbrisCardsLoaded": 12,
+      "jeslCanonCardsLoaded": 102,
+      "mpseCanonCardsLoaded": 113,
+      "semanticaDecisionsLoaded": 0,
+      "facBmtcaCalls": 1,
+      "facMatrixCalls": 1,
+      "facDagCalls": 1,
+      "escalateCellsFired": 1,
+      "pass2ArtifactsAnnotated": 5
+    }
+  },
+  "stage0Cards": [
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:18",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "MCP stdio runs on one persistent Bun process with line-delimited JSON-RPC 2.0 framing; zero raw stdout noise from child subprocesses may touch FD 1, and long audits (>10s) run as detached WAL jobs.",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-04",
+        "FIC-AX-08"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0492,
+      "cardId": "C-0001"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:21",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "FAC math executes on in-process `@fac/core` + `@fac/effect` directly; zero shadow classes or regex substitutes exist inside this server.",
+      "boundAxioms": [
+        "FIC-AX-03",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1088,
+      "cardId": "C-0002"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:23",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "FIC/JESL/MPSE canon lives on read-only Ars Umbris disk cards (`AU_RO_MOUNT`); mutation is physically absent from every tool verb, `fi_fic_query` opens files `O_RDONLY`, and proposals route to `au_propose_append` on Brain-2 `arsumbris`.",
+      "boundAxioms": [
+        "FIC-AX-06",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1012,
+      "cardId": "C-0003"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:25",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "FASB/FISB executes only via sealed binaries (`fasb`/`fisb`) and persistent `opencode acp`; `opencode run` / `--print` are absent by code.",
+      "boundAxioms": [
+        "FIC-AX-04",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1057,
+      "cardId": "C-0004"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:27",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "Every output carries pure RFC 8259 JSON or pure Markdown (`.md`): `YAML_FORBIDDEN` rejects any `.yaml`/`.yml` write or frontmatter emit.",
+      "boundAxioms": [
+        "FIC-AX-06",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0341,
+      "cardId": "C-0005"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:32",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "FD-1 Isolation Law: child processes (`fasb`, `fisb`, `bun`, `python3`, `rg`, `ripwire`) pipe `stdout`/`stderr` into captured buffers or `runs.sqlite` log files; only serialized JSON-RPC 2.0 frames write to `process.stdout`.",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-08",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0518,
+      "cardId": "C-0006"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:109",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "Zero Business Logic Duplication: `fractal-intel-mcp` delegates auditing to sealed `fasb`/`fisb`, math to `@fac/core`/`jesl-v3-kernel`/`fia-fta-core`, and graph queries to `ripwire`/`rg` — never re-implementing shadow engines.",
+      "boundAxioms": [
+        "FIC-AX-02",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0705,
+      "cardId": "C-0007"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:110",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "Bounded Payload Return: every tool response returns compact JSON (`<= 32 KB`) plus `file://` pointers to full disk artifacts (`audit_receipt.json`, `thanatos_report.md`, `bug_jesl_cards/*.jesl.json`).",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0898,
+      "cardId": "C-0008"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:144",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "Zero Silent Degradation: every missing binary, offline `:8090`, empty AU graph, or `EXIT=2` verdict surfaces as a typed error token plus exact remediation hint.",
+      "boundAxioms": [
+        "FIC-AX-05",
+        "FIC-AX-09",
+        "FIC-AX-10"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.041,
+      "cardId": "C-0009"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:193",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "SQLite WAL Concurrency (`H2` Law): `PRAGMA busy_timeout = 15000` executes before `PRAGMA journal_mode = WAL` and `PRAGMA quick_check` on every open, eliminating `SQLITE_BUSY` across parallel agent sessions.",
+      "boundAxioms": [
+        "FIC-AX-08",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.222,
+      "cardId": "C-0010"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:222",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "Bounded Worker Pools: concurrent subprocess spawns cap at `MAX_CONCURRENT_FAST = 8` and `MAX_CONCURRENT_AUDITS = 3` via `Effect.makeSemaphore`, preventing OpenCode ACP or CPU thrashing.",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-04",
+        "FIC-AX-08"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.077,
+      "cardId": "C-0011"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:257",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "Strict Engine Separation (`FIC-AX-04`): `fi_rg_search` handles literal disk truth and `quote_sha256` verification ONLY; `fi_ripwire_blast` handles AST symbol resolution and multi-hop blast radius ONLY; every subprocess uses `Bun.spawn([...argv])` with `shell: false` to eliminate command injection.",
+      "boundAxioms": [
+        "FIC-AX-04",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0759,
+      "cardId": "C-0012"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:25-343 (spec_or_report)",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "│ 4. FASB / FISB EXECUTES ONLY VIA SEALED BINARIES (fasb / fisb) AND     │ │ L4 VERIFICATION PYRAMID (ZERO MOCK-ONLY PROOFS · POSITIVE CONTROLS)    │",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1277,
+      "cardId": "C-0013"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:390-415 (spec_or_report)",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "│   fractal-intel-mcp -> 16 typed fi_* tools -> wraps sealed repos +     │ └─► 18ms · Returns FIC-AX-04 card excerpt + AU card URI",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.3113,
+      "cardId": "C-0014"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:465-470 (spec_or_report)",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "fi_fta_eval HARD_DENY (-Infinity) on C1 card, fi_fia_solve PASS EXIT: fi_rg_search SHA-256 verified, fi_ripwire_blast real callers > 0,",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "WARNING",
+      "sopkProbViolation": 0.3805,
+      "cardId": "C-0015"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:476-489 (spec_or_report)",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "EXIT: 16/16 stdio wire calls PASS, FASB self-audit = 0 bugs, | `fasb-cli` | `e843bef` (`FASB-v2.1.1`) | Sealed reactive codebase auditor (`audit`/`triage`/`blast`/`inspect`), `RED_FLAG=0.65`, 3-chokepoint firewall |",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "WARNING",
+      "sopkProbViolation": 0.4566,
+      "cardId": "C-0016"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:490-526 (spec_or_report)",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "| `fisb-cli` | `b66c4f3` (`FISB-v2.1.1`) | Sealed proactive spec/CoT auditor (`audit`/`triage`/`drift`/`seal-check`), multi-canon `AU:FIC+JESL+MPSE` | └── deploy_mcp.sh               # Idempotent mcp_config.json + verify",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.2227,
+      "cardId": "C-0017"
+    },
+    {
+      "schema": "FisbInputClaimCard.v1",
+      "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:560 (spec_or_report)",
+      "targetFiles": [
+        "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+      ],
+      "claimText": "| `AC-4` | **Async WAL & Zero-Slop Gate:** `fi_fasb_audit` and `fi_fisb_audit` persist live `fi_jobs` rows in `runs.sqlite` without blocking concurrent `fi_substrate_health` (`< 500ms`), emit pure RFC 8259 `.jesl.json` + `.md` artifacts (`0` YAML), and pass `theatricality-gate --strict-swallows --state-dir` (`ZERO_REJECTIONS_DETECTED`), `fasb audit` (`0` bugs), and `fisb audit` (`0` violations). |",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FIC-AX-09"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1595,
+      "cardId": "C-0018"
+    }
+  ],
+  "atomicBugs": [],
+  "verdict": {
+    "status": "FIC_ALIGNED",
+    "matrixScore": 0.8242941176470588,
+    "hardVetoes": [],
+    "bmtcaTopArchetype": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+    "bmtcaMaxRisk": 0.001892,
+    "bmtcaParams": 272,
+    "activePlanes": [
+      0,
+      1,
+      3
+    ],
+    "validMask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "escalatedCells": [
+      "ESCALATE_CELL:L2B_AMBIGUOUS",
+      "ESCALATE_CELL:L2B_ALLOW"
+    ],
+    "blastSummary": {
+      "h1": 0,
+      "h2": 0,
+      "h3": 0,
+      "totalImpacted": 0,
+      "orphanNodes": []
+    },
+    "atomicBugCount": 0
+  }
+}

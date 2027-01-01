@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0004",
+  "claimSource": "src/output_firewall.ts:1",
+  "targetFiles": [
+    "src/output_firewall.ts",
+    "src/contracts.ts"
+  ],
+  "claimText": "output_firewall.ts enforces INLINE_PAYLOAD_CAP_BYTES=32768 and rejects .yaml/.yml/.jesl.md artifacts with FI_MCP_YAML_FORBIDDEN (AP-04).",
+  "boundAxioms": [
+    "FAC-AX-04",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0775
+}

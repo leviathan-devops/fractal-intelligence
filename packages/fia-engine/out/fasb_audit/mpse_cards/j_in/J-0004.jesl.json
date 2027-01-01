@@ -1,0 +1,15 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0004",
+  "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+  "targetFiles": [
+    "src/connectors/plutus.ts"
+  ],
+  "claimText": "PlutusFiaConnector is strictly read-only, confines paths via resolveConfinedPath/isInside and allowlists, keeps missing feeds valid:false, and solves 4-TF bars anchored at 1D.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1069
+}

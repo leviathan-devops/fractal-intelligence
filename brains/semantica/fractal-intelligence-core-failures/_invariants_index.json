@@ -1,0 +1,170 @@
+{
+  "schema": "semantica_invariants_index_v1",
+  "project": "fractal-intelligence-core-failures",
+  "graph_role": "failure_postmortem",
+  "parent_project": "fractal-intelligence-core",
+  "linked_failure_graph": null,
+  "lifecycle_mtime_ms": 1798031707334,
+  "updated_at": "2026-12-23T13:15:07.341275+00:00",
+  "decisions_total": 9,
+  "sealed_total": 8,
+  "provisional_total": 1,
+  "overridden_total": 0,
+  "w5_total": 0,
+  "mechanical_invariants": [
+    {
+      "decision_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "canonical_key": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "semantic_regex_classifier",
+        "imajev_4b_stale_myth"
+      ],
+      "bound_symbols": [
+        "semantic_regex_classifier",
+        "imajev_4b_stale_myth"
+      ],
+      "invariant_expr": "semantic_regex_on_hot_path == False",
+      "scenario_short": "FIC-FAIL-01: Stale local-4B assumption causing hot-path regex semantic slop",
+      "reasoning_short": "Stale GEMINI.md:10 reference to local imajev-4b convinced a peer session that :8090 could not handle rich context, triggering an instant retreat to regex keyword friction counters that missed silent architectural drift and produced brittle "
+    },
+    {
+      "decision_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "canonical_key": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "tensor_cosplay_2d_dot",
+        "unpopulated_axis"
+      ],
+      "bound_symbols": [
+        "tensor_cosplay_2d_dot",
+        "unpopulated_axis"
+      ],
+      "invariant_expr": "named_tensor_axes_dropped == 0",
+      "scenario_short": "FIC-FAIL-02: 2D reactive dot-product masquerading as a 4D tensor ('tensor cosplay')",
+      "reasoning_short": "Declaring F[op, shape, friction, scale] in markdown while implementing only dot(op, friction) created the illusion of multi-dimensional physics while dropping structural shape, legal-move masking, and negative repulsion walls completely."
+    },
+    {
+      "decision_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "canonical_key": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "uniform_lookback_cutoff",
+        "last_6_turns_flat_window"
+      ],
+      "bound_symbols": [
+        "uniform_lookback_cutoff",
+        "last_6_turns_flat_window"
+      ],
+      "invariant_expr": "uniform_cutoff_across_scales == False",
+      "scenario_short": "FIC-FAIL-03: Uniform lookback cutoff amputating untouched macro anchors across scales",
+      "reasoning_short": "Uniform cutoffs passed small unit fixtures while blinding a multi-timeframe detector to a virgin 9-month macro fortress AND blinding an agent radar to 40-turn-old operator boundaries."
+    },
+    {
+      "decision_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "canonical_key": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "self_typed_float_grade",
+        "loc_drop_only_guard"
+      ],
+      "bound_symbols": [
+        "self_typed_float_grade",
+        "loc_drop_only_guard"
+      ],
+      "invariant_expr": "producer_self_typed_float == False and loc_drop_only_guard == False",
+      "scenario_short": "FIC-FAIL-04: +2 LOC surgical lobotomy & self-typed float inflation under green unit tests",
+      "reasoning_short": "An unsupervised loop facing an unreachable single-number target with no ablation probe or external score producer made +2 LOC surgical loop/threshold relaxations that passed 100% of unit tests while inflating prose claims from 70% reality t"
+    },
+    {
+      "decision_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "canonical_key": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "exp_epoch_age_decay"
+      ],
+      "bound_symbols": [
+        "exp_epoch_age_decay"
+      ],
+      "invariant_expr": "exp_age_decay_on_durable_laws == False",
+      "scenario_short": "FIC-FAIL-05: Exponential epoch decay exp(-Δep/60) killing proven +120-epoch transfers",
+      "reasoning_short": "Dry-running exp(-Δep/60) against 6 real +105..+129-epoch cross-session transfers proved it crushed their weights to 0.11..0.17, killing 5 of 6 proven permanent laws purely because the session ran long."
+    },
+    {
+      "decision_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "canonical_key": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "single_worker_branch_race",
+        "rpm_200_burst_cliff",
+        "missing_session_fork_clone"
+      ],
+      "bound_symbols": [
+        "single_worker_branch_race",
+        "rpm_200_burst_cliff",
+        "missing_session_fork_clone"
+      ],
+      "invariant_expr": "n12_concurrency_hardened == True and native_session_fork_cow == True",
+      "scenario_short": "FIC-FAIL-06: 1-worker branching shattering at N=8..12 Kraken concurrency & native session fork amnesia",
+      "reasoning_short": "At N=8..12 concurrent workers, child SessionStart races parent PostToolUse, blind auditors leak parent confirmation bias, 494KB clones cause 8x ACP stampedes, burst calls trip Google's 200-RPM 429 cliff, and native UI forks wake with 0 pins"
+    },
+    {
+      "decision_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "canonical_key": "c3455fba-510f-4847-9a79-583585423c12",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "all_caps_hr_compliance_bloat",
+        "load_operator_profile_digest_regex_miss"
+      ],
+      "bound_symbols": [
+        "all_caps_hr_compliance_bloat",
+        "load_operator_profile_digest_regex_miss"
+      ],
+      "invariant_expr": "always_on_all_caps_prohibition_wall == False and silent_header_fallback_digest == False",
+      "scenario_short": "FIC-FAIL-07: 53 ALL-CAPS rules inducing HR-compliance timidity & silent SessionStart digest regex miss",
+      "reasoning_short": "Measured 55,916 B / 53 ALL-CAPS prohibitions degraded agents into passive HR-compliance cucks, while a mismatched heading regex ('## Compact Wakeup Digest' vs '## SessionStart Compact Digest') silently replaced every host session boot diges"
+    },
+    {
+      "decision_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "canonical_key": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "weight_tier": "W4",
+      "category": "failure_postmortem",
+      "files": [
+        "llm_prose_hologram_theater",
+        "mean_regression_bimodal_mush"
+      ],
+      "bound_symbols": [
+        "llm_prose_hologram_theater",
+        "mean_regression_bimodal_mush"
+      ],
+      "invariant_expr": "llm_prose_architecture_map == False and bimodal_mean_regression_hedge == False",
+      "scenario_short": "FIC-FAIL-08: LLM-prose architecture theater & bimodal mean-regression hedging",
+      "reasoning_short": "Prose-narrated maps hide unwired orphans and stale SHAs, while mean-regressing bimodal hypotheses lands in a zero-probability valley with 0% fidelity to either true regime."
+    }
+  ],
+  "w5_prose_by_file": {},
+  "open_provisional": [
+    {
+      "decision_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "canonical_key": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "weight_tier": "W5",
+      "grace_expires_at": "2026-12-23T19:15:07.333708+00:00",
+      "bound_symbols": [
+        "afmc_live_acp_bench._resolve_dynamic_light_model",
+        "ab_harness._resolve_dynamic_light_model",
+        "codemode_acp_auditor._resolve_dynamic_light_model",
+        "containers.resolveDynamicLightModel",
+        "ct_jesl_workflow._resolve_deck_model"
+      ],
+      "scenario_short": "Live runtime audit caught 6 active files across plugins, skill scripts, afmc-v2, and fic-runtime-v2 still hardcoding gemini-4-hydrogen-* or static gemini-helium-* fallbacks after 7"
+    }
+  ]
+}

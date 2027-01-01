@@ -1,0 +1,52 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T12:49:24Z",
+  "repo_root_sha": "1cf40dc7377392591dbef9d4",
+  "tree_sha256": "335b4783f38ddea9dfd259e5615fb403837de67f538505c2a6a1da7472d9a8d4",
+  "pb1_hmac": "pb1:d8f00b57358dc53a8f4a5a56d3cf9437a23cc38426e4086179b626947e313c46",
+  "evidence_manifest": {
+    "total_files": 163,
+    "inlined_files": 51,
+    "un_inlined_files": 112
+  },
+  "role": "C1",
+  "session_id": "ses_d434dffbeffeF4hM4JcEqj2Hui",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 31,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 52.69,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "id": "C1-LOW-01",
+        "severity": "LOW",
+        "title": "fi_fta_eval replay path can surface untyped SyntaxError on malformed kernel stdout",
+        "location": "src/fta_fia_bridge.ts:377-380",
+        "evidence": "JSON.parse(res.stdout.trim()) in the replay branch is not wrapped in try/catch; failure bubbles to runtime_layers Effect.match as FI_MCP_INTERNAL_ERROR instead of a typed FI_MCP_FTA_REPLAY_INVALID.",
+        "blocking": false
+      }
+    ],
+    "summary": "Primary-evidence audit completed by reading all 12 src/*.ts modules, package.json, scripts/deploy_mcp.sh, skill/SKILL.md, testing/pbt/fractal_intel_mcp_invariants.pbt.ts, testing/st/st5_live_mcp_and_stack.ts, and the L1/L2/L3 suites directly from disk. Verified against the CAD blueprint: FD-1 JSON-RPC purity (only mcp_server.send writes FD 1; all children stdout/stderr piped in brain_job_supervisor.ts and fta_fia_bridge.ts); canon_reader.ts strictly O_RDONLY with zero write/append/unlink verbs; job_store.ts sets PRAGMA busy_timeout=15000 before journal_mode=WAL + quick_check===ok with transactional runs.sqlite -> fractal_jobs.sqlite migration; strict NDJSON decoding with terminal precedence NDJSON_PROTOCOL_CORRUPT > TIMEOUT > FI_MCP_ARTIFACT_CORRUPT and corrupt receipts never persisted as receipt_path; OutputFirewall 32768B cap + YAML_FORBIDDEN scan with flag_yaml exemption; ToolValidator path confinement/NUL/YAML/slug guards; in-process @fac/core + @fac/effect bridge with golden-24 tri-parity <=1e-9 and zero shadow classes; all 16 fi_* tools wired in runtime_layers with MAX_CONCURRENT_AUDITS=3 rejection; 12-probe positive-control health with 30s cache; rg (NUL/SHA256) and ripwire AST blast via FcpDag; 1MiB FTA_BRIDGE_STREAM_OVERFLOW fail-closed. Grep confirms no shadow FAC classes, no 'opencode run'/'--print', no catch{}/catchAll silent swallows, no .yaml/.yml artifacts, no test.skip/only/stubs, and no mocks of modules under test. PBT fuzzes real production modules with mutation probes; ST5 drives the real built MCP binary over stdio JSON-RPC exercising all 16 tools + negative controls + live SQLite WAL + zero zombies; L1-L3 are live integration harnesses, not unit-test substitution. No blocking defects found; one low-severity untyped-error-path note recorded."
+  },
+  "raw_tail": "ctional runs.sqlite -> fractal_jobs.sqlite migration; strict NDJSON decoding with terminal precedence NDJSON_PROTOCOL_CORRUPT > TIMEOUT > FI_MCP_ARTIFACT_CORRUPT and corrupt receipts never persisted as receipt_path; OutputFirewall 32768B cap + YAML_FORBIDDEN scan with flag_yaml exemption; ToolValidator path confinement/NUL/YAML/slug guards; in-process @fac/core + @fac/effect bridge with golden-24 tri-parity <=1e-9 and zero shadow classes; all 16 fi_* tools wired in runtime_layers with MAX_CONCURRENT_AUDITS=3 rejection; 12-probe positive-control health with 30s cache; rg (NUL/SHA256) and ripwire AST blast via FcpDag; 1MiB FTA_BRIDGE_STREAM_OVERFLOW fail-closed. Grep confirms no shadow FAC classes, no 'opencode run'/'--print', no catch{}/catchAll silent swallows, no .yaml/.yml artifacts, no test.skip/only/stubs, and no mocks of modules under test. PBT fuzzes real production modules with mutation probes; ST5 drives the real built MCP binary over stdio JSON-RPC exercising all 16 tools + negative controls + live SQLite WAL + zero zombies; L1-L3 are live integration harnesses, not unit-test substitution. No blocking defects found; one low-severity untyped-error-path note recorded.\"\n}\n```",
+  "hmac_sig": "c1:50aa85bca189e4dafb0312eacbfd358299f029286b7764acabd7410564658729"
+}

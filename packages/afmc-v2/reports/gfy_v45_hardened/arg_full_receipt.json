@@ -1,0 +1,82 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ANTI_REGRESSION_REJECTED",
+  "at": "2026-12-30T20:34:18.967Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/afmc-v2",
+  "base_sha": "db99f6adb0977cbb40400fdd5c8b1c20fa248b40",
+  "head_sha": "55ecbe5b61054cf778128f15eae4cc5ac69ddd40",
+  "head_tree_sha256": "26eed849b9d190805b331da116816c49e77019a30ac52c2febb00f4c587fe5ca",
+  "census_sha256": "de842303672cab3594a4dfd65f179251b9a7b7ca44401d343a8e4300389fddbc",
+  "graphify_nodes": 338,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 3,
+  "micro_rejections": [
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPHIFY_EDGE_DROP",
+      "severity": "CRITICAL",
+      "location": "src/afmc_v2/link_verifier.py",
+      "detail": "Production wiring edge dropped compared to baseline db99f6a: graphify:calls:verify_refs()->exists()."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPHIFY_EDGE_DROP",
+      "severity": "CRITICAL",
+      "location": "src/afmc_v2/verify_compiler.py",
+      "detail": "Production wiring edge dropped compared to baseline db99f6a: graphify:calls:build_bundle_verification_tensor()->abs()."
+    },
+    {
+      "rule": "KEY2_DIFF_JUDGE",
+      "token": "KEY2_SYSTEMONE_DIFF_REJECTED",
+      "severity": "CRITICAL",
+      "location": "db99f6a..HEAD",
+      "detail": "System One (:8090) adversarial diff judge rejected change: dropped_wiring_or_capability(p=0.8706>=0.55)."
+    }
+  ],
+  "key2": {
+    "status": "REGRESSIONS_FOUND",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.8706,
+      "out_of_scope_core_edit": 0.062,
+      "silently_weakened_guard_or_cap": 0.1696
+    },
+    "threshold": 0.55,
+    "rejections": [
+      "dropped_wiring_or_capability(p=0.8706>=0.55)"
+    ],
+    "score_0_9": 1.59,
+    "choice_argmax": "AR01_GRAPHIFY_EDGE_DROP",
+    "choice_confidence": 0.8087
+  },
+  "macro_verified_findings": [],
+  "macro_unverified_candidates": [
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "HIGH",
+      "token": "FATE_AXIS_SPREAD_DEFAULT_REGRESSION",
+      "location": "src/afmc_v2/verify_compiler.py:136",
+      "summary": "evaluate_bundle_with_fac now defaults require_axis_spread=True, so spread_axes becomes every present axis. build_bundle_verification_tensor creates only one valid cell for REF_INTEGRITY and DEEP_REF_COVERAGE (no secondary scale cell), giving zero variance on those axes; assert_axis_variance(..., required_spread_axes=spread_axes, eps=1e-6) will reject ordinary linked bundles (@REF/@DEEP_REF) via DegenerateAxisVarianceError/HARD_DENY, regressing CLI check/compile and the FAC gate for any module with links.",
+      "probe_cmd": "grep -nE \"require_axis_spread: bool|required_spread_axes|axis=\\\"REF_INTEGRITY\\\"|axis=\\\"DEEP_REF_COVERAGE\\\"\" src/afmc_v2/verify_compiler.py",
+      "probe_stdout": "grep: Trailing backslash",
+      "verified": false,
+      "demotion_code": "ARG_UNVERIFIED_CLAIM_DEMOTED"
+    },
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "MEDIUM",
+      "token": "AFMC_K03_WARNING_TOKEN_MISMATCH",
+      "location": "tests/test_afmc_v2_1.py:458",
+      "summary": "test_k03_afmc_live_acp_bench_reader_errors_recorded was changed to assert close_errors entries start with 'NDJSON_PROTOCOL_CORRUPT:', but no hunk in tools/afmc_live_acp_bench.py changes the reader warning token from the baseline 'ACP_STDOUT_JSON_DECODE_WARN:' value. The assertion now targets a token the unchanged production path does not emit, breaking the K-03 regression check.",
+      "probe_cmd": "grep -nE \"ACP_STDOUT_JSON_DECODE_WARN|NDJSON_PROTOCOL_CORRUPT\" tests/test_afmc_v2_1.py tools/afmc_live_acp_bench.py",
+      "probe_stdout": "tests/test_afmc_v2_1.py:458:    assert any(m.startswith(\"NDJSON_PROTOCOL_CORRUPT:\") for m in s2.close_errors)\ntools/afmc_live_acp_bench.py:201:                    warn_msg = f\"NDJSON_PROTOCOL_CORRUPT: non-JSON stdout line from ACP: {line[:120]!r}\"\ntools/afmc_live_acp_bench.py:211:                    warn_msg = f\"NDJSON_PROTOCOL_CORRUPT: {exc}: {line[:120]}\"\ntools/afmc_live_acp_bench.py:219:                    warn_msg = f\"NDJSON_PROTOCOL_CORRUPT: expected JSON object frame, got {type(msg).__name__}\"",
+      "verified": false,
+      "demotion_code": "ARG_UNVERIFIED_CLAIM_DEMOTED"
+    }
+  ],
+  "context_digest_sha256": "69afb80c876436615a2afa3d943216a020d4e111439ec01260e3c1ce3ef2ff44",
+  "hmac_sig": "ar1:46beef71ceebbb26fb7742c7e875390350967498d81f0a5addd83029ca42627f"
+}

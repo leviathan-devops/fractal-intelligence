@@ -1,0 +1,27 @@
+=== pytest full suite (pytest -q) [EXIT=0] ===
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0
+rootdir: $FRACTAL_HOME/packages/fia-fta-core
+configfile: pyproject.toml
+testpaths: tests
+plugins: langsmith-0.7.25, asyncio-1.3.0, hydra-core-1.3.2, anyio-4.12.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 16 items
+
+tests/test_cross_language_parity.py ....                                 [ 25%]
+tests/test_fta_core.py ............                                      [100%]
+
+============================== 16 passed in 1.78s ==============================
+
+=== fia-fta-core CLI --help ($HOME/.local/bin/fia-fta-core --help) [EXIT=0] ===
+usage: fia-fta-core [-h]
+                    {tensor-check,matrix-eval,viterbi-solve,cauchy-solve,jesl-eval,anti-lobotomy}
+                    ...
+
+FIA/FTA core CLI
+
+positional arguments:
+  {tensor-check,matrix-eval,viterbi-solve,cauchy-solve,jesl-eval,anti-lobotomy}
+
+options:
+  -h, --help            show this help message and exit

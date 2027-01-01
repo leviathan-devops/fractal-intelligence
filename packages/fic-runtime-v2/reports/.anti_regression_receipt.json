@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:09:00.907Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "base_sha": "f99919e2c83a21f703347ca612537681d9241d6e",
+  "head_sha": "1f26df43cb1c1c5344a62232f95dbf916435e15f",
+  "head_tree_sha256": "061730462c7605d2cd06ded513aa47761916fc22fd82ebbb336b6798d43da5cf",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "ce17251ee61a4babd74b141c2d29a6a7ac884d93544e33e3e05e896cc25851b2",
+  "hmac_sig": "ar1:42c3389ac6f86b86b6615aa8d61bf5633656a97037ab1e7b92eb8a8431e1dbe2"
+}

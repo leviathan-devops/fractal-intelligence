@@ -1,0 +1,60 @@
+bun test v1.4.5 (a7733435c)
+
+
+tests/w7_redteam_hardening.test.ts:
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-08: strict CLI parser rejects unknown flags and dangling valued flags [517.32ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-06: seal-check fails closed on missing file, invalid JSON, [], and null [482.28ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-07: validateSealCandidate rejects fakehash:deadbeef and accepts real git HEAD commit [4.47ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-10: emitAtomicBugCards preserves real category and symbol instead of clobbering with hardVetoCode [1.89ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-11 & E-01: Stage 3 appends SCHEMA_MISMATCH on cyclic graph and escalates on 0-bug high SOPK [105.25ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-15: scope_memory records git context, lists open findings, and resolves them cleanly [26.84ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-14: AcpShardSessionPool telemetry starts at 0 and stays 0 when open fails [0.13ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > RB-09: src/cli.ts blocks WARNING SOPK lane in seal-check (source check) [0.08ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > BUG-0001: verifyEvidenceRefsOnDisk flags phantom paths and out-of-bounds lines; handleDrift calls it [0.22ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > BUG-0002: valid override of SEALED decision A does NOT grant immunity to contradict SEALED decision B [0.33ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > BUG-0003: buildAndWriteRcaAndClaimGraph does NOT count unverified Stage-1 CLEAN cards as verifiedClaims [0.64ms]
+(pass) FISB Wave 7 Red-Team Hardening (RB-06..RB-11, RB-14, RB-15, E-01) > Live container-caught regressions: emitAtomicBugCards renders Aether Agent Notes & stage0 claim windows never emit inverted line ranges [0.36ms]
+
+tests/v204_jesl_output_gate_firewall.test.ts:
+(pass) FISB v2.0.4 — 3-Chokepoint JESL Output-Gate Firewall & YAML_FORBIDDEN > Deterministic cot_transcript_parser always populates non-empty plain-English notes (closes I-4) [4.02ms]
+(pass) FISB v2.0.4 — 3-Chokepoint JESL Output-Gate Firewall & YAML_FORBIDDEN > Emits slugged BUG-NNNN-<slug>.jesl.json + .md pair, Pass-2 is 100% byte-idempotent (zero .replace() drift), and validates live on jesl-v3-kernel w/ 0 LLM [240.42ms]
+
+tests/w0_fac_sdk_binding.test.ts:
+(pass) FISB W0 FAC v1.0 SDK binding & 272w FIC cognitive dataset > 272w FIC archetypes + weights pass SHA-256 verification and BmtcaMatcher constructor [0.54ms]
+(pass) FISB W0 FAC v1.0 SDK binding & 272w FIC cognitive dataset > @fac/effect runFacAuditPipeline scores clean (<0.15 ALLOW) vs PREBUILD_1D_COLLAPSE / ROW_AS_PROOF (>=0.85 HARD_DENY) [4.00ms]
+(pass) FISB W0 FAC v1.0 SDK binding & 272w FIC cognitive dataset > L0 contracts and FAC DecisionMatrix / FcpDag primitives wire cleanly [0.20ms]
+
+tests/w6_leviathan_scale_hardening.test.ts:
+(pass) Wave 6 operator-Scale Hardening Invariants (fisb-cli) > H2: N=10 concurrent SQLite WAL writers achieve 0 SQLITE_BUSY / 0 false FISB_SCOPE_CORRUPT [404.19ms]
+(pass) Wave 6 operator-Scale Hardening Invariants (fisb-cli) > H3: Virtual #lines=start-end slicing preserves exact original 1-based line numbers while direct >250k call still throws FISB_SHARD_OVERFLOW [0.78ms]
+(pass) Wave 6 operator-Scale Hardening Invariants (fisb-cli) > H1: Stage-1 SOPK retries transient HTTP 503 with Retry-After cleanly [103.86ms]
+
+tests/v210_fisb_jesl_mpse_self_contained.test.ts:
+(pass) FISB v2.1.0 — Self-Contained FIC + JESL + MPSE Multi-Canon & Proactive Spec Detectors > loadMultiCanonSubstrate loads FIC + JESL + MPSE read-only with mandatory positive controls and fails closed on empty dirs [4.93ms]
+(pass) FISB v2.1.0 — Self-Contained FIC + JESL + MPSE Multi-Canon & Proactive Spec Detectors > Proactively catches historical Blueprint v2 .jesl.md YAML shortcut, tier-1 LLM leak, prose-as-math MPSE, and .replace() CoT shortcut [18.83ms]
+(pass) FISB v2.1.0 — Self-Contained FIC + JESL + MPSE Multi-Canon & Proactive Spec Detectors > Zero false positives on cleaned v2.0.4 FASB/FISB Blueprint v2 docs and mpse-card-writing skill [15.18ms]
+(pass) FISB v2.1.0 — Self-Contained FIC + JESL + MPSE Multi-Canon & Proactive Spec Detectors > v2.1.2 FASB-caught regression: inflected ROW_AS_PROOF claim caught and stale SOPK RED_FLAG claimSource fails closed [2.08ms]
+
+tests/w6_async_parallel_stage2.test.ts:
+(pass) OPT-B Async Parallel Stage-2 & #high Default Effort (FISB) > DEFAULT_AETHER_MODEL is pinned to opencode-go/deepseek-v4.1-flash#high
+(pass) OPT-B Async Parallel Stage-2 & #high Default Effort (FISB) > resolveAetherModel defaults cleanly, honors FISB_AETHER_MODEL, and prefers explicit override [0.03ms]
+(pass) OPT-B Async Parallel Stage-2 & #high Default Effort (FISB) > Stage-2 multi-chunk dispatches concurrently on <=4 pool slots, reuses shard-1 for chunk 0, and attaches full BUILD-MPSE-01 to chunks 1..N [160.75ms]
+
+tests/w3_convergence_invariants.test.ts:
+(pass) FISB W3 4-Way Convergence Invariants > Stage-1 SOPK enforces 4500ms timeout, <=16KB chunks, 800ms 503 retry, and MPSE digest [1167.96ms]
+(pass) FISB W3 4-Way Convergence Invariants > Stage-2 buildStage2ShardPrompt embeds full BUILD-MPSE-01 on transport retry even for shard-1 chunk 0 [1.53ms]
+(pass) FISB W3 4-Way Convergence Invariants > Stage-3 annotateFiveArtifactsPass2 fixes mid-line slot splice and fails closed on missing/invalid artifacts [16.68ms]
+(pass) FISB W3 4-Way Convergence Invariants > verifyDiskLineQuote fails closed on non-integer, <1, >EOF, and inverted line ranges (never clamps) [2.36ms]
+(pass) FISB W3 4-Way Convergence Invariants > buildAndWriteRcaAndClaimGraph resolves FIC-AP-* via Ars Umbris and skips unknown axioms without hardcoding FIC-AX-01/09 [2.68ms]
+(pass) FISB W3 4-Way Convergence Invariants > materializeAndSnapAcpFindings rejects invalid/out-of-bounds/inverted lines and post-repair throws FISB_FABRICATED_CITATION [2.28ms]
+(pass) FISB W3 4-Way Convergence Invariants > emitAtomicBugCards fixes SOPK equation (>=0.65), masks Pass-2 null/PENDING_PASS2 (no 0 infill), binds projectSlug, and handleDrift fails closed [3.19ms]
+(pass) FISB W3 4-Way Convergence Invariants > cot_transcript_parser preserves >300 claims and full multi-line paragraph range; semantica fails closed on missing project; resolveShardFilePath enforces path boundary [8.08ms]
+(pass) FISB W3 4-Way Convergence Invariants > BUG-0001..0011 meta-audit convergence: semantica override/relative-ref/corrupt-json, cot dedup, stage1 $$ parity, stage0 json/window, stage2 dedup/scoping [1.96ms]
+(pass) FISB W3 4-Way Convergence Invariants > C2-FINAL-1: #high default suffix applies effort='high' when FISB_ACP_EFFORT is unset, handles inline #high/#max, and never silently drops effort [0.45ms]
+(pass) FISB W3 4-Way Convergence Invariants > C2-FINAL-2: emitAtomicBugCards purges pre-existing stale *.jesl.md files in reused --out [1.03ms]
+(pass) FISB W3 4-Way Convergence Invariants > cot_transcript_parser keeps single-line JSONL diskQuote verbatim when decoded text has newlines [5.05ms]
+
+ 39 pass
+ 0 fail
+ 340 expect() calls
+Ran 39 tests across 7 files. [3.68s]

@@ -1,0 +1,15 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0004",
+  "claimSource": "src/canon_reader.ts:2",
+  "targetFiles": [
+    "src/canon_reader.ts"
+  ],
+  "claimText": "canon_reader.ts opens AU FIC/JESL/MPSE cards O_RDONLY only and fails closed with FI_MCP_AU_ZERO_RESULTS when loaded canon count is zero.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1496
+}

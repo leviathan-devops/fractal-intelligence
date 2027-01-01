@@ -1,0 +1,34 @@
+{
+  "schema": "fate.mpse-pbt-receipt.v1",
+  "at": "2026-12-23T22:55:37Z",
+  "project": "fic-runtime-v2",
+  "repo": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "spec_path": "$FRACTAL_HOME/packages/fic-runtime-v2/docs/FIC_RUNTIME_V2_SPEC.md",
+  "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+  "seed": 20261223,
+  "regression_dir": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_pbt_regressions",
+  "overall_verdict": "PASS",
+  "chain_valid": true,
+  "hard_vetoes": [],
+  "total_trials": 132,
+  "total_counterexamples": 0,
+  "total_contradictions": 0,
+  "total_mutants_tested": 4,
+  "total_mutants_caught": 4,
+  "raw_receipts": [
+    {
+      "target": "$FRACTAL_HOME/packages/fic-runtime-v2/testing/pbt/fic_runtime_invariants.pbt.ts",
+      "path": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_stage15_pbt_raw_fic_runtime_invariants.pbt.json",
+      "sha256": "a16aab372b9bb2ada8325c8c1fd2cd231187e03e58c0349ac87ab874a7633002",
+      "run_id": "pbt-1798066536970-20261223",
+      "overall_verdict": "PASS",
+      "proof_class": "RUNTIME_PROVEN",
+      "trials": 132,
+      "mutants_caught": 4,
+      "mutants_tested": 4,
+      "chain_valid": true
+    }
+  ],
+  "failed_runs": [],
+  "hmac_sig": "pbt1:ef09a6fe71388de37709c16eecdecc360595e44cbf1676bcef4a71f9162f6549"
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afmc-v2"
+version = "2.1.0"
+description = "AFMC v2.1 (Aether Fractal Machine Code) Compiler, afmc-test Verification Sub-Library, FAC v1.0.2 Integration, and Zero-Regex :8090 Coding A/B Harness"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+afmc-v2 = "afmc_v2.__main__:main"
+afmc = "afmc_v2.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["afmc_v2*", "tools*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", ".", "../fractal-architecture-core/fac-py/src"]
+testpaths = ["tests"]
+norecursedirs = ["fixtures", "out"]

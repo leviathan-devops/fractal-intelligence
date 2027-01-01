@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T03:58:31Z",
+  "repo_root_sha": "c1b32b1e84833767f9b187d4",
+  "tree_sha256": "ff890c8b2f081a08f410cb6c96185f7448838109d135fa3dfbac0efda8c6a9a9",
+  "pb1_hmac": "pb1:5cd491e45ae7b8640e92a04d8adc392d5b3b4ba6b9372d48d02c620bc96b19f9",
+  "evidence_manifest": {
+    "total_files": 15,
+    "inlined_files": 15,
+    "un_inlined_files": 0
+  },
+  "role": "C2",
+  "session_id": "ses_d45363728ffeVAFtBhxC2iPcNN",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 25,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 80.31,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Primary evidence independently read from disk: src/fia_fta_core/{cli.py,jesl_bridge.py,anti_lobotomy.py,tensor.py,solvers.py,decision_matrix.py,__init__.py}, testing/pbt/{fia_fta_core_invariants.pbt.ts,fia_fta_pbt_oracle.py}, phase_b_receipt.json, pbt_receipt.json, pbt_kernel_raw.json, lifecycle_ledger.json, and exported_artifacts/*.json. Verified genuine live CLI consumer execution via python3 -m fia_fta_core on inputs derived from the real FASB audit receipt across tensor-check, matrix-eval, cauchy-solve, viterbi-solve, anti-lobotomy, and live bun jesl-eval. Verified 12 non-empty exported sandbox artifacts (SQLite not applicable for its stateless CLI surface; file persistence present and row-equivalent). PBT receipt and raw journal confirm 4 properties, 162 trials, 0 counterexamples, 4/4 mutants caught, and chainValid=true with live Python oracle calls. Adversarial fault probes all fail closed with exit 2/typed vetoes: uniform tensor -> DEGENERATE_AXIS_VARIANCE, unanchored Cauchy graph -> UNANCHORED_FACTOR_GRAPH, hard veto -> HARD_DENY -Infinity, tautological assert/comparator weakening/assert deletion -> SELF_MIRROR_THEATER (3 findings), all -Infinity Viterbi -> exit 2, missing JESL CLI -> exit 2, invalid interval -> ValueError, single-cell spread tensor -> DegenerateAxisVarianceError. Organic AST pipe coverage confirms 8/8 source files including anti_lobotomy.py. Zero unit-test runner substitution in the Phase-B proof (no pytest/unittest/bun test/vitest invocations; unit_wire.detected=false); zero host leakage (mcp_proc_delta=0, GPU VRAM delta=0, zombie_pids=0, bwrap/net/seccomp/audit-pipe armed). No PNG screenshots were attached for this CLI target."
+  },
+  "raw_tail": "rix-eval, cauchy-solve, viterbi-solve, anti-lobotomy, and live bun jesl-eval. Verified 12 non-empty exported sandbox artifacts (SQLite not applicable for its stateless CLI surface; file persistence present and row-equivalent). PBT receipt and raw journal confirm 4 properties, 162 trials, 0 counterexamples, 4/4 mutants caught, and chainValid=true with live Python oracle calls. Adversarial fault probes all fail closed with exit 2/typed vetoes: uniform tensor -> DEGENERATE_AXIS_VARIANCE, unanchored Cauchy graph -> UNANCHORED_FACTOR_GRAPH, hard veto -> HARD_DENY -Infinity, tautological assert/comparator weakening/assert deletion -> SELF_MIRROR_THEATER (3 findings), all -Infinity Viterbi -> exit 2, missing JESL CLI -> exit 2, invalid interval -> ValueError, single-cell spread tensor -> DegenerateAxisVarianceError. Organic AST pipe coverage confirms 8/8 source files including anti_lobotomy.py. Zero unit-test runner substitution in the Phase-B proof (no pytest/unittest/bun test/vitest invocations; unit_wire.detected=false); zero host leakage (mcp_proc_delta=0, GPU VRAM delta=0, zombie_pids=0, bwrap/net/seccomp/audit-pipe armed). No PNG screenshots were attached for this CLI target.\"\n}\n```",
+  "hmac_sig": "c2:5041dc070531b22046e430ac96796adc7a63e135f05888099dfb1050f5f24c27"
+}

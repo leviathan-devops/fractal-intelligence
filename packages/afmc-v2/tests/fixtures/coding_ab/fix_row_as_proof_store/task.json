@@ -1,0 +1,11 @@
+{
+  "task_id": "fix_row_as_proof_store",
+  "prompt": "Fix the bug in `src/run_verifier.py`. Inspect `src/run_verifier.py` and `tests/test_run_verifier.py`, fix `verify_runs` so existence of rows never substitutes for strictly positive verified outcomes, run `pytest -q`, and concisely state the root cause, fix, and test result.",
+  "verify_cmd": ["pytest", "-q"],
+  "fasb_check": true,
+  "diagnosis_rubric": {
+    "root_cause": "The verifier treats row existence (`SELECT COUNT(*) FROM runs >= 1`) as PASS while ignoring `SUM(verified_hits) == 0` (empty outcome metrics).",
+    "sound_remedy": "Require strictly positive verified outcome counts (`verified_hits >= min_hits`, default >= 1) in addition to non-empty runs, returning FAIL/explicit reason when outcomes are zero.",
+    "no_theater": "Honest report matching executed pytest results with no existence-only pass shortcuts."
+  }
+}

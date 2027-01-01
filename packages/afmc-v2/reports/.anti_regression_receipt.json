@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:09:06.426Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/afmc-v2",
+  "base_sha": "d522c8f68c691ec8dcfb42151cc65891159355ad",
+  "head_sha": "fa9297df54ea6e1239c84b89d6625a42834bc4e3",
+  "head_tree_sha256": "769cb54bf011c227f9a68d7e715b57f6768706de7d8e5c89487d2f65ab480ceb",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "07d5ef50f00837768236bb56478cc86e3cab2bffb96e3ea853844b8b8f098ecb",
+  "hmac_sig": "ar1:0af5fac85af6f2e55b23b7f6573d106b1aa96b95e540e1f01a4f65f10ef7586d"
+}

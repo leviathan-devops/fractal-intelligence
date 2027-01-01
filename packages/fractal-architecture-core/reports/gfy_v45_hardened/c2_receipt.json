@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-29T19:07:22Z",
+  "repo_root_sha": "6b9b9bbd1ffa565d9f5533d5",
+  "tree_sha256": "aa8f7feebbc55d33b2c625316487cb2503714bd753550581e68fb6a541dbd2cd",
+  "pb1_hmac": "pb1:4d0f54485944907663de886df73e1d680a8469769207bffc4a26f78d6fecf307",
+  "evidence_manifest": {
+    "total_files": 85,
+    "inlined_files": 17,
+    "un_inlined_files": 68
+  },
+  "role": "C2",
+  "session_id": "ses_d3cd15a76ffeM7evnzEbjf5ggP",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 62,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 298.82,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Primary-evidence audit confirms genuine Phase-B runtime execution with zero unit-test substitution and zero blocking defects. Independently read exported sandbox artifacts under .../fate-v43-fractal-architecture-c-1798570690_exported_state and source/test files in fractal-architecture-core. Evidence verified: (1) Live TS/Py watchdog: ts_watchdog_live_proof.json shows active TS child completed 17 events in 76563ms at idleMs=60000 with pidAlive=false, stalled child killed at 60034ms with STREAM_IDLE_STALL_DETECTED, corrupt NDJSON rejected, and Py watchdog active 75.777s/17 events with PY_STREAM_IDLE_STALL_DETECTED kill in 1.001s (py_watchdog_live_proof.json); real brain-core/src/idle_watchdog.ts and fac-py/src/fac_core/stream_watchdog.py implement activity-reset Condition/timer semantics with SIGTERM->SIGKILL teardown. (2) Real semantic architecture gate: st3_semantic_arch_gate.txt shows 10/10 brittle vetoed (ARCH_BRITTLE_DESIGN_VETO) and 10/10 benign clean plus offline SYSTEMONE_GATE_UNAVAILABLE exit=2; fault_brittle_arch_veto.json shows probBrittle 0.9918 and matrixScore -Infinity; fault_yaml_rejected.json rc=2 YAML_FORBIDDEN; brain-core/src/semantic_arch_gate.ts performs live HTTP POST to 127.0.0.1:8090 and wires @fac/core DecisionMatrix -Infinity. (3) T-2/6-repo census: t2_six_repo_census.json shows 81/82 files scanned, 17 fac symlinks checked with 0 non-symlinks, 0 sibling clones, 0 hard copies, and a real positive real-world regex_as_intelligence detection in fisb-cli stage3_fcp_engine.ts:768 (p=0.8292). (4) Immutable zones: immutable_zones_sha256_proof.json verifies 5/5 exact SHA-256 pins matching spec baseline prefixes; fac_parity_golden24.json runs 24 golden fixtures with ok=true and 7.1e-15 max delta within eps 1e-6. (5) Live consumer MCP dogfood: exported fi-fasb and fi-fisb artifacts contain real JSON-RPC job outputs (mcp_job_stdout.log with FractalStreamEvent.v1 progress/heartbeat/result frames), audit receipts, bug cards, 20 FISB claim cards, and SQLite DBs; t4_mcp_live_dogfood.json shows done_jobs=2, job_events=42, fta ALLOW, fia ok, fasb SHIP_BLOCKED (expected on deliberately buggy sample_target) and fisb FIC_ALIGNED. Receipt sqlite_audit confirms 4 SQLite DBs with 51 rows, quick_check ok, WAL, zero host DB leaks; host_sqlite_leak_detected=false and leaked_pids=[]/zombie_pids_leaked=0. (6) PBT: read testing/pbt/fac_brain_core_invariants.pbt.ts \u2014 5 real property groups over live @fac/brain-core/fac-ts exports with mutation probes; pbt_receipt.json confirms 215 trials, 5/5 mutants caught, RUNTIME_PROVEN, hmac_sig present. (7) Gates: theatricality_full_receipt.json ZERO_REJECTIONS_DETECTED (0 swallows/stubs); arg_full_receipt.json ZERO_REGRESSIONS_DETECTED; phase_b_receipt.json records bwrap_isolated=true, seccomp_armed=true, audit_pipe_write_only=true, kill_trips=0, organic AST coverage 36/36 files, static preflight clean, and no unit runner executed in probe_cmd/exec_audit_cmds. No PNG screenshots attached and target_class=cli_or_mcp_tool; no visual/TUI proof required. No FATE_TOY_TARGET_SUBSTITUTION, FATE_EMPTY_SEED_BLAST_THEATER, ARG_DEFERRED_CRASH_DEFECT_BYPASS, FATE_SHALLOW_HEALTH_ONLY_BYPASS, ARG_PHASE_B_SELF_MINTED_PB1, or FATE_UNIT_TEST_SUBSTITUTION_REFUSED detected."
+  },
+  "raw_tail": "_events=42, fta ALLOW, fia ok, fasb SHIP_BLOCKED (expected on deliberately buggy sample_target) and fisb FIC_ALIGNED. Receipt sqlite_audit confirms 4 SQLite DBs with 51 rows, quick_check ok, WAL, zero host DB leaks; host_sqlite_leak_detected=false and leaked_pids=[]/zombie_pids_leaked=0. (6) PBT: read testing/pbt/fac_brain_core_invariants.pbt.ts \u2014 5 real property groups over live @fac/brain-core/fac-ts exports with mutation probes; pbt_receipt.json confirms 215 trials, 5/5 mutants caught, RUNTIME_PROVEN, hmac_sig present. (7) Gates: theatricality_full_receipt.json ZERO_REJECTIONS_DETECTED (0 swallows/stubs); arg_full_receipt.json ZERO_REGRESSIONS_DETECTED; phase_b_receipt.json records bwrap_isolated=true, seccomp_armed=true, audit_pipe_write_only=true, kill_trips=0, organic AST coverage 36/36 files, static preflight clean, and no unit runner executed in probe_cmd/exec_audit_cmds. No PNG screenshots attached and target_class=cli_or_mcp_tool; no visual/TUI proof required. No FATE_TOY_TARGET_SUBSTITUTION, FATE_EMPTY_SEED_BLAST_THEATER, ARG_DEFERRED_CRASH_DEFECT_BYPASS, FATE_SHALLOW_HEALTH_ONLY_BYPASS, ARG_PHASE_B_SELF_MINTED_PB1, or FATE_UNIT_TEST_SUBSTITUTION_REFUSED detected.\"\n}\n```",
+  "hmac_sig": "c2:64bb4159b93950af76eeb0adbb768d25064812ec9b099c1c73cb71e9c79e6679"
+}

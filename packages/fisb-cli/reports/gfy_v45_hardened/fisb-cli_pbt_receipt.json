@@ -1,0 +1,3419 @@
+{
+  "receiptVersion": "mpse-pbt-v1",
+  "runId": "pbt-1798568877467-20261229",
+  "timestampIso": "2026-12-29T18:27:57.487Z",
+  "seed": 20261229,
+  "overallVerdict": "PASS",
+  "decisionCell": {
+    "action": "ALLOW",
+    "score": 93.32266666666666,
+    "codes": [],
+    "reason": "RUNTIME_PROVEN_ALLOW: deterministic tensorMean=93.3227"
+  },
+  "proofClass": "RUNTIME_PROVEN",
+  "hardVetoes": [],
+  "totalTrials": 168,
+  "totalCounterexamples": 0,
+  "totalContradictions": 0,
+  "totalMutantsTested": 5,
+  "totalMutantsCaught": 5,
+  "propertyResults": [
+    {
+      "propertyId": "FISB-PBT-01-STAGE3-HARD-VETO-NEG-INF-DOMINANCE",
+      "description": "Any hard veto forces -Infinity HARD_DENY regardless of high semantic score",
+      "status": "PASS",
+      "totalTrials": 43,
+      "regressionReplays": 0,
+      "stratumCounts": {
+        "L0_BOUNDARY": 3,
+        "L1_SESSION": 40
+      },
+      "contradictCount": 0,
+      "witnesses": [],
+      "mutationResults": [
+        {
+          "probeId": "MUT-FINITE-FISB-SCORE",
+          "caught": true,
+          "minimalInput": {
+            "veto": "EXERCISED_EMPTY",
+            "sem": 1
+          },
+          "reason": "expected HARD_DENY, got ALLOW"
+        }
+      ],
+      "coverageTensor": {
+        "axes": [
+          "vLen",
+          "sem"
+        ],
+        "scales": [
+          "L0_BOUNDARY",
+          "L1_SESSION"
+        ],
+        "cells": [
+          {
+            "axis": "vLen",
+            "scale": "L0_BOUNDARY#1",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "sem",
+            "scale": "L0_BOUNDARY#1",
+            "value": 100,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L0_BOUNDARY#2",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "sem",
+            "scale": "L0_BOUNDARY#2",
+            "value": 99,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L0_BOUNDARY#3",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "sem",
+            "scale": "L0_BOUNDARY#3",
+            "value": 95,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#4",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#4",
+            "value": 100,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#5",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#5",
+            "value": 74,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#6",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#6",
+            "value": 71,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#7",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#7",
+            "value": 95,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#8",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#8",
+            "value": 86,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#9",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#9",
+            "value": 96,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#10",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#10",
+            "value": 74,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#11",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#11",
+            "value": 70,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#12",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#12",
+            "value": 73,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#13",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#13",
+            "value": 100,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#14",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#14",
+            "value": 92,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#15",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#15",
+            "value": 74,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#16",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#16",
+            "value": 96,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#17",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#17",
+            "value": 74,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#18",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#18",
+            "value": 90,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#19",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#19",
+            "value": 70,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#20",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#20",
+            "value": 86,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#21",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#21",
+            "value": 96,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#22",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#22",
+            "value": 78,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#23",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#23",
+            "value": 90,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#24",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#24",
+            "value": 100,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#25",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#25",
+            "value": 72,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#26",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#26",
+            "value": 94,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#27",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#27",
+            "value": 77,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#28",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#28",
+            "value": 71,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#29",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#29",
+            "value": 77,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#30",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#30",
+            "value": 90,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#31",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#31",
+            "value": 74,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#32",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#32",
+            "value": 75,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#33",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#33",
+            "value": 91,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#34",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#34",
+            "value": 88,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#35",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#35",
+            "value": 76,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#36",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#36",
+            "value": 83,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#37",
+            "value": 19,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#37",
+            "value": 73,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#38",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#38",
+            "value": 85,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#39",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#39",
+            "value": 94,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#40",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#40",
+            "value": 94,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#41",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#41",
+            "value": 100,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#42",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#42",
+            "value": 70,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vLen",
+            "scale": "L1_SESSION#43",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "sem",
+            "scale": "L1_SESSION#43",
+            "value": 73,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          }
+        ],
+        "validMask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "axisStats": [
+        {
+          "axis": "vLen",
+          "validCount": 43,
+          "totalCount": 43,
+          "mean": 14.906976744186046,
+          "variance": 5.479718766901023,
+          "min": 12,
+          "max": 19
+        },
+        {
+          "axis": "sem",
+          "validCount": 43,
+          "totalCount": 43,
+          "mean": 84.55813953488372,
+          "variance": 114.52568956192538,
+          "min": 70,
+          "max": 100
+        }
+      ],
+      "hardVetoes": [],
+      "durationMs": 3
+    },
+    {
+      "propertyId": "FISB-PBT-02-YAML-FIREWALL-AND-PAIR-SPLIT",
+      "description": "FISB rejects YAML writes and emits paired .jesl.json + .md derailment cards",
+      "status": "PASS",
+      "totalTrials": 43,
+      "regressionReplays": 0,
+      "stratumCounts": {
+        "L0_BOUNDARY": 3,
+        "L1_SESSION": 40
+      },
+      "contradictCount": 0,
+      "witnesses": [],
+      "mutationResults": [
+        {
+          "probeId": "MUT-ALLOW-FISB-YAML",
+          "caught": true,
+          "minimalInput": {
+            "num": 1,
+            "cat": "COGNITIVE DRIFT"
+          },
+          "reason": "YAML write escaped FISB firewall"
+        }
+      ],
+      "coverageTensor": {
+        "axes": [
+          "num",
+          "len"
+        ],
+        "scales": [
+          "L0_BOUNDARY",
+          "L1_SESSION"
+        ],
+        "cells": [
+          {
+            "axis": "num",
+            "scale": "L0_BOUNDARY#1",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "len",
+            "scale": "L0_BOUNDARY#1",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "num",
+            "scale": "L0_BOUNDARY#2",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "len",
+            "scale": "L0_BOUNDARY#2",
+            "value": 14,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "num",
+            "scale": "L0_BOUNDARY#3",
+            "value": 105,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "len",
+            "scale": "L0_BOUNDARY#3",
+            "value": 18,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#4",
+            "value": 987,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#4",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#5",
+            "value": 992,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#5",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#6",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#6",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#7",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#7",
+            "value": 16,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#8",
+            "value": 369,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#8",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#9",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#9",
+            "value": 13,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#10",
+            "value": 947,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#10",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#11",
+            "value": 113,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#11",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#12",
+            "value": 136,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#12",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#13",
+            "value": 892,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#13",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#14",
+            "value": 993,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#14",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#15",
+            "value": 880,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#15",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#16",
+            "value": 858,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#16",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#17",
+            "value": 808,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#17",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#18",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#18",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#19",
+            "value": 472,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#19",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#20",
+            "value": 77,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#20",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#21",
+            "value": 483,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#21",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#22",
+            "value": 944,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#22",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#23",
+            "value": 428,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#23",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#24",
+            "value": 991,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#24",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#25",
+            "value": 505,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#25",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#26",
+            "value": 991,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#26",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#27",
+            "value": 923,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#27",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#28",
+            "value": 686,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#28",
+            "value": 16,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#29",
+            "value": 998,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#29",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#30",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#30",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#31",
+            "value": 268,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#31",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#32",
+            "value": 530,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#32",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#33",
+            "value": 434,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#33",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#34",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#34",
+            "value": 15,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#35",
+            "value": 999,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#35",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#36",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#36",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#37",
+            "value": 385,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#37",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#38",
+            "value": 998,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#38",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#39",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#39",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#40",
+            "value": 786,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#40",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#41",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#41",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#42",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#42",
+            "value": 13,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "num",
+            "scale": "L1_SESSION#43",
+            "value": 969,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "len",
+            "scale": "L1_SESSION#43",
+            "value": 13,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          }
+        ],
+        "validMask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "axisStats": [
+        {
+          "axis": "num",
+          "validCount": 43,
+          "totalCount": 43,
+          "mean": 488.6744186046512,
+          "variance": 163364.0800432666,
+          "min": 1,
+          "max": 999
+        },
+        {
+          "axis": "len",
+          "validCount": 43,
+          "totalCount": 43,
+          "mean": 9.186046511627907,
+          "variance": 21.267712276906426,
+          "min": 3,
+          "max": 18
+        }
+      ],
+      "hardVetoes": [],
+      "durationMs": 1
+    },
+    {
+      "propertyId": "FISB-PBT-03-STRICT-NDJSON-CONTRACT",
+      "description": "FISB NDJSON protocol preserves cursor/stage and rejects prose-polluted lines",
+      "status": "PASS",
+      "totalTrials": 43,
+      "regressionReplays": 0,
+      "stratumCounts": {
+        "L0_BOUNDARY": 3,
+        "L1_SESSION": 40
+      },
+      "contradictCount": 0,
+      "witnesses": [],
+      "mutationResults": [
+        {
+          "probeId": "MUT-CORRUPT-FRAME-OK",
+          "caught": true,
+          "minimalInput": {
+            "stage": "distill",
+            "cursor": 0
+          },
+          "reason": "Corrupt stdout frame escaped NdjsonProtocolCorruptError"
+        },
+        {
+          "probeId": "MUT-DROP-CURSOR-ROUNDTRIP",
+          "caught": true,
+          "minimalInput": {
+            "stage": "distill",
+            "cursor": 0
+          },
+          "reason": "NDJSON roundtrip mismatch"
+        }
+      ],
+      "coverageTensor": {
+        "axes": [
+          "s",
+          "cursor"
+        ],
+        "scales": [
+          "L0_BOUNDARY",
+          "L1_SESSION"
+        ],
+        "cells": [
+          {
+            "axis": "s",
+            "scale": "L0_BOUNDARY#1",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L0_BOUNDARY#1",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "s",
+            "scale": "L0_BOUNDARY#2",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L0_BOUNDARY#2",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "s",
+            "scale": "L0_BOUNDARY#3",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L0_BOUNDARY#3",
+            "value": 99,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#4",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#4",
+            "value": 199,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#5",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#5",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#6",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#6",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#7",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#7",
+            "value": 453,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#8",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#8",
+            "value": 185,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#9",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#9",
+            "value": 492,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#10",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#10",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#11",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#11",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#12",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#12",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#13",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#13",
+            "value": 498,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#14",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#14",
+            "value": 364,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#15",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#15",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#16",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#16",
+            "value": 180,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#17",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#17",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#18",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#18",
+            "value": 259,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#19",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#19",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#20",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#20",
+            "value": 46,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#21",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#21",
+            "value": 482,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#22",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#22",
+            "value": 91,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#23",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#23",
+            "value": 384,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#24",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#24",
+            "value": 206,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#25",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#25",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#26",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#26",
+            "value": 177,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#27",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#27",
+            "value": 274,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#28",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#28",
+            "value": 247,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#29",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#29",
+            "value": 252,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#30",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#30",
+            "value": 110,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#31",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#31",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#32",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#32",
+            "value": 162,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#33",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#33",
+            "value": 474,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#34",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#34",
+            "value": 288,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#35",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#35",
+            "value": 341,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#36",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#36",
+            "value": 157,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#37",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#37",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#38",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#38",
+            "value": 469,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#39",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#39",
+            "value": 294,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#40",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#40",
+            "value": 484,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#41",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#41",
+            "value": 494,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#42",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#42",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "s",
+            "scale": "L1_SESSION#43",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "cursor",
+            "scale": "L1_SESSION#43",
+            "value": 347,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          }
+        ],
+        "validMask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "axisStats": [
+        {
+          "axis": "s",
+          "validCount": 43,
+          "totalCount": 43,
+          "mean": 6.325581395348837,
+          "variance": 2.219578150351542,
+          "min": 4,
+          "max": 8
+        },
+        {
+          "axis": "cursor",
+          "validCount": 43,
+          "totalCount": 43,
+          "mean": 199.48837209302326,
+          "variance": 31527.738236884798,
+          "min": 0,
+          "max": 498
+        }
+      ],
+      "hardVetoes": [],
+      "durationMs": 1
+    },
+    {
+      "propertyId": "FISB-PBT-04-CONNECTED-ROOT-ENTRYPOINTS-AND-ANTIBYPASS-AXIS5",
+      "description": "selectConnectedDagEntrypoints eliminates false orphans on >3 connected DAG roots and buildCognitiveTensorAndMask drives Axis-5 dogfoodProofGap=1.0 on anti-bypass vetoes",
+      "status": "PASS",
+      "totalTrials": 39,
+      "regressionReplays": 0,
+      "stratumCounts": {
+        "L0_BOUNDARY": 3,
+        "L1_SESSION": 36
+      },
+      "contradictCount": 0,
+      "witnesses": [],
+      "mutationResults": [
+        {
+          "probeId": "MUT-SLICE-3-ENTRYPOINTS",
+          "caught": true,
+          "minimalInput": {
+            "rootCount": 4,
+            "isolatedCount": 0,
+            "vetoKind": "TOY_TARGET_OR_EMPTY_PROBE_THEATER",
+            "proofScore": 0.9
+          },
+          "reason": "orphanNodes mismatch: got 9, expected exact 0 isolated nodes"
+        }
+      ],
+      "coverageTensor": {
+        "axes": [
+          "roots",
+          "isolated",
+          "vetoIdx"
+        ],
+        "scales": [
+          "L0_BOUNDARY",
+          "L1_SESSION"
+        ],
+        "cells": [
+          {
+            "axis": "roots",
+            "scale": "L0_BOUNDARY#1",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L0_BOUNDARY#1",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L0_BOUNDARY#1",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "roots",
+            "scale": "L0_BOUNDARY#2",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L0_BOUNDARY#2",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L0_BOUNDARY#2",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "roots",
+            "scale": "L0_BOUNDARY#3",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L0_BOUNDARY#3",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L0_BOUNDARY#3",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L0_BOUNDARY"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#4",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#4",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#4",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#5",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#5",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#5",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#6",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#6",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#6",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#7",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#7",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#7",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#8",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#8",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#8",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#9",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#9",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#9",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#10",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#10",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#10",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#11",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#11",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#11",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#12",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#12",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#12",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#13",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#13",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#13",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#14",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#14",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#14",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#15",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#15",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#15",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#16",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#16",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#16",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#17",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#17",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#17",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#18",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#18",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#18",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#19",
+            "value": 7,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#19",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#19",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#20",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#20",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#20",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#21",
+            "value": 9,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#21",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#21",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#22",
+            "value": 11,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#22",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#22",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#23",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#23",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#23",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#24",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#24",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#24",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#25",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#25",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#25",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#26",
+            "value": 12,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#26",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#26",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#27",
+            "value": 8,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#27",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#27",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#28",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#28",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#28",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#29",
+            "value": 11,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#29",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#29",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#30",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#30",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#30",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#31",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#31",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#31",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#32",
+            "value": 11,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#32",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#32",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#33",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#33",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#33",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#34",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#34",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#34",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#35",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#35",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#35",
+            "value": 2,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#36",
+            "value": 6,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#36",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#36",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#37",
+            "value": 10,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#37",
+            "value": 1,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#37",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#38",
+            "value": 11,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#38",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#38",
+            "value": 3,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "roots",
+            "scale": "L1_SESSION#39",
+            "value": 4,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "isolated",
+            "scale": "L1_SESSION#39",
+            "value": 5,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          },
+          {
+            "axis": "vetoIdx",
+            "scale": "L1_SESSION#39",
+            "value": 0,
+            "valid": true,
+            "source": "pbt:L1_SESSION"
+          }
+        ],
+        "validMask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "axisStats": [
+        {
+          "axis": "roots",
+          "validCount": 39,
+          "totalCount": 39,
+          "mean": 7.871794871794871,
+          "variance": 7.034845496383958,
+          "min": 4,
+          "max": 12
+        },
+        {
+          "axis": "isolated",
+          "validCount": 39,
+          "totalCount": 39,
+          "mean": 2.230769230769231,
+          "variance": 2.7928994082840233,
+          "min": 0,
+          "max": 5
+        },
+        {
+          "axis": "vetoIdx",
+          "validCount": 39,
+          "totalCount": 39,
+          "mean": 1.7179487179487178,
+          "variance": 1.3307034845496377,
+          "min": 0,
+          "max": 3
+        }
+      ],
+      "hardVetoes": [],
+      "durationMs": 3
+    }
+  ],
+  "jeslRunSummary": {
+    "compiledNodes": [
+      "pbt_fuzz:mpse-pbt-fuzz",
+      "fta_gate:fta-decision-gate"
+    ],
+    "executedBatches": [
+      [
+        "pbt_fuzz"
+      ],
+      [
+        "fta_gate"
+      ]
+    ],
+    "jeslVerdict": "PASS",
+    "journalRowsCount": 4
+  },
+  "journalChain": [
+    {
+      "seq": 0,
+      "ts": 1798568877467,
+      "event": "RUN_START",
+      "payload": {
+        "runId": "pbt-1798568877467-20261229",
+        "seed": 20261229,
+        "specPath": null,
+        "propertyCount": 4
+      },
+      "prevHash": "genesis",
+      "selfHash": "3fe770b93b370c43a172698e3cde9da64e462469364271abbdca1152ffbce98c"
+    },
+    {
+      "seq": 1,
+      "ts": 1798568877486,
+      "event": "PROPERTY_RESULT",
+      "payload": {
+        "propertyId": "FISB-PBT-01-STAGE3-HARD-VETO-NEG-INF-DOMINANCE",
+        "status": "PASS",
+        "totalTrials": 43,
+        "regressionReplays": 0,
+        "contradictCount": 0,
+        "witnessCount": 0,
+        "mutantsCaught": 1,
+        "mutantsTotal": 1,
+        "hardVetoes": [],
+        "durationMs": 3
+      },
+      "prevHash": "3fe770b93b370c43a172698e3cde9da64e462469364271abbdca1152ffbce98c",
+      "selfHash": "ce1965cf33839c5098a504b3e7da4755963bd283d5ae95795d94987f9174f5a5"
+    },
+    {
+      "seq": 2,
+      "ts": 1798568877487,
+      "event": "PROPERTY_RESULT",
+      "payload": {
+        "propertyId": "FISB-PBT-02-YAML-FIREWALL-AND-PAIR-SPLIT",
+        "status": "PASS",
+        "totalTrials": 43,
+        "regressionReplays": 0,
+        "contradictCount": 0,
+        "witnessCount": 0,
+        "mutantsCaught": 1,
+        "mutantsTotal": 1,
+        "hardVetoes": [],
+        "durationMs": 1
+      },
+      "prevHash": "ce1965cf33839c5098a504b3e7da4755963bd283d5ae95795d94987f9174f5a5",
+      "selfHash": "fff42b499375f8c831118b8edba69789f066e703c54177ebdddc6021d77609c6"
+    },
+    {
+      "seq": 3,
+      "ts": 1798568877487,
+      "event": "PROPERTY_RESULT",
+      "payload": {
+        "propertyId": "FISB-PBT-03-STRICT-NDJSON-CONTRACT",
+        "status": "PASS",
+        "totalTrials": 43,
+        "regressionReplays": 0,
+        "contradictCount": 0,
+        "witnessCount": 0,
+        "mutantsCaught": 2,
+        "mutantsTotal": 2,
+        "hardVetoes": [],
+        "durationMs": 1
+      },
+      "prevHash": "fff42b499375f8c831118b8edba69789f066e703c54177ebdddc6021d77609c6",
+      "selfHash": "3d3ebef34ec9c07c23cc54a7b8422d6b76051a5ac4b01cdf590e660e782a478d"
+    },
+    {
+      "seq": 4,
+      "ts": 1798568877487,
+      "event": "PROPERTY_RESULT",
+      "payload": {
+        "propertyId": "FISB-PBT-04-CONNECTED-ROOT-ENTRYPOINTS-AND-ANTIBYPASS-AXIS5",
+        "status": "PASS",
+        "totalTrials": 39,
+        "regressionReplays": 0,
+        "contradictCount": 0,
+        "witnessCount": 0,
+        "mutantsCaught": 1,
+        "mutantsTotal": 1,
+        "hardVetoes": [],
+        "durationMs": 3
+      },
+      "prevHash": "3d3ebef34ec9c07c23cc54a7b8422d6b76051a5ac4b01cdf590e660e782a478d",
+      "selfHash": "bd046ab83fd61f0c189688d0e5569411c48870cbca0d7b5a596d1cee851a1fb9"
+    },
+    {
+      "seq": 5,
+      "ts": 1798568877487,
+      "event": "FTA_DECISION",
+      "payload": {
+        "action": "ALLOW",
+        "score": 93.32266666666666,
+        "proofClass": "RUNTIME_PROVEN",
+        "hardVetoes": [],
+        "jeslGateVerdict": "PASS"
+      },
+      "prevHash": "bd046ab83fd61f0c189688d0e5569411c48870cbca0d7b5a596d1cee851a1fb9",
+      "selfHash": "2a0fe107191597eb95dd529f51d537e7f95ea655a279d7cd5ca920b99c852dce"
+    },
+    {
+      "seq": 6,
+      "ts": 1798568877487,
+      "event": "RUN_CLOSE",
+      "payload": {
+        "overallVerdict": "PASS",
+        "totalTrials": 168,
+        "totalCounterexamples": 0,
+        "totalContradictions": 0
+      },
+      "prevHash": "2a0fe107191597eb95dd529f51d537e7f95ea655a279d7cd5ca920b99c852dce",
+      "selfHash": "5b127351023dd800db6457bca3bd047006740548a4d571d8ee97478604ac1ac4"
+    }
+  ],
+  "chainValid": true,
+  "receiptSha256": "6c67ac0cc062aca257fd0ab77316345466ca329438f9074a29db4bae39e0b7df"
+}

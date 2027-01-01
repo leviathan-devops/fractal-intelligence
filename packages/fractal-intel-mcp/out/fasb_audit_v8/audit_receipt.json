@@ -1,0 +1,703 @@
+{
+  "schema": "AuditRunReceipt.v1",
+  "tool": "fasb",
+  "targetPath": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "specPath": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+  "promptPath": null,
+  "shipPath": null,
+  "transcriptPath": null,
+  "projectSlug": null,
+  "exitCode": 2,
+  "timestampIso": "2026-12-23T16:09:22.163Z",
+  "manifest": {
+    "mpseCardsDir": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/mpse_cards",
+    "bugJeslCardsDir": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards",
+    "reportMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/thanatos_report.md",
+    "semanticaRcaPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/semantica_rca.json",
+    "graphPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/graphify_bugs.json",
+    "pass1Complete": true,
+    "pass2Annotated": true,
+    "facSdkSha256": "fdcd935696345ba56c103d529cf78a46278606e09aa3ce0344480f5cc6312cf0",
+    "datasetSha256": "2f1b99f92ba2acdba4db2dda74f53fc65d62d22cc1b254147dac4e531cbcc960",
+    "telemetry": {
+      "acpSessionsOpened": 2,
+      "acpShardsProcessed": 1,
+      "acpStage0DistillTurns": 1,
+      "acpStage2ShardReviewTurns": 2,
+      "acpEscalationTurns": 0,
+      "acpPersistentSessionReuses": 1,
+      "acpSessionIds": [
+        "ses_d5c5e2822ffeZejrRGK0gr5Uhi",
+        "ses_d5c5b99ebffe76o8zk9sSRq00Z"
+      ],
+      "stage0SessionId": "ses_d5c5e2822ffeZejrRGK0gr5Uhi",
+      "stage2SessionIds": [
+        "ses_d5c5e2822ffeZejrRGK0gr5Uhi",
+        "ses_d5c5b99ebffe76o8zk9sSRq00Z"
+      ],
+      "sopk8090Calls": 1,
+      "ripwireCalls": 2,
+      "graphifyNodes": 12,
+      "rgVerifications": 5,
+      "arsumbrisCardsLoaded": 0,
+      "semanticaDecisionsLoaded": 0,
+      "facBmtcaCalls": 1,
+      "facMatrixCalls": 1,
+      "facDagCalls": 2,
+      "escalateCellsFired": 0,
+      "pass2ArtifactsAnnotated": 5
+    }
+  },
+  "stage0Cards": [
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0001",
+      "claimSource": "src/contracts.ts:14",
+      "targetFiles": [
+        "src/contracts.ts",
+        "src/output_firewall.ts"
+      ],
+      "claimText": "contracts.ts caps inline payloads at 32768 bytes; output_firewall.ts spills oversized data to file:// artifacts and rejects .yaml, .yml, and .jesl.md outputs.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.21
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0002",
+      "claimSource": "src/brain_job_supervisor.ts:1",
+      "targetFiles": [
+        "src/brain_job_supervisor.ts",
+        "src/job_store.ts",
+        "src/substrate_health.ts"
+      ],
+      "claimText": "brain_job_supervisor.ts runs detached WAL jobs while substrate_health.ts keeps fi_substrate_health under 500ms; job_store.ts applies busy_timeout=15000 before WAL.",
+      "boundAxioms": [
+        "FAC-AX-11",
+        "FAC-AX-01"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.2399
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0003",
+      "claimSource": "src/fac_sdk_bridge.ts:1",
+      "targetFiles": [
+        "src/fac_sdk_bridge.ts",
+        "src/contracts.ts"
+      ],
+      "claimText": "fac_sdk_bridge.ts calls real @fac/core in-process and enforces golden-24 parity drift <= 1e-9 with zero local BmtcaMatcher, DecisionMatrix, or FcpDag classes.",
+      "boundAxioms": [
+        "FAC-AX-11",
+        "FAC-AX-01"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.2849
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0004",
+      "claimSource": "src/canon_reader.ts:2",
+      "targetFiles": [
+        "src/canon_reader.ts"
+      ],
+      "claimText": "canon_reader.ts opens AU FIC/JESL/MPSE cards O_RDONLY only and fails closed with FI_MCP_AU_ZERO_RESULTS when loaded canon count is zero.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1496
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0005",
+      "claimSource": "src/fta_fia_bridge.ts:1",
+      "targetFiles": [
+        "src/fta_fia_bridge.ts",
+        "src/contracts.ts"
+      ],
+      "claimText": "fta_fia_bridge.ts runs sealed jesl-v3-kernel and python3 fia-fta-core children with piped FD-1 isolation; C1 fi_fta_eval returns HARD_DENY with -Infinity.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.2183
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0006",
+      "claimSource": "src/rg_ripwire_bridge.ts:1",
+      "targetFiles": [
+        "src/rg_ripwire_bridge.ts",
+        "src/contracts.ts"
+      ],
+      "claimText": "rg_ripwire_bridge.ts filters NUL bytes, computes quote_sha256 over exact disk slices, and feeds ripwire AST edges into FcpDag for H1/H2/H3 blast.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.3035
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0007",
+      "claimSource": "src/mcp_server.ts:1",
+      "targetFiles": [
+        "src/mcp_server.ts"
+      ],
+      "claimText": "Module src/mcp_server.ts (typescript, 148 lines, community=comm-01-src) defines [fn:send, fn:handleMessage]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02",
+        "FAC-AX-03",
+        "FAC-AX-07",
+        "FAC-AX-10"
+      ],
+      "triageLane": "WARNING",
+      "sopkProbViolation": 0.4282
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0008",
+      "claimSource": "src/runtime_layers.ts:1",
+      "targetFiles": [
+        "src/runtime_layers.ts"
+      ],
+      "claimText": "Module src/runtime_layers.ts (typescript, 392 lines, community=comm-01-src) defines [fn:executeToolInner, fn:shutdown, fn:dispatchTool]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02",
+        "FAC-AX-03",
+        "FAC-AX-07",
+        "FAC-AX-10"
+      ],
+      "triageLane": "WARNING",
+      "sopkProbViolation": 0.4205
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0009",
+      "claimSource": "src/tool_validator.ts:1",
+      "targetFiles": [
+        "src/tool_validator.ts"
+      ],
+      "claimText": "Module src/tool_validator.ts (typescript, 175 lines, community=comm-01-src) defines [fn:assertSafePath, fn:assertNoYamlPath, fn:getAllowedRoots, fn:assertProjectSlug, fn:validateToolArgs]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02",
+        "FAC-AX-03",
+        "FAC-AX-07",
+        "FAC-AX-10"
+      ],
+      "triageLane": "WARNING",
+      "sopkProbViolation": 0.3785
+    }
+  ],
+  "atomicBugs": [
+    {
+      "bugId": "BUG-0001",
+      "slug": "missing-valid-mask",
+      "severity": "CRITICAL",
+      "category": "MISSING_VALID_MASK",
+      "filePath": "$FRACTAL_HOME/packages/fractal-intel-mcp/src/runtime_layers.ts",
+      "lineStart": 70,
+      "lineEnd": 71,
+      "verbatimDiskQuote": "        (launched.job.exit_code !== null && launched.job.exit_code !== 0);\n      return {",
+      "quoteSha256": "d38ca542c8b79a6807b6409772a59dec26cc916d33b689ba63efb43803dff47b",
+      "boundAxioms": [
+        "FAC-AX-01"
+      ],
+      "cotImpulseRoot": "Missing ValidMask silent zero-infill: null or non-finite cell is silently coerced to bare 0.0 instead of setting valid=false in ValidMask.",
+      "mpseViolationEq": "\\forall\\, c \\in \\mathcal{T}:\\; \\text{missing}(c) \\implies \\mathcal{M}(c) = 0 \\;(\\text{never } 0.0\\text{ infill})",
+      "mpseObservedState": "Line src/runtime_layers.ts:70 maps null/non-finite cells directly to 0.0 without ValidMask tracking.",
+      "mpseTargetFixInvariant": "Propagate explicit boolean ValidMask (valid=false for null/NaN) via @fac/core makeFacPlaneTensor4x6 instead of infilling 0.0.",
+      "notes": "Line src/runtime_layers.ts:70 inside 'packAuditPlanes' silently substitutes 0.0 for missing/null/None/NaN tensor inputs without tracking an explicit ValidMask (valid=false). Downstream cross-attention and variance math cannot distinguish genuine zero measurements from absent data, corrupting scoring across h1=1/h2=0/h3=0 downstream hops.",
+      "notesAuthor": "aether_acp",
+      "aetherNotes": "Line src/runtime_layers.ts:70 inside 'packAuditPlanes' silently substitutes 0.0 for missing/null/None/NaN tensor inputs without tracking an explicit ValidMask (valid=false). Downstream cross-attention and variance math cannot distinguish genuine zero measurements from absent data, corrupting scoring across h1=1/h2=0/h3=0 downstream hops.",
+      "jeslCardPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0001-missing-valid-mask.jesl.json",
+      "companionMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0001-missing-valid-mask.md",
+      "jeslVerifyCard": {
+        "$schema": "trident-workflow-v1",
+        "meta": {
+          "name": "verify-bug-0001-missing-valid-mask",
+          "tier": 1,
+          "description": "Deterministic 0-LLM verification contract for BUG-0001 (MISSING_VALID_MASK / DEGENERATE_AXIS_VARIANCE) at src/runtime_layers.ts:70-71"
+        },
+        "nodes": [
+          {
+            "id": "n_anchor",
+            "type": "fta-input-transformer",
+            "config": {
+              "anchor": {
+                "kind": "stdout",
+                "id": "bug-0001-anchor",
+                "exitCode": 2,
+                "stdout": "DEGENERATE_AXIS_VARIANCE:src/runtime_layers.ts:70-71:(launched.job.exit_code !== null && launched.job.exit_code !== 0);       return {",
+                "forbiddenSubstrings": [
+                  "DEGENERATE_AXIS_VARIANCE"
+                ],
+                "isMockedFixture": false
+              }
+            }
+          },
+          {
+            "id": "n_gate",
+            "type": "fta-decision-gate",
+            "config": {
+              "requireProofClass": "RUNTIME_PROVEN",
+              "forbidVetoes": [
+                "DEGENERATE_AXIS_VARIANCE"
+              ]
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n_anchor",
+            "to": "n_gate",
+            "via": "anchor_out"
+          }
+        ],
+        "vars": {
+          "bug_id": "BUG-0001",
+          "brain": "FASB",
+          "target_file": "src/runtime_layers.ts",
+          "line_range": "70-71",
+          "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+          "quote_sha256": "d38ca542c8b79a6807b6409772a59dec26cc916d33b689ba63efb43803dff47b"
+        }
+      },
+      "ftaEvalSpec": {
+        "anchor": {
+          "kind": "stdout",
+          "id": "bug-0001-fta-anchor",
+          "exitCode": 2,
+          "stdout": "DEGENERATE_AXIS_VARIANCE:src/runtime_layers.ts:70-71:(launched.job.exit_code !== null && launched.job.exit_code !== 0);       return {",
+          "forbiddenSubstrings": [
+            "DEGENERATE_AXIS_VARIANCE"
+          ],
+          "isMockedFixture": false
+        }
+      },
+      "pass2_fcp_enrichment": {
+        "status": "SHIP_BLOCKED",
+        "matrix_score": "-Infinity",
+        "matrix_action": "HARD_DENY",
+        "hard_vetoes": [
+          "DEGENERATE_AXIS_VARIANCE",
+          "SCHEMA_MISMATCH"
+        ],
+        "matched_archetype": "FAC-AX-01",
+        "risk_prob": 1,
+        "blast_hops": {
+          "h1": 1,
+          "h2": 0,
+          "h3": 0
+        }
+      },
+      "pass2FacArchetype": "FAC-AX-01",
+      "pass2RiskProb": 1,
+      "pass2BlastHops": {
+        "h1": 1,
+        "h2": 0,
+        "h3": 0
+      }
+    },
+    {
+      "bugId": "BUG-0002",
+      "slug": "semantic-spec-betrayal",
+      "severity": "HIGH",
+      "category": "SEMANTIC_SPEC_BETRAYAL",
+      "filePath": "$FRACTAL_HOME/packages/fractal-intel-mcp/src/fac_sdk_bridge.ts",
+      "lineStart": 287,
+      "lineEnd": 297,
+      "verbatimDiskQuote": "      cmpScore(dCore.score, dEff.score);\n      cmpScore(dCore.score, py.score);\n\n      for (const archId of Object.keys(mCore.probabilities)) {\n        const pCore = mCore.probabilities[archId];\n        const pEff = mEff.probabilities[archId];\n        const pPy = py.probabilities[archId];\n        if (typeof pCore !== \"number\" || typeof pEff !== \"number\" || typeof pPy !== \"number\") {\n          maxDiff = Number.POSITIVE_INFINITY;\n        } else {\n          maxDiff = Math.max(maxDiff, Math.abs(pCore - pEff), Math.abs(pCore - pPy));",
+      "quoteSha256": "7ef8b024e484854e9c6c49c650f689a39938d2ec308305004111d73396fee70d",
+      "boundAxioms": [
+        "FAC-AX-11",
+        "FAC-AX-01"
+      ],
+      "cotImpulseRoot": "Assuming deviations measured against fac-ts bound the distance between fac-effect and fac-py is invalid; max pairwise drift can be twice the reported value.",
+      "mpseViolationEq": "max over all runtime pairs (ts,effect), (ts,py), (effect,py) of |score_a - score_b| <= 1e-9",
+      "mpseObservedState": "maxDiff aggregates only |ts-effect| and |ts-py|; |effect-py| is never evaluated for scores or probabilities.",
+      "mpseTargetFixInvariant": "Evaluate all three runtime pairs for score and probabilities before setting ok = maxDiff <= FAC_PARITY_TOLERANCE.",
+      "notes": "The golden-24 tri-parity gate compares each non-reference runtime only against fac-ts and never compares fac-effect with fac-py. With fac-ts=0, fac-effect=+0.8e-9, and fac-py=-0.8e-9, the code records parity_max_diff=0.8e-9 and ok=true even though fac-effect and fac-py differ by 1.6e-9; the same omission exists for score and probability comparisons. Callers of fi_fac_query(mode='parity') therefore receive a false tri-parity assurance and FI_MCP_FAC_PARITY_DRIFT is not raised when true pairwise drift exceeds the 1e-9 tolerance.",
+      "notesAuthor": "aether_acp",
+      "aetherNotes": "The golden-24 tri-parity gate compares each non-reference runtime only against fac-ts and never compares fac-effect with fac-py. With fac-ts=0, fac-effect=+0.8e-9, and fac-py=-0.8e-9, the code records parity_max_diff=0.8e-9 and ok=true even though fac-effect and fac-py differ by 1.6e-9; the same omission exists for score and probability comparisons. Callers of fi_fac_query(mode='parity') therefore receive a false tri-parity assurance and FI_MCP_FAC_PARITY_DRIFT is not raised when true pairwise drift exceeds the 1e-9 tolerance.",
+      "jeslCardPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0002-semantic-spec-betrayal.jesl.json",
+      "companionMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0002-semantic-spec-betrayal.md",
+      "jeslVerifyCard": {
+        "$schema": "trident-workflow-v1",
+        "meta": {
+          "name": "verify-bug-0002-semantic-spec-betrayal",
+          "tier": 1,
+          "description": "Deterministic 0-LLM verification contract for BUG-0002 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/fac_sdk_bridge.ts:287-297"
+        },
+        "nodes": [
+          {
+            "id": "n_anchor",
+            "type": "fta-input-transformer",
+            "config": {
+              "anchor": {
+                "kind": "stdout",
+                "id": "bug-0002-anchor",
+                "exitCode": 2,
+                "stdout": "SCHEMA_MISMATCH:src/fac_sdk_bridge.ts:287-297:cmpScore(dCore.score, dEff.score);       cmpScore(dCore.score, py.score);        for (const archId of Object.keys(mCore.probabilities)) {         const pCore = mCore.probabilities[",
+                "forbiddenSubstrings": [
+                  "SCHEMA_MISMATCH"
+                ],
+                "isMockedFixture": false
+              }
+            }
+          },
+          {
+            "id": "n_gate",
+            "type": "fta-decision-gate",
+            "config": {
+              "requireProofClass": "RUNTIME_PROVEN",
+              "forbidVetoes": [
+                "SCHEMA_MISMATCH"
+              ]
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n_anchor",
+            "to": "n_gate",
+            "via": "anchor_out"
+          }
+        ],
+        "vars": {
+          "bug_id": "BUG-0002",
+          "brain": "FASB",
+          "target_file": "src/fac_sdk_bridge.ts",
+          "line_range": "287-297",
+          "hard_veto_code": "SCHEMA_MISMATCH",
+          "quote_sha256": "7ef8b024e484854e9c6c49c650f689a39938d2ec308305004111d73396fee70d"
+        }
+      },
+      "ftaEvalSpec": {
+        "anchor": {
+          "kind": "stdout",
+          "id": "bug-0002-fta-anchor",
+          "exitCode": 2,
+          "stdout": "SCHEMA_MISMATCH:src/fac_sdk_bridge.ts:287-297:cmpScore(dCore.score, dEff.score);       cmpScore(dCore.score, py.score);        for (const archId of Object.keys(mCore.probabilities)) {         const pCore = mCore.probabilities[",
+          "forbiddenSubstrings": [
+            "SCHEMA_MISMATCH"
+          ],
+          "isMockedFixture": false
+        }
+      },
+      "pass2_fcp_enrichment": {
+        "status": "SHIP_BLOCKED",
+        "matrix_score": "-Infinity",
+        "matrix_action": "HARD_DENY",
+        "hard_vetoes": [
+          "DEGENERATE_AXIS_VARIANCE",
+          "SCHEMA_MISMATCH"
+        ],
+        "matched_archetype": "FAC-AX-01",
+        "risk_prob": 1,
+        "blast_hops": {
+          "h1": 2,
+          "h2": 1,
+          "h3": 0
+        }
+      },
+      "pass2FacArchetype": "FAC-AX-01",
+      "pass2RiskProb": 1,
+      "pass2BlastHops": {
+        "h1": 2,
+        "h2": 1,
+        "h3": 0
+      }
+    },
+    {
+      "bugId": "BUG-0003",
+      "slug": "semantic-spec-betrayal",
+      "severity": "HIGH",
+      "category": "SEMANTIC_SPEC_BETRAYAL",
+      "filePath": "$FRACTAL_HOME/packages/fractal-intel-mcp/src/rg_ripwire_bridge.ts",
+      "lineStart": 92,
+      "lineEnd": 94,
+      "verbatimDiskQuote": "  for (const rawLine of res.stdout.split(/\\r?\\n/)) {\n    if (!rawLine.trim()) continue;\n    const evt = JSON.parse(rawLine) as {",
+      "quoteSha256": "f050f1aba7336e66810ba7edc4663190b18d7bdcd1c61fe755c305ed745da2bc",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "cotImpulseRoot": "Trusting JSON.parse to safely handle raw rg stdout and deferring the NUL byte check until after decoding the line text.",
+      "mpseViolationEq": "rawLine.contains(\\x00) => binarySkipped.add(file) ∧ ¬JSON.parse(rawLine)",
+      "mpseObservedState": "JSON.parse(rawLine) executes unconditionally at line 94; NUL detection occurs only post-parse on lineText at line 109.",
+      "mpseTargetFixInvariant": "For every rawLine, check rawLine.includes(\"\\0\") before JSON.parse and skip/add to binary_files_skipped without attempting to parse it.",
+      "notes": "BUILD-MPSE-01 requires rg_ripwire_bridge.ts to filter raw NUL bytes (\\x00) before JSON parsing, but runRgSearch feeds every raw rg output line straight into JSON.parse at line 94 and only checks for NUL after decoding lineText at line 109. If rg stdout contains a raw NUL byte, JSON.parse throws an uncaught SyntaxError that propagates out of runRgSearch and surfaces as FI_MCP_INTERNAL_ERROR instead of recording the file in binary_files_skipped and continuing. Every fi_rg_search call over binary/NUL-containing output is impacted.",
+      "notesAuthor": "aether_acp",
+      "aetherNotes": "BUILD-MPSE-01 requires rg_ripwire_bridge.ts to filter raw NUL bytes (\\x00) before JSON parsing, but runRgSearch feeds every raw rg output line straight into JSON.parse at line 94 and only checks for NUL after decoding lineText at line 109. If rg stdout contains a raw NUL byte, JSON.parse throws an uncaught SyntaxError that propagates out of runRgSearch and surfaces as FI_MCP_INTERNAL_ERROR instead of recording the file in binary_files_skipped and continuing. Every fi_rg_search call over binary/NUL-containing output is impacted.",
+      "jeslCardPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0003-semantic-spec-betrayal.jesl.json",
+      "companionMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0003-semantic-spec-betrayal.md",
+      "jeslVerifyCard": {
+        "$schema": "trident-workflow-v1",
+        "meta": {
+          "name": "verify-bug-0003-semantic-spec-betrayal",
+          "tier": 1,
+          "description": "Deterministic 0-LLM verification contract for BUG-0003 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/rg_ripwire_bridge.ts:92-94"
+        },
+        "nodes": [
+          {
+            "id": "n_anchor",
+            "type": "fta-input-transformer",
+            "config": {
+              "anchor": {
+                "kind": "stdout",
+                "id": "bug-0003-anchor",
+                "exitCode": 2,
+                "stdout": "SCHEMA_MISMATCH:src/rg_ripwire_bridge.ts:92-94:for (const rawLine of res.stdout.split(/\\r?\\n/)) {     if (!rawLine.trim()) continue;     const evt = JSON.parse(rawLine) as {",
+                "forbiddenSubstrings": [
+                  "SCHEMA_MISMATCH"
+                ],
+                "isMockedFixture": false
+              }
+            }
+          },
+          {
+            "id": "n_gate",
+            "type": "fta-decision-gate",
+            "config": {
+              "requireProofClass": "RUNTIME_PROVEN",
+              "forbidVetoes": [
+                "SCHEMA_MISMATCH"
+              ]
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n_anchor",
+            "to": "n_gate",
+            "via": "anchor_out"
+          }
+        ],
+        "vars": {
+          "bug_id": "BUG-0003",
+          "brain": "FASB",
+          "target_file": "src/rg_ripwire_bridge.ts",
+          "line_range": "92-94",
+          "hard_veto_code": "SCHEMA_MISMATCH",
+          "quote_sha256": "f050f1aba7336e66810ba7edc4663190b18d7bdcd1c61fe755c305ed745da2bc"
+        }
+      },
+      "ftaEvalSpec": {
+        "anchor": {
+          "kind": "stdout",
+          "id": "bug-0003-fta-anchor",
+          "exitCode": 2,
+          "stdout": "SCHEMA_MISMATCH:src/rg_ripwire_bridge.ts:92-94:for (const rawLine of res.stdout.split(/\\r?\\n/)) {     if (!rawLine.trim()) continue;     const evt = JSON.parse(rawLine) as {",
+          "forbiddenSubstrings": [
+            "SCHEMA_MISMATCH"
+          ],
+          "isMockedFixture": false
+        }
+      },
+      "pass2_fcp_enrichment": {
+        "status": "SHIP_BLOCKED",
+        "matrix_score": "-Infinity",
+        "matrix_action": "HARD_DENY",
+        "hard_vetoes": [
+          "DEGENERATE_AXIS_VARIANCE",
+          "SCHEMA_MISMATCH"
+        ],
+        "matched_archetype": "FAC-AX-01",
+        "risk_prob": 1,
+        "blast_hops": {
+          "h1": 1,
+          "h2": 1,
+          "h3": 0
+        }
+      },
+      "pass2FacArchetype": "FAC-AX-01",
+      "pass2RiskProb": 1,
+      "pass2BlastHops": {
+        "h1": 1,
+        "h2": 1,
+        "h3": 0
+      }
+    },
+    {
+      "bugId": "BUG-0004",
+      "slug": "semantic-spec-betrayal",
+      "severity": "HIGH",
+      "category": "SEMANTIC_SPEC_BETRAYAL",
+      "filePath": "$FRACTAL_HOME/packages/fractal-intel-mcp/src/substrate_health.ts",
+      "lineStart": 171,
+      "lineEnd": 171,
+      "verbatimDiskQuote": "        const ok = doc.ok === true && doc.matrixMatched === true && typeof doc.maxAbsDiff === \"number\" && doc.maxAbsDiff <= 1e-6;",
+      "quoteSha256": "e4cd694bf91327a8422df0607671402fc6f3979890d88a91388f03ba09dae664",
+      "boundAxioms": [
+        "FAC-AX-11",
+        "FAC-AX-01"
+      ],
+      "cotImpulseRoot": "Using a loose 1e-6 floating-point epsilon instead of the canon-derived 1e-9 FAC_PARITY_TOLERANCE.",
+      "mpseViolationEq": "∀i |s_ts(i)-s_effect(i)| <= 1e-9",
+      "mpseObservedState": "fia_engine health probe evaluates doc.maxAbsDiff <= 1e-6 at line 171, accepting drift up to 1000x the specified tolerance.",
+      "mpseTargetFixInvariant": "fia_engine parity probe must set ok only when typeof doc.maxAbsDiff === \"number\" && doc.maxAbsDiff <= 1e-9.",
+      "notes": "BUILD-MPSE-01 and the spec's FAC_PARITY_TOLERANCE require parity drift <= 1e-9, but the fia_engine parity-check probe treats maxAbsDiff <= 1e-6 as healthy, loosening the bound by three orders of magnitude. A parity regression such as 5e-7 is 500x above the allowed tolerance yet fi_substrate_health reports the substrate healthy, producing a fail-open false green instead of FI_MCP_SUBSTRATE_DEGRADED. Callers relying on fi_substrate_health as the positive-control gate are impacted.",
+      "notesAuthor": "aether_acp",
+      "aetherNotes": "BUILD-MPSE-01 and the spec's FAC_PARITY_TOLERANCE require parity drift <= 1e-9, but the fia_engine parity-check probe treats maxAbsDiff <= 1e-6 as healthy, loosening the bound by three orders of magnitude. A parity regression such as 5e-7 is 500x above the allowed tolerance yet fi_substrate_health reports the substrate healthy, producing a fail-open false green instead of FI_MCP_SUBSTRATE_DEGRADED. Callers relying on fi_substrate_health as the positive-control gate are impacted.",
+      "jeslCardPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0004-semantic-spec-betrayal.jesl.json",
+      "companionMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v8/bug_jesl_cards/BUG-0004-semantic-spec-betrayal.md",
+      "jeslVerifyCard": {
+        "$schema": "trident-workflow-v1",
+        "meta": {
+          "name": "verify-bug-0004-semantic-spec-betrayal",
+          "tier": 1,
+          "description": "Deterministic 0-LLM verification contract for BUG-0004 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/substrate_health.ts:171-171"
+        },
+        "nodes": [
+          {
+            "id": "n_anchor",
+            "type": "fta-input-transformer",
+            "config": {
+              "anchor": {
+                "kind": "stdout",
+                "id": "bug-0004-anchor",
+                "exitCode": 2,
+                "stdout": "SCHEMA_MISMATCH:src/substrate_health.ts:171-171:const ok = doc.ok === true && doc.matrixMatched === true && typeof doc.maxAbsDiff === \"number\" && doc.maxAbsDiff <= 1e-6;",
+                "forbiddenSubstrings": [
+                  "SCHEMA_MISMATCH"
+                ],
+                "isMockedFixture": false
+              }
+            }
+          },
+          {
+            "id": "n_gate",
+            "type": "fta-decision-gate",
+            "config": {
+              "requireProofClass": "RUNTIME_PROVEN",
+              "forbidVetoes": [
+                "SCHEMA_MISMATCH"
+              ]
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n_anchor",
+            "to": "n_gate",
+            "via": "anchor_out"
+          }
+        ],
+        "vars": {
+          "bug_id": "BUG-0004",
+          "brain": "FASB",
+          "target_file": "src/substrate_health.ts",
+          "line_range": "171-171",
+          "hard_veto_code": "SCHEMA_MISMATCH",
+          "quote_sha256": "e4cd694bf91327a8422df0607671402fc6f3979890d88a91388f03ba09dae664"
+        }
+      },
+      "ftaEvalSpec": {
+        "anchor": {
+          "kind": "stdout",
+          "id": "bug-0004-fta-anchor",
+          "exitCode": 2,
+          "stdout": "SCHEMA_MISMATCH:src/substrate_health.ts:171-171:const ok = doc.ok === true && doc.matrixMatched === true && typeof doc.maxAbsDiff === \"number\" && doc.maxAbsDiff <= 1e-6;",
+          "forbiddenSubstrings": [
+            "SCHEMA_MISMATCH"
+          ],
+          "isMockedFixture": false
+        }
+      },
+      "pass2_fcp_enrichment": {
+        "status": "SHIP_BLOCKED",
+        "matrix_score": "-Infinity",
+        "matrix_action": "HARD_DENY",
+        "hard_vetoes": [
+          "DEGENERATE_AXIS_VARIANCE",
+          "SCHEMA_MISMATCH"
+        ],
+        "matched_archetype": "FAC-AX-01",
+        "risk_prob": 1,
+        "blast_hops": {
+          "h1": 1,
+          "h2": 1,
+          "h3": 0
+        }
+      },
+      "pass2FacArchetype": "FAC-AX-01",
+      "pass2RiskProb": 1,
+      "pass2BlastHops": {
+        "h1": 1,
+        "h2": 1,
+        "h3": 0
+      }
+    }
+  ],
+  "verdict": {
+    "status": "SHIP_BLOCKED",
+    "matrixScore": "-Infinity",
+    "hardVetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "bmtcaTopArchetype": "FAC-AX-01",
+    "bmtcaMaxRisk": 0.999999950839215,
+    "bmtcaParams": 272,
+    "activePlanes": [
+      0,
+      1,
+      2
+    ],
+    "validMask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "escalatedCells": [],
+    "blastSummary": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0,
+      "totalImpacted": 11,
+      "orphanNodes": []
+    },
+    "atomicBugCount": 4
+  }
+}

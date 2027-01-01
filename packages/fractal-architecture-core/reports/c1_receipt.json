@@ -1,0 +1,56 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T10:39:55Z",
+  "repo_root_sha": "6b9b9bbd1ffa565d9f5533d5",
+  "tree_sha256": "37b823b656c94f0eaa63ea5f7663edca65e97a8395e6b92d9f99e8de4d21de2f",
+  "pb1_hmac": "pb1:993bd442037583b6c29356419cef9dc0843c53ec6952441d30dd40db44ae4853",
+  "evidence_manifest": {
+    "total_files": 85,
+    "inlined_files": 11,
+    "un_inlined_files": 74
+  },
+  "role": "C1",
+  "session_id": "ses_d43c5c9baffe43RTb6i4MZFZKb",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 29,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 129.71,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "LOW",
+        "code": "ZERO_CANDIDATE_EXCERPT_SUMMARY_ONLY",
+        "location": "brain-core/src/semantic_arch_gate.ts:322-328",
+        "observation": "When 0 AST candidates are extracted over a whole repo tree, the :8090 `target_source_review` call receives only the summary string (`Scanned N production source files ... with 0 structural AST candidates`) rather than real source excerpt; per-file paths still adjudicate real source via `runSemanticArchGateOnSource` (semantic_arch_gate.ts:545-548). Not a blocker: AST extractor covers every listed brittle pattern, and :8090 /health + fail-closed `SYSTEMONE_GATE_UNAVAILABLE` path is real (lines 299-361)."
+      },
+      {
+        "severity": "LOW",
+        "code": "POSTINSTALL_LOCATION",
+        "location": "fasb-cli/package.json:14",
+        "observation": "Spec \u00a74 `postinstall` symlink enforcement is implemented in the consumer repos (fasb-cli/package.json postinstall symlinks @fac/core, @fac/effect, @fac/brain-core; fractal-intel-mcp/fasb-cli node_modules/@fac entries verified present via read), not inside fractal-architecture-core itself; producer repo's `auditHardCopiedFacPackages` (ast_arch_extractor.ts) enforces detection on the audit side. Acceptable placement, no baseline pin file to compare."
+      }
+    ],
+    "summary": "Independent primary-evidence audit of fractal-architecture-core against the CAD blueprint v1.0. Read 14 source/test files directly (semantic_arch_gate.ts, jesl_output_gate.ts, scope_memory.ts, stage1_sopk_filter.ts, stream_watchdog.py, decision_matrix.ts, testing/st/st1_st2_st3.ts, run_all_layers.sh, hotseat_manifest.json, v22_forward_iteration_contract.json, PBT suite) and grepped sibling repos. L1/L2 substrate is real: IdleHeartbeatWatchdog resets on every frame, trips STREAM_PROGRESS_STALL after >12 repeated (stage,cursor) beats, tears down process groups SIGTERM->3s->SIGKILL; NdjsonFrameDecoder is strict RFC 8259 line parse with zero brace scraping; AsyncSqliteLock uses WAL + busy_timeout + async setTimeout backoff (12 retries), no Bun.sleepSync/parseLooseJson found in brain-core src; PyStreamWatchdog uses threading.Condition and kills stalled groups. L3 semantic gate genuinely wires real TS Compiler API / Python ast extraction into a single batched :8090 POST and maps P(brittle)>=0.65 through immutable DecisionMatrix.evaluate() (semanticFloor=0.65, denyCeiling=0.35 -> HARD_DENY / -Infinity; verified in fac-ts/src/decision_matrix.ts:131-167), with fail-closed SYSTEMONE_GATE_UNAVAILABLE. L2/L4 wiring confirmed: fractal-intel-mcp src imports @fac/brain-core in brain_job_supervisor.ts, fta_fia_bridge.ts, job_store.ts; fic-runtime-v2 ab_harness.py imports PyStreamWatchdog; fia-engine swe.ts parses ripwire --json via JSON.parse only. Immutable zone SHA-256 pins in manifest match blueprint (cauchy.ts 255165ed5c67, decision_matrix.ts 99e22f8e2110, tensor.ts 171b2646d98c, decision_matrix.py 50a088a5daef). Proof path uses live Effect script-tests + FATE PBT (FastCheck over real production modules) + fate gates, not pytest/bun-test unit substitution. Two LOW observations noted; no CRITICAL/HIGH defects found."
+  },
+  "raw_tail": "zero brace scraping; AsyncSqliteLock uses WAL + busy_timeout + async setTimeout backoff (12 retries), no Bun.sleepSync/parseLooseJson found in brain-core src; PyStreamWatchdog uses threading.Condition and kills stalled groups. L3 semantic gate genuinely wires real TS Compiler API / Python ast extraction into a single batched :8090 POST and maps P(brittle)>=0.65 through immutable DecisionMatrix.evaluate() (semanticFloor=0.65, denyCeiling=0.35 -> HARD_DENY / -Infinity; verified in fac-ts/src/decision_matrix.ts:131-167), with fail-closed SYSTEMONE_GATE_UNAVAILABLE. L2/L4 wiring confirmed: fractal-intel-mcp src imports @fac/brain-core in brain_job_supervisor.ts, fta_fia_bridge.ts, job_store.ts; fic-runtime-v2 ab_harness.py imports PyStreamWatchdog; fia-engine swe.ts parses ripwire --json via JSON.parse only. Immutable zone SHA-256 pins in manifest match blueprint (cauchy.ts 255165ed5c67, decision_matrix.ts 99e22f8e2110, tensor.ts 171b2646d98c, decision_matrix.py 50a088a5daef). Proof path uses live Effect script-tests + FATE PBT (FastCheck over real production modules) + fate gates, not pytest/bun-test unit substitution. Two LOW observations noted; no CRITICAL/HIGH defects found.\"\n}\n```",
+  "hmac_sig": "c1:8abdf8b016dbd073668d14ef2bbe7779f45ee1e5c76ca21baca8988706a9bb59"
+}

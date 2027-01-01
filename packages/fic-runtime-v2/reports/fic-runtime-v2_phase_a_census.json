@@ -1,0 +1,33 @@
+{
+  "schema": "fate.phase-a-census.v2",
+  "at": "2026-12-23T22:55:32Z",
+  "project": "fic-runtime-v2",
+  "repo": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+  "jitter_retries": 0,
+  "ok": true,
+  "code": "FULL_CENSUS_PASS",
+  "suites_total": 1,
+  "suites_passed": 1,
+  "failed_suites": [],
+  "erosion": {
+    "ok": true,
+    "code": "TEST_EROSION_OK",
+    "erosions": [],
+    "baseline_files": 1,
+    "current_files": 1
+  },
+  "suites": [
+    {
+      "suite": "fic-runtime-v2/tests/test_fic_v2.py",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 26.34,
+      "tail": "collected 7 items\n\ntests/test_fic_v2.py .......                                             [100%]\n\n============================== 7 passed in 25.68s =============================="
+    }
+  ],
+  "census_sha256": "85f3042036e4dfb3",
+  "hmac_sig": "pa1:f7ca34549502ebbeef9bcf9aacc94dd8a53f1efa147c126d9ddad1b35289530e"
+}

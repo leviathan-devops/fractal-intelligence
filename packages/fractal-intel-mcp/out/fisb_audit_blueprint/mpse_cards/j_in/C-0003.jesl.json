@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:23",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "FIC/JESL/MPSE canon lives on read-only Ars Umbris disk cards (`AU_RO_MOUNT`); mutation is physically absent from every tool verb, `fi_fic_query` opens files `O_RDONLY`, and proposals route to `au_propose_append` on Brain-2 `arsumbris`.",
+  "boundAxioms": [
+    "FIC-AX-06",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1012,
+  "cardId": "C-0003"
+}

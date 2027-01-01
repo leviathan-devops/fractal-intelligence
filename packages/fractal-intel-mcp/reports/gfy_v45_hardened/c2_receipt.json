@@ -1,0 +1,65 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-30T02:04:37Z",
+  "repo_root_sha": "1cf40dc7377392591dbef9d4",
+  "tree_sha256": "7bb1d8b49e99576f5cb7e5e4c57fcff4993b2094ce578f925fd9eba2e588a59b",
+  "pb1_hmac": "pb1:1f863212d51b8fc586076489df426d67ab8ce1476664f3d7dd9947b1da659394",
+  "evidence_manifest": {
+    "total_files": 166,
+    "inlined_files": 41,
+    "un_inlined_files": 125
+  },
+  "role": "C2",
+  "session_id": "ses_d3b50e5efffe8iOYmBuOopfHvO",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 9,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 31.02,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "code": "ISOLATION_EXCEPTION_DECLARED",
+        "evidence": "mcp_16tool_non_toy_coverage.json:33-37 / phase-B receipt net_unshared=false, bwrap_isolated=true, seccomp_armed=true, audit_pipe_write_only=true \u2014 allow_network=true and allow_target_bind=true are explicitly declared with rationale (live System One :8090, LLM proxy :4097, opencode acp local standalone server needs SYS_bind/SYS_listen). Filesystem remains bwrap-confined; no host write/read leak observed (sqlite_audit.host_sqlite_leak_detected=false, leaked_paths=[]).",
+        "assessment": "Documented, justified exception for real-substrate execution; not a bypass."
+      },
+      {
+        "severity": "INFO",
+        "code": "HOST_TELEMETRY_FOOTPRINT_NOTE",
+        "evidence": "Phase-B receipt host_telemetry: swap_delta_mib=5813.6, mem_drop_mib=4373.1, vram_delta_mib=6361.0, but container_peak_swap_mib=0.0, container_peak_procs=226, zombie_pids_leaked=0, mcp_proc_delta=0, gate5_footprint_ok=true (peak_rss_mib=1508.02).",
+        "assessment": "Host-side memory/VRAM pressure comes from live :8090/ACP/acp judge execution against real substrates; zero container swap, zero zombie PIDs, zero leaked MCP processes, and filesystem isolation intact. Not a leak or crash defect."
+      },
+      {
+        "severity": "INFO",
+        "code": "PRIMARY_EVIDENCE_VERIFIED_FROM_DISK",
+        "evidence": "Native reads of exported sandbox artifacts confirm: fractal_jobs.sqlite quick_check=ok with fi_jobs=4 / fi_job_events=58 / timeout row=1 (receipt sqlite_audit); audit_receipt.json (35,317 B) for 18-file /fate-data/real_audit_target verdict SHIP_BLOCKED with 5 atomicBugs including BUG-0002 sync-sleep and BUG-0003 regex-as-intelligence; fisb receipt (17,069 B) on /fate-data/real_cad_blueprint.md verdict FIC_ALIGNED with arsumbrisCardsLoaded=15, sopk8090Calls=4, acpSessionId present; fault_missing_receipt.json shows exit-0 fake fasb rejected as FI_MCP_ARTIFACT_CORRUPT with receipt_path=null; fault_mcp_transport_stall.json shows TIMEOUT + STREAM_IDLE_STALL_DETECTED reaping PGID; fault_corrupt_canonical_sqlite.json shows fail-closed FI_MCP_SQLITE_CORRUPT at job_store.ts:117.",
+        "assessment": "All 16 tools, non-toy blast (seedCount=2, empty_seed_theater=false, exercised_graph_propagation=true), 9 negative fault controls, restart survival, and legacy-migration round-trip are genuinely evidenced by exported artifacts."
+      },
+      {
+        "severity": "INFO",
+        "code": "ZERO_UNIT_TEST_THEATER",
+        "evidence": "Phase-B probe_cmd executes live JSON-RPC 2.0 over stdio against spawned `bun run /workspace/src/mcp_server.ts` (16 tools/16 ok) plus real fasb/fisb/jesl/fia/rg/ripwire/:8090 substrates. grep for bun test|pytest|vitest|unittest|cargo test|go test across repo *.ts returned 0 matches; exec_audit_cmds contains no unit-runner invocation. Separate PBT receipt shows 5 properties / 206 trials / 5/5 mutants caught with chainValid=true.",
+        "assessment": "No unit-test substitution; live dogfood + PBT only."
+      }
+    ],
+    "summary": "PASS. Independently read exported artifacts confirm genuine live 16-tool MCP stdio execution (positive_tools_ok=16/16) against real non-toy targets (18-file TS target yielding SHIP_BLOCKED with 5 bug cards incl. both injected defects; 562-line CAD blueprint FIC_ALIGNED with 15 AU cards and 4 live :8090 calls), 12/12 deep-parity substrates with golden24 max diff 3.33e-16 <= 1e-9, non-empty graph blast (seedCount=2, empty_seed_theater=false), valid WAL persistence (fractal_jobs.sqlite fi_jobs=4/fi_job_events=58, quick_check=ok, no host DB leak), server-restart survival, valid legacy migration, and 9 adversarial fault controls all failing closed with correct typed tokens (FI_MCP_ARTIFACT_CORRUPT on missing receipt, STREAM_IDLE_STALL_DETECTED TIMEOUT with PGID reap, FI_MCP_SQLITE_CORRUPT, FI_MCP_EMPTY_SEED_BLAST, FI_MCP_PATH_OUT_OF_BOUNDS, FI_MCP_FTA_HARD_VETO -Infinity). Zero unit tests invoked or present; zero zombies/leaked processes; bwrap+seccomp armed with a declared, justified network/target-bind exception for live :8090 and opencode acp. No defect meets NEEDS_FIX or REFUTED."
+  },
+  "raw_tail": "     \"assessment\": \"No unit-test substitution; live dogfood + PBT only.\"\n    }\n  ],\n  \"summary\": \"PASS. Independently read exported artifacts confirm genuine live 16-tool MCP stdio execution (positive_tools_ok=16/16) against real non-toy targets (18-file TS target yielding SHIP_BLOCKED with 5 bug cards incl. both injected defects; 562-line CAD blueprint FIC_ALIGNED with 15 AU cards and 4 live :8090 calls), 12/12 deep-parity substrates with golden24 max diff 3.33e-16 <= 1e-9, non-empty graph blast (seedCount=2, empty_seed_theater=false), valid WAL persistence (fractal_jobs.sqlite fi_jobs=4/fi_job_events=58, quick_check=ok, no host DB leak), server-restart survival, valid legacy migration, and 9 adversarial fault controls all failing closed with correct typed tokens (FI_MCP_ARTIFACT_CORRUPT on missing receipt, STREAM_IDLE_STALL_DETECTED TIMEOUT with PGID reap, FI_MCP_SQLITE_CORRUPT, FI_MCP_EMPTY_SEED_BLAST, FI_MCP_PATH_OUT_OF_BOUNDS, FI_MCP_FTA_HARD_VETO -Infinity). Zero unit tests invoked or present; zero zombies/leaked processes; bwrap+seccomp armed with a declared, justified network/target-bind exception for live :8090 and opencode acp. No defect meets NEEDS_FIX or REFUTED.\"\n}\n```",
+  "hmac_sig": "c2:93d982b60d3cce54ef2eabf667e89569278f3f9f41a631e2c9381fb129b947a5"
+}

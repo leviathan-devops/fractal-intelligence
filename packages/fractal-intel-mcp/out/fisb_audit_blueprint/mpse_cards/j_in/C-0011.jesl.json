@@ -1,0 +1,16 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:222",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "Bounded Worker Pools: concurrent subprocess spawns cap at `MAX_CONCURRENT_FAST = 8` and `MAX_CONCURRENT_AUDITS = 3` via `Effect.makeSemaphore`, preventing OpenCode ACP or CPU thrashing.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-04",
+    "FIC-AX-08"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.077,
+  "cardId": "C-0011"
+}

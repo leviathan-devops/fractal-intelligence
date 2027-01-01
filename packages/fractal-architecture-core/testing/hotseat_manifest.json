@@ -1,0 +1,70 @@
+{
+  "schema": "agy.hotseat-manifest.v1",
+  "project": "fractal-architecture-core",
+  "kind": "library",
+  "require_dual_actor": false,
+  "src_dirs": [
+    "brain-core/src",
+    "fac-py/src/fac_core",
+    "fac-ts/src"
+  ],
+  "deployed_pairs": [],
+  "daemons": [],
+  "error_logs_zero_delta": [],
+  "probes": [
+    {
+      "id": "st1-watchdog-stream-live",
+      "type": "cmd",
+      "cmd": "bun run $FRACTAL_HOME/packages/fractal-architecture-core/testing/st/st1_watchdog_stream.ts",
+      "expect_exit": 0,
+      "expect_stdout_contains": [
+        "ts-active-76s-survives",
+        "STREAM_IDLE_STALL_DETECTED",
+        "STREAM_PROGRESS_STALL",
+        "NDJSON_PROTOCOL_CORRUPT"
+      ]
+    },
+    {
+      "id": "st2-brittle-census-live",
+      "type": "cmd",
+      "cmd": "bun run $FRACTAL_HOME/packages/fractal-architecture-core/testing/st/st2_brittle_census.ts",
+      "expect_exit": 0,
+      "expect_stdout_contains": [
+        "PASS"
+      ]
+    },
+    {
+      "id": "st3-semantic-arch-gate-live",
+      "type": "cmd",
+      "cmd": "bun run $FRACTAL_HOME/packages/fractal-architecture-core/testing/st/st3_semantic_arch_gate.ts",
+      "expect_exit": 0,
+      "expect_stdout_contains": [
+        "10/10 vetoed",
+        "10/10 clean",
+        "SYSTEMONE_GATE_UNAVAILABLE"
+      ]
+    },
+    {
+      "id": "fac-parity-golden24",
+      "type": "cmd",
+      "cmd": "$FRACTAL_HOME/packages/fractal-architecture-core/cli/fac-ctl parity --fixtures $FRACTAL_HOME/packages/fractal-architecture-core/fixtures/golden_24.json",
+      "expect_exit": 0,
+      "expect_stdout_contains": [
+        "\"ok\": true"
+      ]
+    },
+    {
+      "id": "library-full-census",
+      "type": "cmd",
+      "cmd": "python3 ${AGY_DATA_ROOT:-$FRACTAL_HOME}/tools/agy-container-test/goal_closure_ledger.py run-test-census --repo $FRACTAL_HOME/packages/fractal-architecture-core",
+      "expect_exit": 0,
+      "expect_stdout_contains": [
+        "FULL_CENSUS_PASS"
+      ]
+    }
+  ],
+  "visual_artifacts_fresh": [],
+  "git_repos": [
+    "$FRACTAL_HOME/packages/fractal-architecture-core"
+  ]
+}

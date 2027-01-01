@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T10:39:55Z",
+  "repo_root_sha": "6b9b9bbd1ffa565d9f5533d5",
+  "tree_sha256": "37b823b656c94f0eaa63ea5f7663edca65e97a8395e6b92d9f99e8de4d21de2f",
+  "pb1_hmac": "pb1:993bd442037583b6c29356419cef9dc0843c53ec6952441d30dd40db44ae4853",
+  "evidence_manifest": {
+    "total_files": 85,
+    "inlined_files": 11,
+    "un_inlined_files": 74
+  },
+  "role": "C2",
+  "session_id": "ses_d43c5c96cffea1YMhxI4ulQ0aH",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 55,
+  "independent_reads_sample": [
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 134.57,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Independently inspected primary sources and exported artifacts. Live MCP JSON-RPC dogfood genuinely executed fi_fasb_audit and fi_fisb_audit through real ACP sessions (ses_d43c8767dffeU8iX71PLrju7vh / ses_d43c874b7ffeesen7vW4RLEqeG), producing valid FractalStreamEvent.v1 logs (FASB 30 events over ~120s with 5s heartbeats, FISB 11 events) and completed job rows (fractal_jobs.sqlite: 2 done jobs / 47 events; fac_scope.sqlite: 2 runs / 1 finding per receipt sqlite_audit). Adversarial probes are real: TS child survived 76.574s with 17 events at idleMs=60s, stalled child killed at 60.034s with STREAM_IDLE_STALL_DETECTED and no/pidAlive=false, corrupt NDJSON rejected, Python watchdog survived 75.772s and killed a silent stall in 1.001s with PY_STREAM_IDLE_STALL_DETECTED, YAML card rejected exit 2, and live :8090 semantic gate produced 10/10 brittle -Infinity ARCH_BRITTLE_DESIGN_VETO, 10/10 benign clean, offline fail-closed SYSTEMONE_GATE_UNAVAILABLE. T-2 census scanned 82 files/6 siblings with 0 clones, 0 hard copies, 17 symlinked @fac packages and 0 non-symlinks; 5/5 IMMUTABLE_ZONES SHA-256 pins matched. PBT (4 properties, 172 trials, 4/4 mutants caught) and Effect script tests were used; no pytest/bun test/vitest/unittest substitution found. Host leakage controls clean: bwrap isolated, partial_home_mount=false, host_sqlite_leak_detected=false, leaked_paths=[], zombie_pids_leaked=0, host MCP delta -5."
+  },
+  "raw_tail": "LEqeG), producing valid FractalStreamEvent.v1 logs (FASB 30 events over ~120s with 5s heartbeats, FISB 11 events) and completed job rows (fractal_jobs.sqlite: 2 done jobs / 47 events; fac_scope.sqlite: 2 runs / 1 finding per receipt sqlite_audit). Adversarial probes are real: TS child survived 76.574s with 17 events at idleMs=60s, stalled child killed at 60.034s with STREAM_IDLE_STALL_DETECTED and no/pidAlive=false, corrupt NDJSON rejected, Python watchdog survived 75.772s and killed a silent stall in 1.001s with PY_STREAM_IDLE_STALL_DETECTED, YAML card rejected exit 2, and live :8090 semantic gate produced 10/10 brittle -Infinity ARCH_BRITTLE_DESIGN_VETO, 10/10 benign clean, offline fail-closed SYSTEMONE_GATE_UNAVAILABLE. T-2 census scanned 82 files/6 siblings with 0 clones, 0 hard copies, 17 symlinked @fac packages and 0 non-symlinks; 5/5 IMMUTABLE_ZONES SHA-256 pins matched. PBT (4 properties, 172 trials, 4/4 mutants caught) and Effect script tests were used; no pytest/bun test/vitest/unittest substitution found. Host leakage controls clean: bwrap isolated, partial_home_mount=false, host_sqlite_leak_detected=false, leaked_paths=[], zombie_pids_leaked=0, host MCP delta -5.\"\n}\n```",
+  "hmac_sig": "c2:a29bac30b68a94b98277331d7eca16874bc877128a310294a984193dd75b6b4c"
+}

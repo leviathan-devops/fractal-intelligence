@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:27 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "│     • freezeAnchor() -> FIC-AX-01 tamper guard (overrideReceiptSha)    │",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0796,
+  "cardId": "C-0016"
+}

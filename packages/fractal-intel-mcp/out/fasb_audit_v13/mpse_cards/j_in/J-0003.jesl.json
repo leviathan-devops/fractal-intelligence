@@ -1,0 +1,15 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0003",
+  "claimSource": "src/fac_sdk_bridge.ts:2",
+  "targetFiles": [
+    "src/fac_sdk_bridge.ts"
+  ],
+  "claimText": "fac_sdk_bridge.ts runs @fac/core in-process for BmtcaMatcher, DecisionMatrix and FcpDag with zero shadow classes; golden-24 tri-parity stays <= 1e-9.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1857
+}

@@ -1,0 +1,209 @@
+{
+  "schema": "agy.testing-lifecycle-ledger.v3.1",
+  "project": "fic-runtime-v2",
+  "src_dirs": [
+    "$FRACTAL_HOME/packages/fic-runtime-v2"
+  ],
+  "current_tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+  "round": 1,
+  "max_rounds": 5,
+  "phase": "PHASE_Z_DEPLOY_UNLOCKED",
+  "defects": [],
+  "stamps": {
+    "phase_a_regression": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T22:55:32Z",
+      "track_a_ok": true,
+      "unit_ok": true,
+      "leaked_pids": 0,
+      "suites": [
+        {
+          "name": "fate-full-census",
+          "passed": true,
+          "suites_passed": 1,
+          "suites_total": 1,
+          "census_sha256": "85f3042036e4dfb3",
+          "census_receipt": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_phase_a_census.json",
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true
+        }
+      ],
+      "census_sha256": "85f3042036e4dfb3",
+      "census_receipt": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_phase_a_census.json",
+      "reachability_ok": true
+    },
+    "stage15_pbt_invariant_gate": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T22:55:37Z",
+      "verdict": "PASS",
+      "receipt_path": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_stage15_pbt_receipt.json",
+      "receipt_sha256": "4016bfd017dc1aae",
+      "raw_receipt_sha256s": [
+        "a16aab372b9bb2ad"
+      ],
+      "total_trials": 132,
+      "total_counterexamples": 0,
+      "total_contradictions": 0,
+      "total_mutants_tested": 4,
+      "total_mutants_caught": 4,
+      "suites_verified": 1,
+      "chain_valid": true,
+      "summary": ""
+    },
+    "phase_b_defects": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T22:56:49Z",
+      "container": "fate-fic-runtime-v2-66505",
+      "cards_passed": 4,
+      "cards_total": 4,
+      "fault_proxy_verified": false,
+      "sqlite_health_ok": true,
+      "host_invariance_ok": true,
+      "leaked_pids": 0,
+      "plain_receipts": "",
+      "state_file": "$FRACTAL_HOME/state/agy-ct/fate-fic-runtime-v2-66505/jesl_workflow_state.json",
+      "phase_b_receipt": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fate-fic-runtime-v2-66505_phase_b_receipt.json",
+      "phase_b_receipt_sha256": "bfa6268e0b47b92c",
+      "target_class": "agy_plugin",
+      "verified_defects": []
+    },
+    "lock20_theatricality_gate": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T22:56:50Z",
+      "verdict": "ZERO_REJECTIONS_DETECTED",
+      "receipt_sha256": "e09bb33dca2ed48a",
+      "graphify_nodes": 99,
+      "key2_status": "ZERO_CONTRADICTIONS",
+      "rejection_count": 0,
+      "summary": ""
+    },
+    "lock21_anti_regression_gate": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T22:57:24Z",
+      "verdict": "ZERO_REGRESSIONS_DETECTED",
+      "receipt_sha256": "ec39d3ade0fedc00",
+      "mode": "full",
+      "key2_status": "ZERO_REGRESSIONS",
+      "base_sha": "1cd6cdaa094e6c0589060051b815ce73aa81be6c",
+      "head_sha": "f99919e2c83a21f703347ca612537681d9241d6e",
+      "macro_acp_executed": true,
+      "rejection_count": 0,
+      "summary": ""
+    },
+    "phase_c1_persistent_hydrogen": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T23:02:57Z",
+      "auditor_id": "ses_d5adeb926ffe5SWU85JBjFRzZ2",
+      "verdict": "READY",
+      "closed_ids": [],
+      "open_ids": [],
+      "summary": "C1 code & gate primary-evidence verified",
+      "transcript_sha256": "0f030ccc87395e06",
+      "tool_calls": 64,
+      "models": [
+        "opencode-go/deepseek-v4.1-flash"
+      ]
+    },
+    "phase_c2_fresh_hydrogen": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T23:02:57Z",
+      "auditor_id": "ses_d5adeb788ffedePap5VVU7PIdw",
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "summary": "C2 runtime, DB & pixel primary-evidence verified",
+      "transcript_sha256": "5d0aadbe7320a01c",
+      "tool_calls": 82,
+      "models": [
+        "opencode-go/deepseek-v4.1-flash"
+      ]
+    },
+    "stage45_zero_trust_repro_gate": {
+      "tree_sha256": "3033113c334900abf6c366fe1d020356652edd0409dcee3dad4b4f7ac10de3f7",
+      "at": "2026-12-23T23:02:58Z",
+      "verdict": "VERIFIED",
+      "receipt_path": "$FRACTAL_HOME/reports/fate_v31_fic_runtime_v2/fic-runtime-v2_stage45_zero_trust_receipt.json",
+      "receipt_sha256": "5652ea6b5ab9aa4d",
+      "claims_checked": 17,
+      "frauds_count": 0,
+      "summary": ""
+    }
+  },
+  "history": [
+    {
+      "event": "STAMP_PHASE_A",
+      "tree_sha256": "3033113c334900ab",
+      "suites": 1,
+      "at": "2026-12-23T22:55:32Z",
+      "prev_hash": "GENESIS",
+      "event_hash": "a9edf0dda3cc017c"
+    },
+    {
+      "event": "STAMP_STAGE15_PBT_INVARIANT_GATE",
+      "tree_sha256": "3033113c334900ab",
+      "receipt_sha256": "4016bfd017dc1aae",
+      "total_trials": 132,
+      "mutants": "4/4",
+      "at": "2026-12-23T22:55:37Z",
+      "prev_hash": "a9edf0dda3cc017c",
+      "event_hash": "28dcee52545d96e4"
+    },
+    {
+      "event": "STAMP_PHASE_B",
+      "tree_sha256": "3033113c334900ab",
+      "container": "fate-fic-runtime-v2-66505",
+      "cards": "4/4",
+      "at": "2026-12-23T22:56:49Z",
+      "prev_hash": "28dcee52545d96e4",
+      "event_hash": "b2761d3614a0156b"
+    },
+    {
+      "event": "STAMP_LOCK20_THEATRICALITY_GATE",
+      "tree_sha256": "3033113c334900ab",
+      "receipt_sha256": "e09bb33dca2ed48a",
+      "graphify_nodes": 99,
+      "at": "2026-12-23T22:56:50Z",
+      "prev_hash": "b2761d3614a0156b",
+      "event_hash": "b117e47751e204a9"
+    },
+    {
+      "event": "STAMP_LOCK21_ANTI_REGRESSION_GATE",
+      "tree_sha256": "3033113c334900ab",
+      "receipt_sha256": "ec39d3ade0fedc00",
+      "mode": "full",
+      "at": "2026-12-23T22:57:24Z",
+      "prev_hash": "b117e47751e204a9",
+      "event_hash": "db385a370cdefd08"
+    },
+    {
+      "event": "STAMP_PHASE_C1_READY",
+      "auditor": "ses_d5adeb926ffe5SWU85JBjFRzZ2",
+      "tree_sha256": "3033113c334900ab",
+      "at": "2026-12-23T23:02:57Z",
+      "prev_hash": "db385a370cdefd08",
+      "event_hash": "cf1b16e66150aac1"
+    },
+    {
+      "event": "STAMP_PHASE_C2_READY",
+      "auditor": "ses_d5adeb788ffedePap5VVU7PIdw",
+      "tree_sha256": "3033113c334900ab",
+      "at": "2026-12-23T23:02:57Z",
+      "prev_hash": "cf1b16e66150aac1",
+      "event_hash": "1b5c68f021f12579"
+    },
+    {
+      "event": "STAMP_STAGE45_ZERO_TRUST_REPRO_GATE",
+      "tree_sha256": "3033113c334900ab",
+      "receipt_sha256": "5652ea6b5ab9aa4d",
+      "claims_checked": 17,
+      "at": "2026-12-23T23:02:58Z",
+      "prev_hash": "1b5c68f021f12579",
+      "event_hash": "139101253b60b478"
+    }
+  ],
+  "hmac_sig": "cf2:1170600ef0cf6525cf9ea46596e3da09c2e06b4e7d5544c5bf17fd6674b27721",
+  "require_pbt_invariant_gate": true,
+  "require_theatricality_gate": true,
+  "require_anti_regression_gate": true,
+  "require_zero_trust_gate": true
+}

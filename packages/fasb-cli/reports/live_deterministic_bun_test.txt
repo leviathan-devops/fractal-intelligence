@@ -1,0 +1,61 @@
+bun test v1.4.5 (a7733435c)
+
+
+tests/w7_redteam_hardening.test.ts:
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > RB-12: takeVal rejects missing or flag-prefixed option values with EXIT 2 [858.65ms]
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > RB-13: single-line $$...$$ does not swallow subsequent prose into math block [1.31ms]
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > F-13: analyzeTranscriptJsonl warns on stderr and counts malformed JSONL lines [0.83ms]
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > F-11: ablation_canary_probe.py removes weak tokens and excludes stdout/stderr/report [0.05ms]
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > RB-16 & F-12: no dead reviewShardWithAcp, no rgVerificationsAdded double-count, repair re-attaches prompt [0.19ms]
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > emitAtomicBugCardsPass1 emits distinct canonical Part-2 equations per violated axiom [1.21ms]
+(pass) FASB Wave 7 Red-Team Hardening (RB-12, RB-13, RB-16, F-11, F-12, F-13) > Live container-caught regressions: ripwire --callers XML parsing, protective CoT negation filter, and multi-line/barrel @fac/core detection [12.74ms]
+
+tests/v204_jesl_output_gate_firewall.test.ts:
+(pass) FASB v2.0.4 — 3-Chokepoint JESL Output-Gate Firewall & YAML_FORBIDDEN > Binary YAML write ban rejects .yaml/.yml, .jesl.md, and YAML frontmatter with exact message [0.27ms]
+(pass) FASB v2.0.4 — 3-Chokepoint JESL Output-Gate Firewall & YAML_FORBIDDEN > Chokepoint 1+2 emit lean .jesl.json + dense .md pair, execute live on jesl-v3-kernel w/ 0 LLM, and are byte-idempotent on Pass-2 rerun [241.85ms]
+(pass) FASB v2.0.4 — 3-Chokepoint JESL Output-Gate Firewall & YAML_FORBIDDEN > Firewall hard-blocks tier-2 generative leak, missing/bloated notes, and Chokepoint 3 blocks YAML or stale UNTRIAGED leaks [27.07ms]
+
+tests/test_layer2b_verdict_and_retry.test.ts:
+(pass) Layer-2B escalation parser, Stage-1/3 band alignment, & Stage-2 transport retry invariants > Stage-1 WARNING [0.35, 0.65) maps into DecisionMatrix ESCALATE (0.35, 0.75) while CLEAN <0.35 ALLOWs and RED_FLAG >=0.65 HARD_DENYs [0.05ms]
+(pass) Layer-2B escalation parser, Stage-1/3 band alignment, & Stage-2 transport retry invariants > parses plain and markdown-formatted VERDICT: CLEAN and DEFECT [0.11ms]
+(pass) Layer-2B escalation parser, Stage-1/3 band alignment, & Stage-2 transport retry invariants > Stage-2 transport failure resends full self-contained prompt (never contextless stub) [0.17ms]
+
+tests/w0_fac_sdk_binding.test.ts:
+(pass) FASB W0 FAC v1.0 SDK binding & 272w FIC separation > @fac/core + @fac/effect FacCoreLayerLive executes clean pipeline -> ALLOW [8.55ms]
+(pass) FASB W0 FAC v1.0 SDK binding & 272w FIC separation > 272w FIC dataset loads cleanly and separates clean vs PREBUILD_1D_COLLAPSE / ROW_AS_PROOF [4.03ms]
+(pass) FASB W0 FAC v1.0 SDK binding & 272w FIC separation > FcpDag enforces Kahn acyclicity and L0 contracts instantiate cleanly [0.24ms]
+
+tests/w6_leviathan_scale_hardening.test.ts:
+(pass) Wave 6 operator-Scale Hardening Invariants (fasb-cli) > H2: N=10 concurrent SQLite WAL writers achieve 0 SQLITE_BUSY / 0 false FASB_SCOPE_CORRUPT [211.59ms]
+(pass) Wave 6 operator-Scale Hardening Invariants (fasb-cli) > H4: Graphify scans .pine + scripts/ and resolves 4-hop h1/h2/h3 blast in both TS & Python [2.17ms]
+(pass) Wave 6 operator-Scale Hardening Invariants (fasb-cli) > H5: selectQueuedFilesFromStage1 honors fullScan and deterministic priority + 1-hop importers on >120KB repos [0.28ms]
+(pass) Wave 6 operator-Scale Hardening Invariants (fasb-cli) > H1: Stage-1 SOPK retries transient HTTP 503 and splits on timeout cleanly [104.71ms]
+(pass) Wave 6 operator-Scale Hardening Invariants (fasb-cli) > P1-P3 Wave S2 polish: .pine code fence + FAC-AP-13 label, Pass-2 bug blast summary, and same-line ACP dedup/enrichment [0.79ms]
+
+tests/v210_jesl_mpse_foundation.test.ts:
+(pass) FASB v2.1.0 — Additive JESL + MPSE + YAML + NUL Foundation Detectors > Read-only AU: JESL + AU: MPSE canon loader passes positive controls and fails closed on empty dir [2.96ms]
+(pass) FASB v2.1.0 — Additive JESL + MPSE + YAML + NUL Foundation Detectors > All 8 foundation detectors catch planted defects, pass DiskQuoteBracket, and emit valid pure-JSON .jesl.json + .md pairs [28.50ms]
+(pass) FASB v2.1.0 — Additive JESL + MPSE + YAML + NUL Foundation Detectors > Zero false positives on clean fasb-cli, fisb-cli, and fractal-architecture-core repos, while catching real jesl-v3-kernel defects [143.26ms]
+
+tests/w6_async_parallel_stage2.test.ts:
+(pass) OPT-B Async Parallel Stage-2 & #high Default Effort (FASB) > DEFAULT_AETHER_MODEL is pinned to opencode-go/deepseek-v4.1-flash#high
+(pass) OPT-B Async Parallel Stage-2 & #high Default Effort (FASB) > resolveAetherModel defaults cleanly, honors FASB_AETHER_MODEL, and prefers explicit override [0.08ms]
+(pass) OPT-B Async Parallel Stage-2 & #high Default Effort (FASB) > Stage-2 multi-chunk dispatches concurrently on <=4 pool slots, reuses shard-1 for chunk 1, and attaches full context to chunks 2..N [174.16ms]
+
+tests/w5_fix8_invariants.test.ts:
+(pass) W5-FIX8 8-bug convergence tests > BUG-0001: bfsBlastHops traverses reverse import edges (target -> importers) in h1/h2 [11.23ms]
+(pass) W5-FIX8 8-bug convergence tests > BUG-0002: Graphify positive control fails closed on 0-symbol or unresolved-relative-import repos [0.80ms]
+(pass) W5-FIX8 8-bug convergence tests > BUG-0003 & BUG-0005: Stage-1 fails closed on empty M_spec and conditions :8090 state on M_spec <= 16KB [0.19ms]
+(pass) W5-FIX8 8-bug convergence tests > BUG-0004: ScopeMemory migrates legacy WAL DB, rejects corrupt schema, tracks git + resolution [58.63ms]
+(pass) W5-FIX8 8-bug convergence tests > BUG-0006: analyzeTranscriptJsonl captures bounded <=4KB raw CoT excerpt and Stage-2 prompt includes it [0.86ms]
+(pass) W5-FIX8 8-bug convergence tests > BUG-0007 & BUG-0008: Stage-3 rethrows non-cycle errors, checks Pass-1/2 artifacts fail-closed, >=339 lines [2.62ms]
+(pass) W5-FIX8 8-bug convergence tests > extractDiskSlice fails closed on out-of-bounds, inverted, or non-integer line ranges [0.12ms]
+(pass) W5-FIX8 8-bug convergence tests > graphify resolves Python multi-dot relative imports (from ..pkg) and stage1 bounds single-card payloads <= 16KB [0.61ms]
+(pass) W5-FIX8 8-bug convergence tests > C2-FINAL-1: #high default suffix applies effort='high' when FASB_ACP_EFFORT is unset, handles inline #high/#max, and never silently drops effort [0.42ms]
+(pass) W5-FIX8 8-bug convergence tests > C2-FINAL-2: emitAtomicBugCardsPass1 purges pre-existing stale *.jesl.md files in reused --out [0.15ms]
+(pass) W5-FIX8 8-bug convergence tests > AcpShardSessionPool synchronously caps reserved shard keys at MAX_PERSISTENT_ACP_AGENTS=4 before async open [0.16ms]
+
+ 38 pass
+ 0 fail
+ 321 expect() calls
+Ran 38 tests across 8 files. [2.33s]

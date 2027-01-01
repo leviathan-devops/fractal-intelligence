@@ -1,0 +1,134 @@
+{
+  "schema": "fate.domain-polyglot-coverage.v2",
+  "at": "2026-12-24T00:15:30Z",
+  "container": "fate-fia-engine-71323",
+  "target_class": "cli_or_mcp_tool",
+  "organic_cov_files": 6,
+  "changed_prod_files_checked": [],
+  "modules": {
+    "src/connectors/plutus.ts": {
+      "lines_total": 350,
+      "lines_hit": 96,
+      "coverage_pct": 27.4,
+      "ast_function_count": 10,
+      "organic_hit_functions": [
+        "isInside",
+        "loadPlutusMultiTfBars",
+        "parseBars",
+        "readJsonReadOnly",
+        "reqFiniteNumber",
+        "resolveAllowedPlutusDataRoot",
+        "resolveConfinedPath"
+      ],
+      "unhit_functions": [
+        "evaluatePlutusMultiTf",
+        "loadPlutusP3P4Status",
+        "summarizeWindow"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/connectors/swe.ts": {
+      "lines_total": 419,
+      "lines_hit": 268,
+      "coverage_pct": 64.0,
+      "ast_function_count": 7,
+      "organic_hit_functions": [
+        "assertNonNegInt",
+        "assertString",
+        "defaultSchemaSha256",
+        "planSweRemediation",
+        "validateAtomicBugCard"
+      ],
+      "unhit_functions": [
+        "queryRipwireCallerCount",
+        "wallMatchesBugId"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/index.ts": {
+      "lines_total": 5,
+      "lines_hit": 5,
+      "coverage_pct": 100.0,
+      "ast_function_count": 0,
+      "organic_hit_functions": [],
+      "unhit_functions": [],
+      "required_missing_functions": [],
+      "type_only_module": true
+    },
+    "src/planner.ts": {
+      "lines_total": 284,
+      "lines_hit": 150,
+      "coverage_pct": 52.8,
+      "ast_function_count": 10,
+      "organic_hit_functions": [
+        "freezeAnchor",
+        "inferNodeCount",
+        "loadState",
+        "makeFiaPlannerLayer",
+        "makePlannerApi",
+        "step"
+      ],
+      "unhit_functions": [
+        "addAnchorForce",
+        "addRepulsionWall",
+        "listHistory",
+        "mapStoreError"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/store.ts": {
+      "lines_total": 597,
+      "lines_hit": 325,
+      "coverage_pct": 54.4,
+      "ast_function_count": 20,
+      "organic_hit_functions": [
+        "FiaStateStore.buildStateFromRow",
+        "FiaStateStore.close",
+        "FiaStateStore.constructor",
+        "FiaStateStore.freezeAnchor",
+        "FiaStateStore.initSchema",
+        "FiaStateStore.loadState",
+        "FiaStateStore.maybeLoadState",
+        "FiaStateStore.readAnchors",
+        "FiaStateStore.readForces",
+        "FiaStateStore.readSessionRow",
+        "FiaStateStore.recordStep",
+        "buildPolaritySnapshot",
+        "computeStateSha256",
+        "parseDecisionCell",
+        "parseFactorSolution",
+        "parseTrajectory"
+      ],
+      "unhit_functions": [
+        "FiaStateStore.addPolarityForce",
+        "FiaStateStore.getBusyTimeoutMs",
+        "FiaStateStore.getJournalMode",
+        "FiaStateStore.listHistory"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    },
+    "src/types.ts": {
+      "lines_total": 71,
+      "lines_hit": 46,
+      "coverage_pct": 64.8,
+      "ast_function_count": 5,
+      "organic_hit_functions": [
+        "fromWireViterbi2Best",
+        "isValidSha256Hex",
+        "toWireViterbi2Best"
+      ],
+      "unhit_functions": [
+        "toWirePlanStep",
+        "toWireSessionState"
+      ],
+      "required_missing_functions": [],
+      "type_only_module": false
+    }
+  },
+  "missed": [],
+  "ok": true
+}

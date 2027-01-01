@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:27",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "Every output is pure RFC 8259 JSON or pure Markdown (.md); YAML_FORBIDDEN rejects any .yaml/.yml write or frontmatter emit.",
+  "boundAxioms": [
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0335,
+  "cardId": "C-0003"
+}

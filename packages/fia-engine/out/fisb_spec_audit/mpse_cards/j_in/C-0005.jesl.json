@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:77",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "solveViterbi2Best computes primary path, runner-up path, and margin while preserving -Infinity barriers; DualPolarityField.score evaluates persistent +1 anchors and -1 repulsion walls with verified |w - w_orig| === 0 (partial w / partial epoch === 0).",
+  "boundAxioms": [
+    "FIC-AX-05",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1777,
+  "cardId": "C-0005"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fic-boot-conduit",
+  "displayName": "FIC v2.1 Boot Conduit",
+  "version": "2.1.0",
+  "description": "Standalone Lock-1 SessionStart plugin injecting the AFMC v2.1-compiled 523B (<=950B) FIC L1 boot conduit anchored to 22 certified Fractal_Intelligence_Core disk cards (0 pending mailbox cards; zero cross-plugin imports, stdlib-only, foreign-CWD-safe).",
+  "author": "operator",
+  "keywords": [
+    "fic",
+    "afmc-v2",
+    "boot-conduit",
+    "session-start",
+    "lock-1"
+  ]
+}

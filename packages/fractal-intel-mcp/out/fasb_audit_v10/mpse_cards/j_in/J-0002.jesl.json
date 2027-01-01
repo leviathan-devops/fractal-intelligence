@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0002",
+  "claimSource": "src/canon_reader.ts:2",
+  "targetFiles": [
+    "src/canon_reader.ts",
+    "src/output_firewall.ts"
+  ],
+  "claimText": "canon_reader.ts is strictly read-only (O_RDONLY) over AU FIC/JESL/MPSE cards; mutation verbs are absent and canon writes are banned (AP-05).",
+  "boundAxioms": [
+    "FAC-AX-02",
+    "AP-05"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0969
+}

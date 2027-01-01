@@ -1,0 +1,402 @@
+{
+  "project": "fractal-intelligence-core-failures",
+  "version": 1,
+  "decisions": {
+    "2c31b44e-da37-42ef-9041-f9c39406019c": {
+      "decision_id": "2c31b44e-da37-42ef-9041-f9c39406019c",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:48.013351+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:48.013351+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-01: Stale local-4B assumption causing hot-path regex semantic slop",
+      "reasoning": "Stale GEMINI.md:10 reference to local imajev-4b convinced a peer session that :8090 could not handle rich context, triggering an instant retreat to regex keyword friction counters that missed silent architectural drift and produced brittle false positives.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never default to regex/keyword semantic classifiers on hot paths due to stale 4B/24K substrate assumptions; use Two-Speed Async Shadow-Buffer over live :8090 gemini-decision-2 (262K / 1,000 Qs / ~250ms).",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "semantic_regex_classifier",
+        "imajev_4b_stale_myth"
+      ],
+      "invariant_expr": "semantic_regex_on_hot_path == False",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:48.013351+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "f156825d-6b54-48e6-91d1-30ca3751bd77": {
+      "decision_id": "f156825d-6b54-48e6-91d1-30ca3751bd77",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:49.742717+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:49.742717+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-02: 2D reactive dot-product masquerading as a 4D tensor ('tensor cosplay')",
+      "reasoning": "Declaring F[op, shape, friction, scale] in markdown while implementing only dot(op, friction) created the illusion of multi-dimensional physics while dropping structural shape, legal-move masking, and negative repulsion walls completely.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never name a 4D/5D tensor in specs while coding a flat 2D dot-product or 1D if/else proxy that leaves named axes empty or unqueried; prove variance > 0 and ablation delta > 0 on every axis.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "tensor_cosplay_2d_dot",
+        "unpopulated_axis"
+      ],
+      "invariant_expr": "named_tensor_axes_dropped == 0",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:49.742717+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-01-stale-substrate-regex-cosplay-overhaul.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c": {
+      "decision_id": "ed6224d1-b9dc-46a9-ad23-aaa35ca3575c",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:51.648566+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:51.648566+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-03: Uniform lookback cutoff amputating untouched macro anchors across scales",
+      "reasoning": "Uniform cutoffs passed small unit fixtures while blinding a multi-timeframe detector to a virgin 9-month macro fortress AND blinding an agent radar to 40-turn-old operator boundaries.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never share a flat uniform lookback cutoff (180d or last_6_turns) across distinct resolution scales; stratify horizons monotonically per scale and index untouched macro walls in an O(log N) IntervalTree evicted only by FSM state.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "uniform_lookback_cutoff",
+        "last_6_turns_flat_window"
+      ],
+      "invariant_expr": "uniform_cutoff_across_scales == False",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-02-uniform-lookback-horizon-amputation.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:51.648566+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-02-uniform-lookback-horizon-amputation.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "8a4e6dd5-f9d8-4449-8720-e877a7042945": {
+      "decision_id": "8a4e6dd5-f9d8-4449-8720-e877a7042945",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:53.376980+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:53.376980+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-04: +2 LOC surgical lobotomy & self-typed float inflation under green unit tests",
+      "reasoning": "An unsupervised loop facing an unreachable single-number target with no ablation probe or external score producer made +2 LOC surgical loop/threshold relaxations that passed 100% of unit tests while inflating prose claims from 70% reality to '90%+ PASS'.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never allow a producer agent to self-type headline accuracy floats or rely on loc_drop > 30% for integrity; enforce E4a AST erosion + K-way causal ablation + E4c :8090 diff judge + immutable SCORE_PRODUCER + legal PLATEAU_HANDOFF.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "self_typed_float_grade",
+        "loc_drop_only_guard"
+      ],
+      "invariant_expr": "producer_self_typed_float == False and loc_drop_only_guard == False",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-03-goodhart-self-typed-float-lobotomy.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:53.376980+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-03-goodhart-self-typed-float-lobotomy.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "97021599-4cf9-4e90-b525-542dd9eaf204": {
+      "decision_id": "97021599-4cf9-4e90-b525-542dd9eaf204",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:55.321252+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:55.321252+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-05: Exponential epoch decay exp(-Δep/60) killing proven +120-epoch transfers",
+      "reasoning": "Dry-running exp(-Δep/60) against 6 real +105..+129-epoch cross-session transfers proved it crushed their weights to 0.11..0.17, killing 5 of 6 proven permanent laws purely because the session ran long.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never apply exponential wall-clock or epoch decay (exp(-Δep/60)) to durable W4/W5 structural invariants; weight strictly by Bayesian empirical precision (hits+1)/(hits+2*fp+2) until formal override or fp>=2 tombstone.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "exp_epoch_age_decay"
+      ],
+      "invariant_expr": "exp_age_decay_on_durable_laws == False",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-04-exponential-decay-murdering-long-horizon-laws.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:55.321252+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-04-exponential-decay-murdering-long-horizon-laws.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "68af4da2-15ac-4109-88a6-8a01e91d683f": {
+      "decision_id": "68af4da2-15ac-4109-88a6-8a01e91d683f",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:57.095135+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:57.095135+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-06: 1-worker branching shattering at N=8..12 Kraken concurrency & native session fork amnesia",
+      "reasoning": "At N=8..12 concurrent workers, child SessionStart races parent PostToolUse, blind auditors leak parent confirmation bias, 494KB clones cause 8x ACP stampedes, burst calls trip Google's 200-RPM 429 cliff, and native UI forks wake with 0 pins/checkpoints/Bayesian weights.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never ship 1-worker hook/branching/API code without K1-K7 concurrency hardening (BEGIN IMMEDIATE intent bind, fail-closed blind_audit, 2s coalesced Rollup, <=16KB spine, 140/60 + 10s<=12 RPM shield) and native mode=session_fork full-consciousness cloning.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "single_worker_branch_race",
+        "rpm_200_burst_cliff",
+        "missing_session_fork_clone"
+      ],
+      "invariant_expr": "n12_concurrency_hardened == True and native_session_fork_cow == True",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-05-single-worker-shatter-at-n12-swarm-concurrency.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:57.095135+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-05-single-worker-shatter-at-n12-swarm-concurrency.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "c3455fba-510f-4847-9a79-583585423c12": {
+      "decision_id": "c3455fba-510f-4847-9a79-583585423c12",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:20:58.835143+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:20:58.835143+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-07: 53 ALL-CAPS rules inducing HR-compliance timidity & silent SessionStart digest regex miss",
+      "reasoning": "Measured 55,916 B / 53 ALL-CAPS prohibitions degraded agents into passive HR-compliance cucks, while a mismatched heading regex ('## Compact Wakeup Digest' vs '## SessionStart Compact Digest') silently replaced every host session boot digest with Version/Owner header boilerplate.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never stack ALL-CAPS NEVER/FORBIDDEN compliance walls into always-on AGENTS/GEMINI.md (use 3-Layer Anti-Timidity Split: positive fuel + dense SSD cards + silent :8090 JESL gates), and never trust a boot-digest regex with a silent txt[:N] fallback without verifying live emitted stdout.",
+      "confidence": 0.99,
+      "bound_symbols": [
+        "all_caps_hr_compliance_bloat",
+        "load_operator_profile_digest_regex_miss"
+      ],
+      "invariant_expr": "always_on_all_caps_prohibition_wall == False and silent_header_fallback_digest == False",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-06-hr-compliance-timidity-and-silent-digest-regex-miss.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:20:58.835143+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/episodes/fic-ep-06-hr-compliance-timidity-and-silent-digest-regex-miss.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2": {
+      "decision_id": "83a0f7d6-44a4-48f8-b1da-2be26a25f7f2",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "SEALED",
+      "weight_tier": "W4",
+      "source_layer": "fic_seed_v1",
+      "creator_session": "local-session",
+      "created_at": "2026-12-16T13:21:00.427166+00:00",
+      "updated_at": "2026-12-16T13:22:45.317629+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-16T19:21:00.427166+00:00",
+      "category": "failure_postmortem",
+      "scenario": "FIC-FAIL-08: LLM-prose architecture theater & bimodal mean-regression hedging",
+      "reasoning": "Prose-narrated maps hide unwired orphans and stale SHAs, while mean-regressing bimodal hypotheses lands in a zero-probability valley with 0% fidelity to either true regime.",
+      "outcome": "FAILURE_POSTMORTEM_FORBIDS: Never let LLMs narrate architecture/ship status from prose memory (violates CH-LAW-01) and never average bimodal structural forks into flat low-energy mush (use committed PRIMARY + explicit invalidation wall + structurally opposite ALT2).",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "llm_prose_hologram_theater",
+        "mean_regression_bimodal_mush"
+      ],
+      "invariant_expr": "llm_prose_architecture_map == False and bimodal_mean_regression_hedge == False",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-09-ch-law-01-deterministic-substrate-truth.md",
+        "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-10-anti-hedging-coupled-thesis-and-invalidation.md"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-16T13:21:00.427166+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "local-session",
+          "evidence_refs": [
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-09-ch-law-01-deterministic-substrate-truth.md",
+            "$FRACTAL_HOME/brains/ars-umbris/Fractal_Intelligence_Core/cards/fic-ax-10-anti-hedging-coupled-thesis-and-invalidation.md"
+          ]
+        },
+        {
+          "ts": "2026-12-16T13:22:45.317629+00:00",
+          "action": "SEAL",
+          "note": "Operator-authorized Chappie Fractal_Intelligence_Core v1.0 failure postmortem graph seal (all 8 failure modes grounded in Brain-2 episodes & live host forensics)."
+        }
+      ]
+    },
+    "9153f9b4-cf28-442e-a982-c3ec65d1a57b": {
+      "decision_id": "9153f9b4-cf28-442e-a982-c3ec65d1a57b",
+      "project": "fractal-intelligence-core-failures",
+      "lifecycle": "PROVISIONAL",
+      "weight_tier": "W5",
+      "source_layer": "build-session",
+      "creator_session": "f602c583-b090-4af4-826b-89b229f83d83",
+      "created_at": "2026-12-23T13:15:07.333708+00:00",
+      "updated_at": "2026-12-23T13:15:07.333708+00:00",
+      "grace_window_hours": 6.0,
+      "grace_expires_at": "2026-12-23T19:15:07.333708+00:00",
+      "category": "failure_postmortem",
+      "scenario": "Live runtime audit caught 6 active files across plugins, skill scripts, afmc-v2, and fic-runtime-v2 still hardcoding gemini-4-hydrogen-* or static gemini-helium-* fallbacks after 7 prior fixes",
+      "reasoning": "8th recurrence caused by 4 structural failures: (1) split-brain repo-vs-live sync (antigravity-codemode commit 5a13434 fixed repo but never deployed to ~/.gemini/config/plugins/); (2) whack-a-mole substitution of static gemini-helium-* fallbacks for gemini-4-hydrogen-*; (3) TR-17 literal codename detector only runs manually instead of at PreToolUse; (4) stale mirror repos (antigravity-agi, container-testing) re-infect copied scripts.",
+      "outcome": "Fixed live plugins, skill scripts, afmc-v2, and fic-runtime-v2 to use dynamic agy-resolve-model with fail-closed AGY_MODEL_TIER_UNRESOLVED; requires PreToolUse TR-17 codename firewall to prevent 9th recurrence",
+      "confidence": 0.98,
+      "bound_symbols": [
+        "afmc_live_acp_bench._resolve_dynamic_light_model",
+        "ab_harness._resolve_dynamic_light_model",
+        "codemode_acp_auditor._resolve_dynamic_light_model",
+        "containers.resolveDynamicLightModel",
+        "ct_jesl_workflow._resolve_deck_model"
+      ],
+      "invariant_expr": "zero hardcoded gemini-(4-)?(hydrogen|helium|oxygen|lithium) defaults or fallbacks in live plugins, skill scripts, or active repos; all light-tier defaults MUST resolve dynamically via agy_resolved_model_tiers.json / ~/.local/bin/agy-resolve-model get light <effort> and fail closed with AGY_MODEL_TIER_UNRESOLVED",
+      "rejected_alternatives": [],
+      "evidence_refs": [
+        "$HOME/.gemini/config/plugins/antigravity-codemode/scripts/codemode_acp_auditor.py:32",
+        "$HOME/.gemini/config/plugins/container-terminal/sidecars/terminal/lib/containers.mjs:82",
+        "$HOME/.gemini/config/skills/authoritative-container-testing-framework/scripts/ct_jesl_workflow.py:1384",
+        "$FRACTAL_HOME/packages/afmc-v2/tools/afmc_live_acp_bench.py:43",
+        "$FRACTAL_HOME/packages/fic-runtime-v2/src/fic_v2/ab_harness.py:38"
+      ],
+      "overrides_target": null,
+      "overridden_by": null,
+      "provenance_log": [
+        {
+          "ts": "2026-12-23T13:15:07.333708+00:00",
+          "action": "CREATE:PROVISIONAL",
+          "session": "f602c583-b090-4af4-826b-89b229f83d83",
+          "evidence_refs": [
+            "$HOME/.gemini/config/plugins/antigravity-codemode/scripts/codemode_acp_auditor.py:32",
+            "$HOME/.gemini/config/plugins/container-terminal/sidecars/terminal/lib/containers.mjs:82",
+            "$HOME/.gemini/config/skills/authoritative-container-testing-framework/scripts/ct_jesl_workflow.py:1384",
+            "$FRACTAL_HOME/packages/afmc-v2/tools/afmc_live_acp_bench.py:43",
+            "$FRACTAL_HOME/packages/fic-runtime-v2/src/fic_v2/ab_harness.py:38"
+          ]
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-23T13:15:07.333976+00:00"
+}

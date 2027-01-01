@@ -1,0 +1,8 @@
+node_modules
+node_modules/
+.codegraph/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.agy-ct/

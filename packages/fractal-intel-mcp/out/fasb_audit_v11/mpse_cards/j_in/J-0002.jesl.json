@@ -1,0 +1,15 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0002",
+  "claimSource": "src/canon_reader.ts:1",
+  "targetFiles": [
+    "src/canon_reader.ts"
+  ],
+  "claimText": "canon_reader.ts accesses AU FIC/JESL/MPSE cards O_RDONLY only; zero writeFile/appendFile/unlink calls exist in the module (AP-05).",
+  "boundAxioms": [
+    "FAC-AX-11",
+    "FAC-AX-04"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1069
+}

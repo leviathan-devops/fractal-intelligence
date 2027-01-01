@@ -1,0 +1,312 @@
+{
+  "schema": "agy.testing-lifecycle-ledger.v3.1",
+  "project": "fisb-cli",
+  "src_dirs": [
+    "$FRACTAL_HOME/packages/fisb-cli/src",
+    "$FRACTAL_HOME/packages/fisb-cli/bin"
+  ],
+  "current_tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+  "round": 3,
+  "max_rounds": 5,
+  "phase": "PHASE_Z2_LIVE_VERIFIED",
+  "defects": [],
+  "stamps": {
+    "phase_a_regression": {
+      "tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "at": "2026-12-20T17:39:09Z",
+      "track_a_ok": true,
+      "unit_ok": true,
+      "leaked_pids": 0,
+      "suites": [
+        {
+          "name": "fisb_tsc_and_bun_deterministic_29",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 29
+        },
+        {
+          "name": "fisb_w2_adversarial_live_14",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 14
+        },
+        {
+          "name": "pytest_fac_py_cross_audit_3",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 3
+        },
+        {
+          "name": "ablation_canary_hardened_6",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 6
+        },
+        {
+          "name": "meta_audit_4way_plane2_0_defects",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 4
+        },
+        {
+          "name": "semantic_acp_gate_c7_c8_drift",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 3
+        },
+        {
+          "name": "fac_ctl_parity_24",
+          "passed": true,
+          "sqlite_health_ok": true,
+          "host_invariance_ok": true,
+          "cases": 24
+        }
+      ],
+      "census_sha256": "",
+      "reachability_ok": true
+    },
+    "phase_b_defects": {
+      "tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "at": "2026-12-20T17:39:09Z",
+      "container": "bwrap-ro-root",
+      "cards_passed": 6,
+      "cards_total": 6,
+      "fault_proxy_verified": true,
+      "sqlite_health_ok": true,
+      "host_invariance_ok": true,
+      "leaked_pids": 0,
+      "plain_receipts": "/tmp/fasb_fisb_l5_bwrap/fac_parity.json",
+      "state_file": "/tmp/fasb_fisb_l5_bwrap/l5_runner_state.json",
+      "verified_defects": []
+    },
+    "phase_c1_persistent_hydrogen": {
+      "tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "at": "2026-12-20T17:39:59Z",
+      "auditor_id": "790f18a2-531c-49e4-aefe-6760b65c5aa9",
+      "verdict": "READY",
+      "closed_ids": [],
+      "open_ids": [],
+      "summary": "C1 delta verified fisb-cli @ 7aa294c (!highSopkFloor guard, 29/29 in 3.96s)",
+      "transcript_sha256": "77a8a06a7df15264",
+      "tool_calls": 23
+    },
+    "phase_c2_fresh_hydrogen": {
+      "tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "at": "2026-12-20T17:39:59Z",
+      "auditor_id": "e947e343-d6c2-44a4-acb3-3902adb96554",
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "summary": "C2 delta sign-off fisb-cli @ 7aa294c (!highSopkFloor guard, EXIT 2 neg probe)",
+      "transcript_sha256": "a40c79fe71569981",
+      "tool_calls": 23
+    },
+    "lock20_theatricality_gate": {
+      "tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "at": "2026-12-20T17:39:59Z",
+      "verdict": "ZERO_REJECTIONS_DETECTED",
+      "receipt_sha256": "f43e4c186d817de5",
+      "graphify_nodes": 379,
+      "key2_status": "ZERO_CONTRADICTIONS",
+      "rejection_count": 0,
+      "summary": "Lock-20 ZERO_REJECTIONS_DETECTED on fisb-cli @ 7aa294c"
+    },
+    "phase_z2_live_verified": {
+      "tree_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "deployed_sha256": "71f1f094437d2829e0a2cd2df1fc1680ba52fe11b609d538f3a15529776113bc",
+      "at": "2026-12-20T17:41:00Z",
+      "deploy_ts": 1797788401.0,
+      "hotseat_receipt_sha256": "8970e87849459f2a",
+      "dual_actor_verified": true,
+      "probes_passed": 6,
+      "error_log_delta_bytes": 0,
+      "live_artifacts_verified": [],
+      "stale_procs_status": "NON_DAEMON_EXPLICIT",
+      "fresh_procs_count": 0,
+      "stale_procs_count": 0,
+      "missing_procs_count": 0,
+      "summary": "Wave 5 L7-r4 6/6 probes on fisb-cli @ 7aa294c (!highSopkFloor guard)"
+    }
+  },
+  "history": [
+    {
+      "event": "STAMP_PHASE_A",
+      "tree_sha256": "fe45d53740b26284",
+      "suites": 7,
+      "at": "2026-12-20T05:49:48Z",
+      "prev_hash": "GENESIS",
+      "event_hash": "2d6c108683057904"
+    },
+    {
+      "event": "STAMP_PHASE_B",
+      "tree_sha256": "fe45d53740b26284",
+      "container": "bwrap-ro-root",
+      "cards": "6/6",
+      "at": "2026-12-20T05:49:48Z",
+      "prev_hash": "2d6c108683057904",
+      "event_hash": "1cdd987280d93561"
+    },
+    {
+      "event": "STAMP_PHASE_C1_READY",
+      "auditor": "0c6825ca-5ff0-4dcd-924c-1d450e5602bd",
+      "tree_sha256": "fe45d53740b26284",
+      "at": "2026-12-20T06:09:37Z",
+      "prev_hash": "1cdd987280d93561",
+      "event_hash": "85fa8a67f762e568"
+    },
+    {
+      "event": "STAMP_PHASE_C2_READY",
+      "auditor": "42320c0a-6365-45cd-90a2-b0bd69da7971",
+      "tree_sha256": "fe45d53740b26284",
+      "at": "2026-12-20T06:11:19Z",
+      "prev_hash": "85fa8a67f762e568",
+      "event_hash": "fb3789f2becc3ae2"
+    },
+    {
+      "event": "STAMP_LOCK20_THEATRICALITY_GATE",
+      "tree_sha256": "fe45d53740b26284",
+      "receipt_sha256": "b1eada73539ad574",
+      "graphify_nodes": 379,
+      "at": "2026-12-20T06:11:19Z",
+      "prev_hash": "fb3789f2becc3ae2",
+      "event_hash": "a5112bf7dd2ba234"
+    },
+    {
+      "event": "STAMP_PHASE_Z2_LIVE_VERIFIED",
+      "tree_sha256": "fe45d53740b26284",
+      "deployed_sha256": "fe45d53740b26284",
+      "hotseat_receipt_sha256": "3afd1f79c8cfb4f5",
+      "at": "2026-12-20T06:13:48Z",
+      "prev_hash": "a5112bf7dd2ba234",
+      "event_hash": "98c740bc8e1c58fb"
+    },
+    {
+      "event": "RESET_ON_CODE_CHANGE",
+      "prev_sha": "fe45d53740b26284",
+      "new_sha": "d5d1217ce54b5f9b",
+      "prev_phase": "PHASE_Z2_LIVE_VERIFIED",
+      "at": "2026-12-20T17:26:53Z",
+      "prev_hash": "98c740bc8e1c58fb",
+      "event_hash": "330f6f01e3e54796"
+    },
+    {
+      "event": "STAMP_PHASE_A",
+      "tree_sha256": "d5d1217ce54b5f9b",
+      "suites": 7,
+      "at": "2026-12-20T17:26:53Z",
+      "prev_hash": "330f6f01e3e54796",
+      "event_hash": "22c0c7a31af920de"
+    },
+    {
+      "event": "STAMP_PHASE_B",
+      "tree_sha256": "d5d1217ce54b5f9b",
+      "container": "bwrap-ro-root",
+      "cards": "6/6",
+      "at": "2026-12-20T17:26:53Z",
+      "prev_hash": "22c0c7a31af920de",
+      "event_hash": "55f1275ba46673a3"
+    },
+    {
+      "event": "STAMP_PHASE_C1_READY",
+      "auditor": "790f18a2-531c-49e4-aefe-6760b65c5aa9",
+      "tree_sha256": "d5d1217ce54b5f9b",
+      "at": "2026-12-20T17:29:04Z",
+      "prev_hash": "55f1275ba46673a3",
+      "event_hash": "f29c32c603566ce5"
+    },
+    {
+      "event": "STAMP_PHASE_C2_READY",
+      "auditor": "e947e343-d6c2-44a4-acb3-3902adb96554",
+      "tree_sha256": "d5d1217ce54b5f9b",
+      "at": "2026-12-20T17:30:33Z",
+      "prev_hash": "f29c32c603566ce5",
+      "event_hash": "f2ca6d814ef6ec2f"
+    },
+    {
+      "event": "STAMP_LOCK20_THEATRICALITY_GATE",
+      "tree_sha256": "d5d1217ce54b5f9b",
+      "receipt_sha256": "64517f4e72c5d780",
+      "graphify_nodes": 379,
+      "at": "2026-12-20T17:30:33Z",
+      "prev_hash": "f2ca6d814ef6ec2f",
+      "event_hash": "b49b83b64e1dbe81"
+    },
+    {
+      "event": "STAMP_PHASE_Z2_LIVE_VERIFIED",
+      "tree_sha256": "d5d1217ce54b5f9b",
+      "deployed_sha256": "d5d1217ce54b5f9b",
+      "hotseat_receipt_sha256": "7a187932c0ba6f27",
+      "at": "2026-12-20T17:32:29Z",
+      "prev_hash": "b49b83b64e1dbe81",
+      "event_hash": "757aff691cc7fbf8"
+    },
+    {
+      "event": "RESET_ON_CODE_CHANGE",
+      "prev_sha": "d5d1217ce54b5f9b",
+      "new_sha": "71f1f094437d2829",
+      "prev_phase": "PHASE_Z2_LIVE_VERIFIED",
+      "at": "2026-12-20T17:39:09Z",
+      "prev_hash": "757aff691cc7fbf8",
+      "event_hash": "5618ae0b7369e685"
+    },
+    {
+      "event": "STAMP_PHASE_A",
+      "tree_sha256": "71f1f094437d2829",
+      "suites": 7,
+      "at": "2026-12-20T17:39:09Z",
+      "prev_hash": "5618ae0b7369e685",
+      "event_hash": "6d371a74c236db2f"
+    },
+    {
+      "event": "STAMP_PHASE_B",
+      "tree_sha256": "71f1f094437d2829",
+      "container": "bwrap-ro-root",
+      "cards": "6/6",
+      "at": "2026-12-20T17:39:09Z",
+      "prev_hash": "6d371a74c236db2f",
+      "event_hash": "d5a058ab3f2b7fa3"
+    },
+    {
+      "event": "STAMP_PHASE_C1_READY",
+      "auditor": "790f18a2-531c-49e4-aefe-6760b65c5aa9",
+      "tree_sha256": "71f1f094437d2829",
+      "at": "2026-12-20T17:39:59Z",
+      "prev_hash": "d5a058ab3f2b7fa3",
+      "event_hash": "feb55f737a21480b"
+    },
+    {
+      "event": "STAMP_PHASE_C2_READY",
+      "auditor": "e947e343-d6c2-44a4-acb3-3902adb96554",
+      "tree_sha256": "71f1f094437d2829",
+      "at": "2026-12-20T17:39:59Z",
+      "prev_hash": "feb55f737a21480b",
+      "event_hash": "31a0a7ae0ae3b377"
+    },
+    {
+      "event": "STAMP_LOCK20_THEATRICALITY_GATE",
+      "tree_sha256": "71f1f094437d2829",
+      "receipt_sha256": "f43e4c186d817de5",
+      "graphify_nodes": 379,
+      "at": "2026-12-20T17:39:59Z",
+      "prev_hash": "31a0a7ae0ae3b377",
+      "event_hash": "08b60c700fdbb688"
+    },
+    {
+      "event": "STAMP_PHASE_Z2_LIVE_VERIFIED",
+      "tree_sha256": "71f1f094437d2829",
+      "deployed_sha256": "71f1f094437d2829",
+      "hotseat_receipt_sha256": "8970e87849459f2a",
+      "at": "2026-12-20T17:41:00Z",
+      "prev_hash": "08b60c700fdbb688",
+      "event_hash": "898431006bb4d570"
+    }
+  ],
+  "hmac_sig": "cf2:573a1fd44c9edf787926d447232e4941e4882c9fe5564778d072d614209964d2",
+  "require_theatricality_gate": true
+}

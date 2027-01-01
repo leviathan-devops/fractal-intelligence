@@ -1,0 +1,43 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-28T10:55:59Z",
+  "repo_root_sha": "f1b54902fcfb5d24cd4c5c4a",
+  "tree_sha256": "e13c89b3d5d8e967c0b6b9372987acabc3586f371ab2436cab265379a4102ba3",
+  "pb1_hmac": "pb1:7986133353a377771706876629e65295468d99cdd8d106b23cc6602459f7df4a",
+  "evidence_manifest": {
+    "total_files": 56,
+    "inlined_files": 45,
+    "un_inlined_files": 11
+  },
+  "role": "C2",
+  "session_id": "ses_d43b6bad0ffeJe4GvvANPXVC1b",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 19,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 111.1,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [],
+    "summary": "Zero critical/high findings. Independently verified primary evidence via native read/grep/glob: src/cli.ts, src/planner.ts, src/store.ts, src/connectors/swe.ts, src/connectors/plutus.ts, bin/fia-engine, testing/pbt/fia_engine_invariants.pbt.ts, pbt_kernel_raw.json, pbt_receipt.json, restart_survival_proof.json, and exported fia_state.sqlite/WAL/SHM manifest. Phase-B executed genuine live CLI behavior on real staged AtomicJeslBugCard.v2 cards and FX_EURUSD 4-TF bars, with 6 fail-closed fault probes exiting 2 (malformed SWE card, /etc traversal, all -Infinity Viterbi, single-valid spread axis, malformed JSON), parity-check maxAbsDiff=0 against fia-fta-core, cold-process SQLite-WAL reload with identical stateSha256/parentAnchors and max polarity drift 0.0, and exported SQLite audit quick_check=ok with 31 rows (sessions=4, parent_anchors=7, polarity_forces=3, decision_history=17). PBT ran 7 properties/213 trials with 0 counterexamples and 7/7 mutants caught; AST coverage hit all required files; bwrap/net/seccomp isolation armed with zero host leakage and zero unit-test substitution (unit_wire.detected=false, no bun test in exec audit). No PNG screenshots were attached; target is a CLI with no visual surface."
+  },
+  "raw_tail": "ndependently verified primary evidence via native read/grep/glob: src/cli.ts, src/planner.ts, src/store.ts, src/connectors/swe.ts, src/connectors/plutus.ts, bin/fia-engine, testing/pbt/fia_engine_invariants.pbt.ts, pbt_kernel_raw.json, pbt_receipt.json, restart_survival_proof.json, and exported fia_state.sqlite/WAL/SHM manifest. Phase-B executed genuine live CLI behavior on real staged AtomicJeslBugCard.v2 cards and FX_EURUSD 4-TF bars, with 6 fail-closed fault probes exiting 2 (malformed SWE card, /etc traversal, all -Infinity Viterbi, single-valid spread axis, malformed JSON), parity-check maxAbsDiff=0 against fia-fta-core, cold-process SQLite-WAL reload with identical stateSha256/parentAnchors and max polarity drift 0.0, and exported SQLite audit quick_check=ok with 31 rows (sessions=4, parent_anchors=7, polarity_forces=3, decision_history=17). PBT ran 7 properties/213 trials with 0 counterexamples and 7/7 mutants caught; AST coverage hit all required files; bwrap/net/seccomp isolation armed with zero host leakage and zero unit-test substitution (unit_wire.detected=false, no bun test in exec audit). No PNG screenshots were attached; target is a CLI with no visual surface.\"\n}\n```",
+  "hmac_sig": "c2:1cc3bebc2709d21d6e1d20c219eb821c9e7ebbc673c4189f1d9d675f2a538914"
+}

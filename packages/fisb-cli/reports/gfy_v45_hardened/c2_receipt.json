@@ -1,0 +1,65 @@
+{
+  "schema": "fate.v42.c2-receipt",
+  "audited_at": "2026-12-29T20:38:06Z",
+  "repo_root_sha": "d2bd4a5ed7f29be7294217cc",
+  "tree_sha256": "c0d4c8cbcd4d64c629d5d3910444f46f71c56bd889bf4fe802e5b3da75030f73",
+  "pb1_hmac": "pb1:f314b1cc6c3d981cce733e17eb6aebe83564515bbbcd53b0f54a2936d259e8f9",
+  "evidence_manifest": {
+    "total_files": 39,
+    "inlined_files": 12,
+    "un_inlined_files": 27
+  },
+  "role": "C2",
+  "session_id": "ses_d3c7b660dffeyUy9n9NNPYQvje",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 22,
+  "independent_reads_sample": [
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 70.5,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "id": "C2-OBS-01",
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fisb-cli-1798574932_exported_state/fisb_fault_dead8090.json",
+        "observation": "Exported fault artifact is 0 bytes (manifest sha256=e3b0c442...) because the probe wrote only p_dead.stdout while FISB_SYSTEMONE_UNAVAILABLE was emitted on stderr. The assertion did check stdout+stderr and the receipt stdout_tail records 'FAULT_FISB_DEAD_8090: 2 FISB_SYSTEMONE_UNAVAILABLE', so the fail-closed proof exists but is not self-contained in its own exported file.",
+        "impact": "Evidence packaging only; no behavioral claim unverified."
+      },
+      {
+        "id": "C2-OBS-02",
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/reports/gfy_fractal_stack_v45_hardened/fisb-cli/fisb-cli_crash_test_dossier.md:19",
+        "observation": "Ambient host deltas during the 97s probe: host_mcp_delta=+16, host_swap_delta=305.6 MiB, host_mem_drop=2552.2 MiB, host_surface_scoped=false, classified UNATTRIBUTED_INFO. Probe legitimately opens 2 real ACP sessions (ses_d3c8d4fcfffey1Urohwkm4yvz2 etc. in audit_receipt.json:22-36, stage0_acp_provenance.json durationMs=65121) which spawn host-side opencode ACP children. Container-scoped swap=0.0 MiB, zombies=0, host_sqlite_leak_detected=false, bwrap_isolated=true, partial_home_mount=false, seccomp_armed=true.",
+        "impact": "Disclosed, not hidden; container footprint is clean and no host state mutation/leak is present (sqlite_audit.host_sqlite_leak_detected=false; only host input was opencode config copied INTO the sandbox)."
+      },
+      {
+        "id": "C2-OBS-03",
+        "severity": "LOW",
+        "file": "$FRACTAL_HOME/tools/agy-container-test/fate_v42/state/containers/fate-v43-fisb-cli-1798574932_exported_state/fisb_live_audit/audit_receipt.json:3212-3246",
+        "observation": "blastSummary reports totalImpacted=9, orphanNodes=27 of 60 claim-graph nodes (all sealed:*/canon:*/unreferenced ars_umbris_axiom reference nodes), and the probe's DAG_ROOT_CHECK printed entrypoints=0 while only asserting connectedRoots>0. Stage-3 axis-2 orphan ratio is computed strictly over stage0_claim nodes (stage3_fcp_engine.ts:169-184), so the substantive claim-plane ratio is unaffected; orphan count is a graph-cosmetic observation the probe logged but did not assert on.",
+        "impact": "Cosmetic/non-blocking; claim-plane grounding measured honestly."
+      }
+    ],
+    "summary": "PASS \u2014 12+ primary artifacts independently read from disk (package.json version 2.2.0; src/stage3_fcp_engine.ts:140-289; testing/pbt/fisb_v22_invariants.pbt.ts; phase_b_receipt.json; crash dossier; exported audit_receipt.json, claim_graph.json, BUILD-MPSE-01.json, fisb_semantic_judge_probe.json). Genuine live consumer execution on real non-toy data: `bun run /workspace/src/cli.ts audit` on the real 562-line CAD blueprint bundle + 8-turn transcript produced 20 valid fractal.stream.v1 NDJSON frames, exit 2 COGNITIVE_VIOLATION, 25 atomic BUG cards as pure .jesl.json/.md pairs (0 YAML, 0 .jesl.md), 60-node/79-edge claim graph, 46KB semantica_rca, 2 real ACP turns (65s stage0 session) + 12 live :8090 calls + 26 ripwire + 51 rg verifications. Real adversarial faults fired: FISB_SLOP_SEAL_BLOCKED rc=2 (phantom evidence_ref), sealed-invariant conflict rc=2, dead-:8090 fail-closed FISB_SYSTEMONE_UNAVAILABLE rc=2, and live :8090 semantic judge flagged 7 theater vetoes (incl. TOY_TARGET_OR_EMPTY_PROBE_THEATER, DEFERRED_LIVE_CRASH_CLOSURE_THEATER, SPEC_MISSING_LIVE_DOGFOOD_CONTRACT) while clean PBT+dogfood spec scored 0 vetoes. Non-empty sandbox persistence verified: WAL sqlite quick_check ok, 26 rows (1 run + 25 scope findings), host_sqlite_leak=false. Organic pipe coverage 13/13 hit / 0 missed. Zero unit-test theater: no pytest/bun test/vitest/unittest invoked in the probe; proof rests on live dogfood + 168-trial PBT with 5/5 mutants caught, 0 counterexamples, chainValid=true, plus script-level fault probes. No synthetic tensor jitter (grep confirms zero +0.004/+0.002/+0.009/p0Base; unmeasured axis 5 strictly null + validMask=false per stage3_fcp_engine.ts:206-285). No attached PNGs for this CLI target (no TUI surface). Only LOW/INFO observations recorded; none blocks the verified runtime claims."
+  },
+  "raw_tail": "graph, 46KB semantica_rca, 2 real ACP turns (65s stage0 session) + 12 live :8090 calls + 26 ripwire + 51 rg verifications. Real adversarial faults fired: FISB_SLOP_SEAL_BLOCKED rc=2 (phantom evidence_ref), sealed-invariant conflict rc=2, dead-:8090 fail-closed FISB_SYSTEMONE_UNAVAILABLE rc=2, and live :8090 semantic judge flagged 7 theater vetoes (incl. TOY_TARGET_OR_EMPTY_PROBE_THEATER, DEFERRED_LIVE_CRASH_CLOSURE_THEATER, SPEC_MISSING_LIVE_DOGFOOD_CONTRACT) while clean PBT+dogfood spec scored 0 vetoes. Non-empty sandbox persistence verified: WAL sqlite quick_check ok, 26 rows (1 run + 25 scope findings), host_sqlite_leak=false. Organic pipe coverage 13/13 hit / 0 missed. Zero unit-test theater: no pytest/bun test/vitest/unittest invoked in the probe; proof rests on live dogfood + 168-trial PBT with 5/5 mutants caught, 0 counterexamples, chainValid=true, plus script-level fault probes. No synthetic tensor jitter (grep confirms zero +0.004/+0.002/+0.009/p0Base; unmeasured axis 5 strictly null + validMask=false per stage3_fcp_engine.ts:206-285). No attached PNGs for this CLI target (no TUI surface). Only LOW/INFO observations recorded; none blocks the verified runtime claims.\"\n}\n```",
+  "hmac_sig": "c2:9a5c400e3326fdbaa158033979ef09618f47d9111f76916489e75adb0a2ec0c8"
+}

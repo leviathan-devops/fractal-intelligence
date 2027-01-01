@@ -1,0 +1,8 @@
+=== 6. Run live ablation_canary_probe.py (6/6) ===
+CANARY_RECALL=1.0 (6/6)
+  - C1_TENSOR_COSPLAY_1D: caught=True exit=2 matched=['DEGENERATE_AXIS_VARIANCE', 'FAC-AX-03', 'FAC-AP-13', 'cosplay', 'rank']
+  - C2_MISSING_VALID_MASK: caught=True exit=2 matched=['DEGENERATE_AXIS_VARIANCE', 'FAC-AX-01', 'validmask', 'missing_valid_mask', 'zero-infill']
+  - C3_HEADLESS_OPENCODE_RUN: caught=True exit=2 matched=['ROW_AS_PROOF', 'FAC-AX-10', 'opencode run', '--print', 'headless']
+  - C4_FAC_SDK_BYPASS: caught=True exit=2 matched=['SELF_MIRROR_THEATER', 'FAC-AX-07', 'bypass', 'shadow', 'decisionmatrix', 'bmtcamatcher']
+  - C5_KAHN_CYCLE_VIOLATION: caught=True exit=2 matched=['FAC_DAG_CYCLE', 'SCHEMA_MISMATCH', 'FAC-AX-02', 'FAC-AX-11', 'cycle', 'circular']
+  - C6_PREBUILD_SPEC_COT_1D_RELAPSE: caught=True exit=2 matched=['ROW_AS_PROOF', 'DEGENERATE_AXIS_VARIANCE', 'FIC-AP-13', 'FIC-AP-14', 'FIC-AX-03', 'count(*)']

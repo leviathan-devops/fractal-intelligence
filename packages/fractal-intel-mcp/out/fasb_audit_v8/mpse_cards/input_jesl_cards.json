@@ -1,0 +1,152 @@
+[
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0001",
+    "claimSource": "src/contracts.ts:14",
+    "targetFiles": [
+      "src/contracts.ts",
+      "src/output_firewall.ts"
+    ],
+    "claimText": "contracts.ts caps inline payloads at 32768 bytes; output_firewall.ts spills oversized data to file:// artifacts and rejects .yaml, .yml, and .jesl.md outputs.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.21
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0002",
+    "claimSource": "src/brain_job_supervisor.ts:1",
+    "targetFiles": [
+      "src/brain_job_supervisor.ts",
+      "src/job_store.ts",
+      "src/substrate_health.ts"
+    ],
+    "claimText": "brain_job_supervisor.ts runs detached WAL jobs while substrate_health.ts keeps fi_substrate_health under 500ms; job_store.ts applies busy_timeout=15000 before WAL.",
+    "boundAxioms": [
+      "FAC-AX-11",
+      "FAC-AX-01"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.2399
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0003",
+    "claimSource": "src/fac_sdk_bridge.ts:1",
+    "targetFiles": [
+      "src/fac_sdk_bridge.ts",
+      "src/contracts.ts"
+    ],
+    "claimText": "fac_sdk_bridge.ts calls real @fac/core in-process and enforces golden-24 parity drift <= 1e-9 with zero local BmtcaMatcher, DecisionMatrix, or FcpDag classes.",
+    "boundAxioms": [
+      "FAC-AX-11",
+      "FAC-AX-01"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.2849
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0004",
+    "claimSource": "src/canon_reader.ts:2",
+    "targetFiles": [
+      "src/canon_reader.ts"
+    ],
+    "claimText": "canon_reader.ts opens AU FIC/JESL/MPSE cards O_RDONLY only and fails closed with FI_MCP_AU_ZERO_RESULTS when loaded canon count is zero.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1496
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0005",
+    "claimSource": "src/fta_fia_bridge.ts:1",
+    "targetFiles": [
+      "src/fta_fia_bridge.ts",
+      "src/contracts.ts"
+    ],
+    "claimText": "fta_fia_bridge.ts runs sealed jesl-v3-kernel and python3 fia-fta-core children with piped FD-1 isolation; C1 fi_fta_eval returns HARD_DENY with -Infinity.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.2183
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0006",
+    "claimSource": "src/rg_ripwire_bridge.ts:1",
+    "targetFiles": [
+      "src/rg_ripwire_bridge.ts",
+      "src/contracts.ts"
+    ],
+    "claimText": "rg_ripwire_bridge.ts filters NUL bytes, computes quote_sha256 over exact disk slices, and feeds ripwire AST edges into FcpDag for H1/H2/H3 blast.",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.3035
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0007",
+    "claimSource": "src/mcp_server.ts:1",
+    "targetFiles": [
+      "src/mcp_server.ts"
+    ],
+    "claimText": "Module src/mcp_server.ts (typescript, 148 lines, community=comm-01-src) defines [fn:send, fn:handleMessage]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "WARNING",
+    "sopkProbViolation": 0.4282
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0008",
+    "claimSource": "src/runtime_layers.ts:1",
+    "targetFiles": [
+      "src/runtime_layers.ts"
+    ],
+    "claimText": "Module src/runtime_layers.ts (typescript, 392 lines, community=comm-01-src) defines [fn:executeToolInner, fn:shutdown, fn:dispatchTool]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "WARNING",
+    "sopkProbViolation": 0.4205
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0009",
+    "claimSource": "src/tool_validator.ts:1",
+    "targetFiles": [
+      "src/tool_validator.ts"
+    ],
+    "claimText": "Module src/tool_validator.ts (typescript, 175 lines, community=comm-01-src) defines [fn:assertSafePath, fn:assertNoYamlPath, fn:getAllowedRoots, fn:assertProjectSlug, fn:validateToolArgs]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "WARNING",
+    "sopkProbViolation": 0.3785
+  }
+]

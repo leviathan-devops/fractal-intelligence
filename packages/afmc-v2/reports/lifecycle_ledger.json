@@ -1,0 +1,16 @@
+{
+  "project": "afmc-v2",
+  "repo_root": "$FRACTAL_HOME/packages/afmc-v2",
+  "target_class": "cli_or_mcp_tool",
+  "tree_sha256": "fc13b1564929889d0f531899ae8083e49eac3112194b2cc3a9de5b6252eb5ba9",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/afmc-v2/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/afmc-v2/afmc-v2_crash_test_dossier.md",
+  "pb1_hmac": "pb1:f5f97bc12cc52580ee572654e88eda193a604fb9a5d82f41ba63cea8d5d918b8",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-28T02:37:24Z",
+  "hmac_sig": "cf2:5857d53953b06e18a3de0f8fe87294ca39e42b3c305146a602c82f1c26ba82a8",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/afmc-v2/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/afmc-v2/c2_receipt.json"
+}

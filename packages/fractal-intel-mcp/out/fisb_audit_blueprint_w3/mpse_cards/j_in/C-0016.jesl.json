@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:476-489 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "EXIT: 16/16 stdio wire calls PASS, FASB self-audit = 0 bugs, | `fasb-cli` | `e843bef` (`FASB-v2.1.1`) | Sealed reactive codebase auditor (`audit`/`triage`/`blast`/`inspect`), `RED_FLAG=0.65`, 3-chokepoint firewall |",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.2619,
+  "cardId": "C-0016"
+}

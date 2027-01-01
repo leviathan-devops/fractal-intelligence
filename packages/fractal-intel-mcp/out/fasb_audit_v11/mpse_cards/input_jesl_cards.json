@@ -1,0 +1,135 @@
+[
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0001",
+    "claimSource": "src/mcp_server.ts:1",
+    "targetFiles": [
+      "src/mcp_server.ts",
+      "src/runtime_layers.ts"
+    ],
+    "claimText": "mcp_server.ts writes only serialized JSON-RPC 2.0 frames to FD 1; all child subprocesses use stdout:pipe so no stray byte corrupts framing (AP-02).",
+    "boundAxioms": [
+      "FAC-AX-11",
+      "FAC-AX-01"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0978
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0002",
+    "claimSource": "src/canon_reader.ts:1",
+    "targetFiles": [
+      "src/canon_reader.ts"
+    ],
+    "claimText": "canon_reader.ts accesses AU FIC/JESL/MPSE cards O_RDONLY only; zero writeFile/appendFile/unlink calls exist in the module (AP-05).",
+    "boundAxioms": [
+      "FAC-AX-11",
+      "FAC-AX-04"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1069
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0003",
+    "claimSource": "src/job_store.ts:1",
+    "targetFiles": [
+      "src/job_store.ts",
+      "src/brain_job_supervisor.ts"
+    ],
+    "claimText": "job_store.ts runs PRAGMA busy_timeout=15000 before journal_mode=WAL and quick_check, and persists fi_jobs RUNNING rows for async fasb/fisb audits (H2 Law).",
+    "boundAxioms": [
+      "FAC-AX-11",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0959
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0004",
+    "claimSource": "src/output_firewall.ts:1",
+    "targetFiles": [
+      "src/output_firewall.ts",
+      "src/contracts.ts"
+    ],
+    "claimText": "output_firewall.ts enforces INLINE_PAYLOAD_CAP_BYTES=32768 and rejects .yaml/.yml/.jesl.md artifacts with FI_MCP_YAML_FORBIDDEN (AP-04).",
+    "boundAxioms": [
+      "FAC-AX-04",
+      "FAC-AX-02"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.0775
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0005",
+    "claimSource": "src/fac_sdk_bridge.ts:1",
+    "targetFiles": [
+      "src/fac_sdk_bridge.ts",
+      "src/fta_fia_bridge.ts"
+    ],
+    "claimText": "fi_fac_eval executes in-process @fac/core with FAC_PARITY_TOLERANCE=1e-9; fi_fta_eval maps vetoes to -Infinity and HARD_DENY, never shadow regex math (AP-01).",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-04"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.1001
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0006",
+    "claimSource": "src/rg_ripwire_bridge.ts:1",
+    "targetFiles": [
+      "src/rg_ripwire_bridge.ts"
+    ],
+    "claimText": "Module src/rg_ripwire_bridge.ts (typescript, 393 lines, community=comm-01-src) defines [fn:parseXmlAttrs, fn:computeExactLineSha256, fn:parseSymbolTags, fn:buildGraphFromAroundXml]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.3155
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0007",
+    "claimSource": "src/substrate_health.ts:1",
+    "targetFiles": [
+      "src/substrate_health.ts"
+    ],
+    "claimText": "Module src/substrate_health.ts (typescript, 202 lines, community=comm-01-src) defines [fn:timedProbe, cls:SubstrateHealthMonitor]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "WARNING",
+    "sopkProbViolation": 0.3502
+  },
+  {
+    "schema": "FasbInputJeslCard.v1",
+    "cardId": "J-0008",
+    "claimSource": "src/tool_validator.ts:1",
+    "targetFiles": [
+      "src/tool_validator.ts"
+    ],
+    "claimText": "Module src/tool_validator.ts (typescript, 175 lines, community=comm-01-src) defines [fn:assertSafePath, fn:assertNoYamlPath, fn:getAllowedRoots, fn:assertProjectSlug, fn:validateToolArgs]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+    "boundAxioms": [
+      "FAC-AX-01",
+      "FAC-AX-02",
+      "FAC-AX-03",
+      "FAC-AX-07",
+      "FAC-AX-10"
+    ],
+    "triageLane": "CLEAN",
+    "sopkProbViolation": 0.2744
+  }
+]

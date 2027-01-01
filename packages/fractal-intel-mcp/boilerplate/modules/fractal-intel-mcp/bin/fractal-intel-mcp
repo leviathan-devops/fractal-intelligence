@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SOURCE="${BASH_SOURCE[0]}"
+while [ -L "$SOURCE" ]; do
+  DIR="$(cd -P "$(dirname "$SOURCE")" >/dev/null 2>&1 && pwd)"
+  SOURCE="$(readlink "$SOURCE")"
+  [[ "$SOURCE" != /* ]] && SOURCE="$DIR/$SOURCE"
+done
+
+SCRIPT_DIR="$(cd -P "$(dirname "$SOURCE")" >/dev/null 2>&1 && pwd)"
+REPO_ROOT="$(cd -P "${SCRIPT_DIR}/.." >/dev/null 2>&1 && pwd)"
+
+if [ -n "${FI_MCP_BUN_BIN:-}" ]; then
+  BUN_BIN="$FI_MCP_BUN_BIN"
+elif command -v bun >/dev/null 2>&1; then
+  BUN_BIN="$(command -v bun)"
+else
+  BUN_BIN="$HOME/.bun/bin/bun"
+fi
+
+export FI_MCP_STATE_DIR="${FI_MCP_STATE_DIR:-$FRACTAL_HOME/state/fractal-intel-mcp}"
+export FI_MCP_JOBS_DB_NAME="${FI_MCP_JOBS_DB_NAME:-fractal_jobs.sqlite}"
+exec "$BUN_BIN" run "${REPO_ROOT}/src/mcp_server.ts" "$@"

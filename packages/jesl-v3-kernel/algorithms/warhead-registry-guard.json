@@ -1,0 +1,101 @@
+{
+  "$schema": "trident-workflow-v1",
+  "meta": {
+    "name": "warhead-registry-guard",
+    "tier": 1,
+    "description": "ADOPTER TEMPLATE (registry-closure gate schema): declarative Tier-1 gate template enumerating the 41 registered node kinds in core/registry.ts ALL_KINDS and asserting count closure via the oracle gate. Seed inventory items are static slot data for adopter replacement — live unknown-kind refusal ([JESL UNKNOWN-NODE]) is enforced by core/validator.ts and core/registry.ts during cli/main.ts validate/run; this template validates the gate-assertion topology rather than invoking the registry dynamically. Fully CLI-castable (no extra caps).",
+    "slots": [
+      {
+        "id": "work-slot",
+        "kind": "parallel",
+        "instruction": "[WORK SLOT] Replace 'inventory' parallel items with your registry's kind enumeration. Keep the count assertion in 'oracle' in lockstep: items.length must equal the registry surface length, and subagent-dispatch (or your newest kind) must stay explicitly listed."
+      },
+      {
+        "id": "closure-law",
+        "kind": "gate",
+        "instruction": "[CLOSURE LAW] Fail-closed: every node type in any cast doc must resolve via getRegisteredImplSync — an unregistered kind (e.g. nope-not-a-kind-here) is REFUSED at cast ([JESL UNKNOWN-NODE]), never passed silently. Prove the refusal with a live negative cast before shipping variants."
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "inventory",
+      "type": "parallel",
+      "config": {
+        "items": [
+          "event-filter",
+          "capture-engine",
+          "machine",
+          "gate",
+          "oracle-gate",
+          "circuit-breaker",
+          "state-machine",
+          "journal-sink",
+          "triplet-writer",
+          "sqlite-sink",
+          "replay-source",
+          "pipeline",
+          "parallel",
+          "retry-chain",
+          "fallback-chain",
+          "pause",
+          "cron-trigger",
+          "event-reactivate",
+          "ratio-classifier",
+          "synapse",
+          "intent-classifier",
+          "escalation-memory",
+          "evidence-gate",
+          "layer-loader",
+          "math-eval",
+          "oracle-discharge",
+          "claim-gate",
+          "config-lock",
+          "workflow-machine",
+          "mpse-discharge",
+          "fta-input-transformer",
+          "fta-decision-gate",
+          "systemone-8090-judge",
+          "evidence-machine",
+          "audit-registry",
+          "shell-exec",
+          "python-exec",
+          "http-request",
+          "file-io",
+          "prompt",
+          "subagent-dispatch"
+        ]
+      }
+    },
+    {
+      "id": "oracle",
+      "type": "gate",
+      "config": {
+        "asserts": [
+          {
+            "path": "$.count",
+            "op": "eq",
+            "value": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "sink",
+      "type": "journal-sink"
+    }
+  ],
+  "edges": [
+    {
+      "from": "inventory",
+      "to": "oracle",
+      "via": "count"
+    },
+    {
+      "from": "oracle",
+      "to": "sink",
+      "via": "oracleOut"
+    }
+  ],
+  "vars": {}
+}

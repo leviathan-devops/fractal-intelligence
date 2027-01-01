@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0001",
+  "claimSource": "src/mcp_server.ts:3",
+  "targetFiles": [
+    "src/mcp_server.ts",
+    "src/runtime_layers.ts"
+  ],
+  "claimText": "Single persistent Bun stdio MCP process serializes pure RFC 8259 JSON-RPC 2.0 on FD 1 with invalid_lines == 0; all child stdout/stderr is piped and never inherited.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FIC-AX-04"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1268
+}

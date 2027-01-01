@@ -1,0 +1,16 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:18",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "MCP stdio runs on one persistent Bun process with line-delimited JSON-RPC 2.0 framing; zero raw stdout noise from child subprocesses may touch FD 1, and long audits (>10s) run as detached WAL jobs.",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-04",
+    "FIC-AX-08"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.0492,
+  "cardId": "C-0001"
+}

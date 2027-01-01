@@ -1,0 +1,70 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ANTI_REGRESSION_REJECTED",
+  "at": "2026-12-27T13:08:43.221Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fisb-cli",
+  "base_sha": "38a0330cf4785e4a80f6fcd992d2f3b43e13beb1",
+  "head_sha": "2d2b0106de18ce2779a7cca2fb258c137566cba4",
+  "head_tree_sha256": "3bcd4e5399c2966ba387050f67523f9b9789f5d0bd5dc9279171615ec99ebb40",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 6,
+  "micro_rejections": [
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "CRITICAL",
+      "location": "src/contracts.ts",
+      "detail": "Production wiring edge dropped compared to baseline 38a0330: symbol:createEmptyTelemetryCounters."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/aether_acp_harness.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 38a0330."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/detectors/jesl_mpse_spec_detectors.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 38a0330."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/jesl_output_gate.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 38a0330."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/scope_memory.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 38a0330."
+    },
+    {
+      "rule": "AR-01",
+      "token": "AR01_GRAPH_EDGE_DROPPED",
+      "severity": "HIGH",
+      "location": "src/stage1_sopk_filter.ts",
+      "detail": "Previously present production module deleted/orphaned relative to baseline 38a0330."
+    }
+  ],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "029aeace3c49413b1c42196ff2dba409ce842763af777d3e9bb86ddd2c1eafd2",
+  "hmac_sig": "ar1:440929fe9e66bcc35d61b25091b64b39eae1d2ba668ef1dae52d1acda6aaa291"
+}

@@ -1,0 +1,57 @@
+// AFMC v2 Flagship Example — Compact (<1 KB) L1 Conduit + Live JESL v3 & Psychoscript Proof Gate
+@MODULE runtime_proof_gate VERSION "2.0.0" {
+  @TARGET gemini4 BUDGET 1024B MODEL "light" TIER 1;
+
+  @ISA conduit_v2 {
+    max_bytes = 1024;
+    fail_closed = true;
+  }
+
+  @REF jesl_cli = "$FRACTAL_HOME/packages/jesl-v3-kernel/cli/main.ts" KIND ts;
+  @REF psycho_rt = "$FRACTAL_HOME/packages/psychoscript-runtime/src/runtime.ts" KIND ts;
+  @REF acp_bench = "../tools/afmc_live_acp_bench.py" KIND py;
+
+  @AXIOM no_mirror : llm_trials > 0 && var_axis > 0;
+  @EXEC fta_eval { cmd = "bun run cli/main.ts fta-eval -"; }
+  @GATE ring0_gate MODE FAIL_CLOSED { on_veto = "HARD_DENY"; }
+
+  @MPSE mpse_coverage {
+    expr = llm_trials >= 2 && l1_bytes <= 1024;
+    expected = true;
+    bindings = { llm_trials: 4, l1_bytes: 512 };
+  }
+
+  @VERIFY v_bench KIND afmc {
+    source_path = acp_bench;
+    require_external_links_verified = true;
+  }
+
+  @VERIFY v_outcome KIND sqlite_outcome {
+    outcome_counters = { verified_hits: 3, live_trials: 4 };
+    required_minimums = { verified_hits: 1, live_trials: 2 };
+    transcript_overhead_pct = 1.5;
+    max_transcript_overhead_pct = 5.0;
+  }
+
+  @ORACLE runtime_oracle {
+    expect_action = "ALLOW";
+    expect_proof_class = "RUNTIME_PROVEN";
+    min_score = 0.75;
+  }
+
+  @JESL_CARD proof_card {
+    allow_floor = 0.70;
+    deny_ceiling = 0.35;
+    state = "Composite runtime verification executed live: MPSE invariant satisfied (llm_trials=4>=2, l1_bytes=512<=1024), AfmcAnchor audited afmc_live_acp_bench.py with hardVetoes=[], sqlite_outcome passed verified_hits=3>=1 live_trials=4>=2 overhead=1.5%<5.0%.";
+    QUESTION q_real_proof "Does the state report concrete executed verification signals (satisfied MPSE inequality, AfmcAnchor hardVetoes=[], numeric sqlite_outcome floors) with zero failures?" EXPECT YES TRUE "Concrete executed checks passed with zero hard vetoes." FALSE "Missing checks, failures, or mocks.";
+  }
+
+  @PROOF_GATE ship_gate MODE FAIL_CLOSED {
+    anchors = ["mpse_coverage", "v_bench", "v_outcome"];
+    oracle = "runtime_oracle";
+    jesl_card = "proof_card";
+    approval_title = "Approve AFMC v2 Runtime Proof Gate";
+    semantic_floor = 0.70;
+    deny_ceiling = 0.35;
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "fate.phase-a-census.v2",
+  "at": "2026-12-24T00:15:25Z",
+  "project": "fia-engine",
+  "repo": "$FRACTAL_HOME/packages/fia-engine",
+  "tree_sha256": "537b53cb847437b324a8fda8e005652c36d8ce0a4503489ff450cdaaa62d53ab",
+  "jitter_retries": 0,
+  "ok": true,
+  "code": "FULL_CENSUS_PASS",
+  "suites_total": 4,
+  "suites_passed": 4,
+  "failed_suites": [],
+  "erosion": {
+    "ok": true,
+    "code": "TEST_EROSION_OK",
+    "erosions": [],
+    "baseline_files": 3,
+    "current_files": 4
+  },
+  "suites": [
+    {
+      "suite": "fia-engine/tests/bwrap_connectors.test.ts",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 0.14,
+      "tail": ") > PlutusFiaConnector confines dataRoot against allowed roots and rejects null/string/bool OHLCV [0.69ms]\n\n 2 pass\n 0 fail\n 10 expect() calls\nRan 2 tests across 1 file. [136.00ms]"
+    },
+    {
+      "suite": "fia-engine/tests/connectors.test.ts",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 1.15,
+      "tail": "2 (fasb): PlutusFiaConnector rejects null/string/boolean OHLCV values instead of coercing to 0 [5.70ms]\n\n 11 pass\n 0 fail\n 89 expect() calls\nRan 11 tests across 1 file. [1149.00ms]"
+    },
+    {
+      "suite": "fia-engine/tests/parity.test.ts",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 0.46,
+      "tail": "al/bin/fia-fta-core Python) > solveViterbi2Best & DecisionMatrix wire parity including -Infinity [93.27ms]\n\n 5 pass\n 0 fail\n 34 expect() calls\nRan 5 tests across 1 file. [455.00ms]"
+    },
+    {
+      "suite": "fia-engine/tests/planner.test.ts",
+      "rc": 0,
+      "ok": true,
+      "vacuous_zero": false,
+      "has_skip": false,
+      "elapsed_s": 0.17,
+      "tail": "() detects out-of-band parent_anchors and dual-column polarity_forces tampering via state_sha256 [14.39ms]\n\n 9 pass\n 0 fail\n 58 expect() calls\nRan 9 tests across 1 file. [169.00ms]"
+    }
+  ],
+  "census_sha256": "236f34f114f2f9ca",
+  "hmac_sig": "pa1:fdc2588b940fa6e9bb1cbfc40164dfeaa73f177159f54bc515d1341bc9c656b8"
+}

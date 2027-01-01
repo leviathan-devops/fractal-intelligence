@@ -1,0 +1,27 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-27T13:08:46.604Z",
+  "mode": "pre-commit",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "base_sha": "87740118627e5a352893fa43b09f40366df8987a",
+  "head_sha": "4f4e34bc0deb9927e96906ee9ea579f52227b192",
+  "head_tree_sha256": "3da999b258dd714492c679b82f8b0f0f602e2c7f0bbbfb5ed8c23b6e6c94d67b",
+  "census_sha256": "SKIPPED_PRECOMMIT",
+  "graphify_nodes": 0,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": false,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "SKIPPED_PRECOMMIT",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {},
+    "threshold": 0.55,
+    "rejections": []
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "fc65edb127848e7d4e983c5bf0dd0de921c7cd344bf6663966268cf98f841c5f",
+  "hmac_sig": "ar1:8ab76a95b31ee80d2866551bf63c8d866818dc3e7e4a20659c32884f21e17e55"
+}

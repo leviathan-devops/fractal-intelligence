@@ -1,0 +1,113 @@
+{
+  "$schema": "AtomicJeslBugCard.v2",
+  "bug_id": "BUG-0003",
+  "slug": "semantic-spec-betrayal",
+  "brain": "FASB",
+  "triage_lane": "RED_FLAG",
+  "severity": "HIGH",
+  "category": "SEMANTIC_SPEC_BETRAYAL",
+  "hard_veto_code": "SCHEMA_MISMATCH",
+  "file": "src/rg_ripwire_bridge.ts",
+  "line_start": 92,
+  "line_end": 94,
+  "symbol": "runRgSearch",
+  "quote_sha256": "f050f1aba7336e66810ba7edc4663190b18d7bdcd1c61fe755c305ed745da2bc",
+  "ripwire_callers": [
+    "src/runtime_layers.ts:43::executeToolInner"
+  ],
+  "ripwire_blast_hops": {
+    "h1": 1,
+    "h2": 1,
+    "h3": 0
+  },
+  "graphify_node_id": "node:src/rg_ripwire_bridge.ts::runRgSearch",
+  "graphify_community": "comm-01-src",
+  "cot_psychology_class": "semantic_spec_betrayal",
+  "violated_mpse_ids": [
+    "BUILD-MPSE-01",
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "notes": "BUILD-MPSE-01 requires rg_ripwire_bridge.ts to filter raw NUL bytes (\\x00) before JSON parsing, but runRgSearch feeds every raw rg output line straight into JSON.parse at line 94 and only checks for NUL after decoding lineText at line 109. If rg stdout contains a raw NUL byte, JSON.parse throws an uncaught SyntaxError that propagates out of runRgSearch and surfaces as FI_MCP_INTERNAL_ERROR instead of recording the file in binary_files_skipped and continuing. Every fi_rg_search call over binary/NUL-containing output is impacted.",
+  "notes_author": "aether_acp",
+  "companion_md": "BUG-0003-semantic-spec-betrayal.md",
+  "jesl_verify_card": {
+    "$schema": "trident-workflow-v1",
+    "meta": {
+      "name": "verify-bug-0003-semantic-spec-betrayal",
+      "tier": 1,
+      "description": "Deterministic 0-LLM verification contract for BUG-0003 (SEMANTIC_SPEC_BETRAYAL / SCHEMA_MISMATCH) at src/rg_ripwire_bridge.ts:92-94"
+    },
+    "nodes": [
+      {
+        "id": "n_anchor",
+        "type": "fta-input-transformer",
+        "config": {
+          "anchor": {
+            "kind": "stdout",
+            "id": "bug-0003-anchor",
+            "exitCode": 2,
+            "stdout": "SCHEMA_MISMATCH:src/rg_ripwire_bridge.ts:92-94:for (const rawLine of res.stdout.split(/\\r?\\n/)) {     if (!rawLine.trim()) continue;     const evt = JSON.parse(rawLine) as {",
+            "forbiddenSubstrings": [
+              "SCHEMA_MISMATCH"
+            ],
+            "isMockedFixture": false
+          }
+        }
+      },
+      {
+        "id": "n_gate",
+        "type": "fta-decision-gate",
+        "config": {
+          "requireProofClass": "RUNTIME_PROVEN",
+          "forbidVetoes": [
+            "SCHEMA_MISMATCH"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "n_anchor",
+        "to": "n_gate",
+        "via": "anchor_out"
+      }
+    ],
+    "vars": {
+      "bug_id": "BUG-0003",
+      "brain": "FASB",
+      "target_file": "src/rg_ripwire_bridge.ts",
+      "line_range": "92-94",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "quote_sha256": "f050f1aba7336e66810ba7edc4663190b18d7bdcd1c61fe755c305ed745da2bc"
+    }
+  },
+  "fta_eval_spec": {
+    "anchor": {
+      "kind": "stdout",
+      "id": "bug-0003-fta-anchor",
+      "exitCode": 2,
+      "stdout": "SCHEMA_MISMATCH:src/rg_ripwire_bridge.ts:92-94:for (const rawLine of res.stdout.split(/\\r?\\n/)) {     if (!rawLine.trim()) continue;     const evt = JSON.parse(rawLine) as {",
+      "forbiddenSubstrings": [
+        "SCHEMA_MISMATCH"
+      ],
+      "isMockedFixture": false
+    }
+  },
+  "pass2_fcp_enrichment": {
+    "status": "SHIP_BLOCKED",
+    "matrix_score": "-Infinity",
+    "matrix_action": "HARD_DENY",
+    "hard_vetoes": [
+      "DEGENERATE_AXIS_VARIANCE",
+      "SCHEMA_MISMATCH"
+    ],
+    "matched_archetype": "FAC-AX-01",
+    "risk_prob": 1,
+    "blast_hops": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 0
+    }
+  }
+}

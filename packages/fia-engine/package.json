@@ -1,0 +1,33 @@
+{
+  "name": "@fia/engine",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "main": "./src/cli.ts",
+  "description": "Stateful Bun + Effect-TS FIA/FTA session planner strictly composing @fac/core and @fac/effect",
+  "bin": {
+    "fia-engine": "./bin/fia-engine"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./connectors/swe": "./src/connectors/swe.ts",
+    "./connectors/plutus": "./src/connectors/plutus.ts"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test",
+    "pbt": "pbt run --spec docs/FIA_ENGINE_SPEC.md --suite testing/pbt/fia_engine_invariants.pbt.ts"
+  },
+  "dependencies": {
+    "@fac/brain-core": "link:../fractal-architecture-core/brain-core",
+    "@fac/core": "link:../fractal-architecture-core/fac-ts",
+    "@fac/dataset": "link:../fractal-architecture-core/dataset",
+    "@fac/effect": "link:../fractal-architecture-core/fac-effect",
+    "effect": "3.22.1",
+    "@fac/fac-ts": "link:../fractal-architecture-core/fac-ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.9.3"
+  }
+}

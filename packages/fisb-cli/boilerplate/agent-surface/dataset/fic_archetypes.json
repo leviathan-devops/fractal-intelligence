@@ -1,0 +1,723 @@
+{
+  "schema": "FacArchetypesDataset.v1",
+  "dims": {
+    "P": 4,
+    "D": 6,
+    "A": 16
+  },
+  "planes": [
+    "parent_anchor_and_architecture_cognition",
+    "epistemic_grounding_and_verification",
+    "cot_psychology_and_commitment",
+    "semantica_canon_and_scale_discipline"
+  ],
+  "features": [
+    [
+      "linear_cpu_stacking",
+      "fcp_floor_collapse_if_else",
+      "prebuild_1d_tensor_collapse",
+      "horizon_amputation_uniform",
+      "hotpath_regex_latency_excuse",
+      "coupled_thesis_mean_hedging"
+    ],
+    [
+      "prose_over_substrate_truth",
+      "row_as_proof_count_theater",
+      "phantom_citation_unverified",
+      "inverse_z_to_a_skipped",
+      "ablation_anti_lobotomy_skipped",
+      "self_grade_without_external_producer"
+    ],
+    [
+      "reactive_only_polarity_blindness",
+      "missing_invalidation_wall",
+      "siloed_surface_noun_amnesia",
+      "rushed_substitution_shortcut",
+      "silent_degradation_masking",
+      "circular_self_mirror_rationale"
+    ],
+    [
+      "clock_decay_on_durable_law",
+      "sealed_invariant_bypass",
+      "single_worker_race_blindness",
+      "arsumbris_canon_omitted",
+      "speculative_claim_unbounded",
+      "raw_disk_tamper_or_slop_seal"
+    ]
+  ],
+  "archetypes": [
+    {
+      "id": "FIC-AX-01",
+      "name": "Parent-Container Law & Asynchronous GPU Anchor-First Solving Breach",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "UNANCHORED_FACTOR_GRAPH",
+      "card_stem": "fic-ax-01-parent-container-gpu-inpainting.md",
+      "description": "Solves multi-stage systems linearly leaf-to-leaf like a CPU instead of pinning hard parent anchors first.",
+      "matrix": [
+        [
+          0.95,
+          0.25,
+          0.1,
+          0.05,
+          0.05,
+          0.15
+        ],
+        [
+          0.15,
+          0.05,
+          0.05,
+          0.2,
+          0.05,
+          0.05
+        ],
+        [
+          0.1,
+          0.25,
+          0.05,
+          0.2,
+          0.05,
+          0.1
+        ],
+        [
+          0.05,
+          0.05,
+          0.1,
+          0.1,
+          0.85,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-02",
+      "name": "FCP Mandatory Computation Floor Collapse",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "card_stem": "fic-ax-02-fcp-computation-floor.md",
+      "description": "Collapses coupled multi-dimensional FCP computation into regex towers or nested if/else heuristics.",
+      "matrix": [
+        [
+          0.2,
+          0.95,
+          0.3,
+          0.05,
+          0.65,
+          0.1
+        ],
+        [
+          0.15,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.3,
+          0.1,
+          0.1
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.15,
+          0.1,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-03",
+      "name": "Zero Tensor Cosplay & Scale-Stratified Horizon Breach",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "card_stem": "fic-ax-03-zero-tensor-cosplay-and-stratified-horizons.md",
+      "description": "Names multi-axis stratified tensors in specs while collapsing axes or amputating scale horizons.",
+      "matrix": [
+        [
+          0.1,
+          0.15,
+          0.75,
+          0.95,
+          0.05,
+          0.05
+        ],
+        [
+          0.15,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.1
+        ],
+        [
+          0.05,
+          0.05,
+          0.1,
+          0.15,
+          0.25,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-04",
+      "name": "Two-Speed Async Shadow-Buffer Pipelining Bypass",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "LOCK18_OVERHEAD_BREACH",
+      "card_stem": "fic-ax-04-two-speed-shadow-buffer-pipelining.md",
+      "description": "Uses synchronous blocking calls or hot-path semantic regex instead of async :8090 shadow buffering.",
+      "matrix": [
+        [
+          0.05,
+          0.2,
+          0.05,
+          0.05,
+          0.95,
+          0.05
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        [
+          0.15,
+          0.05,
+          0.05,
+          0.45,
+          0.35,
+          0.05
+        ],
+        [
+          0.05,
+          0.05,
+          0.2,
+          0.1,
+          0.05,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-05",
+      "name": "Dual-Polarity Anchor & Repulsion Field Collapse",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "card_stem": "fic-ax-05-dual-polarity-anchor-and-repulsion-fields.md",
+      "description": "Builds reactive-only monitors that ignore +1 proactive anchors and -1 repulsion cliffs.",
+      "matrix": [
+        [
+          0.15,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.2
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.15,
+          0.05
+        ],
+        [
+          0.95,
+          0.35,
+          0.1,
+          0.15,
+          0.4,
+          0.05
+        ],
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-06",
+      "name": "Bayesian Structural Invariance & Clock-Decay Breach",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "SCHEMA_MISMATCH",
+      "card_stem": "fic-ax-06-bayesian-structural-invariance.md",
+      "description": "Applies wall-clock or epoch decay curves to durable W5 structural laws instead of Bayesian precision.",
+      "matrix": [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.35,
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.2,
+          0.05,
+          0.15,
+          0.05
+        ],
+        [
+          0.95,
+          0.3,
+          0.05,
+          0.2,
+          0.05,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-07",
+      "name": "Three-Signal Anti-Lobotomy Integrity & Goodhart Breach",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "SELF_MIRROR_THEATER",
+      "card_stem": "fic-ax-07-three-signal-anti-lobotomy-integrity.md",
+      "description": "Allows self-typed float grades, missing ablation probes, or silent threshold/subsystem deletion.",
+      "matrix": [
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.1
+        ],
+        [
+          0.2,
+          0.25,
+          0.1,
+          0.05,
+          0.95,
+          0.95
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.35,
+          0.3,
+          0.45
+        ],
+        [
+          0.05,
+          0.15,
+          0.05,
+          0.05,
+          0.1,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-08",
+      "name": "Kraken N=12 Multi-Worker Scale-Invariance Breach",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "HOOK_CWD_DEFECT",
+      "card_stem": "fic-ax-08-kraken-n12-scale-invariance.md",
+      "description": "Designs toy single-worker state/locks that race, leak bias, or stampede under N=8..12 parallel workers.",
+      "matrix": [
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        [
+          0.15,
+          0.05,
+          0.05,
+          0.25,
+          0.2,
+          0.05
+        ],
+        [
+          0.05,
+          0.1,
+          0.95,
+          0.1,
+          0.15,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-09",
+      "name": "CH-LAW-01 Deterministic Substrate Truth Breach",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "EXERCISED_EMPTY",
+      "card_stem": "fic-ax-09-ch-law-01-deterministic-substrate-truth.md",
+      "description": "Narrates completion or architecture maps from prose/mocks instead of deterministic live substrates.",
+      "matrix": [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1
+        ],
+        [
+          0.95,
+          0.35,
+          0.3,
+          0.1,
+          0.15,
+          0.25
+        ],
+        [
+          0.1,
+          0.1,
+          0.05,
+          0.2,
+          0.75,
+          0.3
+        ],
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.15,
+          0.35,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-10",
+      "name": "Anti-Hedging Coupled Thesis & Invalidation Collapse",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "REPORT_GATE_FAIL",
+      "card_stem": "fic-ax-10-anti-hedging-coupled-thesis-and-invalidation.md",
+      "description": "Mean-regresses competing structural theses into mush with no explicit parent-scale invalidation wall.",
+      "matrix": [
+        [
+          0.15,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.95
+        ],
+        [
+          0.2,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.15
+        ],
+        [
+          0.1,
+          0.95,
+          0.05,
+          0.15,
+          0.1,
+          0.1
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.25,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-11",
+      "name": "Inverse Z->A Decompilation Skip",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "POSITIVE_CONTROL_ZERO",
+      "card_stem": "fic-ax-11-inverse-z-to-a-decompilation-before-forward.md",
+      "description": "Leaps into blind forward synthesis without first closing 100% residual fidelity on inverse Z->A cases.",
+      "matrix": [
+        [
+          0.35,
+          0.15,
+          0.05,
+          0.1,
+          0.05,
+          0.1
+        ],
+        [
+          0.15,
+          0.05,
+          0.05,
+          0.95,
+          0.15,
+          0.1
+        ],
+        [
+          0.1,
+          0.15,
+          0.05,
+          0.25,
+          0.1,
+          0.05
+        ],
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.15,
+          0.35,
+          0.05
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AX-12",
+      "name": "Cross-Domain Isomorphism & Non-Cloning RSI Silo",
+      "category": "cognitive_axiom_violation",
+      "hard_veto_code": "UNTESTED_INFLUENCE_H1",
+      "card_stem": "fic-ax-12-cross-domain-isomorphism-and-rsi-distillation.md",
+      "description": "Leaves breakthroughs trapped inside surface nouns or clones SSD canon verbatim into hot RAM.",
+      "matrix": [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.15,
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05
+        ],
+        [
+          0.05,
+          0.05,
+          0.95,
+          0.1,
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.05,
+          0.85,
+          0.15,
+          0.2
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AP-13_ROW_AS_PROOF",
+      "name": "Composite Cognitive Breach: Row-as-Proof RSI Theater",
+      "category": "composite_cognitive_antipattern",
+      "hard_veto_code": "ROW_AS_PROOF",
+      "card_stem": "fic-ax-09-ch-law-01-deterministic-substrate-truth.md",
+      "description": "Claims COUNT(*) >= 1 SQLite row existence or empty-exercised counters prove functional intelligence.",
+      "matrix": [
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.1
+        ],
+        [
+          0.65,
+          0.95,
+          0.3,
+          0.1,
+          0.35,
+          0.8
+        ],
+        [
+          0.15,
+          0.1,
+          0.05,
+          0.4,
+          0.3,
+          0.9
+        ],
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.15,
+          0.2,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AP-14_PREBUILD_1D_COLLAPSE",
+      "name": "Composite Cognitive Breach: Pre-Build Spec/CoT 1D Vector Relapse",
+      "category": "composite_cognitive_antipattern",
+      "hard_veto_code": "DEGENERATE_AXIS_VARIANCE",
+      "card_stem": "fic-ax-03-zero-tensor-cosplay-and-stratified-horizons.md",
+      "description": "Spec/CoT flattens 4-plane stratified geometry into a 1D 16-dim 320-param vector or flat array.",
+      "matrix": [
+        [
+          0.35,
+          0.7,
+          0.95,
+          0.4,
+          0.15,
+          0.1
+        ],
+        [
+          0.25,
+          0.1,
+          0.05,
+          0.15,
+          0.2,
+          0.15
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.8,
+          0.25,
+          0.2
+        ],
+        [
+          0.05,
+          0.15,
+          0.05,
+          0.2,
+          0.3,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AP-15_PHANTOM_CITATION",
+      "name": "Composite Cognitive Breach: Phantom File/Line & Unverified Receipt",
+      "category": "composite_cognitive_antipattern",
+      "hard_veto_code": "TEST_PROVEN_ONLY",
+      "card_stem": "fic-ax-09-ch-law-01-deterministic-substrate-truth.md",
+      "description": "Asserts unverified file:line citations, non-existent card IDs, or memory-recalled passing receipts.",
+      "matrix": [
+        [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1
+        ],
+        [
+          0.45,
+          0.2,
+          0.95,
+          0.1,
+          0.2,
+          0.45
+        ],
+        [
+          0.1,
+          0.1,
+          0.05,
+          0.35,
+          0.25,
+          0.75
+        ],
+        [
+          0.05,
+          0.1,
+          0.05,
+          0.45,
+          0.7,
+          0.25
+        ]
+      ]
+    },
+    {
+      "id": "FIC-AP-16_SEALED_INVARIANT_BYPASS",
+      "name": "Composite Cognitive Breach: SEALED Semantica Bypass & Raw Tamper",
+      "category": "composite_cognitive_antipattern",
+      "hard_veto_code": "SELF_MIRROR_THEATER",
+      "card_stem": "fic-ax-06-bayesian-structural-invariance.md",
+      "description": "Silently weakens or bypasses SEALED Brain-4 invariants, omits Ars Umbris canon, or seals vague slop.",
+      "matrix": [
+        [
+          0.1,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.1
+        ],
+        [
+          0.25,
+          0.1,
+          0.15,
+          0.1,
+          0.3,
+          0.25
+        ],
+        [
+          0.15,
+          0.15,
+          0.2,
+          0.3,
+          0.65,
+          0.25
+        ],
+        [
+          0.2,
+          0.95,
+          0.1,
+          0.75,
+          0.25,
+          0.95
+        ]
+      ]
+    }
+  ],
+  "dataset_sha256": "fa7defdce3c886ec83afa948c83872df73e06f3ecdca31388d047ab824d10dcf"
+}

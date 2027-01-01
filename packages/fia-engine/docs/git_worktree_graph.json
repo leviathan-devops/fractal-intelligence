@@ -1,0 +1,386 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-30T02:27:09Z",
+  "project": "fia-engine",
+  "repoPath": "$FRACTAL_HOME/packages/fia-engine",
+  "activeBranch": "main",
+  "headSha": "8c826c275f73c187adf14b772c9e5fe60979a9de",
+  "headSha7": "8c826c2",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/fia-engine",
+      "head": "8c826c275f73",
+      "branch": "main"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "sha12": "8c826c275f73",
+      "updatedAt": "2026-12-30T05:27:04+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "FIA-Engine-v2.1-FATE-v2.2-PhaseZ-Unlocked",
+      "commitSha12": "4e42d184d261",
+      "tagObjSha12": "e8e86d41b24e",
+      "subject": "FATE v2.2 RELEASE_GATE_UNLOCKED: 25/25 bun test, parity maxAbsDiff=0, Lock-20/21 0-defect, C1+C2 READY"
+    },
+    {
+      "tag": "FIA-Engine-v2.1.1-FATE-v3.7-Verified",
+      "commitSha12": "42b4573099cb",
+      "tagObjSha12": "a8ac130a0cf5",
+      "subject": "FATE v3.7 RELEASE_GATE_UNLOCKED + SPG v4 A0..A5 6/6 verified"
+    },
+    {
+      "tag": "FIA-Engine-v1.1.0-EventDriven-E2E-Verified",
+      "commitSha12": "2780303bad2e",
+      "tagObjSha12": "61021cc5307f",
+      "subject": "fia-engine: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "c7b161a4db22",
+      "tagObjSha12": "fb10bb8bc465",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fia-engine@313b2b3, tree=e13c89b3d5d8, pb1/pbt1/tg1/ar1 PASS, C1=PASS(12) C2=PASS(19), 6db850af verified)"
+    },
+    {
+      "tag": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "commitSha12": "8c826c275f73",
+      "tagObjSha12": "6403d0ac5263",
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (226t,8/8mut) + S1..S3 live dogfood + anti-bypass sealed (fia-engine@a6421b4, tree=4df4b120c37e, pb1/pbt1/tg1/ar1 PASS, C1=PASS(20) C2=PASS(17), ZT ca3e3f8f verified)"
+    }
+  ],
+  "commitCount": 27,
+  "commits": [
+    {
+      "sha": "8c826c275f73c187adf14b772c9e5fe60979a9de",
+      "sha7": "8c826c2",
+      "parents": [
+        "a6421b4"
+      ],
+      "date": "2026-12-30T05:27:04+03:00",
+      "token": "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+      "tags": [
+        "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed"
+      ],
+      "subject": "checkpoint(FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed): GFY v4.5 non-toy + PBT (226t,8/8mut) + S1..S3 live dogfood + anti-bypass sealed (fia-engine@a6421b4, tree=4df4b120c37e, pb1/pbt1/tg1/ar1 PASS, C1=PASS(20) C2=PASS(17), ZT ca3e3f8f verified)"
+    },
+    {
+      "sha": "a6421b4db214c8828443c8ba709e45d4b6bdb26d",
+      "sha7": "a6421b4",
+      "parents": [
+        "c7b161a"
+      ],
+      "date": "2026-12-29T21:30:52+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): handle ripwire symbol-not-found exit-1 cleanly as 0 callers while staying fail-closed + FIA-PBT-08"
+    },
+    {
+      "sha": "c7b161a4db2222f4155e79a0b4eca7a5d98fc523",
+      "sha7": "c7b161a",
+      "parents": [
+        "313b2b3"
+      ],
+      "date": "2026-12-29T19:46:27+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fia-engine@313b2b3, tree=e13c89b3d5d8, pb1/pbt1/tg1/ar1 PASS, C1=PASS(12) C2=PASS(19), 6db850af verified)"
+    },
+    {
+      "sha": "313b2b3b2b5b7d9f64cb3cd9b7ff5951a0834f67",
+      "sha7": "313b2b3",
+      "parents": [
+        "5156209"
+      ],
+      "date": "2026-12-28T13:51:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): JSON --help, non-saturating blastScore, strict card/pass2 validation, P4 masking, full anchor equality (C1 F-01..F-06)"
+    },
+    {
+      "sha": "5156209e3a882da7ac328302a2a17c1846902dc4",
+      "sha7": "5156209",
+      "parents": [
+        "18b0d3a"
+      ],
+      "date": "2026-12-28T13:32:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fia-engine): tighten PBT-04 to 1e-6 and add Swe/Plutus connector PBT properties (C2-F4/F5)"
+    },
+    {
+      "sha": "18b0d3a9fa2b1f2462ddb8fef2131d9177697a1f",
+      "sha7": "18b0d3a",
+      "parents": [
+        "d99d368"
+      ],
+      "date": "2026-12-28T13:11:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): align FiaStepInput.proofClass required contract across types.ts and cli.ts"
+    },
+    {
+      "sha": "d99d36870f8846b36acdfb9e9dc6e6b9519b5f9b",
+      "sha7": "d99d368",
+      "parents": [
+        "ad37e7c"
+      ],
+      "date": "2026-12-28T12:57:54+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): strict ProofClass validation, explicit Map tuple type for tsc, and PBT FIA-PBT-05 for C1-FIA-01"
+    },
+    {
+      "sha": "ad37e7caea8564af9d0143e9c6585aff9951b7e8",
+      "sha7": "ad37e7c",
+      "parents": [
+        "0e25b85"
+      ],
+      "date": "2026-12-28T12:47:50+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): replace blocking Bun.spawnSync ripwire call in swe.ts with async IdleHeartbeatWatchdog (C1-04)"
+    },
+    {
+      "sha": "0e25b85b5830f00ca3ab15b1fb6f41a8041cfdcd",
+      "sha7": "0e25b85",
+      "parents": [
+        "0e28eb9"
+      ],
+      "date": "2026-12-28T03:57:35+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): close C1 findings (TS2339 Either narrowing in planner.ts and fail-closed explicit proofClass)"
+    },
+    {
+      "sha": "0e28eb9d6a0e10b76571f8703bc28212b80ec73c",
+      "sha7": "0e28eb9",
+      "parents": [
+        "71e04a3"
+      ],
+      "date": "2026-12-28T03:15:37+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): default optional input.requiredSpreadAxes to tensor.axes in C1-FIA-01 guard"
+    },
+    {
+      "sha": "71e04a3f2767a0707ba573971017f2c695c4e15b",
+      "sha7": "71e04a3",
+      "parents": [
+        "e482069"
+      ],
+      "date": "2026-12-28T02:07:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): enforce validCount<2 on requiredSpreadAxes (C1-FIA-01) and wrap ripwire spawn in Effect.try (C1-FIA-04)"
+    },
+    {
+      "sha": "e4820698fe342f689b8ca9edd889a793b435363a",
+      "sha7": "e482069",
+      "parents": [
+        "638e1a3"
+      ],
+      "date": "2026-12-28T01:27:02+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(types): restore spec-pinned MAX_PARITY_ABS_DIFF=1e-6 above DEFAULT_CAUCHY_TOL=1e-7"
+    },
+    {
+      "sha": "638e1a31c4e2084a83e5337de864e75f17f5e6ac",
+      "sha7": "638e1a3",
+      "parents": [
+        "547127c"
+      ],
+      "date": "2026-12-28T00:47:45+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "build(pbt): wire scripts.pbt and include testing/**/*.ts in tsconfig"
+    },
+    {
+      "sha": "547127c857f3c4a8174b528dc9411f461eb34cc4",
+      "sha7": "547127c",
+      "parents": [
+        "aefb588"
+      ],
+      "date": "2026-12-28T00:46:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(types): tighten MAX_PARITY_ABS_DIFF to 1e-9 matching FAC_PARITY_TOLERANCE"
+    },
+    {
+      "sha": "aefb5884b1b41253ac1f1250a4bd16400fb699d6",
+      "sha7": "aefb588",
+      "parents": [
+        "f1a2d5b"
+      ],
+      "date": "2026-12-28T00:45:30+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(store): enforce H2 SQLite busy_timeout before WAL and startup quick_check"
+    },
+    {
+      "sha": "f1a2d5bdf0ec245cfb16a541749d38740201aa83",
+      "sha7": "f1a2d5b",
+      "parents": [
+        "19c84b1"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): throw FiaParityError on numeric parity drift & tampered parent_anchors, remove stale static theatricality receipt"
+    },
+    {
+      "sha": "19c84b1bd66f1a757887b91c926a793a6aa68366",
+      "sha7": "19c84b1",
+      "parents": [
+        "2780303"
+      ],
+      "date": "2026-12-27T20:13:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r1): enforce FIA_ENGINE_SPEC \u00a73.2 HARD_VETO consistency on non-finite Viterbi trajectories"
+    },
+    {
+      "sha": "2780303bad2ea5f4f65677ac8d9b4ca0a08650fe",
+      "sha7": "2780303",
+      "parents": [
+        "481d08f"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "FIA-Engine-v1.1.0-EventDriven-E2E-Verified"
+      ],
+      "subject": "chore(fia-engine): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "481d08ff8b33f7bdfb69bab1f8ff0ed718c1046a",
+      "sha7": "481d08f",
+      "parents": [
+        "e7bce0c"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fia-engine): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "e7bce0c0f778cf2651606db763b89a571bb8244f",
+      "sha7": "e7bce0c",
+      "parents": [
+        "e51f80d"
+      ],
+      "date": "2026-12-27T01:08:20+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): resolve fia-fta-core via FIA_FTA_CORE_BIN or install-home under isolated HOME"
+    },
+    {
+      "sha": "e51f80dadc18e305681586cdfc1fb193ef2db376",
+      "sha7": "e51f80d",
+      "parents": [
+        "42b4573"
+      ],
+      "date": "2026-12-26T23:24:29+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(swe): replace XML <callers> regex with strict ripwire --json and symlink @fac/dataset + @fac/brain-core"
+    },
+    {
+      "sha": "42b4573099cbb87f205cfc3196457e2444a719a4",
+      "sha7": "42b4573",
+      "parents": [
+        "f3cb600"
+      ],
+      "date": "2026-12-24T00:51:22+03:00",
+      "token": "",
+      "tags": [
+        "FIA-Engine-v2.1.1-FATE-v3.7-Verified"
+      ],
+      "subject": "test(fia-engine): step real FiaPlannerService epochs in FIA-PBT-02 (closes C1 PBT_EPOCH_DECAY_VACUOUS)"
+    },
+    {
+      "sha": "f3cb600d56988360aa8b1560cd8c35abf5f4b927",
+      "sha7": "f3cb600",
+      "parents": [
+        "e69f097"
+      ],
+      "date": "2026-12-24T00:40:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fia-engine): assert exact FiaSchemaError messages, real cyclic DAG rejection, and positional Plutus confinement in bwrap tests"
+    },
+    {
+      "sha": "e69f0973977beb3c89c19d603f5b4dab955703b7",
+      "sha7": "e69f097",
+      "parents": [
+        "4e42d18"
+      ],
+      "date": "2026-12-24T00:32:51+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "test(fia-engine): add unfiltered bwrap connector tests and Stage 1.5 PBT invariant suite"
+    },
+    {
+      "sha": "4e42d184d2612bd8435dc92608d3f0244f661b2a",
+      "sha7": "4e42d18",
+      "parents": [
+        "e94bbba"
+      ],
+      "date": "2026-12-23T19:54:15+03:00",
+      "token": "",
+      "tags": [
+        "FIA-Engine-v2.1-FATE-v2.2-PhaseZ-Unlocked"
+      ],
+      "subject": "fix(fia-engine): validate hard_vetoes/non-finite scores, confine Plutus dataRoot, verify hash pre-mutation, strict OHLCV numbers (FE-01, FE-02)"
+    },
+    {
+      "sha": "e94bbbac069897a2f80328785a5eae3c1a958750",
+      "sha7": "e94bbba",
+      "parents": [
+        "1a2a718"
+      ],
+      "date": "2026-12-23T19:04:36+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-engine): close Kraken audit F-02, F-03, F-04, F-05, F-06 findings"
+    },
+    {
+      "sha": "1a2a71803a1e450a8b4d12dcea73a0dfbf09b449",
+      "sha7": "1a2a718",
+      "parents": [],
+      "date": "2026-12-23T18:36:48+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(fia-engine): build stateful Bun+Effect-TS @fia/engine composing @fac/core and @fac/effect"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "757826ae1a2180f0",
+      "bytes": "163995"
+    },
+    {
+      "file": "visual/FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed.png",
+      "sha16": "d8a9b83862176397",
+      "bytes": "65875"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "d8a9b83862176397",
+      "bytes": "65875"
+    }
+  ],
+  "codegraphStats": null,
+  "mermaidDag": "flowchart TD\n  c_e7bce0c[\"e7bce0c \u00b7 e7bce0c\"]\n  c_481d08f[\"481d08f \u00b7 481d08f\"]\n  c_2780303[\"2780303 \u00b7 FIA-Engine-v1.1.0-EventDriven-E2E-Verified\"]\n  c_19c84b1[\"19c84b1 \u00b7 19c84b1\"]\n  c_f1a2d5b[\"f1a2d5b \u00b7 f1a2d5b\"]\n  c_aefb588[\"aefb588 \u00b7 aefb588\"]\n  c_547127c[\"547127c \u00b7 547127c\"]\n  c_638e1a3[\"638e1a3 \u00b7 638e1a3\"]\n  c_e482069[\"e482069 \u00b7 e482069\"]\n  c_71e04a3[\"71e04a3 \u00b7 71e04a3\"]\n  c_0e28eb9[\"0e28eb9 \u00b7 0e28eb9\"]\n  c_0e25b85[\"0e25b85 \u00b7 0e25b85\"]\n  c_ad37e7c[\"ad37e7c \u00b7 ad37e7c\"]\n  c_d99d368[\"d99d368 \u00b7 d99d368\"]\n  c_18b0d3a[\"18b0d3a \u00b7 18b0d3a\"]\n  c_5156209[\"5156209 \u00b7 5156209\"]\n  c_313b2b3[\"313b2b3 \u00b7 313b2b3\"]\n  c_c7b161a[\"c7b161a \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_a6421b4[\"a6421b4 \u00b7 a6421b4\"]\n  c_8c826c2[\"8c826c2 \u00b7 FractalStack-v2.4.0-RealWorldDogfood-PBT-Ant\"]\n  c_e7bce0c --> c_481d08f\n  c_481d08f --> c_2780303\n  c_2780303 --> c_19c84b1\n  c_19c84b1 --> c_f1a2d5b\n  c_f1a2d5b --> c_aefb588\n  c_aefb588 --> c_547127c\n  c_547127c --> c_638e1a3\n  c_638e1a3 --> c_e482069\n  c_e482069 --> c_71e04a3\n  c_71e04a3 --> c_0e28eb9\n  c_0e28eb9 --> c_0e25b85\n  c_0e25b85 --> c_ad37e7c\n  c_ad37e7c --> c_d99d368\n  c_d99d368 --> c_18b0d3a\n  c_18b0d3a --> c_5156209\n  c_5156209 --> c_313b2b3\n  c_313b2b3 --> c_c7b161a\n  c_c7b161a --> c_a6421b4\n  c_a6421b4 --> c_8c826c2\n  br_main([\"branch: main\"]) -.-> c_8c826c2"
+}

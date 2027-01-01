@@ -1,0 +1,80 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T04:29:26Z",
+  "repo_root_sha": "9ba0b957f30e942eaea85f59",
+  "tree_sha256": "67b39fe214176f9d13a09a58495755c86d99d1188468f5d1145fb101e63d5717",
+  "pb1_hmac": "pb1:0c2a2d3dbe883640d3e1470e5a0851981a9a6741525c1e64cb0c98f9e691e4d3",
+  "evidence_manifest": {
+    "total_files": 23,
+    "inlined_files": 17,
+    "un_inlined_files": 6
+  },
+  "role": "C1",
+  "session_id": "ses_d45192001ffev5qJOUBL6BpWme",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 22,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 143.89,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "area": "verification-discipline",
+        "evidence": "tests/test_fic_v2.py:1-589; CHECKPOINT_MANIFEST.md:5; external FATE receipts under reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/{pbt_receipt.json,phase_b_receipt.json,blind_ab_receipt.json,theatricality_full_receipt.json,arg_full_receipt.json}",
+        "detail": "CHECKPOINT_MANIFEST.md cites '7/7 pytest + FASB (0.7651) + FISB (0.9460) EXIT=0'. Under the Zero-Unit-Tests law pytest is not release proof, but SPEC \u00a73 designates tests/test_fic_v2.py a supplementary regression harness and the real release evidence is present externally and independently matches tree_sha256=67b39fe214176f9d...: pbt1 (PBT_PASS, 3 properties, 132 trials, 0 counterexamples, 4/4 mutants), pb1/live bwrap SessionStart (523 B conduit, turn-2 dedup, subagent skip, FIC_BOOT_INVALID_STDIN_JSON, FIC_BOOT_MISSING_CONV_ID, FIC_BOOT_MANIFEST_SHA_MISMATCH, FIC_BOOT_MANIFEST_CARD_FIELD_INVALID, NDJSON_PROTOCOL_CORRUPT, BANNED_MODEL_TIER_REFUSED, conduit compile+verify 523 B), ab1 (control 0.0 vs treatment 0.9558), tg1 (ZERO_REJECTIONS_DETECTED), ar1 (ZERO_REGRESSIONS_DETECTED). Not a unit-test substitution."
+      },
+      {
+        "severity": "LOW",
+        "area": "stale-ancillary-metadata",
+        "evidence": "docs/git_worktree_graph.json:3-9 (headSha=edc1d2f6a7e6..., commitCount=3, generatedAt=2026-12-22) vs arg_full_receipt.json:8-10 (base_sha=6f81b7e..., head_sha=a0c6534d..., head_tree_sha256=67b39fe...)",
+        "detail": "docs/git_worktree_graph.json is stale relative to the audited tree (HEAD/tree_sha256 advanced past the recorded 3-commit graph). Ancillary checkpoint metadata only; not referenced by any SPEC \u00a73-\u00a76 runtime/compiler/injector invariant."
+      },
+      {
+        "severity": "LOW",
+        "area": "spec-token-enumeration-drift",
+        "evidence": "src/fic_v2/boot_injector.py:224 (FIC_BOOT_GRAPH_OVERRIDE_IGNORED) vs docs/FIC_RUNTIME_V2_SPEC.md \u00a74.3 token list",
+        "detail": "boot_injector.py emits an extra diagnostic token FIC_BOOT_GRAPH_OVERRIDE_IGNORED when FIC_GRAPH_DIR is set outside AGY_CT_SANDBOX=1 /fate-data; it is a hardening guard (ignores the override and falls back to the canonical graph root) and does not appear in the SPEC \u00a74.3 token enumeration. Non-weakening documentation drift."
+      },
+      {
+        "severity": "LOW",
+        "area": "error-transparency-traceability",
+        "evidence": "src/fic_v2/ab_harness.py:302, 320 vs docs/FIC_RUNTIME_V2_SPEC.md \u00a74.4 ('Every JSON decode, stderr/stdout close, and RPC teardown warning is appended to self.close_errors BEFORE writing to sys.stderr')",
+        "detail": "Unmatched/unrecognized JSON-RPC frame warnings are written directly to sys.stderr without first appending to self.close_errors (decode/close/NDJSON-corrupt warnings and ACP close warnings do append first). These unmatched-frame notices are not teardown warnings, so the \u00a74.4 contract is technically met, but traceability is slightly asymmetric."
+      },
+      {
+        "severity": "LOW",
+        "area": "compile-time-inventory-hardening",
+        "evidence": "src/fic_v2/conduit_compiler.py:145-146 (min_cards=22, min_approved_cards=0 params), 173-188 (lower-bound-only checks) vs 402-443 (verify_manifest exact 22+0 enforcement) and src/fic_v2/boot_injector.py count guards",
+        "detail": "compile_conduit only lower-bounds canon cards (>=min_cards) and approved cards (>=min_approved_cards) rather than asserting exactly 22 canon + 0 approved at compile time; exact enforcement exists in verify_manifest and load_verified_conduit. With the current 22-card .afmc and default CLI min_cards=22 the manifest is exactly 22+0, so no observed breach; noted as hardening opportunity only."
+      },
+      {
+        "severity": "INFO",
+        "area": "primary-evidence-confirmed",
+        "evidence": "native reads of src/fic_v2/{conduit_compiler.py,boot_injector.py,ab_harness.py,cli.py,__init__.py}, plugins/fic-boot-conduit/{plugin.json,hooks.json,scripts/boot_injector.py}, conduits/fic_l1_boot_conduit.afmc, conduits/*.compiled.txt, conduits/fic_l1_conduit_manifest.json, testing/pbt/{fic_pbt_oracle.py,fic_runtime_invariants.pbt.ts}, testing/deck_*.json, tests/test_fic_v2.py, pyproject.toml; glob of Fractal_Intelligence_Core cards/episodes (22 files present); grep of afmc_v2/semantic_judge.py",
+        "detail": "Found no stubs, no silent exception swallows in the audited paths (all except blocks either emit a FIC_BOOT_*/ACP_* diagnostic or fail closed), no hardcoded Gemini codenames or regex scoring in ab_harness.py (regex ban delegated to afmc_v2.semantic_judge BANNED_MODEL_RE), exact match of \u00a75 manifest schema keys, all \u00a74.3 FIC_BOOT_* tokens implemented, byte-identical plugin\u2194repo boot_injector.py and plugin assets\u2194conduits (matching manifest SHA-256 prefixes 607980b1971c / 81e75d624bbf / 935146c7c7c3), and live receipts align with SPEC \u00a76."
+      }
+    ],
+    "summary": "PASS \u2014 All 23 manifest files inspected (17 inline + 6 via native read) plus the referenced AFMC source, pyproject.toml, canonical card corpus, dependency semantic_judge, and external FATE r4 receipts. SPEC \u00a74.1-\u00a75 invariants hold: 523 B AFMC-compiled L1 conduit with matching SHA-256, 22 canon + 0 approved cards (22 disk files present), exact manifest schema, fail-closed protojson-only SessionStart injector with byte-identical Lock-1 plugin copy and all \u00a74.3 diagnostic tokens, foreign-CWD-safe __file__ resolution, zero-regex ab_harness delegating to afmc_v2.semantic_judge with 0.40/0.20/0.40 composite and receipt fields matching \u00a74.4. External FATE proof is present for the current tree (tree_sha256 67b39fe...): pbt1 PBT pass 0 counterexamples 4/4 mutants, pb1 live bwrap dogfood including tamper/empty-conv-id/corrupt-stdin/NDJSON corrupt fail-closed probes, ab1 blind A/B delta 0.9558, tg1 ZERO_REJECTIONS_DETECTED, ar1 ZERO_REGRESSIONS_DETECTED. No stubs, silent swallows, honor-system flags, or unit-test substitution found; only four LOW/INFO observations (stale git_worktree_graph.json, undocumented FIC_BOOT_GRAPH_OVERRIDE_IGNORED token, unmatched-frame stderr traceability, compile-only lower-bound inventory check)."
+  },
+  "raw_tail": "(17 inline + 6 via native read) plus the referenced AFMC source, pyproject.toml, canonical card corpus, dependency semantic_judge, and external FATE r4 receipts. SPEC \u00a74.1-\u00a75 invariants hold: 523 B AFMC-compiled L1 conduit with matching SHA-256, 22 canon + 0 approved cards (22 disk files present), exact manifest schema, fail-closed protojson-only SessionStart injector with byte-identical Lock-1 plugin copy and all \u00a74.3 diagnostic tokens, foreign-CWD-safe __file__ resolution, zero-regex ab_harness delegating to afmc_v2.semantic_judge with 0.40/0.20/0.40 composite and receipt fields matching \u00a74.4. External FATE proof is present for the current tree (tree_sha256 67b39fe...): pbt1 PBT pass 0 counterexamples 4/4 mutants, pb1 live bwrap dogfood including tamper/empty-conv-id/corrupt-stdin/NDJSON corrupt fail-closed probes, ab1 blind A/B delta 0.9558, tg1 ZERO_REJECTIONS_DETECTED, ar1 ZERO_REGRESSIONS_DETECTED. No stubs, silent swallows, honor-system flags, or unit-test substitution found; only four LOW/INFO observations (stale git_worktree_graph.json, undocumented FIC_BOOT_GRAPH_OVERRIDE_IGNORED token, unmatched-frame stderr traceability, compile-only lower-bound inventory check).\"\n}\n```",
+  "hmac_sig": "c1:12cc65285a3fe951f63d6e1a8ef6c991dc77117a38473e7c329ee79700be8cdf"
+}

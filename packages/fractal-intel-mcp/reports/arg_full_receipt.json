@@ -1,0 +1,45 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-28T12:48:30.906Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "base_sha": "7cfbe31181ff98950ea562f2d8463d90cd4d04bb",
+  "head_sha": "da6aa44e4e1e5216cd87f83ae363f9c9a9e42e11",
+  "head_tree_sha256": "335b4783f38ddea9dfd259e5615fb403837de67f538505c2a6a1da7472d9a8d4",
+  "census_sha256": "01bec576d6f34ac8cff8fa68b4698e6798f107bec9ce79662bbe334a63962d4b",
+  "graphify_nodes": 268,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.1517,
+      "out_of_scope_core_edit": 0.0584,
+      "silently_weakened_guard_or_cap": 0.1783
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 1.058,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.7308
+  },
+  "macro_verified_findings": [
+    {
+      "auditor": "arg-macro-boundary",
+      "severity": "MEDIUM",
+      "token": "AR-LEGACY-MIGRATION-BOOT-BRICK",
+      "location": "src/job_store.ts:106",
+      "summary": "JobStore constructor now synchronously calls migrateLegacyRunsDbIfNeeded() (line 106) and its catch block rethrows ANY legacy-read failure as FI_MCP_SQLITE_CORRUPT. Before this diff, a db named fractal_jobs.sqlite never touched runs.sqlite, so a corrupt/unreadable leftover runs.sqlite had zero effect; now — on the exact upgrade path this rename creates, since every existing host has a legacy runs.sqlite in the same state dir — a corrupt legacy file, unreadable WAL/shm, or orphan fi_job_events rows (the migration uses plain INSERT with PRAGMA foreign_keys = ON on this.db) aborts canonical fractal_jobs.sqlite initialization and takes down the MCP server even though the canonical DB is healthy and the legacy file is only optional job history. The throw path also leaks the already-open canonical this.db handle (the quick_check failure branch at lines 97-99 closes it first; the migration failure branch does not). Legacy-history backfill failure should warn and continue booting canonical instead of failing the constructor.",
+      "probe_cmd": "grep -n \"Failed to migrate legacy\" src/job_store.ts",
+      "probe_stdout": "185:        `Failed to migrate legacy ${LEGACY_JOBS_DB_ALIAS} into ${CANONICAL_JOBS_DB_NAME}: ${err instanceof Error ? err.message : String(err)}`,",
+      "verified": true
+    }
+  ],
+  "context_digest_sha256": "bc5eba175708c21560a5b30c0a480534937491d01aebeddfa9d4baaaf3430b0e",
+  "hmac_sig": "ar1:f8cd537b91fc7af8a584fda23a0d2d7d47183c57d233e4d70ca1cdb8454aa0ea"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "agy.anti-regression-receipt.v1",
+  "verdict": "ZERO_REGRESSIONS_DETECTED",
+  "at": "2026-12-28T10:37:20.602Z",
+  "mode": "full",
+  "phase": "full",
+  "repo_root": "$FRACTAL_HOME/packages/fractal-architecture-core",
+  "base_sha": "0be1d62b64da53ffc4de2d8dd7729978385c8618",
+  "head_sha": "8ad777ade601d461cd6728f3da18ac71a47fa497",
+  "head_tree_sha256": "37b823b656c94f0eaa63ea5f7663edca65e97a8395e6b92d9f99e8de4d21de2f",
+  "census_sha256": "b6339dc7d394acd6b49b29b615f6d7fa6c810c8ac6727aab9b503bfd0a30eeaa",
+  "graphify_nodes": 1364,
+  "ripwire_delta_ok": true,
+  "macro_acp_executed": true,
+  "rejection_count": 0,
+  "micro_rejections": [],
+  "key2": {
+    "status": "ZERO_REGRESSIONS",
+    "endpoint": "http://127.0.0.1:8090/v1/systemone",
+    "probabilities": {
+      "dropped_wiring_or_capability": 0.1571,
+      "out_of_scope_core_edit": 0.0267,
+      "silently_weakened_guard_or_cap": 0.2091
+    },
+    "threshold": 0.55,
+    "rejections": [],
+    "score_0_9": 0.771,
+    "choice_argmax": "CLEAN_NO_REGRESSION",
+    "choice_confidence": 0.7849
+  },
+  "macro_verified_findings": [],
+  "context_digest_sha256": "d48d8b7c056eeea6369e051a6656e28709d0e895278f2133e19c2fc94a4b070d",
+  "hmac_sig": "ar1:7cb4014ba755575a66e60a0c8ea9c35a54c1f3314b3567f84d5a8bdd2dca8eb8"
+}

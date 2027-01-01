@@ -1,0 +1,86 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-28T07:51:48Z",
+  "repo_root_sha": "74db1f8f975c0ef9ea656188",
+  "tree_sha256": "476632814d10e37a072f3bab2059d41ef2645e35082b1a537f5ef62228e116ef",
+  "pb1_hmac": "pb1:6c304d26090701d694f8ede9bff980d2aaab9c611e1233e45f3fd85c81771236",
+  "evidence_manifest": {
+    "total_files": 261,
+    "inlined_files": 29,
+    "un_inlined_files": 232
+  },
+  "role": "C1",
+  "session_id": "ses_d445f7492ffeHCwY0eY4YasfM9",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 24,
+  "independent_reads_sample": [
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 117.8,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "LOW",
+        "category": "SPEC_DOC_DRIFT",
+        "file": "JESL_AUTHORITATIVE_RUNTIME_BIBLE.md",
+        "evidence": "Part 1.2 states builder proof 'TOTAL: 44 rows, 44 PASS, 0 FAIL' (matched by public/jesl/live.json:1273 notes.builderProof='TOTAL: 44 rows, 44 PASS, 0 FAIL'), but Part 21 session receipt says 'builder-proof: 27/27' and Part 40 says 'builder-proof: 32/32 EXIT 0'. Duplicate historical receipts were not reconciled with the current measured plant.",
+        "detail": "The bible contains self-contradictory builder-proof row counts (27/27 vs 32/32 vs 44/44). Live evidence confirms 44/44; stale receipts should be marked historical or removed."
+      },
+      {
+        "severity": "LOW",
+        "category": "SPEC_DOC_DRIFT",
+        "file": "JESL_AUTHORITATIVE_RUNTIME_BIBLE.md",
+        "evidence": "Bible \u00a75.3 states scope-check's outsider case 'would require swapping config.env.outputs, which vars cannot currently do. It was omitted on purpose.' Actual kernels/scope-check/workflow.json:22-24 uses config.inputVars=['outputs'], and kernels/scope-check/proof.ts:25-37 defines a real creep fixture expect FAIL that passes; public/jesl/live.json:525 shows 'fixture.creep.verdict | FAIL | FAIL | PASS' and 'TOTAL: 11 rows, 11 PASS'.",
+        "detail": "Spec text is stale: the born kernel now supports inputVars from vars and has a real negative FAIL fixture. Implementation is stronger than the spec paragraph, but the spec contradicts the shipped artifact."
+      },
+      {
+        "severity": "LOW",
+        "category": "SPEC_DOC_DRIFT",
+        "file": "JESL_AUTHORITATIVE_RUNTIME_BIBLE.md",
+        "evidence": "Bible \u00a71.6 / \u00a726 say tsc-gate writes 'tscOk (fallback {ok:1})'. Actual nodes/shell-exec.ts:61-63 emits outputs.default = {stdout, stderr, exitCode, output}; core/executor.ts:289-294 resolves via=tscOk to outputs.default (no {ok:1} anywhere).",
+        "detail": "Sequencer-token semantics are real (shell-exec default object written to tscOk channel, confirmed by 8 sequential batches in live.json:1274-1299), but the documented fallback value {ok:1} is inaccurate."
+      },
+      {
+        "severity": "LOW",
+        "category": "HONOR_SYSTEM_LABEL",
+        "file": "kernels/kernel-builder/prove-plant.ts",
+        "evidence": "prove-plant.ts:95 sets `mk: String(masterWf?.meta?.mk ?? \"MK-3\")`, but kernels/kernel-builder/workflow.json:3-7 has no meta.mk field, so live.json's `mk: \"MK-3\"` is a defaulted literal rather than a measured value.",
+        "detail": "The `mk` metadata field in the receipt bundle is defaulted, not measured. Does not affect the 15 gate pass booleans or the 8-node batch measurement."
+      },
+      {
+        "severity": "LOW",
+        "category": "EVIDENCE_COVERAGE",
+        "file": "testing/pbt/jesl_v3_invariants.pbt.ts",
+        "evidence": "PBT suite exists (fast-check properties JESL-PBT-01..03 over core/fta-tensor.ts, zero mocks), referenced as 'PBT 4/4 mutants' only in CHECKPOINT_MANIFEST.md / VISUAL_CHECKPOINTS_LOG.md policy headers; prove-plant.ts:53-69 does not invoke it and no PBT receipt appears in public/jesl/live.json.",
+        "detail": "PBT is real and mock-free, but its 4/4 mutant result is not part of the fresh live receipt (live.json covers 15 subprocess gates including master-card-e2e, tsc, and frozen-token refusals)."
+      },
+      {
+        "severity": "INFO",
+        "category": "VERIFIED",
+        "file": "core/compiler.ts:114-163, core/errors.ts:1-94, core/executor.ts:84-332, core/journal.ts:36-54,84-111,213-231, core/registry.ts:35-125, nodes/index.ts:41-113, kernels/kernel-builder/workflow.json:8-72, public/jesl/live.json:1266-1310",
+        "evidence": "compileCard performs decodeDoc->validateDoc->buildGraph->checkUnbracketed->registry handles and returns a value with no execution; exactly eight frozen tokens in errors.ts; executor implements channel-readiness dataflow, per-batch cap preflight, Effect.exit sibling isolation, fail-loud [JESL CHANNEL-UNSET] on PASS nodes omitting via/default, and FAIL/READY_FALSE/INCONCLUSIVE rollup; journal hashes canonicalSerialize(row incl. ts)+'\\x00'+prev with verifyChain recomputation; ALL_KINDS has 41 entries wired to real impls via replaceStubSync with stubs failing closed [JESL UNKNOWN-NODE]; master card has 8 nodes with stdout fan-out + tscOk sequencer; public/jesl/live.json (when 2026-12-28T07:44:12Z) shows 15/15 pass with masterBatches = 8 sequential batches (seed, emit, tsc-gate, validate, prove, assert-sub, receipt, sink) and builderProof 'TOTAL: 44 rows, 44 PASS, 0 FAIL'.",
+        "detail": "Primary evidence read directly from disk confirms the spec's Part 1 gate table claims. No stubs, silent swallows, mock shortcuts, or unit-test-as-proof substitution were found in the proof path: prove-plant spawns real CLI/emit/tsc/proof subprocesses; the tests/ vitest corpus is explicitly disclaimed in the bible and is not part of the proof pipeline."
+      }
+    ],
+    "summary": "Primary-file audit confirms the JESL v3 kernel implementation matches the bible's measured gate table: compileCard value-only boundary, exactly 8 frozen tokens, sha-256 journal chain including ts, dataflow executor with fail-loud CHANNEL-UNSET (no silent {ok:1} fallback), 41-kind registry with real wiring and stub fail-closed, 8-node master card with 8 sequential measured batches, and a fresh 15/15 public/jesl/live.json receipt produced by prove-plant.ts. No stubs, swallowed errors, mock shortcuts, or unit-test-as-proof substitution in the proof path. Verdict PASS with LOW-severity findings: stale/contradictory session-receipt numbers inside the bible (27/27 and 32/32 vs measured 44/44), a stale \u00a75.3 paragraph about the scope-check creep fixture (code is stronger than documented), a {ok:1} sequencer description that differs from the actual shell-exec default object, a defaulted mk label in live.json, and PBT results absent from the live receipt."
+  },
+  "raw_tail": "proof substitution were found in the proof path: prove-plant spawns real CLI/emit/tsc/proof subprocesses; the tests/ vitest corpus is explicitly disclaimed in the bible and is not part of the proof pipeline.\"\n    }\n  ],\n  \"summary\": \"Primary-file audit confirms the JESL v3 kernel implementation matches the bible's measured gate table: compileCard value-only boundary, exactly 8 frozen tokens, sha-256 journal chain including ts, dataflow executor with fail-loud CHANNEL-UNSET (no silent {ok:1} fallback), 41-kind registry with real wiring and stub fail-closed, 8-node master card with 8 sequential measured batches, and a fresh 15/15 public/jesl/live.json receipt produced by prove-plant.ts. No stubs, swallowed errors, mock shortcuts, or unit-test-as-proof substitution in the proof path. Verdict PASS with LOW-severity findings: stale/contradictory session-receipt numbers inside the bible (27/27 and 32/32 vs measured 44/44), a stale \u00a75.3 paragraph about the scope-check creep fixture (code is stronger than documented), a {ok:1} sequencer description that differs from the actual shell-exec default object, a defaulted mk label in live.json, and PBT results absent from the live receipt.\"\n}\n```",
+  "hmac_sig": "c1:791b5f9d5b5b3acf0e5c3864011e5916a8a9925cb5b4ae828958eccd6c11ae01"
+}

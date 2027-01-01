@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "code": "FATE_THANATOS_AUDITORS_READY",
+  "backend": "opencode_acp_thanatos",
+  "resolved_model": "",
+  "zero_downgrade_violations": [],
+  "c1": {
+    "ok": true,
+    "backend": "opencode_acp_thanatos",
+    "role": "C1_CODE_INTEGRITY",
+    "auditor_id": "ses_d5a50c9c4ffe3OHFOpsk0144FX",
+    "agent": "thanatos-auditor",
+    "model_requested": "opencode-go/auto-free",
+    "model_effective": "opencode-go/auto-free",
+    "effort": "high",
+    "images_inspected": [],
+    "tool_call_count": 10,
+    "opencode_db_verified": true,
+    "opencode_db_detail": "verified:session_v2.id",
+    "transcript": "$FRACTAL_HOME/reports/fate_v32_afmc_v2/afmc-v2_c1_opencode_transcript.jsonl",
+    "transcript_exists": true,
+    "verdict": "READY",
+    "parsed": {
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "tree_sha256": "13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8",
+      "verified_checks": [
+        "tree_sha256 consistent across phase_a_census, pbt_receipt, lock20, lock21, dossier, and head_tree_sha256 (all = 13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8)",
+        "phase_a_census: ok=true, 2 suites, 2 passed, 0 failed, has_skip=false, vacuous_zero=false, erosion ok=true (TEST_EROSION_OK)",
+        "pbt_receipt: overall_verdict=PASS, 132 trials, 0 counterexamples, 0 contradictions, 3/3 mutants caught, chain_valid=true",
+        "lock20_theatricality: ZERO_REJECTIONS_DETECTED, rejection_count=0, dead_code_files=0, orphans=0, silent_swallows=0, stubs=0, runtime_reality not skipped",
+        "lock21_anti_regression: ZERO_REGRESSIONS_DETECTED, rejection_count=0, ripwire_delta_ok=true, macro_verified_findings=[]",
+        "polyglot_coverage: missed=[], required_missing_functions=[] on all 8 modules, organic_hit_functions non-empty on every non-type-only module, type_only_module=false for all",
+        "git_diff: no stubs/skips/vacuous coverage introduced; lazy PEP562 __getattr__ + fail-closed evaluate_ab_regression_gate added with negative controls",
+        "spec_binding: 5 clauses extracted, 0 unbound artifacts",
+        "A/B benchmark gate: evaluate_ab_regression_gate fails closed on total_delta<0, treatment_pass_rate<control_pass_rate, empty trials, and FASB regression"
+      ],
+      "defects": []
+    },
+    "elapsed_sec": 160.03,
+    "response_tail": "52d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8\",\n  \"verified_checks\": [\n    \"tree_sha256 consistent across phase_a_census, pbt_receipt, lock20, lock21, dossier, and head_tree_sha256 (all = 13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8)\",\n    \"phase_a_census: ok=true, 2 suites, 2 passed, 0 failed, has_skip=false, vacuous_zero=false, erosion ok=true (TEST_EROSION_OK)\",\n    \"pbt_receipt: overall_verdict=PASS, 132 trials, 0 counterexamples, 0 contradictions, 3/3 mutants caught, chain_valid=true\",\n    \"lock20_theatricality: ZERO_REJECTIONS_DETECTED, rejection_count=0, dead_code_files=0, orphans=0, silent_swallows=0, stubs=0, runtime_reality not skipped\",\n    \"lock21_anti_regression: ZERO_REGRESSIONS_DETECTED, rejection_count=0, ripwire_delta_ok=true, macro_verified_findings=[]\",\n    \"polyglot_coverage: missed=[], required_missing_functions=[] on all 8 modules, organic_hit_functions non-empty on every non-type-only module, type_only_module=false for all\",\n    \"git_diff: no stubs/skips/vacuous coverage introduced; lazy PEP562 __getattr__ + fail-closed evaluate_ab_regression_gate added with negative controls\",\n    \"spec_binding: 5 clauses extracted, 0 unbound artifacts\",\n    \"A/B benchmark gate: evaluate_ab_regression_gate fails closed on total_delta<0, treatment_pass_rate<control_pass_rate, empty trials, and FASB regression\"\n  ],\n  \"defects\": []\n}\n```"
+  },
+  "c2": {
+    "ok": true,
+    "backend": "opencode_acp_thanatos",
+    "role": "C2_RUNTIME_INTEGRITY",
+    "auditor_id": "ses_d5a50c9baffeQAEC6zxwDtjeQq",
+    "agent": "thanatos-auditor",
+    "model_requested": "opencode-go/auto-free",
+    "model_effective": "opencode-go/auto-free",
+    "effort": "high",
+    "images_inspected": [],
+    "tool_call_count": 10,
+    "opencode_db_verified": true,
+    "opencode_db_detail": "verified:session_v2.id",
+    "transcript": "$FRACTAL_HOME/reports/fate_v32_afmc_v2/afmc-v2_c2_opencode_transcript.jsonl",
+    "transcript_exists": true,
+    "verdict": "READY",
+    "parsed": {
+      "verdict": "READY",
+      "scope_ok": true,
+      "anti_theater_ok": true,
+      "tree_sha256": "13452d46b34029125b99c07e294251701f823f92f01d8f48e29d84a02a5a7bc8",
+      "verified_checks": [
+        "phase_b_receipt_pb1: hmac_sig=pb1:89aeb9d16a18681d..., fta_verdict_ok=true, Q_REAL=0.9383, exec_during_phase_b=0, runtime_audit_kill_trips=0, bwrap_isolated=true, probe_rc=0",
+        "cli_entrypoint_smoke: 2 bins (afmc, afmc-v2) rc=0, stdout_head shows usage with {compile,check,verify-gate,emit-jesl,emit-psycho,bench}",
+        "runtime_audit.jsonl: RUNTIME_TRAPS_ARMED trips=0; TRAP_ARMED + WRAPPER_EXEC python3, parent_is_agy=false bwrap probe",
+        "exec_audit.jsonl: single entry bwrap_domain_probe, harness_internal=true, phase_b_active=true, exit_code=0, cmd_sha256=4c9a75624ebfcbd6; no module stubs, no -t/-k subset filters",
+        "hook_injections: N/A for target_class=cli_or_mcp_tool (hostile mandate scopes to agy_plugin); dir absent and not required",
+        "exported_state SQLite DBs: sqlite_nonempty_audit dbs_checked=0 (none present; cli_or_mcp_tool non-SQLite surface)",
+        "polyglot_coverage: 8/8 non-type-only modules with non-empty organic_hit_functions; required_missing_functions=[] on all",
+        "ab_regressions: [] (no benchmark JSONs found under repo/out or exported_state; receipt ab_regressions empty)",
+        "domain_runtime_proof: bwrap probe 7 passed 0 failed; controls_verified includes pep562_unknown_attr_rejected, broken_ref_rejected, l1_budget_overflow_rejected, syntax_error_rejected, ab_regression_gate_positive_and_negative (negative delta -0.0326 rejected)",
+        "systemone_4layer: score_0_9=8.513, argmax=CLEAN_NO_DEFECT conf=0.9711, verdict=ALLOW"
+      ],
+      "defects": []
+    },
+    "elapsed_sec": 116.49,
+    "response_tail": "phase_b=0, runtime_audit_kill_trips=0, bwrap_isolated=true, probe_rc=0\",\n    \"cli_entrypoint_smoke: 2 bins (afmc, afmc-v2) rc=0, stdout_head shows usage with {compile,check,verify-gate,emit-jesl,emit-psycho,bench}\",\n    \"runtime_audit.jsonl: RUNTIME_TRAPS_ARMED trips=0; TRAP_ARMED + WRAPPER_EXEC python3, parent_is_agy=false bwrap probe\",\n    \"exec_audit.jsonl: single entry bwrap_domain_probe, harness_internal=true, phase_b_active=true, exit_code=0, cmd_sha256=4c9a75624ebfcbd6; no module stubs, no -t/-k subset filters\",\n    \"hook_injections: N/A for target_class=cli_or_mcp_tool (hostile mandate scopes to agy_plugin); dir absent and not required\",\n    \"exported_state SQLite DBs: sqlite_nonempty_audit dbs_checked=0 (none present; cli_or_mcp_tool non-SQLite surface)\",\n    \"polyglot_coverage: 8/8 non-type-only modules with non-empty organic_hit_functions; required_missing_functions=[] on all\",\n    \"ab_regressions: [] (no benchmark JSONs found under repo/out or exported_state; receipt ab_regressions empty)\",\n    \"domain_runtime_proof: bwrap probe 7 passed 0 failed; controls_verified includes pep562_unknown_attr_rejected, broken_ref_rejected, l1_budget_overflow_rejected, syntax_error_rejected, ab_regression_gate_positive_and_negative (negative delta -0.0326 rejected)\",\n    \"systemone_4layer: score_0_9=8.513, argmax=CLEAN_NO_DEFECT conf=0.9711, verdict=ALLOW\"\n  ],\n  \"defects\": []\n}\n```"
+  }
+}

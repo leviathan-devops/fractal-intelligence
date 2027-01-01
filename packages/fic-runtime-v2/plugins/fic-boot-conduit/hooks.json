@@ -1,0 +1,11 @@
+{
+  "fic-boot-conduit": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/boot_injector.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

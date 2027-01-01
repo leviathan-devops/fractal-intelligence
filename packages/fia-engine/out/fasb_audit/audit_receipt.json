@@ -1,0 +1,203 @@
+{
+  "schema": "AuditRunReceipt.v1",
+  "tool": "fasb",
+  "targetPath": "$FRACTAL_HOME/packages/fia-engine",
+  "specPath": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md",
+  "promptPath": null,
+  "shipPath": null,
+  "transcriptPath": null,
+  "projectSlug": null,
+  "exitCode": 0,
+  "timestampIso": "2026-12-23T16:54:10.846Z",
+  "manifest": {
+    "mpseCardsDir": "$FRACTAL_HOME/packages/fia-engine/out/fasb_audit/mpse_cards",
+    "bugJeslCardsDir": "$FRACTAL_HOME/packages/fia-engine/out/fasb_audit/bug_jesl_cards",
+    "reportMdPath": "$FRACTAL_HOME/packages/fia-engine/out/fasb_audit/thanatos_report.md",
+    "semanticaRcaPath": "$FRACTAL_HOME/packages/fia-engine/out/fasb_audit/semantica_rca.json",
+    "graphPath": "$FRACTAL_HOME/packages/fia-engine/out/fasb_audit/graphify_bugs.json",
+    "pass1Complete": true,
+    "pass2Annotated": true,
+    "facSdkSha256": "fdcd935696345ba56c103d529cf78a46278606e09aa3ce0344480f5cc6312cf0",
+    "datasetSha256": "2f1b99f92ba2acdba4db2dda74f53fc65d62d22cc1b254147dac4e531cbcc960",
+    "telemetry": {
+      "acpSessionsOpened": 2,
+      "acpShardsProcessed": 2,
+      "acpStage0DistillTurns": 1,
+      "acpStage2ShardReviewTurns": 2,
+      "acpEscalationTurns": 0,
+      "acpPersistentSessionReuses": 1,
+      "acpSessionIds": [
+        "ses_d5c309493ffeN4s4mM19TNEofy",
+        "ses_d5c2f526dffe4zNAmFjpvb14gl"
+      ],
+      "stage0SessionId": "ses_d5c309493ffeN4s4mM19TNEofy",
+      "stage2SessionIds": [
+        "ses_d5c309493ffeN4s4mM19TNEofy",
+        "ses_d5c2f526dffe4zNAmFjpvb14gl"
+      ],
+      "sopk8090Calls": 1,
+      "ripwireCalls": 1,
+      "graphifyNodes": 7,
+      "rgVerifications": 1,
+      "arsumbrisCardsLoaded": 0,
+      "semanticaDecisionsLoaded": 0,
+      "facBmtcaCalls": 1,
+      "facMatrixCalls": 1,
+      "facDagCalls": 2,
+      "escalateCellsFired": 0,
+      "pass2ArtifactsAnnotated": 5
+    }
+  },
+  "stage0Cards": [
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0001",
+      "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+      "targetFiles": [
+        "src/planner.ts",
+        "src/types.ts"
+      ],
+      "claimText": "FiaSessionPlanner.step() rejects parentAnchors.length === 0 with FiaUnanchoredSessionError (HARD_VETO, score -Infinity) before any tensor, matrix, or solver call.",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FAC-AX-01"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0797
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0002",
+      "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+      "targetFiles": [
+        "src/store.ts"
+      ],
+      "claimText": "Every WAL load recomputes stateSha256 over anchors, forces, and decision snapshots, raises FiaParityError on tamper, and preserves |w_reload - w_original| === 0.",
+      "boundAxioms": [
+        "FIC-AX-05",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0867
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0003",
+      "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+      "targetFiles": [
+        "src/connectors/swe.ts"
+      ],
+      "claimText": "SweFiaConnector turns wire -Infinity and pass2 hard_vetoes into matrix vetoes, masks non-finite cells valid:false (never tanh), and adds triage_confidence only with finite data.",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0746
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0004",
+      "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+      "targetFiles": [
+        "src/connectors/plutus.ts"
+      ],
+      "claimText": "PlutusFiaConnector is strictly read-only, confines paths via resolveConfinedPath/isInside and allowlists, keeps missing feeds valid:false, and solves 4-TF bars anchored at 1D.",
+      "boundAxioms": [
+        "FIC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1069
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0005",
+      "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+      "targetFiles": [
+        "src/cli.ts"
+      ],
+      "claimText": "bin/fia-engine emits pure RFC 8259 JSON for seven verbs, exits 2 on schema, HARD_VETO, or parity failures, and runs live fia-fta-core parity below 1e-6.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1842
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0006",
+      "claimSource": "docs/FIA_ENGINE_SPEC.md:1",
+      "targetFiles": [
+        "src/types.ts",
+        "src/planner.ts",
+        "src/index.ts"
+      ],
+      "claimText": "All math primitives are imported from frozen @fac/core and @fac/effect; no YAML, .jesl.md hybrid, or local shadow math class is permitted.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1945
+    }
+  ],
+  "atomicBugs": [],
+  "verdict": {
+    "status": "FRACTAL_VERIFIED",
+    "matrixScore": 0.9376784166666667,
+    "hardVetoes": [],
+    "bmtcaTopArchetype": "FAC-AX-09",
+    "bmtcaMaxRisk": 0.00610252237651461,
+    "bmtcaParams": 272,
+    "activePlanes": [
+      0,
+      1,
+      2
+    ],
+    "validMask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "escalatedCells": [],
+    "blastSummary": {
+      "h1": 5,
+      "h2": 0,
+      "h3": 0,
+      "totalImpacted": 5,
+      "orphanNodes": []
+    },
+    "atomicBugCount": 0
+  }
+}

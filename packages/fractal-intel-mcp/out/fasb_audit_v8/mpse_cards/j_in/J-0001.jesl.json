@@ -1,0 +1,16 @@
+{
+  "schema": "FasbInputJeslCard.v1",
+  "cardId": "J-0001",
+  "claimSource": "src/contracts.ts:14",
+  "targetFiles": [
+    "src/contracts.ts",
+    "src/output_firewall.ts"
+  ],
+  "claimText": "contracts.ts caps inline payloads at 32768 bytes; output_firewall.ts spills oversized data to file:// artifacts and rejects .yaml, .yml, and .jesl.md outputs.",
+  "boundAxioms": [
+    "FAC-AX-01",
+    "FAC-AX-02"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.21
+}

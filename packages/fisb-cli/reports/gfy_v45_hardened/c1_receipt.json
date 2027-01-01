@@ -1,0 +1,58 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-29T20:38:06Z",
+  "repo_root_sha": "d2bd4a5ed7f29be7294217cc",
+  "tree_sha256": "c0d4c8cbcd4d64c629d5d3910444f46f71c56bd889bf4fe802e5b3da75030f73",
+  "pb1_hmac": "pb1:f314b1cc6c3d981cce733e17eb6aebe83564515bbbcd53b0f54a2936d259e8f9",
+  "evidence_manifest": {
+    "total_files": 39,
+    "inlined_files": 12,
+    "un_inlined_files": 27
+  },
+  "role": "C1",
+  "session_id": "ses_d3c7b666fffeG4H9xL32igF8Ou",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 31,
+  "independent_reads_sample": [
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "high",
+  "elapsed_s": 109.78,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "INFO",
+        "code": "INFORMATIONAL",
+        "file": "src/stage2_thanatos_kernel.ts",
+        "line": 673,
+        "detail": "Stage-2 shard prompt header string still labels Stage-1 cards as '(RED_FLAG + WARNING + 15% CLEAN)', while sampleTriagedCardsForShard() at lines 245-265 passes 100% of shard-relevant cards (zero sampling cap). Purely cosmetic prompt-label drift; no functional truncation, verified by reading the implementation."
+      },
+      {
+        "severity": "INFO",
+        "code": "INFORMATIONAL",
+        "file": "src/detectors/jesl_mpse_semantic_judge.ts",
+        "line": 30,
+        "detail": "SPEC_JUDGE_BATCH_MAX_QS = 270 (11 axes * ~24 blocks/batch) vs blueprint's '<=1000 Qs/call' ceiling \u2014 compliant (within cap); dynamic batch builder at lines 443-459 also enforces SPEC_JUDGE_MAX_STATE_CHARS=180000 so no block is silently dropped."
+      }
+    ],
+    "summary": "C1 PASS on fisb-cli (HEAD ce178d2, clean tree) against FASB_FISB_V22_E2E_DOGFOOD_AND_SEMANTIC_OVERHAUL_CAD_BLUEPRINT_v1.md. Primary evidence (native reads): src/stage3_fcp_engine.ts, src/cli.ts, src/detectors/jesl_mpse_semantic_judge.ts, src/stage0_claim_distiller.ts, src/stage2_thanatos_kernel.ts, src/cot_transcript_parser.ts, src/adapters/{arsumbris,semantica,rg}.ts (inlined), testing/pbt/fisb_v22_invariants.pbt.ts, testing/run_all_layers.sh, testing/hotseat_manifest.json, testing/v22_forward_iteration_contract.json, package.json, plus glob/grep sweeps. Verified: (T-1) all 4 harness modules consumed exclusively from @fac/brain-core (cli.ts:31-41, stage3:28-41); zero local aether_acp_harness/scope_memory/jesl_output_gate/stage1_sopk_filter/jesl_mpse_spec_detectors files; package.json version 2.2.0 read dynamically by --version (cli.ts:43-47,122-123); FractalStreamEvent.v1 NDJSON + HEARTBEAT_INTERVAL_MS with --ndjson/FRACTAL_STREAM_NDJSON=1 across audit/triage/drift/seal-check (cli.ts:91,124-125,226-236,347-361,477-491,782-796). (T-2) fisb spec vetting runs zero-regex structural segmentation into batched live 127.0.0.1:8090 runFisbJeslMpseSemanticJudge (jesl_mpse_semantic_judge.ts:207-308,411-542) with fail-closed FISB_SYSTEMONE_UNAVAILABLE on outage/malformed payload/probability validation (lines 322-381,421-439,486-493), wired from stage0 (stage0_claim_distiller.ts:543-548) and cot parser (cot_transcript_parser.ts:516-633) producing SPEC_BRITTLE_OR_THEATER + axis vetoes; grep over src confirms zero English negation/keyword semantic regex lists (only structural PURE_STRUCTURAL_CHROME_RE, FIC_ID_RE, ABS_PATH_RE, PROJECT_SLUG_RE, math/display regexes). (T-4) stage3_fcp_engine.ts has 0 synthetic jitter constants (grep 0 matches for 0.004/0.002/0.009/p0Base across fisb-cli and fasb-cli src), 6 measured axes with explicit null + validMask=false masking for unmeasured Axis-0/1/2/3/5 and all-false Plane 2 without transcript (lines 126-285). (T-5) 5 artifacts + audit_receipt.json + aether_runs.sqlite via recordAetherRun, Chokepoint-3 verifyOutputBundleBeforeExit before stdout/exit (cli.ts:300-307), atomicWriteFileChecked, 0 .jesl.md emission + stale .jesl.md purge; exit 0/2 contract intact. Sibling fasb-cli src also contains v2.2 ast_repo_census.ts (coveredFiles!==totalProdFiles -> AST_CENSUS_INCOMPLETE), e2e_dogfood_proof_plane.ts (stale-SHA/unit-only/zombie -> E2E_DOGFOOD_PROOF_MISSING), 6-axis stage3 with zero jitter, package 2.2.0. Proof substrate: property-based suite testing/pbt/fisb_v22_invariants.pbt.ts with real FastCheck strata + 4 mutation probes (not unit-test substitution); live L5/L6b/L7 harness (testing/run_all_layers.sh:17-57) drives live bin/fisb audit --ndjson, theatricality gate and hotseat probes (hotseat_manifest.json negative controls); final checkpoint records pb1/pbt1/tg1/ar1 PASS and GFY release unlock. No stubs, silent swallows, mock-only proof, hardcoded pass scores, or immutable-zone violations detected in the 39 manifest files."
+  },
+  "raw_tail": "cli src), 6 measured axes with explicit null + validMask=false masking for unmeasured Axis-0/1/2/3/5 and all-false Plane 2 without transcript (lines 126-285). (T-5) 5 artifacts + audit_receipt.json + aether_runs.sqlite via recordAetherRun, Chokepoint-3 verifyOutputBundleBeforeExit before stdout/exit (cli.ts:300-307), atomicWriteFileChecked, 0 .jesl.md emission + stale .jesl.md purge; exit 0/2 contract intact. Sibling fasb-cli src also contains v2.2 ast_repo_census.ts (coveredFiles!==totalProdFiles -> AST_CENSUS_INCOMPLETE), e2e_dogfood_proof_plane.ts (stale-SHA/unit-only/zombie -> E2E_DOGFOOD_PROOF_MISSING), 6-axis stage3 with zero jitter, package 2.2.0. Proof substrate: property-based suite testing/pbt/fisb_v22_invariants.pbt.ts with real FastCheck strata + 4 mutation probes (not unit-test substitution); live L5/L6b/L7 harness (testing/run_all_layers.sh:17-57) drives live bin/fisb audit --ndjson, theatricality gate and hotseat probes (hotseat_manifest.json negative controls); final checkpoint records pb1/pbt1/tg1/ar1 PASS and GFY release unlock. No stubs, silent swallows, mock-only proof, hardcoded pass scores, or immutable-zone violations detected in the 39 manifest files.\"\n}\n```",
+  "hmac_sig": "c1:59b4a6f3bfbc49a5bf5ced807ac979dc2692333d642f4192663df0091e87ab8d"
+}

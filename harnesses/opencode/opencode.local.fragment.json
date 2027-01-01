@@ -1,0 +1,20 @@
+{
+  "mcp": {
+    "servers": {
+      "fractal-intel": {
+        "type": "local",
+        "command": [
+          "bun",
+          "run",
+          "$FRACTAL_HOME/packages/fractal-intel-mcp/src/mcp_server.ts"
+        ],
+        "environment": {
+          "FI_MCP_STATE_DIR": "$FRACTAL_HOME/state/fractal-intel-mcp",
+          "FI_MCP_AU_DIR": "$FRACTAL_HOME/brains/ars-umbris",
+          "FI_MCP_SEMANTICA_DIR": "$FRACTAL_HOME/brains/semantica",
+          "FRACTAL_HOME": "$FRACTAL_HOME"
+        }
+      }
+    }
+  }
+}

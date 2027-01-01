@@ -1,0 +1,21 @@
+{
+  "schema": "fate.v42.pbt-receipt",
+  "recorded_at": "2026-12-30T00:28:46Z",
+  "ok": true,
+  "skipped": false,
+  "code": "PBT_PASS",
+  "pbt_spec": "$FRACTAL_HOME/packages/fasb-cli/testing/pbt/fasb_v22_invariants.pbt.ts",
+  "returncode": 0,
+  "overall_verdict": "PASS",
+  "properties_count": 7,
+  "total_trials": 258,
+  "mutants_tested": 7,
+  "mutants_caught": 7,
+  "journal_entries": 10,
+  "receipt_sha256": "6c5335676dc4c8d26373fdd0f2494743f64cb7f06c7f7bae27e575743ca1838b",
+  "stdout_tail": "{\n  \"runId\": \"pbt-1798590513949-20261223\",\n  \"overallVerdict\": \"PASS\",\n  \"decisionScore\": 455.97940503432494,\n  \"proofClass\": \"RUNTIME_PROVEN\",\n  \"hardVetoes\": [],\n  \"totalTrials\": 258,\n  \"totalCounterexamples\": 0,\n  \"totalContradictions\": 0,\n  \"mutantsCaught\": \"7/7\",\n  \"chainValid\": true,\n  \"receiptSha256\": \"6c5335676dc4c8d26373fdd0f2494743f64cb7f06c7f7bae27e575743ca1838b\"\n}\n",
+  "stderr_tail": "[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: package.json\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: /tmp/fasb-pbt-honor-EV9GFq/BUILD-MPSE-01.md\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: package.json\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: /tmp/fasb-pbt-honor-pUtum1/BUILD-MPSE-01.md\n[e2e_dogfood_proof_plane] out_of_band_artifact rejected repo source/config file: /tmp/fasb-pbt-honor-oVgP6r/BUILD-MPSE-01.md\n",
+  "repo_root_sha": "ef6804905ae88e355b1f08aa",
+  "tree_sha256": "e9248686b2d857aa2892a9be647076474c04bd5d845968513fe02ce185fe5f75",
+  "hmac_sig": "pbt1:20d046c4d48f75bd2631ddca84d1a08f9737748ebdcde52f9cefbbf774688ec2"
+}

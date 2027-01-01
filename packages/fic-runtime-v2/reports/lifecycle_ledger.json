@@ -1,0 +1,16 @@
+{
+  "project": "fic-runtime-v2",
+  "repo_root": "$FRACTAL_HOME/packages/fic-runtime-v2",
+  "target_class": "agy_plugin",
+  "tree_sha256": "67b39fe214176f9d13a09a58495755c86d99d1188468f5d1145fb101e63d5717",
+  "phase": "RELEASE_GATE_UNLOCKED",
+  "phase_b_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/phase_b_receipt.json",
+  "dossier_path": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/fic-runtime-v2_crash_test_dossier.md",
+  "pb1_hmac": "pb1:0c2a2d3dbe883640d3e1470e5a0851981a9a6741525c1e64cb0c98f9e691e4d3",
+  "defects": [],
+  "schema": "fate.v42.lifecycle-ledger",
+  "updated_at": "2026-12-28T04:29:26Z",
+  "hmac_sig": "cf2:3e238c52a54b9d9347bde9fa2c68f4ecdb9b3c25e8741db34e71555e5e1d1aec",
+  "c1_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/c1_receipt.json",
+  "c2_receipt": "$FRACTAL_HOME/reports/gfy_fractal_stack_v44_r4/fic-runtime-v2/c2_receipt.json"
+}

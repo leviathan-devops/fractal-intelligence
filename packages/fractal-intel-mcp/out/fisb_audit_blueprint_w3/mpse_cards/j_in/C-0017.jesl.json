@@ -1,0 +1,15 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:490-526 (spec_or_report)",
+  "targetFiles": [
+    "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md"
+  ],
+  "claimText": "| `fisb-cli` | `b66c4f3` (`FISB-v2.1.1`) | Sealed proactive spec/CoT auditor (`audit`/`triage`/`drift`/`seal-check`), multi-canon `AU:FIC+JESL+MPSE` | └── deploy_mcp.sh               # Idempotent mcp_config.json + verify",
+  "boundAxioms": [
+    "FIC-AX-01",
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1309,
+  "cardId": "C-0017"
+}

@@ -1,0 +1,7 @@
+
+graphify-out/
+testing/.*_receipt.json
+
+# Generated runtime proof snapshot (do not commit host paths)
+public/jesl/live.json
+artifacts/jesl-live.json

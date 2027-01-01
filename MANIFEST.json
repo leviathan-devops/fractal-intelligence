@@ -1,0 +1,179 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "architecture": "multidimensional-10-branch-disaster-recovery",
+  "primary_branch": "main",
+  "standalone_branches": [
+    "fractal-architecture-core",
+    "fia-fta-core",
+    "jesl-v3-kernel",
+    "afmc-v2",
+    "fic-runtime-v2",
+    "fasb-cli",
+    "fisb-cli",
+    "fia-engine",
+    "fractal-intel-mcp"
+  ],
+  "packages": [
+    {
+      "name": "fractal-architecture-core",
+      "head_sha": "fec8998ad301055bbf1bac22fe456d616abd57ef",
+      "head_short": "fec8998ad301",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "fia-fta-core",
+      "head_sha": "c6c0c29dfa142e5065c1e4f3c44168cb95a9f268",
+      "head_short": "c6c0c29dfa14",
+      "tags": [
+        "FractalStack-v2.4.1-Sealed",
+        "FractalStack-v2.4.2-Sealed",
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "jesl-v3-kernel",
+      "head_sha": "2c192084559032d89c8ad5469479f652fd9d5384",
+      "head_short": "2c1920845590",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "afmc-v2",
+      "head_sha": "53083604149cabaaa4c64ce1e47645719a5b63b2",
+      "head_short": "53083604149c",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "fic-runtime-v2",
+      "head_sha": "ad3fb99c553f4398f4ad8216ab5dd72f81e84cdc",
+      "head_short": "ad3fb99c553f",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "fasb-cli",
+      "head_sha": "434a2af6ed70f85554377683c5e438574a9ff2fc",
+      "head_short": "434a2af6ed70",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "fisb-cli",
+      "head_sha": "ed341abf95fabb65f2d1bc9a59d7e7848cbeb7f5",
+      "head_short": "ed341abf95fa",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "fia-engine",
+      "head_sha": "8c826c275f73c187adf14b772c9e5fe60979a9de",
+      "head_short": "8c826c275f73",
+      "tags": [
+        "FractalStack-v2.4.0-RealWorldDogfood-PBT-AntiBypassSealed",
+        "FractalStack-v2.4.1-Sealed",
+        "FractalStack-v2.4.2-Sealed",
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    },
+    {
+      "name": "fractal-intel-mcp",
+      "head_sha": "fbdc5679b31bdd84a9b6b3c8a4c720fecbd8eeff",
+      "head_short": "fbdc5679b31b",
+      "tags": [
+        "FractalStack-v2.5.0-Sealed"
+      ]
+    }
+  ],
+  "upstream_dependencies": [
+    {
+      "name": "ars-umbris",
+      "path": "upstream/ars-umbris",
+      "role": "Brain-2 Read-Only Knowledge Graph MCP Server"
+    },
+    {
+      "name": "semantica-context",
+      "path": "upstream/semantica-context",
+      "role": "Brain-4 Decision Ontology MCP Server + Python Core"
+    },
+    {
+      "name": "mpse-pbt-kernel",
+      "path": "upstream/mpse-pbt-kernel",
+      "role": "Property-Based Testing Kernel (`pbt` CLI)"
+    },
+    {
+      "name": "psychoscript-runtime",
+      "path": "upstream/psychoscript-runtime",
+      "role": "Shared TypeScript Execution Substrate"
+    },
+    {
+      "name": "system-one",
+      "path": "upstream/system-one",
+      "role": "Headless :8090 System One Proxy + JESL/Aether Boilerplates"
+    }
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "Fractal_Intelligence_Core",
+      "JESL",
+      "MPSE"
+    ],
+    "semantica": [
+      "afmc",
+      "afmc-failures",
+      "fasb-fisb-system-brains",
+      "fasb-fisb-system-brains-failures",
+      "fractal-intelligence-architecture",
+      "fractal-intelligence-core",
+      "fractal-intelligence-core-failures"
+    ],
+    "codebase_graphs": [
+      "fractal-architecture-core",
+      "fia-fta-core",
+      "jesl-v3-kernel",
+      "afmc-v2",
+      "fic-runtime-v2",
+      "fasb-cli",
+      "fisb-cli",
+      "fia-engine",
+      "fractal-intel-mcp"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fractal-intel-mcp",
+    "fasb",
+    "fisb",
+    "fia-tensor-kernel",
+    "afmc-v2-compiler",
+    "fractal-consciousness",
+    "mpse-pbt-kernel",
+    "mpse-card-writing",
+    "jesl-warhead-writing",
+    "e2e-dogfood-crash-test",
+    "runtime-testing",
+    "runtime-grade",
+    "runtime-proof-classification",
+    "arsumbris",
+    "semantica-context",
+    "multibrain-memory-storage",
+    "aether-circuit-schematic"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}

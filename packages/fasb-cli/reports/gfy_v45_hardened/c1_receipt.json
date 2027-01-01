@@ -1,0 +1,58 @@
+{
+  "schema": "fate.v42.c1-receipt",
+  "audited_at": "2026-12-30T01:03:08Z",
+  "repo_root_sha": "ef6804905ae88e355b1f08aa",
+  "tree_sha256": "e9248686b2d857aa2892a9be647076474c04bd5d845968513fe02ce185fe5f75",
+  "pb1_hmac": "pb1:909a0c472f26a5de7dbcacbc57b5800b7e5344d378116d188f13cb3504fb3055",
+  "evidence_manifest": {
+    "total_files": 45,
+    "inlined_files": 13,
+    "un_inlined_files": 32
+  },
+  "role": "C1",
+  "session_id": "ses_d3b8a4d34ffea3suZQ3HWzN5Jl",
+  "opencode_db_verified": true,
+  "opencode_db_note": "verified:session_v2.id",
+  "independent_reads_count": 20,
+  "independent_reads_sample": [
+    "completed:search",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:search",
+    "completed:read",
+    "completed:search",
+    "completed:read",
+    "completed:read",
+    "completed:search",
+    "completed:read"
+  ],
+  "images_attached": [],
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "effort": "max",
+  "elapsed_s": 77.55,
+  "verdict": "PASS",
+  "parsed": {
+    "verdict": "PASS",
+    "findings": [
+      {
+        "severity": "LOW",
+        "file": "src/cli.ts",
+        "line": 53,
+        "issue": "readPackageVersion() falls back to hardcoded \"2.2.0\" when package.json lacks a version field (`return pkg.version ?? \"2.2.0\"`) instead of failing closed per spec \u00a74 VERSION_NAMING_MISMATCH. Live package.json does carry version 2.2.0, so current output matches; the fallback only masks future drift.",
+        "blocking": false
+      },
+      {
+        "severity": "LOW",
+        "file": "src/stage3_fcp_engine.ts",
+        "line": 349,
+        "issue": "Verified-bug penalty overrides assign deterministic hardcoded risk values (0.95/0.9/0.8) to tensor cells and axis inputs are mapped through fixed scale factors (0.10/0.12/0.08). These are deterministic finding-driven mappings, not synthetic jitter (+0.004/+0.002/+0.009 are absent; verified by grep), and unmeasured cells use null + validMask=false, so T-4 holds; noted only as non-blocking score-policy coupling.",
+        "blocking": false
+      }
+    ],
+    "summary": "Primary-evidence audit of fasb-cli against FASB v2.2 blueprint. Independently read src/cli.ts, src/stage3_fcp_engine.ts, src/ast_repo_census.ts, src/e2e_dogfood_proof_plane.ts, src/detectors/jesl_mpse_semantic_judge.ts, src/stage2_thanatos_kernel.ts, bin/fasb, testing/run_all_layers.sh, testing/st/st4_fasb_fisb_v22.ts and grepped src. Verified: (1) zero duplicate harness files (aether_acp_harness/scope_memory/jesl_output_gate/stage1_sopk_filter all absent from src), package.json version 2.2.0 and bin/fasb -> src/cli.ts; (2) Stage-0 calls runAstRepoCensus(targetDir) unconditionally (stage0_distiller.ts:692) with coveredFiles!==totalProdFiles fail-closed (ast_repo_census.ts) and Stage-2 consumes it via runFasbSemanticArchJudge (stage2:2265-2306), failing closed on FASB_SYSTEMONE_UNAVAILABLE and emitting ARCH_BRITTLE_DESIGN_VETO findings; grep found zero PROTECTIVE_OR_NEGATION_GUARD_RE / slice(0,8) / p0Base jitter tokens; (3) e2e_dogfood_proof_plane enforces all 5 gates with real disk/ps/git checks (SHA match, live consumer surface token allow/ban lists, PID lstart vs disk mtime + kernel ps, negative control banning unit-test runners, on-disk artifact verification incl. SQLite rows/PNG/JSON/empty-seed blast rejection) and hard-vetoes E2E_DOGFOOD_PROOF_MISSING into EXERCISED_EMPTY -> exit 2 via stage3; (4) 6 measured axes, zero +0.004/+0.002/+0.009 jitter, Plane-3 validMask=false with null values when transcript omitted; (5) --ndjson FractalStreamEvent.v1 emitter with activity-reset idle heartbeat, chokepoint-3 verifyOutputBundleBeforeExit, audit_receipt.json + aether_runs.sqlite populated. Live proof chain present: testing/pbt/fasb_v22_invariants.pbt.ts (real-export PBT, zero mocks), testing/st/st4_fasb_fisb_v22.ts (live ~/.local/bin/{fasb,fisb}, live :8090, real SQLite, zero mocks), hotseat manifest + run_all_layers.sh, and live container/GFY checkpoints with visual PNGs; bun/pytest suites exist only as supplementary regression, not as the sole proof basis, so no FATE_UNIT_TEST_SUBSTITUTION_REFUSED. Two non-blocking LOW notes recorded above; no stubs, silent swallows, toy-target substitution, empty-seed blast theater, or deferred crash defects found in audited files."
+  },
+  "raw_tail": " (SHA match, live consumer surface token allow/ban lists, PID lstart vs disk mtime + kernel ps, negative control banning unit-test runners, on-disk artifact verification incl. SQLite rows/PNG/JSON/empty-seed blast rejection) and hard-vetoes E2E_DOGFOOD_PROOF_MISSING into EXERCISED_EMPTY -> exit 2 via stage3; (4) 6 measured axes, zero +0.004/+0.002/+0.009 jitter, Plane-3 validMask=false with null values when transcript omitted; (5) --ndjson FractalStreamEvent.v1 emitter with activity-reset idle heartbeat, chokepoint-3 verifyOutputBundleBeforeExit, audit_receipt.json + aether_runs.sqlite populated. Live proof chain present: testing/pbt/fasb_v22_invariants.pbt.ts (real-export PBT, zero mocks), testing/st/st4_fasb_fisb_v22.ts (live ~/.local/bin/{fasb,fisb}, live :8090, real SQLite, zero mocks), hotseat manifest + run_all_layers.sh, and live container/GFY checkpoints with visual PNGs; bun/pytest suites exist only as supplementary regression, not as the sole proof basis, so no FATE_UNIT_TEST_SUBSTITUTION_REFUSED. Two non-blocking LOW notes recorded above; no stubs, silent swallows, toy-target substitution, empty-seed blast theater, or deferred crash defects found in audited files.\"\n}\n```",
+  "hmac_sig": "c1:78bb7dc72a9b4acda5fc60794f2e77c8daefde52416145db46d5797b0c3fb073"
+}

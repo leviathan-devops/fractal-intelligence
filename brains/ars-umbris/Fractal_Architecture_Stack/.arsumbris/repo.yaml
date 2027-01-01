@@ -1,0 +1,4 @@
+type: au.engine.repo::au-engine
+name: Fractal_Architecture_Stack
+deps:
+  - name: au-mcp-sdk

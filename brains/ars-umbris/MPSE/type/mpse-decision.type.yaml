@@ -1,0 +1,6 @@
+fields:
+  id: 'String{/^[A-Z0-9][A-Z0-9-]*$/}'
+  chosen: String
+  rejected: String
+  why: String
+  cost: String

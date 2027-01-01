@@ -1,0 +1,242 @@
+{
+  "schema": "AuditRunReceipt.v1",
+  "tool": "fasb",
+  "targetPath": "$FRACTAL_HOME/packages/fractal-intel-mcp",
+  "specPath": "$FRACTAL_HOME/docs/FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md",
+  "promptPath": null,
+  "shipPath": null,
+  "transcriptPath": null,
+  "projectSlug": null,
+  "exitCode": 0,
+  "timestampIso": "2026-12-23T17:39:45.131Z",
+  "manifest": {
+    "mpseCardsDir": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v13/mpse_cards",
+    "bugJeslCardsDir": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v13/bug_jesl_cards",
+    "reportMdPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v13/thanatos_report.md",
+    "semanticaRcaPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v13/semantica_rca.json",
+    "graphPath": "$FRACTAL_HOME/packages/fractal-intel-mcp/out/fasb_audit_v13/graphify_bugs.json",
+    "pass1Complete": true,
+    "pass2Annotated": true,
+    "facSdkSha256": "fdcd935696345ba56c103d529cf78a46278606e09aa3ce0344480f5cc6312cf0",
+    "datasetSha256": "2f1b99f92ba2acdba4db2dda74f53fc65d62d22cc1b254147dac4e531cbcc960",
+    "telemetry": {
+      "acpSessionsOpened": 2,
+      "acpShardsProcessed": 1,
+      "acpStage0DistillTurns": 1,
+      "acpStage2ShardReviewTurns": 2,
+      "acpEscalationTurns": 0,
+      "acpPersistentSessionReuses": 1,
+      "acpSessionIds": [
+        "ses_d5c04a512ffepMZo3hVy7AK80d",
+        "ses_d5c037dc9ffeBQruPSpYKvnK9t"
+      ],
+      "stage0SessionId": "ses_d5c04a512ffepMZo3hVy7AK80d",
+      "stage2SessionIds": [
+        "ses_d5c04a512ffepMZo3hVy7AK80d",
+        "ses_d5c037dc9ffeBQruPSpYKvnK9t"
+      ],
+      "sopk8090Calls": 1,
+      "ripwireCalls": 1,
+      "graphifyNodes": 12,
+      "rgVerifications": 1,
+      "arsumbrisCardsLoaded": 0,
+      "semanticaDecisionsLoaded": 0,
+      "facBmtcaCalls": 1,
+      "facMatrixCalls": 1,
+      "facDagCalls": 2,
+      "escalateCellsFired": 0,
+      "pass2ArtifactsAnnotated": 5
+    }
+  },
+  "stage0Cards": [
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0001",
+      "claimSource": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:22",
+      "targetFiles": [
+        "src/mcp_server.ts",
+        "src/fta_fia_bridge.ts"
+      ],
+      "claimText": "mcp_server.ts keeps FD 1 pure line-delimited JSON-RPC 2.0 and fta_fia_bridge.ts spawns all children with piped stdout/stderr, so zero child bytes corrupt MCP framing.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1433
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0002",
+      "claimSource": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:48",
+      "targetFiles": [
+        "src/brain_job_supervisor.ts",
+        "src/job_store.ts",
+        "src/mcp_server.ts"
+      ],
+      "claimText": "brain_job_supervisor.ts detaches fasb/fisb audits into runs.sqlite WAL (busy_timeout=15000), returning a run_id so mcp_server.ts keeps answering fi_substrate_health in <=500ms.",
+      "boundAxioms": [
+        "FAC-AX-03",
+        "FAC-AX-04"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1455
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0003",
+      "claimSource": "src/fac_sdk_bridge.ts:2",
+      "targetFiles": [
+        "src/fac_sdk_bridge.ts"
+      ],
+      "claimText": "fac_sdk_bridge.ts runs @fac/core in-process for BmtcaMatcher, DecisionMatrix and FcpDag with zero shadow classes; golden-24 tri-parity stays <= 1e-9.",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1857
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0004",
+      "claimSource": "src/canon_reader.ts:2",
+      "targetFiles": [
+        "src/canon_reader.ts"
+      ],
+      "claimText": "canon_reader.ts reads AU FIC/JESL/MPSE cards O_RDONLY via walkMarkdownFilesReadOnly and readTextReadOnly; zero write/append/unlink calls exist in the module.",
+      "boundAxioms": [
+        "FAC-AX-05",
+        "FAC-AX-06"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1057
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0005",
+      "claimSource": "src/output_firewall.ts:1",
+      "targetFiles": [
+        "src/output_firewall.ts",
+        "src/tool_validator.ts"
+      ],
+      "claimText": "output_firewall.ts (finalizeEnvelope) blocks .yaml/.yml/.jesl.md and frontmatter emission and spills payloads over 32768 bytes to file:// artifact URIs.",
+      "boundAxioms": [
+        "FAC-AX-07",
+        "FAC-AX-08"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.0862
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0006",
+      "claimSource": "FRACTAL_INTELLIGENCE_UNIFIED_MCP_CAD_BLUEPRINT_v1.md:170",
+      "targetFiles": [
+        "src/fta_fia_bridge.ts",
+        "src/rg_ripwire_bridge.ts",
+        "src/substrate_health.ts"
+      ],
+      "claimText": "fi_fta_eval returns HARD_DENY with score -Infinity on C1 BUG-0001; rg_ripwire_bridge.ts keeps fi_rg_search SHA-256 literal and fi_ripwire_blast AST-only (FIC-AX-04).",
+      "boundAxioms": [
+        "FAC-AX-04",
+        "FAC-AX-11"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.1162
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0007",
+      "claimSource": "src/contracts.ts:1",
+      "targetFiles": [
+        "src/contracts.ts"
+      ],
+      "claimText": "Module src/contracts.ts (typescript, 459 lines, community=comm-01-src) defines [cls:FiMcpError, fn:makeEnvelope, fn:resolveFiMcpPaths]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02",
+        "FAC-AX-03",
+        "FAC-AX-07",
+        "FAC-AX-10"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.309
+    },
+    {
+      "schema": "FasbInputJeslCard.v1",
+      "cardId": "J-0008",
+      "claimSource": "src/runtime_layers.ts:1",
+      "targetFiles": [
+        "src/runtime_layers.ts"
+      ],
+      "claimText": "Module src/runtime_layers.ts (typescript, 396 lines, community=comm-01-src) defines [fn:executeToolInner, fn:shutdown]; verify structural wiring against BUILD-MPSE-01 and spec [FRACTAL INTELLIGENCE UNIFIED MCP — CAD DESIGN BLUEPRINT v1.0; SUMMARY].",
+      "boundAxioms": [
+        "FAC-AX-01",
+        "FAC-AX-02",
+        "FAC-AX-03",
+        "FAC-AX-07",
+        "FAC-AX-10"
+      ],
+      "triageLane": "CLEAN",
+      "sopkProbViolation": 0.2846
+    }
+  ],
+  "atomicBugs": [],
+  "verdict": {
+    "status": "FRACTAL_VERIFIED",
+    "matrixScore": 0.9072751388888889,
+    "hardVetoes": [],
+    "bmtcaTopArchetype": "FAC-AX-09",
+    "bmtcaMaxRisk": 0.005312641185947531,
+    "bmtcaParams": 272,
+    "activePlanes": [
+      0,
+      1,
+      2
+    ],
+    "validMask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "escalatedCells": [],
+    "blastSummary": {
+      "h1": 2,
+      "h2": 9,
+      "h3": 0,
+      "totalImpacted": 11,
+      "orphanNodes": []
+    },
+    "atomicBugCount": 0
+  }
+}

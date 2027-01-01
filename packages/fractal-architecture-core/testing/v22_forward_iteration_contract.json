@@ -1,0 +1,114 @@
+{
+  "schema": "agy.forward_iteration_contract.v1",
+  "project": "fractal-architecture-core",
+  "iteration_mode": "FORWARD_ITERATION",
+  "baseline_ref": "0be1d62b64da53ffc4de2d8dd7729978385c8618",
+  "governing_blueprint": "$FRACTAL_HOME/docs/FRACTAL_BRAIN_CORE_EVENT_DRIVEN_AND_SEMANTIC_ARCH_GATE_CAD_BLUEPRINT_v1.md",
+  "immutable_zones": [
+    {
+      "path": "fac-ts/src/cauchy.ts",
+      "sha256": "255165ed5c673a10a1ab785e0f6b75a6eeb800f614a362e5b72770b6489b26ef",
+      "reason": "Frozen mathematical Cauchy factor graph kernel"
+    },
+    {
+      "path": "fac-ts/src/decision_matrix.ts",
+      "sha256": "99e22f8e2110ac8c7cea4517260adf56a04eaa9c4461f96a6e28b5429a204f25",
+      "reason": "Frozen FTA DecisionMatrix hard-veto -Infinity kernel"
+    },
+    {
+      "path": "fac-ts/src/tensor.ts",
+      "sha256": "171b2646d98c698c6e32c3a7d96ac65d646011f21b9e6d47a5d93f9e61bdface",
+      "reason": "Frozen StratifiedTensor + ValidMask kernel"
+    },
+    {
+      "path": "fac-py/src/fac_core/decision_matrix.py",
+      "sha256": "50a088a5daefc16f9680ae567e6b9a649ebd170b008358c6e8386f5f44d995f1",
+      "reason": "Frozen Python DecisionMatrix parity kernel"
+    },
+    {
+      "path": "fac-py/src/fac_core/tensor.py",
+      "sha256": "bd4b31c0c5833369f868be0b3fceb7ef74ef92a4af7e3a02c3273c4429ce59be",
+      "reason": "Frozen Python StratifiedTensor parity kernel"
+    }
+  ],
+  "allowed_edit_zones": [
+    {
+      "path": "brain-core/src/aether_acp_harness.ts",
+      "reason": "Event-driven ACP harness + dynamic model discovery (zero hardcoded model names)"
+    },
+    {
+      "path": "brain-core/src/ast_arch_extractor.ts",
+      "reason": "AST-only brittle architecture candidate extractor (TypeScript + Python async/loop)"
+    },
+    {
+      "path": "brain-core/src/async_sqlite_lock.ts",
+      "reason": "Async SQLite WAL lock eliminating busy-sleep patterns"
+    },
+    {
+      "path": "brain-core/src/contracts.ts",
+      "reason": "Shared brain-core schemas and contracts"
+    },
+    {
+      "path": "brain-core/src/idle_watchdog.ts",
+      "reason": "Activity-reset stream idle watchdog (zero wall-clock stream guillotines)"
+    },
+    {
+      "path": "brain-core/src/index.ts",
+      "reason": "Canonical @fac/brain-core public barrel exports"
+    },
+    {
+      "path": "brain-core/src/jesl_output_gate.ts",
+      "reason": "3-chokepoint JESL pure JSON + MD output firewall (zero YAML writes)"
+    },
+    {
+      "path": "brain-core/src/scope_memory.ts",
+      "reason": "250K shard partitioner and scope memory"
+    },
+    {
+      "path": "brain-core/src/semantic_arch_gate.ts",
+      "reason": "Live :8090 Semantic Architecture Integrity Gate"
+    },
+    {
+      "path": "brain-core/src/stage1_sopk_filter.ts",
+      "reason": "Live :8090 SOPK filter (RED_FLAG = 0.65)"
+    },
+    {
+      "path": "brain-core/src/stream_protocol.ts",
+      "reason": "Typed fractal.stream.v1 NDJSON wire protocol"
+    },
+    {
+      "path": "testing/",
+      "reason": "ST-1..ST-3 verification scripts, PBT invariants, fail-closed hotreload verifier, and contract"
+    },
+    {
+      "path": "fac-py/src/fac_core/stream_watchdog.py",
+      "reason": "PyStreamWatchdog event-driven subprocess watchdog (strictly outside frozen decision_matrix.py and tensor.py)"
+    },
+    {
+      "path": "fac-py/tests/",
+      "reason": "Python parity and watchdog verification tests"
+    },
+    {
+      "path": "cards/",
+      "reason": "Canonical FAC pure JSON + Markdown cards"
+    },
+    {
+      "path": "cli/fac-ctl",
+      "reason": "Extended parity runner using hermetic temp directory"
+    }
+  ],
+  "authorized_edge_replacements": [
+    {
+      "file": "brain-core/src/aether_acp_harness.ts",
+      "removed_edge": "DEFAULT_AETHER_MODEL",
+      "replaced_by": "resolveDefaultAetherModel",
+      "reason": "Replaced static hardcoded model constant DEFAULT_AETHER_MODEL with dynamic config-backed resolveDefaultAetherModel()/resolveAetherModel() per zero-hardcoded-model law"
+    },
+    {
+      "file": "brain-core/src/aether_acp_harness.ts",
+      "removed_edge": "symbol:DEFAULT_AETHER_MODEL",
+      "replaced_by": "resolveAetherModel",
+      "reason": "Dynamic resolution via resolveAetherModel() supersedes static DEFAULT_AETHER_MODEL constant across FASB and FISB"
+    }
+  ]
+}

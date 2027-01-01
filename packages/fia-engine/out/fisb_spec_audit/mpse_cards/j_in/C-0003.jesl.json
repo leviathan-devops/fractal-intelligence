@@ -1,0 +1,14 @@
+{
+  "schema": "FisbInputClaimCard.v1",
+  "claimSource": "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md:75",
+  "targetFiles": [
+    "$FRACTAL_HOME/packages/fia-engine/docs/FIA_ENGINE_SPEC.md"
+  ],
+  "claimText": "After the hard-veto check, assertAxisVariance(tensor, requiredSpreadAxes, varianceEps) rejects zero-valid axes and degenerate spread axes (validCount < 2 or variance <= eps) by routing DEGENERATE_AXIS_VARIANCE through DecisionMatrix to emit HARD_VETO (-Infinity).",
+  "boundAxioms": [
+    "FIC-AX-09"
+  ],
+  "triageLane": "CLEAN",
+  "sopkProbViolation": 0.1116,
+  "cardId": "C-0003"
+}
