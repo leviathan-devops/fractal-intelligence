@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fac-core"
+version = "1.0.0"
+description = "Fractal Architecture Core (FAC v1.0) Python 3.12 SDK with tri-parity to @fac/core and @fac/effect"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+fac-core = "fac_core.__main__:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"

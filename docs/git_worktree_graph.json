@@ -1,0 +1,449 @@
+{
+  "schema": "agy-git-worktree-graph/v2",
+  "generatedAt": "2026-12-29T16:46:14Z",
+  "project": "fia-fta-core",
+  "repoPath": "$FRACTAL_HOME/packages/fia-fta-core",
+  "activeBranch": "master",
+  "headSha": "29fccd3274ad661702a01fda92c03733769034d9",
+  "headSha7": "29fccd3",
+  "clean": true,
+  "dirtyCount": 0,
+  "remotes": [],
+  "worktrees": [
+    {
+      "path": "$FRACTAL_HOME/packages/fia-fta-core",
+      "head": "29fccd3274ad",
+      "branch": "master"
+    }
+  ],
+  "branches": [
+    {
+      "name": "master",
+      "sha12": "29fccd3274ad",
+      "updatedAt": "2026-12-29T19:46:13+03:00"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified",
+      "commitSha12": "3bc328fdf805",
+      "tagObjSha12": "7d8400d77b66",
+      "subject": "checkpoint(FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified): Wave 1B B2 sealed: shadow DecisionMatrix/CauchyFactorGraph replaced with direct fac_core imports (-1,496 LOC), CLI added, 6 blueprint paths fixed, 16/16 pytest + FASB (0.9467) + FISB (0.9109) EXIT=0."
+    },
+    {
+      "tag": "FIA-FTA-v2.0.1-ZeroDead-Tg1-Verified",
+      "commitSha12": "09ff4aca2337",
+      "tagObjSha12": "e45489288243",
+      "subject": "FIA-FTA Core v2.0.1 hardened at 09ff4ac: pyproject.toml wired through __main__ + __init__ (0.0% dead, 0 swallows), 16/16 pytest PASS, tg1:a8af05a688c97381 ZERO_REJECTIONS_DETECTED, .codegraph synced."
+    },
+    {
+      "tag": "FIA-FTA-Core-v1.0.2-E2E-Verified",
+      "commitSha12": "402b5a78f265",
+      "tagObjSha12": "12c4f3e74eab",
+      "subject": "fia-fta-core: event-driven overhaul, fresh .codegraph + persisted tg1/ar1 receipts, 8/8 bwrap E2E verified"
+    },
+    {
+      "tag": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "commitSha12": "29fccd3274ad",
+      "tagObjSha12": "4aeb73256159",
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fia-fta-core@0f0688b, tree=ff890c8b2f08, pb1/pbt1/tg1/ar1 PASS, C1=PASS(49) C2=PASS(25), 6db850af verified)"
+    }
+  ],
+  "commitCount": 31,
+  "commits": [
+    {
+      "sha": "29fccd3274ad661702a01fda92c03733769034d9",
+      "sha7": "29fccd3",
+      "parents": [
+        "0f0688b"
+      ],
+      "date": "2026-12-29T19:46:13+03:00",
+      "token": "FractalStack-v2.3.0-GFY-FullReleaseUnlock",
+      "tags": [
+        "FractalStack-v2.3.0-GFY-FullReleaseUnlock"
+      ],
+      "subject": "checkpoint(FractalStack-v2.3.0-GFY-FullReleaseUnlock): GFY v4.4 9/9 RELEASE_GATE_UNLOCKED & Zero-Trust Verified (fia-fta-core@0f0688b, tree=ff890c8b2f08, pb1/pbt1/tg1/ar1 PASS, C1=PASS(49) C2=PASS(25), 6db850af verified)"
+    },
+    {
+      "sha": "0f0688b14f6fe2a296613a3f5eebe1c728d9ec5a",
+      "sha7": "0f0688b",
+      "parents": [
+        "d114aa4"
+      ],
+      "date": "2026-12-28T06:48:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): delegate diff tautology check to fac_core static const evaluator, catch compound-line assert deletions, and fail closed on TokenError"
+    },
+    {
+      "sha": "d114aa4baeefd55af715b97246a771261e3bee7a",
+      "sha7": "d114aa4",
+      "parents": [
+        "feaa836"
+      ],
+      "date": "2026-12-28T06:27:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): unify matrix-eval ESCALATE exit code to 2 per strict {0, 2} CLI spec contract"
+    },
+    {
+      "sha": "feaa836208f5d9ea801062fd131f394107bc1e5d",
+      "sha7": "feaa836",
+      "parents": [
+        "cf252f6"
+      ],
+      "date": "2026-12-28T06:11:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): restrict disjunction tautology detector to guard conditions and boolean True (0 FP on default-value idioms)"
+    },
+    {
+      "sha": "cf252f61a784c19bcbbcba0de56390a5209658ba",
+      "sha7": "cf252f6",
+      "parents": [
+        "b575816"
+      ],
+      "date": "2026-12-28T06:06:58+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): walk all AST Assert nodes to catch compound and inline nested tautologies (x=1; assert True, if cond: assert True)"
+    },
+    {
+      "sha": "b575816e2c9cdb497fdb45a6da533aa5e686a5f2",
+      "sha7": "b575816",
+      "parents": [
+        "230ebe3"
+      ],
+      "date": "2026-12-28T06:00:53+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): record SyntaxError and log tokenize warnings cleanly to satisfy TR-05 strict swallows"
+    },
+    {
+      "sha": "230ebe39cd55edadd3df2799421ba0333c9b9a6f",
+      "sha7": "230ebe3",
+      "parents": [
+        "7fce67b"
+      ],
+      "date": "2026-12-28T05:58:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): add stdlib tokenize continuation-line check in anti_lobotomy to eliminate SyntaxError fail-open"
+    },
+    {
+      "sha": "7fce67b33dd0e0adc00326a70db73ca3c87a3578",
+      "sha7": "7fce67b",
+      "parents": [
+        "51afa35"
+      ],
+      "date": "2026-12-28T05:42:07+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fta): handle multiline asserts/disjunctions and truthy container literals in anti_lobotomy AST"
+    },
+    {
+      "sha": "51afa35eee6aae7a7321234f296fe6530d366f9b",
+      "sha7": "51afa35",
+      "parents": [
+        "515fb86"
+      ],
+      "date": "2026-12-28T05:27:34+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "docs(fia-fta-core): align checkpoint manifests to absolute GFY R4 receipt path and non-authoritative pytest posture"
+    },
+    {
+      "sha": "515fb86dc6bd59e1ad9fda5171f85b52d584944f",
+      "sha7": "515fb86",
+      "parents": [
+        "b19cab5"
+      ],
+      "date": "2026-12-28T05:01:25+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): eliminate TR-05 SyntaxError swallow and enforce AST-only tautological disjunction checks"
+    },
+    {
+      "sha": "b19cab569eca935c0c47500b7ea350bee81c376c",
+      "sha7": "b19cab5",
+      "parents": [
+        "c00007f"
+      ],
+      "date": "2026-12-28T04:50:08+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): count Python ast.Compare operators in anti_lobotomy to catch spaced unary-minus weakening (if a <- 1:)"
+    },
+    {
+      "sha": "c00007f2b1140621cbb0f2a0b61359c323b452b4",
+      "sha7": "c00007f",
+      "parents": [
+        "d518720"
+      ],
+      "date": "2026-12-28T04:44:57+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): match unary-minus comparisons (a<- 1) while keeping spaced arrows (a <- b) excluded"
+    },
+    {
+      "sha": "d5187206047cde52dc99d55ddee49cc8e1e7e3a7",
+      "sha7": "d518720",
+      "parents": [
+        "9d0b4fd"
+      ],
+      "date": "2026-12-28T04:19:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): keep ESCALATE fail-closed (ALLOW=0/ESCALATE=1/HARD_DENY=2) and avoid assert_axis_variance AST method shadowing"
+    },
+    {
+      "sha": "9d0b4fd452a236e06c77abc9d9e3d2797f307fcd",
+      "sha7": "9d0b4fd",
+      "parents": [
+        "ff4f8de"
+      ],
+      "date": "2026-12-28T04:04:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): close C1 findings (tautology/BoolOp assert guard, single-cell method floor, ESCALATE CLI exit 0, manifest sync)"
+    },
+    {
+      "sha": "ff4f8de5d5d10c02c7dd186e02e957d1f546d944",
+      "sha7": "ff4f8de",
+      "parents": [
+        "af6b12a"
+      ],
+      "date": "2026-12-28T03:42:56+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): use __CMP__ skeleton and cross-direction comparator pairing in anti_lobotomy"
+    },
+    {
+      "sha": "af6b12a2540918481ac9b94362299f99844554c3",
+      "sha7": "af6b12a",
+      "parents": [
+        "8360173"
+      ],
+      "date": "2026-12-28T03:36:21+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): log SyntaxError to stderr in _is_tautological_assert_line (0 swallows)"
+    },
+    {
+      "sha": "8360173981747246e9b8b0b5fb5d4460455ce9fa",
+      "sha7": "8360173",
+      "parents": [
+        "47d971c"
+      ],
+      "date": "2026-12-28T03:34:20+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): close C1 anti-lobotomy tautology/paired-comparator bypass, CLI IndexError/RuntimeError fail-closed, and 4th PBT property"
+    },
+    {
+      "sha": "47d971c8d2603a477f7fe234caebe6d622ea7379",
+      "sha7": "47d971c",
+      "parents": [
+        "2a003a3"
+      ],
+      "date": "2026-12-28T03:15:40+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): register fia-fta-core-module script root for __main__.py alongside cli:main (TR-01)"
+    },
+    {
+      "sha": "2a003a3bc3ebcc62cfdc41759dcd3e2c458308fb",
+      "sha7": "2a003a3",
+      "parents": [
+        "60887e2"
+      ],
+      "date": "2026-12-28T02:11:17+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(fia-fta-core): close C1 findings (fail-closed null tensor CLI, unknown spread axis veto, IntervalTree.query low>=high ValueError, cli:main entrypoint)"
+    },
+    {
+      "sha": "60887e2b384ee3529528aed8768f36f379e5c0e1",
+      "sha7": "60887e2",
+      "parents": [
+        "e526320"
+      ],
+      "date": "2026-12-28T01:34:28+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(anti-lobotomy): preserve no-space unary-negation < comparator detection (err<-tol)"
+    },
+    {
+      "sha": "e5263205238ba082ec001d28ae92a22f04b5b856",
+      "sha7": "e526320",
+      "parents": [
+        "93d155a"
+      ],
+      "date": "2026-12-28T01:27:05+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(cli): include fia_fta_core.cli_receipt.v1 schema on CLI error JSON responses"
+    },
+    {
+      "sha": "93d155aa8528a068619d2f02440dd26730e0bd41",
+      "sha7": "93d155a",
+      "parents": [
+        "5cac9f8"
+      ],
+      "date": "2026-12-28T00:46:09+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(anti-lobotomy): symmetrize < lookahead/lookbehind to ignore <=, <<, ->, <>, <- and track per-direction comparators"
+    },
+    {
+      "sha": "5cac9f84b3a5e16aaaa32d6e023459ee2095cfef",
+      "sha7": "5cac9f8",
+      "parents": [
+        "ce508c1"
+      ],
+      "date": "2026-12-27T21:30:39+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2b): preserve __main__:main script root so 100% of src/fia_fta_core is reachable (TR-01)"
+    },
+    {
+      "sha": "ce508c1361eae1120f6aa092659876ea44b1dc35",
+      "sha7": "ce508c1",
+      "parents": [
+        "5cc48a9"
+      ],
+      "date": "2026-12-27T21:01:22+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(gfy-r2): add spec CLI receipt schemas & named constants, fix anti_lobotomy comparator symmetry, real Cauchy IRLS convergence oracle, pin cli:main"
+    },
+    {
+      "sha": "5cc48a9f4b664afdf6893e63f8b95140ce116525",
+      "sha7": "5cc48a9",
+      "parents": [
+        "402b5a7"
+      ],
+      "date": "2026-12-27T19:04:47+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat(gfy): add mpse-pbt-kernel invariant and mutant-kill suite"
+    },
+    {
+      "sha": "402b5a78f265e1159e26d4bdf17f6e91f4de4e66",
+      "sha7": "402b5a7",
+      "parents": [
+        "e062ae4"
+      ],
+      "date": "2026-12-27T16:08:26+03:00",
+      "token": "",
+      "tags": [
+        "FIA-FTA-Core-v1.0.2-E2E-Verified"
+      ],
+      "subject": "chore(fia-fta-core): update v2.2 contract & ignore generated testing/.*_receipt.json"
+    },
+    {
+      "sha": "e062ae4d1b12a84a27a1ed9cffb74bd156bd46b2",
+      "sha7": "e062ae4",
+      "parents": [
+        "09ff4ac"
+      ],
+      "date": "2026-12-27T16:05:55+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "chore(fia-fta-core): ignore local graphify-out/ artifact directory"
+    },
+    {
+      "sha": "09ff4aca23370cee7567936891fbbc2e90327b67",
+      "sha7": "09ff4ac",
+      "parents": [
+        "3bc328f"
+      ],
+      "date": "2026-12-25T09:28:45+03:00",
+      "token": "",
+      "tags": [
+        "FIA-FTA-v2.0.1-ZeroDead-Tg1-Verified"
+      ],
+      "subject": "fix(fia-fta-core): wire pyproject.toml CLI through __main__ and package __init__ for 100% root reachability"
+    },
+    {
+      "sha": "3bc328fdf8052a3c41c4b0ca9a4dedb82b725b56",
+      "sha7": "3bc328f",
+      "parents": [
+        "8e1766e"
+      ],
+      "date": "2026-12-23T01:14:44+03:00",
+      "token": "FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified",
+      "tags": [
+        "FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified"
+      ],
+      "subject": "checkpoint(FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified): Wave 1B B2 sealed: shadow DecisionMatrix/CauchyFactorGraph replaced with direct fac_core imports (-1,496 LOC), CLI added, 6 blueprint paths fixed, 16/16 pytest + FASB (0.9467) + FISB (0.9109) EXIT=0."
+    },
+    {
+      "sha": "8e1766e4ab610e895a1a261c552599b24a095e05",
+      "sha7": "8e1766e",
+      "parents": [
+        "af92037"
+      ],
+      "date": "2026-12-18T00:11:38+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "fix(anti-lobotomy): close constant-arith, if-True wrap, len(const), -float('inf') diff, and generic .query FP (13/13 pass)"
+    },
+    {
+      "sha": "af9203710e168a6871a86deb942ab90d0ffb139c",
+      "sha7": "af92037",
+      "parents": [],
+      "date": "2026-12-17T23:59:03+03:00",
+      "token": "",
+      "tags": [],
+      "subject": "feat: initialize fia-fta-core Python 3.12 kernel with TS parity"
+    }
+  ],
+  "reviewReceipts": [],
+  "visualArtifacts": [
+    {
+      "file": "visual/FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified.png",
+      "sha16": "441dccbc2646f9e8",
+      "bytes": "155638"
+    },
+    {
+      "file": "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png",
+      "sha16": "517be9df47bd6066",
+      "bytes": "164386"
+    },
+    {
+      "file": "visual/runtime-state.png",
+      "sha16": "517be9df47bd6066",
+      "bytes": "164386"
+    }
+  ],
+  "codegraphStats": {
+    "nodeCount": 171,
+    "edgeCount": 380,
+    "fileCount": 12,
+    "nodesByKind": {
+      "class": 5,
+      "constant": 2,
+      "file": 12,
+      "function": 59,
+      "import": 66,
+      "method": 3,
+      "variable": 24
+    },
+    "edgesByKind": {
+      "calls": 110,
+      "contains": 159,
+      "imports": 56,
+      "instantiates": 20,
+      "references": 35
+    },
+    "filesByLanguage": {
+      "python": 11,
+      "typescript": 1
+    },
+    "dbSizeBytes": 679936,
+    "walSizeBytes": 5314832,
+    "lastUpdated": 1798562774842
+  },
+  "mermaidDag": "flowchart TD\n  c_60887e2[\"60887e2 \u00b7 60887e2\"]\n  c_2a003a3[\"2a003a3 \u00b7 2a003a3\"]\n  c_47d971c[\"47d971c \u00b7 47d971c\"]\n  c_8360173[\"8360173 \u00b7 8360173\"]\n  c_af6b12a[\"af6b12a \u00b7 af6b12a\"]\n  c_ff4f8de[\"ff4f8de \u00b7 ff4f8de\"]\n  c_9d0b4fd[\"9d0b4fd \u00b7 9d0b4fd\"]\n  c_d518720[\"d518720 \u00b7 d518720\"]\n  c_c00007f[\"c00007f \u00b7 c00007f\"]\n  c_b19cab5[\"b19cab5 \u00b7 b19cab5\"]\n  c_515fb86[\"515fb86 \u00b7 515fb86\"]\n  c_51afa35[\"51afa35 \u00b7 51afa35\"]\n  c_7fce67b[\"7fce67b \u00b7 7fce67b\"]\n  c_230ebe3[\"230ebe3 \u00b7 230ebe3\"]\n  c_b575816[\"b575816 \u00b7 b575816\"]\n  c_cf252f6[\"cf252f6 \u00b7 cf252f6\"]\n  c_feaa836[\"feaa836 \u00b7 feaa836\"]\n  c_d114aa4[\"d114aa4 \u00b7 d114aa4\"]\n  c_0f0688b[\"0f0688b \u00b7 0f0688b\"]\n  c_29fccd3[\"29fccd3 \u00b7 FractalStack-v2.3.0-GFY-FullReleaseUnlock\"]\n  c_60887e2 --> c_2a003a3\n  c_2a003a3 --> c_47d971c\n  c_47d971c --> c_8360173\n  c_8360173 --> c_af6b12a\n  c_af6b12a --> c_ff4f8de\n  c_ff4f8de --> c_9d0b4fd\n  c_9d0b4fd --> c_d518720\n  c_d518720 --> c_c00007f\n  c_c00007f --> c_b19cab5\n  c_b19cab5 --> c_515fb86\n  c_515fb86 --> c_51afa35\n  c_51afa35 --> c_7fce67b\n  c_7fce67b --> c_230ebe3\n  c_230ebe3 --> c_b575816\n  c_b575816 --> c_cf252f6\n  c_cf252f6 --> c_feaa836\n  c_feaa836 --> c_d114aa4\n  c_d114aa4 --> c_0f0688b\n  c_0f0688b --> c_29fccd3\n  br_master([\"branch: master\"]) -.-> c_29fccd3"
+}

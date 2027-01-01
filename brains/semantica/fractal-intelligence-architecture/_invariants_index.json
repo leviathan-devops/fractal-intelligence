@@ -1,0 +1,168 @@
+{
+  "schema": "semantica_invariants_index_v1",
+  "project": "fractal-intelligence-architecture",
+  "graph_role": "authoritative",
+  "parent_project": null,
+  "linked_failure_graph": "fractal-intelligence-architecture-failures",
+  "lifecycle_mtime_ms": 1798756611867,
+  "updated_at": "2026-12-31T22:36:51.869953+00:00",
+  "decisions_total": 3,
+  "sealed_total": 2,
+  "provisional_total": 0,
+  "overridden_total": 1,
+  "w5_total": 2,
+  "mechanical_invariants": [
+    {
+      "decision_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "canonical_key": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+      "weight_tier": "W5",
+      "category": "audit-retraction",
+      "files": [
+        "src/fia_core/tensor_kernel.py:StratifiedTensor",
+        "tensor_kernel.py:StratifiedTensor",
+        "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+        "cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+        "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+        "anti_lobotomy.py:ThreeSignalAntiLobotomy",
+        "src/fia_core/rpm_shield.py:RpmMicroBurstShield",
+        "rpm_shield.py:RpmMicroBurstShield"
+      ],
+      "bound_symbols": [
+        "src/fia_core/tensor_kernel.py:StratifiedTensor",
+        "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+        "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+        "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+      ],
+      "invariant_expr": "fia_fic_production_verified == FALSE UNTIL live_host_hook_wired_and_e2e_ef_runtime_proven",
+      "scenario_short": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+      "reasoning_short": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Op"
+    },
+    {
+      "decision_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "canonical_key": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+      "weight_tier": "W5",
+      "category": "system-brain-enforcement-substrate",
+      "files": [
+        "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+        "index.ts:makeFacPlaneTensor4x6",
+        "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "stage3_fcp_engine.ts:runStage3FcpEngine",
+        "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect",
+        "stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      ],
+      "bound_symbols": [
+        "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+        "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+        "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+      ],
+      "invariant_expr": "pre_build_gate(fisb_exit==0) AND post_build_gate(fasb_exit==0) AND fac_sdk_frozen=='1bd98cd' AND unfiltered_suites=='94/94'",
+      "scenario_short": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion",
+      "reasoning_short": "Following the 2026-12-17 quarantine retraction (cecb7391), operator directed building FASB and FISB atop frozen FAC v1.0 so no future FIA/FIC/AFMC/EpochSeal/Plutus build can ship 1D tensor cosplay, fake ablation infills, or unverified prose"
+    }
+  ],
+  "w5_prose_by_file": {
+    "tensor_kernel.py:StratifiedTensor": [
+      {
+        "decision_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "canonical_key": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/fia_core/tensor_kernel.py:StratifiedTensor",
+          "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+          "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+          "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+        "semantic_invariant": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed cle"
+      }
+    ],
+    "cauchy_fg.py:CauchyFactorGraph._assert_anchored_components": [
+      {
+        "decision_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "canonical_key": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/fia_core/tensor_kernel.py:StratifiedTensor",
+          "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+          "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+          "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+        "semantic_invariant": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed cle"
+      }
+    ],
+    "anti_lobotomy.py:ThreeSignalAntiLobotomy": [
+      {
+        "decision_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "canonical_key": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/fia_core/tensor_kernel.py:StratifiedTensor",
+          "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+          "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+          "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+        "semantic_invariant": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed cle"
+      }
+    ],
+    "rpm_shield.py:RpmMicroBurstShield": [
+      {
+        "decision_id": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "canonical_key": "cecb7391-07d8-4f42-a7ff-42ff7f53c1b9",
+        "category": "audit-retraction",
+        "bound_symbols": [
+          "src/fia_core/tensor_kernel.py:StratifiedTensor",
+          "src/fia_core/cauchy_fg.py:CauchyFactorGraph._assert_anchored_components",
+          "src/fia_core/anti_lobotomy.py:ThreeSignalAntiLobotomy",
+          "src/fia_core/rpm_shield.py:RpmMicroBurstShield"
+        ],
+        "scenario": "Retracting premature overnight PRODUCTION_GRADE_VERIFIED claim for FIA v1.0.1 & FIC v1.1.1",
+        "semantic_invariant": "Black-hat autopsy proved FIC v1.1.1 had 0% live host hook wiring (TEST-PROVEN ONLY), FIA anti_lobotomy.py missed trivial constants/assert True/non-raise guard deletions, and overnight report failed show_me_completeness_audit.py (EXIT=2). Operator confirmed cle"
+      }
+    ],
+    "index.ts:makeFacPlaneTensor4x6": [
+      {
+        "decision_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+        "canonical_key": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+        "category": "system-brain-enforcement-substrate",
+        "bound_symbols": [
+          "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+          "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+          "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+        ],
+        "scenario": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion",
+        "semantic_invariant": "Following the 2026-12-17 quarantine retraction (cecb7391), operator directed building FASB and FISB atop frozen FAC v1.0 so no future FIA/FIC/AFMC/EpochSeal/Plutus build can ship 1D tensor cosplay, fake ablation infills, or unverified prose theater. Both syste"
+      }
+    ],
+    "stage3_fcp_engine.ts:runStage3FcpEngine": [
+      {
+        "decision_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+        "canonical_key": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+        "category": "system-brain-enforcement-substrate",
+        "bound_symbols": [
+          "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+          "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+          "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+        ],
+        "scenario": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion",
+        "semantic_invariant": "Following the 2026-12-17 quarantine retraction (cecb7391), operator directed building FASB and FISB atop frozen FAC v1.0 so no future FIA/FIC/AFMC/EpochSeal/Plutus build can ship 1D tensor cosplay, fake ablation infills, or unverified prose theater. Both syste"
+      }
+    ],
+    "stage3_fcp_engine.ts:runStage3FcpEngineEffect": [
+      {
+        "decision_id": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+        "canonical_key": "8ba3f8d2-5919-4794-8d70-060e1c5dd528",
+        "category": "system-brain-enforcement-substrate",
+        "bound_symbols": [
+          "fractal-architecture-core/fac-ts/src/index.ts:makeFacPlaneTensor4x6",
+          "fasb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngine",
+          "fisb-cli/src/stage3_fcp_engine.ts:runStage3FcpEngineEffect"
+        ],
+        "scenario": "Materializing frozen FAC v1.0 + battle-hardened FASB/FISB v2.0.3 as mandatory gate before FIA/FIC/AFMC/EpochSeal/Plutus promotion",
+        "semantic_invariant": "Following the 2026-12-17 quarantine retraction (cecb7391), operator directed building FASB and FISB atop frozen FAC v1.0 so no future FIA/FIC/AFMC/EpochSeal/Plutus build can ship 1D tensor cosplay, fake ablation infills, or unverified prose theater. Both syste"
+      }
+    ]
+  },
+  "open_provisional": []
+}

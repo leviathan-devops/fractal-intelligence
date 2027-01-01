@@ -1,0 +1,110 @@
+{
+  "pyproject.toml": {
+    "mtime": 1798416527.801091,
+    "seen": 1798663626.098792,
+    "ast_hash": "302bf91149f06d98ae4ccb27474b530d",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/__init__.py": {
+    "mtime": 1798394223.8403778,
+    "seen": 1798663626.098794,
+    "ast_hash": "83e38b190d90346b7644ca57cbc47f73",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/__main__.py": {
+    "mtime": 1798179724.895308,
+    "seen": 1798376678.843936,
+    "ast_hash": "027ef1f2814c12ea6b908f672b02e0a8",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/anti_lobotomy.py": {
+    "mtime": 1798429724.2545946,
+    "seen": 1798663626.0987961,
+    "ast_hash": "cac3890467ec268321e847dff2b44fff",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/cli.py": {
+    "mtime": 1798661560.769644,
+    "seen": 1798663626.0987966,
+    "ast_hash": "31f92bb3251f899e44dc8ef2f9e73fab",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/decision_matrix.py": {
+    "mtime": 1798394219.1271613,
+    "seen": 1798663626.0987973,
+    "ast_hash": "602a6752a6e1a6401215b89c3adc90e4",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/jesl_bridge.py": {
+    "mtime": 1798393792.2737775,
+    "seen": 1798663626.0987978,
+    "ast_hash": "5bf6e04103849e8a20f1f26774715701",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/solvers.py": {
+    "mtime": 1798394221.6343658,
+    "seen": 1798663626.0987983,
+    "ast_hash": "7ec4044fc21ab4afba9c3f4b27d87ddc",
+    "semantic_hash": ""
+  },
+  "src/fia_fta_core/tensor.py": {
+    "mtime": 1798420769.5563383,
+    "seen": 1798663626.0987985,
+    "ast_hash": "1508bf174e33bb14c61589a5b4112d70",
+    "semantic_hash": ""
+  },
+  "tests/test_cross_language_parity.py": {
+    "mtime": 1797541132.0728388,
+    "seen": 1798376678.843954,
+    "ast_hash": "766f519e45bad59dbd7a4ef31826318c",
+    "semantic_hash": ""
+  },
+  "tests/test_fta_core.py": {
+    "mtime": 1798428380.9236865,
+    "seen": 1798663626.0988011,
+    "ast_hash": "dcbf9b1b917f589287056361cf29b5f5",
+    "semantic_hash": ""
+  },
+  "CHECKPOINT_MANIFEST.md": {
+    "mtime": 1798562773.46816,
+    "seen": 1798663626.0988019,
+    "ast_hash": "7cbaa30a1bc846ae0a795db884a42625",
+    "semantic_hash": ""
+  },
+  "VISUAL_CHECKPOINTS_LOG.md": {
+    "mtime": 1798562773.4430196,
+    "seen": 1798663626.0988023,
+    "ast_hash": "c18e5bf267ad6a364e2df646f63e1ae7",
+    "semantic_hash": ""
+  },
+  "visual/FIA-FTA-v2-Wave1B-FacSdk-ZeroBugs-Verified.png": {
+    "mtime": 1797977643.6194088,
+    "seen": 1798376678.8439586,
+    "ast_hash": "7d3e36f40431fdbcc1526a57865d36f5",
+    "semantic_hash": ""
+  },
+  "visual/runtime-state.png": {
+    "mtime": 1798483148.6722705,
+    "seen": 1798663626.0988042,
+    "ast_hash": "bcd98c7adb54be0babae05560447b223",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fia_fta_core_invariants.pbt.ts": {
+    "mtime": 1798661801.8379009,
+    "seen": 1798663626.0987995,
+    "ast_hash": "8a481e18c260427c42a399b43d145e67",
+    "semantic_hash": ""
+  },
+  "testing/pbt/fia_fta_pbt_oracle.py": {
+    "mtime": 1798661800.0248759,
+    "seen": 1798663626.0988,
+    "ast_hash": "8d5c7e72ab68a4ca4f62c63852ed66b4",
+    "semantic_hash": ""
+  },
+  "visual/FractalStack-v2.3.0-GFY-FullReleaseUnlock.png": {
+    "mtime": 1798483148.6722705,
+    "seen": 1798663626.0988038,
+    "ast_hash": "bcd98c7adb54be0babae05560447b223",
+    "semantic_hash": ""
+  }
+}

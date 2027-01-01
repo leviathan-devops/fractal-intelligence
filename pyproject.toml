@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fia-fta-core"
+version = "0.1.0"
+description = "Python 3.12 FIA/FTA core library composing fac-core with mathematical and contract parity to jesl-v3-kernel/core/fta-tensor.ts"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[project.scripts]
+fia-fta-core = "fia_fta_core.cli:main"
+fia-fta-core-module = "fia_fta_core.__main__:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "../fractal-architecture-core/fac-py/src"]
+testpaths = ["tests"]
+addopts = "-v"

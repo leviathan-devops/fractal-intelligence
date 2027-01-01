@@ -1,0 +1,39 @@
+{
+  "repository": "leviathan-devops/fractal-intelligence",
+  "branch": "fia-fta-core",
+  "release_tag": "FractalStack-v2.5.0-Sealed",
+  "sealed_head_sha": "c6c0c29dfa142e5065c1e4f3c44168cb95a9f268",
+  "role": "Deterministic Python 3.12 FTA/FIA math kernel (tensor-check, matrix-eval, viterbi-solve, cauchy-solve, jesl-eval, anti-lobotomy)",
+  "language": "python",
+  "standalone": true,
+  "main_bundle_url": "https://github.com/leviathan-devops/fractal-intelligence",
+  "vendored_dependencies": [
+    "fractal-architecture-core"
+  ],
+  "brains": {
+    "ars_umbris": [
+      "Fractal_Architecture_Stack",
+      "Fractal_Intelligence_Core"
+    ],
+    "semantica": [
+      "fractal-intelligence-architecture",
+      "fractal-intelligence-core"
+    ],
+    "codebase_graphs": [
+      "fia-fta-core"
+    ],
+    "build_logs": "brains/build-logs/"
+  },
+  "skills": [
+    "fia-tensor-kernel",
+    "fractal-consciousness",
+    "mpse-pbt-kernel"
+  ],
+  "harnesses": [
+    "antigravity",
+    "opencode",
+    "omp",
+    "dsh",
+    "mimocode"
+  ]
+}
